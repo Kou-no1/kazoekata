@@ -2052,7 +2052,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext13",
-      "prompt": "「1帖」の読み方はどれ？",
+      "prompt": "海苔10枚分の「1帖」の読み方はどれ？",
       "art": "nori",
       "correct": "いちじょう",
       "choices": [
