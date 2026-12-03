@@ -406,6 +406,243 @@ window.COMPARISONS = [
         "art": "scroll"
       }
     ]
+  },
+  {
+    "name": "魚のかたまりと刺身",
+    "note": "切る前の長いかたまりはさく、切り分けたら切れ。丸ごとの魚は尾などで数える。",
+    "scenes": [
+      {
+        "label": "尾",
+        "scene": "丸ごとの魚",
+        "art": "fishMarket"
+      },
+      {
+        "label": "さく",
+        "scene": "切る前の魚の身",
+        "art": "fishBlock"
+      },
+      {
+        "label": "切れ",
+        "scene": "切り分けた刺身",
+        "art": "fishSlice"
+      }
+    ]
+  },
+  {
+    "name": "料理の品数と量",
+    "note": "品は料理の種類、人前は一人分の量、皿は盛りつけた皿の数。",
+    "scenes": [
+      {
+        "label": "品",
+        "scene": "料理の種類",
+        "art": "meal"
+      },
+      {
+        "label": "人前",
+        "scene": "一人が食べる量",
+        "art": "portion"
+      },
+      {
+        "label": "皿",
+        "scene": "盛りつけた料理",
+        "art": "plate"
+      }
+    ]
+  },
+  {
+    "name": "薬の形と一回分",
+    "note": "飲み薬を一回分ずつなら服、包まれた粉薬は包、錠剤なら錠。",
+    "scenes": [
+      {
+        "label": "服",
+        "scene": "一度に飲む分",
+        "art": "medicine"
+      },
+      {
+        "label": "包",
+        "scene": "粉薬の包み",
+        "art": "sachet"
+      },
+      {
+        "label": "錠",
+        "scene": "錠剤",
+        "art": "pill"
+      }
+    ]
+  },
+  {
+    "name": "紙・はがき",
+    "note": "紙は枚、郵便物としては通。葉は紙や写真を数える文語的な言い方。",
+    "scenes": [
+      {
+        "label": "枚",
+        "scene": "紙の形に注目",
+        "art": "paper"
+      },
+      {
+        "label": "通",
+        "scene": "郵便物として",
+        "art": "letter"
+      },
+      {
+        "label": "葉",
+        "scene": "文語的な表現",
+        "art": "postcard"
+      }
+    ]
+  },
+  {
+    "name": "部屋の数と広さ",
+    "note": "室・間は部屋の数、畳・帖は畳の数をもとにした広さの単位。",
+    "scenes": [
+      {
+        "label": "室",
+        "scene": "部屋の数",
+        "art": "door"
+      },
+      {
+        "label": "間",
+        "scene": "和室の数",
+        "art": "japaneseRoom"
+      },
+      {
+        "label": "畳",
+        "scene": "和室の広さ",
+        "art": "tatami"
+      }
+    ]
+  },
+  {
+    "name": "海苔の数え方",
+    "note": "一枚ずつなら枚。全形10枚のまとまりを一帖と呼ぶ。",
+    "scenes": [
+      {
+        "label": "枚",
+        "scene": "海苔一枚",
+        "art": "paper"
+      },
+      {
+        "label": "帖",
+        "scene": "海苔10枚分",
+        "art": "nori"
+      }
+    ]
+  },
+  {
+    "name": "馬と騎手",
+    "note": "馬そのものには頭や匹、騎手が乗った状態を数えるときは騎。",
+    "scenes": [
+      {
+        "label": "頭",
+        "scene": "馬の数",
+        "art": "rider"
+      },
+      {
+        "label": "騎",
+        "scene": "人が乗った馬",
+        "art": "rider"
+      }
+    ]
+  },
+  {
+    "name": "飛行機と航空便",
+    "note": "飛行機という機体の数は機、運航の回数や便の数は便。",
+    "scenes": [
+      {
+        "label": "機",
+        "scene": "飛行機の機体",
+        "art": "plane"
+      },
+      {
+        "label": "便",
+        "scene": "一回の運航",
+        "art": "flight"
+      }
+    ]
+  },
+  {
+    "name": "山の数え方",
+    "note": "山の数は座。峰・岳も文章語として使われる。",
+    "scenes": [
+      {
+        "label": "座",
+        "scene": "山",
+        "art": "mountain"
+      },
+      {
+        "label": "峰",
+        "scene": "山頂・峰",
+        "art": "mountain"
+      },
+      {
+        "label": "岳",
+        "scene": "山岳",
+        "art": "mountain"
+      }
+    ]
+  },
+  {
+    "name": "神社と寺院",
+    "note": "神社は社、寺院はか寺など。堂などの建物には宇という古い言い方もある。",
+    "scenes": [
+      {
+        "label": "社",
+        "scene": "神社",
+        "art": "house"
+      },
+      {
+        "label": "か寺",
+        "scene": "寺院",
+        "art": "temple"
+      },
+      {
+        "label": "宇",
+        "scene": "寺社の堂",
+        "art": "templeHall"
+      }
+    ]
+  },
+  {
+    "name": "像の数え方",
+    "note": "仏像などは体。文化財の記述では躯や尊などの表現も使われる。",
+    "scenes": [
+      {
+        "label": "体",
+        "scene": "像の数",
+        "art": "statue"
+      },
+      {
+        "label": "躯",
+        "scene": "文化財の像",
+        "art": "statue"
+      },
+      {
+        "label": "尊",
+        "scene": "敬って数える仏像",
+        "art": "statue"
+      }
+    ]
+  },
+  {
+    "name": "乾麺とゆで麺",
+    "note": "乾麺をまとめた束なら束・把、ゆで麺のまとまりは玉。",
+    "scenes": [
+      {
+        "label": "束",
+        "scene": "乾麺の束",
+        "art": "dryNoodles"
+      },
+      {
+        "label": "把",
+        "scene": "手で握れる束",
+        "art": "dryNoodles"
+      },
+      {
+        "label": "玉",
+        "scene": "ゆで麺のまとまり",
+        "art": "noodles"
+      }
+    ]
   }
 ];
 window.QUESTION_POOLS = [
@@ -941,6 +1178,90 @@ window.QUESTION_POOLS = [
         "匹"
       ],
       "note": "日本のお金の単位。",
+      "view": "counter"
+    },
+    {
+      "id": "ext0",
+      "prompt": "料理を種類ごとに数えるときの助数詞は？",
+      "art": "meal",
+      "correct": "品",
+      "choices": [
+        "品",
+        "回",
+        "軒",
+        "冊"
+      ],
+      "note": "おかずなどの種類を数えるときは品。",
+      "view": "counter"
+    },
+    {
+      "id": "ext1",
+      "prompt": "一人が食べる量を単位として料理を数えるときは？",
+      "art": "portion",
+      "correct": "人前",
+      "choices": [
+        "人前",
+        "枚",
+        "機",
+        "軒"
+      ],
+      "note": "一人分ずつの量は人前。",
+      "view": "counter"
+    },
+    {
+      "id": "ext2",
+      "prompt": "打ち上げた花火の数を表す助数詞は？",
+      "art": "fireworks",
+      "correct": "発",
+      "choices": [
+        "発",
+        "冊",
+        "着",
+        "室"
+      ],
+      "note": "花火は発と数えるよ。",
+      "view": "counter"
+    },
+    {
+      "id": "ext3",
+      "prompt": "営業しているお店の数を表す語は？",
+      "art": "store",
+      "correct": "店",
+      "choices": [
+        "店",
+        "杯",
+        "羽",
+        "冊"
+      ],
+      "note": "店や軒などで数える。",
+      "view": "counter"
+    },
+    {
+      "id": "ext4",
+      "prompt": "和室の広さを畳の数で表す単位は？",
+      "art": "tatami",
+      "correct": "畳",
+      "choices": [
+        "畳",
+        "冊",
+        "両",
+        "羽"
+      ],
+      "note": "畳の数をもとに広さを表すよ。",
+      "view": "counter"
+    },
+    {
+      "id": "ext5",
+      "prompt": "一回の電話の会話を数える表現は？",
+      "art": "telephone",
+      "correct": "通話",
+      "choices": [
+        "通話",
+        "冊",
+        "軒",
+        "輪"
+      ],
+      "note": "電話で会話した回数のこと。",
       "view": "counter"
     }
   ],
@@ -1630,6 +1951,118 @@ window.QUESTION_POOLS = [
       ],
       "note": "1歳は「いっさい」と読むよ。何歳かを表す。",
       "view": "reading"
+    },
+    {
+      "id": "ext6",
+      "prompt": "「1客」の読み方はどれ？",
+      "art": "teaSet",
+      "correct": "いっきゃく",
+      "choices": [
+        "いっきゃく",
+        "いちきゃく",
+        "いっぎゃく",
+        "ひときゃく"
+      ],
+      "note": "1客は「いっきゃく」。",
+      "view": "reading"
+    },
+    {
+      "id": "ext7",
+      "prompt": "「1局」の読み方はどれ？",
+      "art": "goBoard",
+      "correct": "いっきょく",
+      "choices": [
+        "いっきょく",
+        "いちきょく",
+        "いっぎょく",
+        "ひときょく"
+      ],
+      "note": "1局は「いっきょく」。",
+      "view": "reading"
+    },
+    {
+      "id": "ext8",
+      "prompt": "「1発」の読み方はどれ？",
+      "art": "fireworks",
+      "correct": "いっぱつ",
+      "choices": [
+        "いっぱつ",
+        "いちはつ",
+        "いっはつ",
+        "いちぱつ"
+      ],
+      "note": "1発は「いっぱつ」。",
+      "view": "reading"
+    },
+    {
+      "id": "ext9",
+      "prompt": "「1編」の読み方はどれ？",
+      "art": "manuscript",
+      "correct": "いっぺん",
+      "choices": [
+        "いっぺん",
+        "いちへん",
+        "いっへん",
+        "いちぺん"
+      ],
+      "note": "1編は「いっぺん」。",
+      "view": "reading"
+    },
+    {
+      "id": "ext10",
+      "prompt": "「1畳」の読み方はどれ？",
+      "art": "tatami",
+      "correct": "いちじょう",
+      "choices": [
+        "いちじょう",
+        "いっじょう",
+        "ひとじょう",
+        "いちしょう"
+      ],
+      "note": "1畳は「いちじょう」。",
+      "view": "reading"
+    },
+    {
+      "id": "ext11",
+      "prompt": "「1便」の読み方はどれ？",
+      "art": "flight",
+      "correct": "いちびん",
+      "choices": [
+        "いちびん",
+        "いっびん",
+        "いちぴん",
+        "ひとびん"
+      ],
+      "note": "1便は「いちびん」。",
+      "view": "reading"
+    },
+    {
+      "id": "ext12",
+      "prompt": "「1棹」の読み方はどれ？",
+      "art": "shamisen",
+      "correct": "ひとさお",
+      "choices": [
+        "ひとさお",
+        "いちさお",
+        "いっさお",
+        "ひとざお"
+      ],
+      "note": "1棹は「ひとさお」。",
+      "view": "reading"
+    },
+    {
+      "id": "ext13",
+      "prompt": "「1帖」の読み方はどれ？",
+      "art": "nori",
+      "correct": "いちじょう",
+      "choices": [
+        "いちじょう",
+        "いちちょう",
+        "いっちょう",
+        "ひとじょう"
+      ],
+      "note": "1帖は「いちじょう」。",
+      "view": "reading"
     }
   ],
   [
@@ -2219,6 +2652,286 @@ window.QUESTION_POOLS = [
         "膳"
       ],
       "note": "錠剤には錠を使うよ。",
+      "view": "counter"
+    },
+    {
+      "id": "ext14",
+      "prompt": "刺身に切る前の、細長い魚の身のかたまりを数えるときは？",
+      "art": "fishBlock",
+      "correct": "さく",
+      "choices": [
+        "さく",
+        "粒",
+        "滴",
+        "尾"
+      ],
+      "note": "切る前のまとまりはさく。切り分けると切れ。",
+      "view": "counter"
+    },
+    {
+      "id": "ext15",
+      "prompt": "三味線や細長いようかんを数える伝統的な助数詞は？",
+      "art": "shamisen",
+      "correct": "棹",
+      "choices": [
+        "棹",
+        "粒",
+        "戸",
+        "問"
+      ],
+      "note": "三味線やようかんには棹という助数詞が使われる。",
+      "view": "counter"
+    },
+    {
+      "id": "ext16",
+      "prompt": "囲碁の一勝負を数える専門的な助数詞は？",
+      "art": "goBoard",
+      "correct": "局",
+      "choices": [
+        "局",
+        "曲",
+        "冊",
+        "羽"
+      ],
+      "note": "囲碁や将棋の対局は局。",
+      "view": "counter"
+    },
+    {
+      "id": "ext17",
+      "prompt": "全形の海苔10枚を一まとまりにすると、何を一単位とする？",
+      "art": "nori",
+      "correct": "帖",
+      "choices": [
+        "帖",
+        "粒",
+        "滴",
+        "斤"
+      ],
+      "note": "海苔の全形10枚は一般に一帖。",
+      "view": "counter"
+    },
+    {
+      "id": "ext18",
+      "prompt": "粉薬を袋で小分けにしたときの助数詞は？",
+      "art": "sachet",
+      "correct": "包",
+      "choices": [
+        "包",
+        "粒",
+        "滴",
+        "機"
+      ],
+      "note": "袋などに包んだ一回分は包。",
+      "view": "counter"
+    },
+    {
+      "id": "ext19",
+      "prompt": "病院で入院患者用のベッドの数を表す専門用語は？",
+      "art": "hospitalBed",
+      "correct": "床",
+      "choices": [
+        "床",
+        "棟",
+        "階",
+        "校"
+      ],
+      "note": "入院用のベッドの数は床。",
+      "view": "counter"
+    },
+    {
+      "id": "ext20",
+      "prompt": "騎手が乗っている馬を人と馬のまとまりとして数える助数詞は？",
+      "art": "rider",
+      "correct": "騎",
+      "choices": [
+        "騎",
+        "冊",
+        "両",
+        "枚"
+      ],
+      "note": "騎は人が乗った馬を数える。",
+      "view": "counter"
+    },
+    {
+      "id": "ext21",
+      "prompt": "山の数を数える助数詞として使われるのは？",
+      "art": "mountain",
+      "correct": "座",
+      "choices": [
+        "座",
+        "斤",
+        "機",
+        "室"
+      ],
+      "note": "山は座。峰や岳という文章語もある。",
+      "view": "counter"
+    },
+    {
+      "id": "ext22",
+      "prompt": "たらこの左右二つのまとまりを数える助数詞は？",
+      "art": "roe",
+      "correct": "腹",
+      "choices": [
+        "腹",
+        "皿",
+        "滴",
+        "冊"
+      ],
+      "note": "左右二つの魚卵のまとまりは腹。",
+      "view": "counter"
+    },
+    {
+      "id": "ext23",
+      "prompt": "料理の量ではなく、器に盛った飲食物の種類を数えるときは？",
+      "art": "meal",
+      "correct": "品",
+      "choices": [
+        "品",
+        "戸",
+        "機",
+        "斤"
+      ],
+      "note": "品は料理の種類などを表す。",
+      "view": "counter"
+    },
+    {
+      "id": "ext24",
+      "prompt": "飛行機そのものではなく、運航する一回分の単位は？",
+      "art": "flight",
+      "correct": "便",
+      "choices": [
+        "便",
+        "機",
+        "両",
+        "隻"
+      ],
+      "note": "航空機は機、運航する一回分は便。",
+      "view": "counter"
+    },
+    {
+      "id": "ext25",
+      "prompt": "役所などの集計で寺院の件数を表すときに使う助数詞は？",
+      "art": "temple",
+      "correct": "か寺",
+      "choices": [
+        "か寺",
+        "両",
+        "隻",
+        "羽"
+      ],
+      "note": "寺院はか寺、箇寺などと数える。",
+      "view": "counter"
+    },
+    {
+      "id": "ext26",
+      "prompt": "漫画やフィルムの一画面を数える助数詞は？",
+      "art": "film",
+      "correct": "こま",
+      "choices": [
+        "こま",
+        "棟",
+        "斤",
+        "匹"
+      ],
+      "note": "連続した画面の区切りはこま。",
+      "view": "counter"
+    },
+    {
+      "id": "ext27",
+      "prompt": "髪の毛のように細長く流れる涙を線として数えるなら？",
+      "art": "stream",
+      "correct": "筋",
+      "choices": [
+        "筋",
+        "粒",
+        "斤",
+        "房"
+      ],
+      "note": "線のように流れるものは筋。涙のしずくなら滴。",
+      "view": "counter"
+    },
+    {
+      "id": "ext28",
+      "prompt": "壺や釣鐘を数える古い表現「一口」の読み方の一つは？",
+      "art": "bell",
+      "correct": "いっこう",
+      "choices": [
+        "いっこう",
+        "いちこう",
+        "いちぐち",
+        "いっぐち"
+      ],
+      "note": "器物を数えるときは、いっこう・いっくなど。",
+      "view": "reading"
+    },
+    {
+      "id": "ext29",
+      "prompt": "干した目刺しを串などでつないだまとまりとして数える助数詞は？",
+      "art": "driedFish",
+      "correct": "連",
+      "choices": [
+        "連",
+        "斤",
+        "滴",
+        "両"
+      ],
+      "note": "連は連なったまとまりの単位。",
+      "view": "counter"
+    },
+    {
+      "id": "ext30",
+      "prompt": "小さなティーカップを食器として数える伝統的な助数詞は？",
+      "art": "teaSet",
+      "correct": "客",
+      "choices": [
+        "客",
+        "両",
+        "匹",
+        "冊"
+      ],
+      "note": "食器は客とも数える。中身の量なら杯。",
+      "view": "counter"
+    },
+    {
+      "id": "ext31",
+      "prompt": "和本を保護する覆いと本の一そろいを数える古い助数詞は？",
+      "art": "bookCase",
+      "correct": "帙",
+      "choices": [
+        "帙",
+        "粒",
+        "羽",
+        "両"
+      ],
+      "note": "帙は昔の本をまとめて保護する覆い。",
+      "view": "counter"
+    },
+    {
+      "id": "ext32",
+      "prompt": "古い仏像の文化財の記録で「体」のほかに使われる助数詞は？",
+      "art": "statue",
+      "correct": "躯",
+      "choices": [
+        "躯",
+        "杯",
+        "斤",
+        "尾"
+      ],
+      "note": "彫刻像などには躯という用語も使う。",
+      "view": "counter"
+    },
+    {
+      "id": "ext33",
+      "prompt": "一回分の飲み薬を数える伝統的な助数詞は？",
+      "art": "medicine",
+      "correct": "服",
+      "choices": [
+        "服",
+        "輪",
+        "羽",
+        "両"
+      ],
+      "note": "一度に服用する量を服と数える。",
       "view": "counter"
     }
   ]
