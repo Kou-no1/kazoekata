@@ -21,6 +21,16 @@ const server=http.createServer((req,res)=>{
    const context=await browser.newContext({viewport:{width,height},reducedMotion:"reduce",hasTouch:width<=768});
    const page=await context.newPage();page.on("pageerror",e=>errors.push(e.message));
    await page.goto(url+"#home");await page.locator(".action-card").first().waitFor();
+   await page.locator(".grade-button[data-grade='3']").click();
+   await page.locator(".guide-unit[data-guide-unit='grapes']").waitFor();
+   assert.ok((await page.locator(".guide-recommend h3").innerText()).includes("3ねんせい"));
+   const guideBoxes=await page.locator(".grade-button,.guide-unit").evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
+   assert.ok(guideBoxes.every(b=>b.w>=47.5&&b.h>=47.5),"guide targets "+width);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"guide overflow "+width);
+   await page.screenshot({path:path.join(target,width+"x"+height+"-grade3.png"),fullPage:true});
+   await page.locator(".guide-unit[data-guide-unit='grapes']").click();await page.locator(".scene-lab").waitFor();assert.ok(page.url().endsWith("#scene/1"));
+   await page.goto(url+"#home");await page.reload();await page.locator(".grade-button[data-grade='3'][aria-pressed='true']").waitFor();assert.ok((await page.locator(".guide-last").first().innerText()).includes("まえに"));
+   await page.locator(".grade-free").click();assert.equal(await page.locator(".guide-recommend").count(),0);await page.locator(".action-card").first().waitFor();
    for(const [route,selector] of [["home",".action-card"],["reading",".lab-number"],["book",".chip"],["compare",".scene-theme-card"],["scene/0",".scene-choice"],["quiz",".level-action"]]){
     await page.goto(url+"#"+route);await page.locator(selector).first().waitFor();
     const dimensions=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}));

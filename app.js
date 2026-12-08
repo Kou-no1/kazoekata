@@ -84,6 +84,39 @@ function resumeLink(){
 function actionCard(route,title,desc,preview,accent){
   return '<a class="action-card '+accent+'" href="#'+route+'"><div class="action-preview" aria-hidden="true">'+preview+'</div><div class="action-copy"><h2>'+title+'</h2><p>'+desc+'</p><span class="action-arrow">ひらく <span aria-hidden="true">→</span></span></div></a>';
 }
+// v2.5: developmental recommendations, not official school-grade assignments.
+const GUIDE_KEY="kazoekata-guide-v1";
+const GRADES=["1","2","3","4","5","6","free"];
+const guideUnits=[
+ {id:"everyday",title:"みぢかな もの",goal:"えんぴつなどの かぞえかたを しろう。",art:"pencil",route:jump("本")},
+ {id:"sound",title:"よみかたの へんか",goal:"いっぽん・さんぼん・ろっぽんを くらべよう。",art:"pencil",route:"#reading"},
+ {id:"grapes",title:"かたちで かわる",goal:"ぶどうの つぶと ふさを くらべよう。",art:comparisons[1].scenes[0].art,route:"#scene/1"},
+ {id:"chopsticks",title:"ひとつと ひとくみ",goal:"おはしは なんて かぞえる？",art:comparisons[5].scenes[1].art,route:"#scene/5"},
+ {id:"buildings",title:"なにを かぞえる？",goal:"いえ・たてもの・すまいの ちがいを みつけよう。",art:comparisons[8].scenes[0].art,route:"#scene/8"},
+ {id:"variety",title:"いろいろな つかいわけ",goal:"にほんごの おもしろい かぞえかたを さがそう。",art:"books",route:"#compare"},
+ {id:"quiz1",title:"きほんを れんしゅう",goal:"みぢかな ものの 10もんに ちょうせん。",art:"apple",level:1},
+ {id:"quiz2",title:"よみかたクイズ",goal:"かずで かわる よみかたの 10もん。",art:"pencil",level:2},
+ {id:"quiz3",title:"つかいわけクイズ",goal:"ばめんで かわる かぞえかたの 10もん。",art:"fish",level:3}
+];
+const bandFor=grade=>grade==="1"||grade==="2"?0:grade==="3"||grade==="4"?1:grade==="5"||grade==="6"?2:-1;
+const guideIds=[["everyday","sound","quiz1"],["grapes","chopsticks","sound","quiz2"],["buildings","variety","quiz3"]];
+const unitsFor=grade=>(guideIds[bandFor(grade)]||[]).map(id=>guideUnits.find(u=>u.id===id));
+const savedGuide=load(GUIDE_KEY,{});
+let grade=GRADES.includes(savedGuide?.grade)?savedGuide.grade:"";
+let lastUnitByGrade=Object.fromEntries(GRADES.filter(g=>unitsFor(g).some(u=>u.id===savedGuide?.last?.[g])).map(g=>[g,savedGuide.last[g]]));
+function storeGuide(){save(GUIDE_KEY,{grade,last:lastUnitByGrade})}
+function setGrade(value){if(!GRADES.includes(value))return;grade=value;storeGuide()}
+function rememberGuideUnit(id){if(unitsFor(grade).some(u=>u.id===id)){lastUnitByGrade[grade]=id;storeGuide()}}
+function guideCard(u){
+ const attrs=' class="guide-unit" data-guide-unit="'+u.id+'"';
+ const content=art(u.art,u.title)+'<span class="guide-unit-copy"><strong>'+esc(u.title)+'</strong><span>'+esc(u.goal)+'</span>'+(lastUnitByGrade[grade]===u.id?'<small class="guide-last">✓ まえに えらんだ</small>':'')+'<b class="guide-go">'+(u.level?'10もん はじめる':'ためしてみる')+' →</b></span>';
+ return u.level?'<button type="button"'+attrs+' data-start="'+u.level+'">'+content+'</button>':'<a'+attrs+' href="'+u.route+'">'+content+'</a>';
+}
+function learningGuide(){
+ const units=unitsFor(grade),g=grade&&grade!=="free"?grade+"ねんせい":"";
+ return '<section class="learning-guide" aria-labelledby="guideTitle"><div class="guide-heading"><h2 id="guideTitle">なんねんせい？</h2><p>がくねんを えらぶと、おすすめの まなびかたが わかるよ。</p></div><div class="grade-grid" aria-label="がくねんを えらぶ">'+GRADES.filter(g=>g!=="free").map(g=>'<button type="button" class="grade-button" data-grade="'+g+'" aria-pressed="'+(grade===g)+'"><b>'+g+'</b><span>ねんせい</span></button>').join("")+'</div><button type="button" class="minor grade-free" data-grade="free" aria-pressed="'+(grade==="free")+'">がくねんを えらばず まなぶ</button>'+(units.length?'<section class="guide-recommend"><h3>'+g+'に おすすめ</h3><p class="small">まなびかたの めやすだよ。すきな ところから はじめても いいよ。</p><div class="guide-unit-grid">'+units.map(guideCard).join("")+'</div></section>':'')+'<p class="guide-note">がくねんは いつでも かえられるよ。きろくは きえないよ。</p></section>';
+}
+
 function home(){
   const cards=[
     actionCard("book","ずかんで しらべる","ものの なまえから、かぞえかたを さがそう。",'<div class="mini-book">'+spec("本")+spec("匹")+'</div>',"card-book"),
@@ -91,7 +124,7 @@ function home(){
     actionCard("compare","ばめんを くらべる","おなじ ものでも、かたちが かわると？",'<div class="mini-scenes">'+comparisons[0].scenes.filter((_,i)=>i!==1).map(s=>'<div>'+art(s.art,s.scene)+'<b>1'+counter(s.label)+'</b></div>').join('<span class="mini-arrow">→</span>')+'</div>',"card-compare"),
     actionCard("quiz","10もんに ちょうせん","3つの レベルで かぞえかた名人を めざそう。",'<div class="mini-quiz">'+art("apple","りんご")+'<div><span>1'+counter("個")+'</span><span>1'+counter("本")+'</span><span>1'+counter("枚")+'</span><span>1'+counter("匹")+'</span></div></div>',"card-quiz")
   ];
-  return '<section class="home-heading"><div class="eyebrow">まなびたね　ことばのずかん</div><h1>なんて かぞえる？</h1><p>えで みる・きく・くらべる。ものの かぞえかたを まなぼう！</p></section>'+resumeLink()+'<div class="action-grid" aria-label="まなびかたを えらぶ">'+cards.join("")+'</div><div class="stats home-stats"><span><b>'+D.length+'</b> 種類の数え方</span><span><b>'+D.reduce((n,d)=>n+d.examples.length,0)+'</b> 件の使用例</span><span><b>'+comparisons.length+'</b> の比較テーマ</span></div><div class="section-head"><h2>きょうの はっけん</h2><a href="#compare">もっと見る →</a></div>'+compareCard(comparisons[new Date().getDate()%comparisons.length])+'<div class="callout"><strong>数え方は一つだけとは限らないよ。</strong><p>たとえば魚は、匹・尾・切れ。何をどう数えているのか考えると、日本語がもっとおもしろくなるね。</p></div>';
+  return '<section class="home-heading"><div class="eyebrow">まなびたね　ことばのずかん</div><h1>なんて かぞえる？</h1><p>えで みる・きく・くらべる。ものの かぞえかたを まなぼう！</p></section>'+resumeLink()+learningGuide()+'<div class="section-head free-heading"><h2>じゆうに まなぶ</h2></div><div class="action-grid" aria-label="まなびかたを えらぶ">'+cards.join("")+'</div><div class="stats home-stats"><span><b>'+D.length+'</b> 種類の数え方</span><span><b>'+D.reduce((n,d)=>n+d.examples.length,0)+'</b> 件の使用例</span><span><b>'+comparisons.length+'</b> の比較テーマ</span></div><div class="section-head"><h2>きょうの はっけん</h2><a href="#compare">もっと見る →</a></div>'+compareCard(comparisons[new Date().getDate()%comparisons.length])+'<div class="callout"><strong>数え方は一つだけとは限らないよ。</strong><p>たとえば魚は、匹・尾・切れ。何をどう数えているのか考えると、日本語がもっとおもしろくなるね。</p></div>';
 }
 function readingLab(){
   const d=by[labLabel],readingText=d.readings[labNumber-1].split("/");
@@ -118,7 +151,7 @@ function results(){if(!summary)return quizMenu();const s=summary,perfect=s.score
 function recordPage(){const allPerfect=[1,2,3].every(l=>best(l)===10);return '<div class="eyebrow">LEARNING RECORD</div><h1>学習のきろく</h1>'+(allPerfect?'<div class="callout"><strong>かぞえかた名人 認定！</strong><p>3つのレベルすべてで10問正解したよ。</p></div>':'')+'<section class="discovery-record"><h2>ばめんの はっけん</h2>'+compareProgress()+'<div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="'+sceneIds.size+'" aria-valuenow="'+discovered.size+'"><div style="width:'+(100*discovered.size/sceneIds.size)+'%"></div></div><a class="minor" href="#compare">ばめんを くらべる →</a></section><p>図鑑で見た数え方：<b>'+seen.length+' / '+D.length+'</b> 種類</p><div class="progress"><div style="width:'+Math.min(100,seen.length/D.length*100)+'%"></div></div><div class="recordgrid">'+[1,2,3].map(l=>'<div class="recordcard"><h3>'+rub(levels[l].name,levels[l].kana)+'</h3><span class="small muted">最高得点（10問）</span><b class="score">'+best(l)+' / 10</b><p class="small">挑戦 '+records.filter(r=>r.level===l).length+' 回</p><button data-start="'+l+'">ちょうせん</button></div>').join("")+'</div><div class="records"><h2>最近のきろく</h2>'+(records.length?records.slice(0,20).map(r=>'<div class="recordrow"><span>'+esc(new Date(r.date).toLocaleDateString("ja-JP"))+'　'+esc(levels[r.level]?.name||"")+(r.retry?"（復習）":"")+'</span><strong>'+r.score+' / '+r.total+'</strong></div>').join(""):'<div class="empty">まだきろくはないよ。クイズから始めよう。</div>')+'</div><p class="small muted">記録はこのブラウザだけに保存されます。氏名の入力やサーバーへの送信はありません。</p><button class="minor" id="resetRecord">きろくを消す</button>'}
 function about(){return '<article class="about"><h1>このアプリについて</h1><p>日本語の助数詞を、形・性質・場面の違いから学べる、無料の学習用Webアプリです。日常の数え方から発展的な言い方まで、代表的な例をまとめています。</p><h2>参考資料</h2><p>発想の参考：<a href="https://manamaru.net/kazoekata" target="_blank" rel="noopener noreferrer">まなまる「ものの数え方れんしゅう」</a>（別のサイトです）。<br>本アプリのデータ・文章・コード・イラストは独自に作成しています。</p><p>追加用法の照合：<a href="https://hyou.net/ka/kazoekata.htm" target="_blank" rel="noopener noreferrer">ものの数え方：一覧表</a>、<a href="https://www.benricho.org/kazu/" target="_blank" rel="noopener noreferrer">みんなの知識 ちょっと便利帳「ものの数え方辞典」</a>。<br>助数詞の確認：<a href="https://accent.u-biq.org/counter1.html" target="_blank" rel="noopener noreferrer">日本語教育用アクセント辞典</a>、<a href="https://kotobank.jp/word/%E5%90%8D%E6%95%B0%E3%82%82%E3%81%AE%E6%95%B0%E3%81%88%E3%81%8B%E3%81%9F%E3%81%AE%E4%BE%8B-1614580" target="_blank" rel="noopener noreferrer">コトバンク「名数／ものの数え方の例」</a>。</p><h2>学習上の注意</h2><p>日本語の数え方は対象・形・目的・時代・地域によって変わり、複数の助数詞が正しい場合があります。図鑑は代表的な使い方を示しており、日本語のすべての助数詞を網羅した辞書ではありません。読み方にも異形があります。クイズは、正解ができるだけ明確な場面を設定しています。</p><h2>記録と音声</h2><p>学習履歴とよみがな設定は端末内のブラウザにのみ保存します。音声はブラウザの読み上げ機能を使用し、機種によっては利用できません。外部のイラストや画像素材は読み込みません。</p><h2>保護者・先生の方へ</h2><p>図鑑・比較・読み方・クイズは無料で利用できます。家庭の具体物を使った数え方遊びや、授業での場面比較にご活用ください。</p><a href="#home" class="primary">ホームへ</a></article>'}
 function render(scroll=true){let hash=location.hash.slice(1)||"home";const route=hash.split("/")[0];let label="";if(route==="entry"){try{label=decodeURIComponent(hash.slice(6))}catch{}}document.querySelectorAll("[data-nav]").forEach(a=>{const active=a.dataset.nav===(["entry","reading"].includes(route)?"book":(["play","result"].includes(route)?"quiz":route==="scene"?"compare":route));a.classList.toggle("active",active);if(active)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});const toggle=document.querySelector("#kanaToggle");toggle.textContent="よみがな "+(kana?"ON":"OFF");toggle.setAttribute("aria-pressed",String(kana));const routes={home,book,reading:readingLab,compare,quiz:quizMenu,play:quizPage,result:results,record:recordPage,about};app.innerHTML=route==="entry"?detail(label):route==="scene"?scenePage(/^\d+$/.test(hash.slice(6))?Number(hash.slice(6)):-1):(routes[route]||home)();if(route==="book")bookResults();if(scroll)window.scrollTo({top:0,behavior:"auto"})}
-document.addEventListener("click",e=>{const el=e.target.closest("button");if(!el)return;const ds=el.dataset;if(el.id==="kanaToggle"){kana=!kana;save("kazoekata-kana-v1",kana);render(false)}
+document.addEventListener("click",e=>{const guideLink=e.target.closest("a[data-guide-unit]");if(guideLink?.dataset?.guideUnit&&!guideLink.dataset.start)rememberGuideUnit(guideLink.dataset.guideUnit);const el=e.target.closest("button");if(!el)return;const ds=el.dataset;if(ds.grade&&GRADES.includes(ds.grade)){setGrade(ds.grade);render(false);document.querySelector('[data-grade="'+ds.grade+'"]')?.focus({preventScroll:true})}else if(el.id==="kanaToggle"){kana=!kana;save("kazoekata-kana-v1",kana);render(false)}
 else if(ds.filter){filter=ds.filter;document.querySelectorAll("[data-filter]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.filter===filter)));bookResults()}
 else if(el.id==="clearSearch"){search="";document.querySelector("#search").value="";bookResults()}
 else if(ds.labLabel&&labLabels.includes(ds.labLabel)){labLabel=ds.labLabel;render(false);document.querySelector('[data-lab-label="'+labLabel+'"]')?.focus({preventScroll:true})}
@@ -126,7 +159,7 @@ else if(ds.labNumber&&Number.isInteger(+ds.labNumber)&&+ds.labNumber>=1&&+ds.lab
 else if(ds.sceneIndex!==undefined&&currentTheme>=0&&Number.isInteger(+ds.sceneIndex)&&+ds.sceneIndex>=0&&+ds.sceneIndex<comparisons[currentTheme].scenes.length){currentScene=+ds.sceneIndex;sceneRevealed=false;render(false);document.querySelector('.scene-choice[data-scene-index="'+currentScene+'"]')?.focus({preventScroll:true})}
 else if(el.id==="sceneReveal"){revealScene();render(false);document.querySelector("#sceneAnswer")?.focus({preventScroll:true})}
 else if(ds.say){if(!speech(ds.say)){alert("この端末では読み上げが使えません。")}}
-else if(ds.start){if(!session||confirm("途中のクイズをやめて、新しく始めますか？"))start(+ds.start)}
+else if(ds.start){if(!session||confirm("途中のクイズをやめて、新しく始めますか？")){if(ds.guideUnit)rememberGuideUnit(ds.guideUnit);start(+ds.start)}}
 else if(ds.answer!==undefined){choose(+ds.answer)}
 else if(el.id==="next"){next()}
 else if(el.id==="quit"){persistSession();goto("#quiz")}
@@ -135,6 +168,6 @@ else if(el.id==="resetRecord"&&confirm("図鑑・クイズ・ばめんの発見�
 });
 document.addEventListener("input",e=>{if(e.target.id==="search"){search=e.target.value;bookResults()}});
 window.addEventListener("hashchange",()=>render());
-window.KAZOEKATA_TEST={data:D,comparisons,pools,by,match:matches,shuffle,render,start,choose,next,getSession:()=>session,getSummary:()=>summary,restoreSession,labLabels,getLab:()=>({label:labLabel,number:labNumber}),getDiscovery:()=>({scenes:discovered.size,themes:themeCount(),theme:currentTheme,index:currentScene,revealed:sceneRevealed})};
+window.KAZOEKATA_TEST={data:D,comparisons,pools,by,match:matches,shuffle,render,start,choose,next,getSession:()=>session,getSummary:()=>summary,restoreSession,labLabels,getLab:()=>({label:labLabel,number:labNumber}),getDiscovery:()=>({scenes:discovered.size,themes:themeCount(),theme:currentTheme,index:currentScene,revealed:sceneRevealed}),getGuide:()=>({grade,units:unitsFor(grade).map(u=>u.id),last:{...lastUnitByGrade}})};
 render();
 })();

@@ -109,3 +109,21 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .discovery-record .progress{margin:12px 0}
 @media(max-width:650px){.scene-theme-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.scene-focus{grid-template-columns:1fr}.scene-focus-art .art{height:112px}.scene-choice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.scene-choice .art{height:65px}.scene-choice{font-size:1rem}.scene-navigation>*{flex-basis:100%}}
 @media(max-width:350px){.scene-theme-card,.scene-choice{padding:6px}.scene-theme-card .art{height:62px}.scene-theme-card small{font-size:.8rem}.scene-focus-art,.scene-answer{padding:10px}}
+
+/* v2.5: optional grade recommendations with full-size targets and direct routes */
+.learning-guide{background:var(--white);border:2px solid var(--ink);border-radius:16px;padding:clamp(12px,2.5vw,20px);margin:12px 0 20px;box-shadow:0 3px 0 #d8cdb9}
+.guide-heading h2{margin:0 0 4px;font-size:clamp(1.2rem,3vw,1.65rem)}.guide-heading p{margin:0 0 12px;font-size:1rem}
+.grade-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.grade-button{min-height:64px;border:2px solid var(--ink);border-radius:10px;padding:5px 3px;background:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;line-height:1.3}
+.grade-button b{font-size:1.6rem}.grade-button span{font-size:.9rem;font-weight:750}
+.grade-button[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:0 3px 0 #b7c8d4}.grade-button[aria-pressed=true]::after{content:"✓";position:absolute;top:4px;right:5px;font-size:.8rem;font-weight:900}
+.grade-free{margin-top:10px;min-height:48px;font-size:1rem}.grade-free[aria-pressed=true]::after{content:" ✓";margin-left:6px}
+.guide-recommend{margin-top:16px;padding-top:14px;border-top:2px solid var(--rule)}.guide-recommend h3{margin:0 0 6px;font-size:1.2rem}.guide-recommend p{margin:0 0 10px}
+.guide-unit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.guide-unit{display:grid;grid-template-columns:minmax(0,34%) minmax(0,1fr);align-items:center;gap:7px;border:2px solid var(--accent-book);background:var(--paper);border-radius:11px;text-align:left;min-height:132px;padding:8px;color:var(--ink);min-width:0}
+.guide-unit .art{height:74px;width:100%}.guide-unit-copy{display:flex;flex-direction:column;align-items:stretch;gap:5px;min-width:0}.guide-unit-copy strong{font-size:1.02rem;line-height:1.4;overflow-wrap:anywhere}.guide-unit-copy>span{font-size:.9rem;line-height:1.4;font-weight:500;overflow-wrap:anywhere}
+.guide-go{background:var(--accent-book);color:white;min-height:38px;display:flex;align-items:center;padding:5px 7px;border-radius:6px;font-size:.9rem;line-height:1.3}.guide-last{color:var(--accent-quiz);font-size:.76rem}
+.guide-unit:hover{background:#e3edf2}.guide-note{margin:10px 0 0;font-size:.85rem;color:var(--muted)}
+.free-heading{margin:12px 0 10px}.free-heading h2{font-size:1.3rem}
+@media(max-width:780px){.guide-unit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.guide-unit{grid-template-columns:minmax(0,30%) minmax(0,1fr)}}
+@media(max-width:480px){.grade-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grade-button{min-height:56px}.grade-button b{font-size:1.35rem}.grade-button span{font-size:.83rem}.guide-unit-grid{grid-template-columns:1fr}.guide-unit{min-height:108px;grid-template-columns:80px minmax(0,1fr)}.guide-unit-copy strong{font-size:1.06rem}.guide-unit-copy>span{font-size:1rem}.guide-go{min-height:36px}.guide-heading p{font-size:1rem}}

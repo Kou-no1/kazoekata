@@ -18,6 +18,15 @@ function runTests(make,check){
  for(const label of t.labLabels)check(t.by[label].readings.length===10,"lab readings "+label);
  check(t.labLabels.length===8,"eight lab counters");
  r.go("#home");for(const x of ["book","reading","compare","quiz"])check(r.app.innerHTML.includes('href="#'+x+'"'),"home "+x);
+ check(t.getGuide().grade===""&&r.app.innerHTML.includes("なんねんせい？"),"guide initial");
+ for(let g=1;g<=6;g++){r.click({dataset:{grade:String(g)}});const guide=t.getGuide();check(guide.grade===String(g)&&guide.units.length>0&&r.app.innerHTML.includes(g+"ねんせいに おすすめ"),"grade "+g);check(r.app.innerHTML.includes('href="#book"')&&r.app.innerHTML.includes('href="#quiz"'),"free routes grade "+g)}
+ r.click({dataset:{grade:"3"}});r.click({dataset:{guideUnit:"grapes"}});check(t.getGuide().last["3"]==="grapes","remember guide unit");
+ r.go("#home");check(r.app.innerHTML.includes("まえに えらんだ"),"last unit hint");
+ const guided=make(store);check(guided.w.KAZOEKATA_TEST.getGuide().grade==="3"&&guided.w.KAZOEKATA_TEST.getGuide().last["3"]==="grapes","restore guide");
+ r.click({dataset:{grade:"free"}});check(t.getGuide().grade==="free"&&t.getGuide().units.length===0,"free selection");
+ r.click({dataset:{grade:"9"}});check(t.getGuide().grade==="free","invalid grade ignored");
+ r.click({dataset:{grade:"1"}});r.click({dataset:{guideUnit:"quiz1",start:"1"}});check(t.getSession().level===1&&t.getGuide().last["1"]==="quiz1","start guide quiz");
+ t.start(1);
  r.go("#reading");check(r.app.innerHTML.includes("いっぽん"),"reading initial");
  r.click({dataset:{labNumber:"3"},classList:{contains:()=>false}});check(r.app.innerHTML.includes("さんぼん")&&t.getLab().number===3,"reading 3");
  r.click({dataset:{labLabel:"匹"},classList:{contains:()=>false}});check(t.getLab().label==="匹"&&r.app.innerHTML.includes(t.by["匹"].readings[2].split("/")[0]),"reading counter change");
