@@ -41,14 +41,14 @@ const server=http.createServer((req,res)=>{
    assert.ok(await page.locator("#offlineNotice").isVisible(),"offline notice");
    await page.locator("#next").click();await page.locator(".choice").first().waitFor();
    assert.ok((await page.locator(".progressrow").innerText()).includes("2 / 10"));
-   await page.goto(url+"#book");assert.equal(await page.locator(".entry").count(),148);
-   await page.goto(url+"#compare");assert.equal(await page.locator(".comparecard").count(),35);
+   await page.goto(url+"#book");await page.locator(".entry").first().waitFor();assert.equal(await page.locator(".entry").count(),148);
+   await page.goto(url+"#compare");await page.locator(".comparecard").first().waitFor();assert.equal(await page.locator(".comparecard").count(),35);
    await page.goto(url+"#scene/0");await page.locator(".scene-choice[data-scene-index='1']").click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();
    assert.ok((await page.locator(".scene-progress").innerText()).includes("3 / 87"));
    await page.goto(url+"#play");
    for(let i=1;i<10;i++){await page.locator(".choice").first().click();await page.locator("#next").click()}
    await page.locator(".result-score").waitFor();
-   await page.goto(url+"#record");assert.ok(await page.locator(".recordrow").count()>=1);
+   await page.goto(url+"#record");await page.locator(".recordrow").first().waitFor();assert.ok(await page.locator(".recordrow").count()>=1);
    await context.close();console.log("PASS "+width+"x"+height+" offline and layout");
   }
   assert.deepEqual(errors,[],"browser exceptions");
