@@ -1,0 +1,46 @@
+/* Service-worker logic and asset validation using stubs; not real browser tests. */
+const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path");
+const root=path.join(__dirname,".."),read=p=>fs.readFileSync(path.join(root,p),"utf8");
+const manifest=JSON.parse(read("manifest.webmanifest")),worker=read("sw.js"),exists=p=>fs.existsSync(path.join(root,p));
+async function runPwaTests(manifest,worker,exists,check,URLImpl){
+ const scope="https://example.test/kazoekata/",old="kazoekata-shell-/kazoekata/-2.3.0",unrelated="kazoekata-shell-/other-app/-1";
+ const names=new Map([[old,new Map()],[unrelated,new Map()]]);
+ let failInstall=false,networkFail=false,claimed=0,skipped=0,fetches=0;
+ const handlers={};
+ const self={registration:{scope},clients:{claim:async()=>{claimed++}},skipWaiting:async()=>{skipped++},addEventListener:(type,fn)=>{handlers[type]=fn}};
+ const caches={open:async name=>{if(!names.has(name))names.set(name,new Map());const cache=names.get(name);return{addAll:async reqs=>{if(failInstall)throw Error("unavailable");for(const req of reqs)cache.set(req.url,{url:req.url,from:"cache"})},match:async key=>cache.get(key)}},keys:async()=>[...names.keys()],delete:async key=>names.delete(key)};
+ const request=function(url,opts){this.url=url;Object.assign(this,opts)};
+ const response=function(body,opts){this.body=body;Object.assign(this,opts)};
+ const network=async req=>{fetches++;if(networkFail)throw Error("offline");return{url:req.url,from:"network"}};
+ new Function("self","caches","Request","Response","fetch","URL",worker)(self,caches,request,response,network,URLImpl);
+ const dispatch=async(type,extra={})=>{let promise;handlers[type]({...extra,waitUntil:p=>promise=p,respondWith:p=>promise=p});return promise===undefined?undefined:await promise};
+ check(manifest.scope==="./"&&manifest.start_url==="./#home","relative manifest scope");
+ check(manifest.display==="standalone","standalone");
+ for(const icon of manifest.icons)check(exists(icon.src),"icon "+icon.src);
+ const required=["index.html","style.css","data.js","questions.js","illustrations.js","app.js","pwa.js","manifest.webmanifest","favicon.svg","icons/icon-192.png","icons/icon-512.png",...JSON.parse(worker.match(/const GENERATED_SHELL=(\[[^\n]*\]);/)?.[1]||"[]")];
+ for(const p of required)check(exists(p),"asset "+p);
+ failInstall=true;let rejected=false;try{await dispatch("install")}catch{rejected=true}
+ check(rejected&&names.has(old)&&names.has(unrelated)&&names.size===2,"failed installation preserves existing caches");
+ failInstall=false;await dispatch("install");
+ const active=[...names.keys()].find(k=>k!==old&&k!==unrelated);
+ check(!!active&&names.get(active).size===required.length,"all assets cached");
+ check(skipped===0,"no automatic update");await dispatch("activate");
+ check(!names.has(old)&&names.has(unrelated)&&claimed===1,"scope-local cleanup");
+ networkFail=true;
+ for(const [url,mode] of [[scope,"navigate"],[scope+"index.html?foo=1","navigate"],[scope+"data.js","cors"],[scope+"questions.js","cors"],[scope+"icons/icon-192.png","cors"]]){
+ const result=await dispatch("fetch",{request:{method:"GET",url,mode}});check(result?.from==="cache","offline "+url);
+ }
+ check(fetches===0,"offline hits bypass network");
+ for(const req of [{method:"POST",url:scope+"app.js"},{method:"GET",url:"https://elsewhere.test/app.js"},{method:"GET",url:"https://example.test/other/app.js"},{method:"GET",url:scope+"unknown"}])check(await dispatch("fetch",{request:req})===undefined,"unrelated request bypass");
+ await dispatch("message",{data:{type:"other"}});check(skipped===0,"unknown message ignored");
+ await dispatch("message",{data:{type:"KAZOEKATA_ACTIVATE_UPDATE"}});check(skipped===1,"explicit update");
+ names.get(active).delete(scope+"index.html");
+ const fallback=await dispatch("fetch",{request:{method:"GET",url:scope,mode:"navigate"}});check(fallback.status===503,"evicted cache and offline fallback");
+}
+let count=0;const check=(ok,msg)=>{assert.ok(ok,msg);count++};
+for(const icon of manifest.icons){
+ const b=fs.readFileSync(path.join(root,icon.src));
+ check(b.subarray(0,8).toString("hex")==="89504e470d0a1a0a","PNG signature");
+ check(b.readUInt32BE(16)+"x"+b.readUInt32BE(20)===icon.sizes,"PNG size "+icon.sizes);
+}
+runPwaTests(manifest,worker,exists,check,URL).then(()=>console.log(count+" PWA checks passed")).catch(error=>{console.error(error);process.exitCode=1});

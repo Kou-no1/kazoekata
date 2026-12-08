@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "かぞえかた名人",
+  "short_name": "かぞえかた",
+  "description": "図鑑、読み方、場面比較、クイズで日本語の助数詞を学ぶ",
+  "lang": "ja",
+  "start_url": "./#home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf6eb",
+  "theme_color": "#253e57",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

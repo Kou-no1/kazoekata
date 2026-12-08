@@ -1,0 +1,47 @@
+/* Bump VERSION whenever any shell asset changes. */
+const VERSION="2.6.1";
+const BASE=new URL(self.registration.scope);
+const PREFIX="kazoekata-shell-"+BASE.pathname+"-";
+const CACHE=PREFIX+VERSION;
+const SHELL=["index.html","style.css","data.js","illustrations.js","questions.js","app.js","pwa.js","manifest.webmanifest","favicon.svg","icons/icon-192.png","icons/icon-512.png"];
+const GENERATED_SHELL=["assets/illustrations/apple.webp","assets/illustrations/pencil.webp"]; // sync-art: verified derivatives only
+const urls=[...SHELL,...GENERATED_SHELL].map(p=>new URL(p,BASE).href);
+const allowed=new Set(urls);
+const indexURL=urls[0];
+self.addEventListener("install",event=>{
+  event.waitUntil((async()=>{
+    const cache=await caches.open(CACHE);
+    try{await cache.addAll(urls.map(url=>new Request(url,{cache:"reload"})))}
+    catch(error){await caches.delete(CACHE);throw error}
+  })());
+});
+self.addEventListener("activate",event=>{
+  event.waitUntil((async()=>{
+    for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE)await caches.delete(key);
+    await self.clients.claim();
+  })());
+});
+self.addEventListener("message",event=>{
+  if(event.data?.type==="KAZOEKATA_ACTIVATE_UPDATE")event.waitUntil(self.skipWaiting());
+});
+self.addEventListener("fetch",event=>{
+  const req=event.request;
+  if(req.method!=="GET")return;
+  const url=new URL(req.url);
+  if(url.origin!==BASE.origin)return;
+  const nav=req.mode==="navigate"&&(url.pathname===BASE.pathname||url.pathname===new URL(indexURL).pathname);
+  if(!nav&&!allowed.has(url.href))return;
+  const key=nav?indexURL:url.href;
+  event.respondWith((async()=>{
+    try{
+      const cache=await caches.open(CACHE);
+      const hit=await cache.match(key);
+      if(hit)return hit;
+    }catch(error){/* browser storage can be unavailable */}
+    try{return await fetch(req)}
+    catch(error){
+      if(!nav)throw error;
+      return new Response("通信できません。オンラインで一度アプリを開いてください。",{status:503,headers:{"Content-Type":"text/plain; charset=utf-8"}});
+    }
+  })());
+});

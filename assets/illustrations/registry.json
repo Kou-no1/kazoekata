@@ -1,0 +1,2415 @@
+{
+  "appId": "kazoekata",
+  "schemaVersion": 1,
+  "notes": "Existing illustration IDs retained. Pending = generated image not created or not approved. Source masters are kept outside the public repository; only approved WebP derivatives are distributed.",
+  "assets": [
+    {
+      "assetId": "blocks",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [
+        "つ",
+        "種類"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "r21",
+        "r22",
+        "r23"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "apple",
+      "priority": 1,
+      "status": "approved",
+      "entryLabels": [
+        "個"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "r9",
+        "r10",
+        "r11"
+      ],
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/apple.webp",
+        "masterRef": "2026-12-08 GPT Images 4-panel source / generation bff5dd31-d7d4-4c98-8e42-1ac23fa124cb (conversation source, not public repo)",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "sourceCrop": [
+          627,
+          0,
+          1254,
+          627
+        ],
+        "cropWidth": 627,
+        "cropHeight": 627,
+        "generatedAt": "2026-12-08",
+        "reviewedAt": "2026-12-08",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 35,
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "単独のりんご。学習対象に一致。読み方問題では例示画像として使用。ブランド表示なし。 内部確認。個別高解像度印刷用原本ではない。"
+      }
+    },
+    {
+      "assetId": "pencil",
+      "priority": 1,
+      "status": "approved",
+      "entryLabels": [
+        "本"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b0",
+        "r0",
+        "r1",
+        "r2"
+      ],
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/pencil.webp",
+        "masterRef": "2026-12-08 GPT Images 4-panel source / generation bff5dd31-d7d4-4c98-8e42-1ac23fa124cb (conversation source, not public repo)",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "sourceCrop": [
+          0,
+          0,
+          627,
+          627
+        ],
+        "cropWidth": 627,
+        "cropHeight": 627,
+        "generatedAt": "2026-12-08",
+        "reviewedAt": "2026-12-08",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 55,
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "単独の鉛筆。学習対象に一致。読み方問題の絵は数そのものの根拠ではなく例示。ブランド表示なし。 内部確認。個別高解像度印刷用原本ではない。"
+      }
+    },
+    {
+      "assetId": "paper",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [
+        "枚"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 15,
+          "scene": 0,
+          "label": "枚",
+          "name": "紙と本"
+        },
+        {
+          "theme": 16,
+          "scene": 0,
+          "label": "枚",
+          "name": "新聞"
+        },
+        {
+          "theme": 22,
+          "scene": 1,
+          "label": "枚",
+          "name": "絵画・掛け軸"
+        },
+        {
+          "theme": 26,
+          "scene": 0,
+          "label": "枚",
+          "name": "紙・はがき"
+        },
+        {
+          "theme": 28,
+          "scene": 0,
+          "label": "枚",
+          "name": "海苔の数え方"
+        }
+      ],
+      "questionIds": [
+        "b1",
+        "r24",
+        "r25"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "books",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [
+        "冊",
+        "話",
+        "章"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 15,
+          "scene": 1,
+          "label": "冊",
+          "name": "紙と本"
+        }
+      ],
+      "questionIds": [
+        "b2",
+        "r12",
+        "r13",
+        "a19"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "monitor",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "台"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b23",
+        "r26",
+        "r27"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "box",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "箱"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b29"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "bag",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "袋"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b31"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "bundle",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "束"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 14,
+          "scene": 2,
+          "label": "束",
+          "name": "花"
+        }
+      ],
+      "questionIds": [
+        "b30",
+        "a7"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "pair",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "組",
+        "対"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "glove",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "双"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 6,
+          "scene": 1,
+          "label": "組",
+          "name": "手袋"
+        },
+        {
+          "theme": 6,
+          "scene": 2,
+          "label": "双",
+          "name": "手袋"
+        }
+      ],
+      "questionIds": [
+        "a11"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "chair",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "脚"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a34"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "mirror",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "面"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "tofu",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "丁"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 13,
+          "scene": 0,
+          "label": "丁",
+          "name": "豆腐"
+        }
+      ],
+      "questionIds": [
+        "a28"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "tent",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "張り"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a40"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "tower",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "基"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a33"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "flower",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "輪"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 14,
+          "scene": 0,
+          "label": "輪",
+          "name": "花"
+        },
+        {
+          "theme": 14,
+          "scene": 1,
+          "label": "本",
+          "name": "花"
+        }
+      ],
+      "questionIds": [
+        "b32",
+        "a8"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "cat",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "匹"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b4",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "elephant",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "頭"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b5",
+        "r28",
+        "r29"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "bird",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "羽"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 19,
+          "scene": 1,
+          "label": "羽",
+          "name": "ウサギと鳥"
+        }
+      ],
+      "questionIds": [
+        "b6",
+        "r30",
+        "r31"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "fish",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [
+        "尾"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 0,
+          "scene": 0,
+          "label": "匹",
+          "name": "魚の数え方"
+        }
+      ],
+      "questionIds": [
+        "a0"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "person",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "人"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 18,
+          "scene": 0,
+          "label": "人",
+          "name": "人の数"
+        }
+      ],
+      "questionIds": [
+        "b7",
+        "r18",
+        "r19",
+        "r20"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "badge",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [
+        "名"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 18,
+          "scene": 1,
+          "label": "名",
+          "name": "人の数"
+        }
+      ],
+      "questionIds": [
+        "a35"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "statue",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "体",
+        "躯",
+        "尊"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 33,
+          "scene": 0,
+          "label": "体",
+          "name": "像の数え方"
+        },
+        {
+          "theme": 33,
+          "scene": 1,
+          "label": "躯",
+          "name": "像の数え方"
+        },
+        {
+          "theme": 33,
+          "scene": 2,
+          "label": "尊",
+          "name": "像の数え方"
+        }
+      ],
+      "questionIds": [
+        "ext32"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "flock",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "群れ"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "plant",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "株"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a38"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "cup",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [
+        "杯"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 11,
+          "scene": 0,
+          "label": "杯",
+          "name": "飲み物"
+        }
+      ],
+      "questionIds": [
+        "b8",
+        "r6",
+        "r7",
+        "r8"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "plate",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "皿"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 10,
+          "scene": 1,
+          "label": "皿",
+          "name": "皿と料理"
+        },
+        {
+          "theme": 24,
+          "scene": 2,
+          "label": "皿",
+          "name": "料理の品数と量"
+        }
+      ],
+      "questionIds": [
+        "b14",
+        "r39",
+        "a30"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "chopsticks",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [
+        "膳"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 5,
+          "scene": 1,
+          "label": "膳",
+          "name": "箸"
+        }
+      ],
+      "questionIds": [
+        "b18",
+        "a10"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "slice",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "切れ"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b15",
+        "r37"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "beans",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "粒"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b16"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "grapes",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [
+        "房"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 1,
+          "scene": 1,
+          "label": "房",
+          "name": "ブドウ"
+        }
+      ],
+      "questionIds": [
+        "r38",
+        "a5"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "noodles",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "玉"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 34,
+          "scene": 2,
+          "label": "玉",
+          "name": "乾麺とゆで麺"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "bread",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "斤"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 12,
+          "scene": 0,
+          "label": "斤",
+          "name": "食パン"
+        }
+      ],
+      "questionIds": [
+        "a26"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "can",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "缶"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 11,
+          "scene": 2,
+          "label": "缶",
+          "name": "飲み物"
+        }
+      ],
+      "questionIds": [
+        "b28"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "bottle",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "瓶"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 11,
+          "scene": 1,
+          "label": "本",
+          "name": "飲み物"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "drop",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "滴"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a32"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "skewer",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "串"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "rice",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "合"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 3,
+          "scene": 1,
+          "label": "合",
+          "name": "ご飯・お米"
+        }
+      ],
+      "questionIds": [
+        "a29"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "bale",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "俵"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "meal",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "食",
+        "品"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 24,
+          "scene": 0,
+          "label": "品",
+          "name": "料理の品数と量"
+        }
+      ],
+      "questionIds": [
+        "b33",
+        "ext0",
+        "ext23"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "shirt",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "着"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 21,
+          "scene": 0,
+          "label": "着",
+          "name": "服"
+        },
+        {
+          "theme": 21,
+          "scene": 1,
+          "label": "枚",
+          "name": "服"
+        }
+      ],
+      "questionIds": [
+        "b10",
+        "r14",
+        "r15"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "shoes",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [
+        "足"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 4,
+          "scene": 0,
+          "label": "足",
+          "name": "靴・くつ下"
+        }
+      ],
+      "questionIds": [
+        "b9",
+        "r16",
+        "r17",
+        "a9"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "kimono",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "領"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "cloth",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "反"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "train",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "両",
+        "編成"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 7,
+          "scene": 1,
+          "label": "編成",
+          "name": "電車"
+        }
+      ],
+      "questionIds": [
+        "r36",
+        "a12"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "plane",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "機"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 30,
+          "scene": 0,
+          "label": "機",
+          "name": "飛行機と航空便"
+        }
+      ],
+      "questionIds": [
+        "b13",
+        "r34",
+        "r35"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "ship",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "隻"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 17,
+          "scene": 0,
+          "label": "隻",
+          "name": "船"
+        }
+      ],
+      "questionIds": [
+        "a13"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "boat",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "艘"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 17,
+          "scene": 1,
+          "label": "艘",
+          "name": "船"
+        }
+      ],
+      "questionIds": [
+        "a14"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "house",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [
+        "軒",
+        "世帯",
+        "泊"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 8,
+          "scene": 1,
+          "label": "軒",
+          "name": "家・マンション"
+        },
+        {
+          "theme": 32,
+          "scene": 0,
+          "label": "社",
+          "name": "神社と寺院"
+        }
+      ],
+      "questionIds": [
+        "b12",
+        "r32",
+        "r33",
+        "a39"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "building",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "棟"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 8,
+          "scene": 0,
+          "label": "棟",
+          "name": "家・マンション"
+        },
+        {
+          "theme": 9,
+          "scene": 1,
+          "label": "棟",
+          "name": "学校"
+        }
+      ],
+      "questionIds": [
+        "a15"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "door",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "戸",
+        "室"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 8,
+          "scene": 2,
+          "label": "戸",
+          "name": "家・マンション"
+        },
+        {
+          "theme": 9,
+          "scene": 2,
+          "label": "室",
+          "name": "学校"
+        },
+        {
+          "theme": 27,
+          "scene": 0,
+          "label": "室",
+          "name": "部屋の数と広さ"
+        }
+      ],
+      "questionIds": [
+        "a16",
+        "a18"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "stairs",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "階"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b35"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "school",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "校"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 9,
+          "scene": 0,
+          "label": "校",
+          "name": "学校"
+        }
+      ],
+      "questionIds": [
+        "a17"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "office",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "社"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "pin",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "か所"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "letter",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "通",
+        "字"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 26,
+          "scene": 1,
+          "label": "通",
+          "name": "紙・はがき"
+        }
+      ],
+      "questionIds": [
+        "b19",
+        "b22"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "lines",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "行"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "quiz",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [
+        "問",
+        "題"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b20"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "music",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "曲"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b21"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "painting",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "作",
+        "点"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 22,
+          "scene": 0,
+          "label": "点",
+          "name": "絵画・掛け軸"
+        }
+      ],
+      "questionIds": [
+        "a21"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "newspaper",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "部",
+        "紙"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 16,
+          "scene": 1,
+          "label": "部",
+          "name": "新聞"
+        }
+      ],
+      "questionIds": [
+        "a20"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "scroll",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "巻",
+        "幅"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 22,
+          "scene": 2,
+          "label": "幅",
+          "name": "絵画・掛け軸"
+        }
+      ],
+      "questionIds": [
+        "a22",
+        "a25"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "poem",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "首",
+        "句"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a23",
+        "a24"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "pill",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "錠"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 25,
+          "scene": 2,
+          "label": "錠",
+          "name": "薬の形と一回分"
+        }
+      ],
+      "questionIds": [
+        "a41"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "clipboard",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "件"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "repeat",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "回",
+        "度"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b34",
+        "r40",
+        "r41"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "numbers",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "番"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "cake",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "歳"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b36",
+        "r48"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "coin",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "円"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b37"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "clock",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "秒",
+        "分",
+        "時間"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "r42",
+        "r43",
+        "r44"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "calendar",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "日",
+        "月",
+        "年",
+        "か月",
+        "週間"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "r45",
+        "r46",
+        "r47",
+        "a36",
+        "a37"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "fishMarket",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 0,
+          "scene": 1,
+          "label": "尾",
+          "name": "魚の数え方"
+        },
+        {
+          "theme": 23,
+          "scene": 0,
+          "label": "尾",
+          "name": "魚のかたまりと刺身"
+        }
+      ],
+      "questionIds": [
+        "a1"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "fishSlice",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 0,
+          "scene": 2,
+          "label": "切れ",
+          "name": "魚の数え方"
+        },
+        {
+          "theme": 23,
+          "scene": 2,
+          "label": "切れ",
+          "name": "魚のかたまりと刺身"
+        }
+      ],
+      "questionIds": [
+        "a2"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "grapeSingle",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 1,
+          "scene": 0,
+          "label": "粒",
+          "name": "ブドウ"
+        }
+      ],
+      "questionIds": [
+        "a6"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "banana",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 2,
+          "scene": 0,
+          "label": "本",
+          "name": "バナナ"
+        }
+      ],
+      "questionIds": [
+        "b17"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "bananaBunch",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 2,
+          "scene": 1,
+          "label": "房",
+          "name": "バナナ"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "grain",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 3,
+          "scene": 0,
+          "label": "粒",
+          "name": "ご飯・お米"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "riceBowl",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 3,
+          "scene": 2,
+          "label": "杯",
+          "name": "ご飯・お米"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "shoe",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 4,
+          "scene": 1,
+          "label": "つ",
+          "name": "靴・くつ下"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "chopstick",
+      "priority": 1,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 5,
+          "scene": 0,
+          "label": "本",
+          "name": "箸"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "oneGlove",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 6,
+          "scene": 0,
+          "label": "枚",
+          "name": "手袋"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "railcar",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 7,
+          "scene": 0,
+          "label": "両",
+          "name": "電車"
+        }
+      ],
+      "questionIds": [
+        "b11"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "emptyPlate",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 10,
+          "scene": 0,
+          "label": "枚",
+          "name": "皿と料理"
+        }
+      ],
+      "questionIds": [
+        "a31"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "breadSlice",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 12,
+          "scene": 1,
+          "label": "枚",
+          "name": "食パン"
+        }
+      ],
+      "questionIds": [
+        "a27"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "tofuSlice",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 13,
+          "scene": 1,
+          "label": "切れ",
+          "name": "豆腐"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "rabbit",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 19,
+          "scene": 0,
+          "label": "匹",
+          "name": "ウサギと鳥"
+        }
+      ],
+      "questionIds": [
+        "a4"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "squid",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 20,
+          "scene": 0,
+          "label": "匹",
+          "name": "イカ・タコ"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "squidMarket",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [
+        {
+          "theme": 20,
+          "scene": 1,
+          "label": "杯",
+          "name": "イカ・タコ"
+        }
+      ],
+      "questionIds": [
+        "a3"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "bicycle",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b3"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "beetle",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b24"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "giraffe",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b25"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "penguin",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b26"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "ball",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b27"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "memorial",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "柱"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "rider",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "騎"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 29,
+          "scene": 0,
+          "label": "頭",
+          "name": "馬と騎手"
+        },
+        {
+          "theme": 29,
+          "scene": 1,
+          "label": "騎",
+          "name": "馬と騎手"
+        }
+      ],
+      "questionIds": [
+        "ext20"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "scissors",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "挺"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "lunchBox",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "折"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "strawHat",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "蓋"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "teaSet",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "客"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext6",
+        "ext30"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "donation",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "口"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "bell",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "口（器物）"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext28"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "postcard",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "葉"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 26,
+          "scene": 2,
+          "label": "葉",
+          "name": "紙・はがき"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "bank",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "行（銀行）"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "medicine",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "服"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 25,
+          "scene": 0,
+          "label": "服",
+          "name": "薬の形と一回分"
+        }
+      ],
+      "questionIds": [
+        "ext33"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "sachet",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "包"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 25,
+          "scene": 1,
+          "label": "包",
+          "name": "薬の形と一回分"
+        }
+      ],
+      "questionIds": [
+        "ext18"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "mountain",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "座",
+        "山",
+        "峰",
+        "岳"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 31,
+          "scene": 0,
+          "label": "座",
+          "name": "山の数え方"
+        },
+        {
+          "theme": 31,
+          "scene": 1,
+          "label": "峰",
+          "name": "山の数え方"
+        },
+        {
+          "theme": 31,
+          "scene": 2,
+          "label": "岳",
+          "name": "山の数え方"
+        }
+      ],
+      "questionIds": [
+        "ext21"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "stream",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "筋"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext27"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "smoke",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "条"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "goBoard",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "局"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext7",
+        "ext16"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "fishBlock",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "さく"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 23,
+          "scene": 1,
+          "label": "さく",
+          "name": "魚のかたまりと刺身"
+        }
+      ],
+      "questionIds": [
+        "ext14"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "shamisen",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "棹"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext12",
+        "ext15"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "stackBoxes",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "重ね"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "manuscript",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "編"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext9"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "bookCase",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "帙"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext31"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "storehouse",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "戸前"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "cannon",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "門"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "tatami",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "畳"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 27,
+          "scene": 2,
+          "label": "畳",
+          "name": "部屋の数と広さ"
+        }
+      ],
+      "questionIds": [
+        "ext4",
+        "ext10"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "nori",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "帖"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 28,
+          "scene": 1,
+          "label": "帖",
+          "name": "海苔の数え方"
+        }
+      ],
+      "questionIds": [
+        "ext13",
+        "ext17"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "carton",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "カートン"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "roe",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "腹"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext22"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "fireworks",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "発"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext2",
+        "ext8"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "temple",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "寺",
+        "か寺"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 32,
+          "scene": 1,
+          "label": "か寺",
+          "name": "神社と寺院"
+        }
+      ],
+      "questionIds": [
+        "ext25"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "templeHall",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "宇"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 32,
+          "scene": 2,
+          "label": "宇",
+          "name": "神社と寺院"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "sword",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "振り",
+        "腰"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "parcel",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "梱"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "tie",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "掛け"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "flight",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "便"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 30,
+          "scene": 1,
+          "label": "便",
+          "name": "飛行機と航空便"
+        }
+      ],
+      "questionIds": [
+        "ext11",
+        "ext24"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "film",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "こま"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext26"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "setClothes",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "揃い"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "bridge",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "橋"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "flag",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "流れ",
+        "旒"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "hospitalBed",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "床"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext19"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "japaneseRoom",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "間",
+        "部屋"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 27,
+          "scene": 1,
+          "label": "間",
+          "name": "部屋の数と広さ"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "store",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "店"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext3"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "driedFish",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "連"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext29"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "dryNoodles",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "把"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 34,
+          "scene": 0,
+          "label": "束",
+          "name": "乾麺とゆで麺"
+        },
+        {
+          "theme": 34,
+          "scene": 1,
+          "label": "把",
+          "name": "乾麺とゆで麺"
+        }
+      ],
+      "questionIds": [],
+      "generated": null
+    },
+    {
+      "assetId": "portion",
+      "priority": 2,
+      "status": "pending",
+      "entryLabels": [
+        "人前"
+      ],
+      "comparisonScenes": [
+        {
+          "theme": 24,
+          "scene": 1,
+          "label": "人前",
+          "name": "料理の品数と量"
+        }
+      ],
+      "questionIds": [
+        "ext1"
+      ],
+      "generated": null
+    },
+    {
+      "assetId": "telephone",
+      "priority": 3,
+      "status": "pending",
+      "entryLabels": [
+        "通話"
+      ],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext5"
+      ],
+      "generated": null
+    }
+  ]
+}

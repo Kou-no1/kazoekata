@@ -1,0 +1,32 @@
+name: Learning app QA
+on:
+  push:
+    branches:
+      - main
+      - rebuild/master-v2.3-kazoekata
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: kazoekata-qa-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kazoekata-browser-screenshots
+          path: test-results/
+          if-no-files-found: ignore
+          retention-days: 7
