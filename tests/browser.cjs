@@ -21,14 +21,16 @@ const server=http.createServer((req,res)=>{
    const context=await browser.newContext({viewport:{width,height},reducedMotion:"reduce",hasTouch:width<=768});
    const page=await context.newPage();page.on("pageerror",e=>errors.push(e.message));
    await page.goto(url+"#home");await page.locator(".action-card").first().waitFor();
-   for(const [route,selector] of [["home",".action-card"],["reading",".lab-number"],["book",".chip"],["compare",".scene"],["quiz",".level-action"]]){
+   for(const [route,selector] of [["home",".action-card"],["reading",".lab-number"],["book",".chip"],["compare",".scene-theme-card"],["scene/0",".scene-choice"],["quiz",".level-action"]]){
     await page.goto(url+"#"+route);await page.locator(selector).first().waitFor();
     const dimensions=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(dimensions.scroll<=dimensions.width+1,"horizontal overflow "+width+" "+route);
     const boxes=await page.locator(selector).evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
     assert.ok(boxes.length&&boxes.every(b=>b.w>=47.5&&b.h>=47.5),"touch area "+width+" "+route);
-    await page.screenshot({path:path.join(target,width+"x"+height+"-"+route+".png"),fullPage:route!=="book"&&route!=="compare"});
+    await page.screenshot({path:path.join(target,width+"x"+height+"-"+route.replaceAll("/","-")+".png"),fullPage:route!=="book"&&route!=="compare"});
    }
+   await page.goto(url+"#scene/0");await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();assert.ok((await page.locator(".scene-reading").innerText()).includes("いっぴき"));
+   await page.locator(".scene-choice[data-scene-index='2']").click();assert.equal(await page.locator("#sceneAnswer").count(),0);await page.locator("#sceneReveal").click();assert.ok((await page.locator(".scene-reading").innerText()).includes("ひときれ"));
    await page.goto(url+"#reading");await page.locator(".lab-number[data-lab-number='3']").click();
    assert.equal(await page.locator(".lab-reading").textContent(),"さんぼん");
    assert.equal(await page.locator(".lab-number[data-lab-number='3']").getAttribute("aria-pressed"),"true");
@@ -41,6 +43,8 @@ const server=http.createServer((req,res)=>{
    assert.ok((await page.locator(".progressrow").innerText()).includes("2 / 10"));
    await page.goto(url+"#book");assert.equal(await page.locator(".entry").count(),148);
    await page.goto(url+"#compare");assert.equal(await page.locator(".comparecard").count(),35);
+   await page.goto(url+"#scene/0");await page.locator(".scene-choice[data-scene-index='1']").click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();
+   assert.ok((await page.locator(".scene-progress").innerText()).includes("3 / 87"));
    await page.goto(url+"#play");
    for(let i=1;i<10;i++){await page.locator(".choice").first().click();await page.locator("#next").click()}
    await page.locator(".result-score").waitFor();

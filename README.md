@@ -24,6 +24,12 @@
 - `npm test`：既存回帰とService Workerの回帰確認（スタブ）。
 - 実ブラウザ確認：`npm install` → `npx playwright install chromium` → `npm run test:browser`。端末幅別のスクリーンショットは `test-results/` に生成。実行前は合格未判定。
 
+## v2.3.2 ばめんチェンジ
+- 35テーマ・87場面の探索。絵の場面を選択して予想し、助数詞の代表例、読み方・理由を確認。複数の正しい言い方を否定しない。
+- 発見した場面と全場面を見たテーマの記録。既存の図鑑・クイズ・URLを維持。実物探しへつなぐ。
+- `npm test` で全助数詞・使用例・イラスト参照・比較場面・クイズの構造を検査。GitHub Actionsは実Chromium検証とスクリーンショット生成を実施する構成（実行結果が得られるまで未判定）。
+- 新規データの正しさや読者の理解は構造検査では保証しない。生成イラスト・印刷学習パック・本番公開は別工程。
+
 ## 公開方法
 GitHub Pages の Settings → Pages → Build and deployment で Source を Deploy from a branch、Branch を main、Folder を / (root) に設定して保存してください。
 公開先予定: https://kou-no1.github.io/kazoekata/

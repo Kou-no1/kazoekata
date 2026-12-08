@@ -25,6 +25,22 @@ function runTests(make,check){
  r.go("#book");check(r.results.innerHTML.includes("148 / 148"),"book list");
  r.input({id:"search",value:"えんぴつ"});check(r.results.innerHTML.includes("本"),"search hiragana");
  r.go("#compare");check(r.app.innerHTML.includes("魚の数え方"),"compare");
+ r.go("#scene/0");check(r.app.innerHTML.includes("sceneReveal")&&!r.app.innerHTML.includes('id="sceneAnswer"'),"guess before reveal");
+ r.click({id:"sceneReveal",dataset:{}});check(r.app.innerHTML.includes("いっぴき")&&t.getDiscovery().scenes===1,"reveal fish");
+ r.click({id:"sceneReveal",dataset:{}});check(t.getDiscovery().scenes===1,"no duplicate discovery");
+ for(let ti=0;ti<t.comparisons.length;ti++){
+  r.go("#scene/"+ti);const c=t.comparisons[ti];
+  for(let i=0;i<c.scenes.length;i++){
+   r.click({dataset:{sceneIndex:String(i)}});check(t.getDiscovery().revealed===false,"hidden scene "+ti+"/"+i);
+   r.click({id:"sceneReveal",dataset:{}});check(t.getDiscovery().revealed&&r.app.innerHTML.includes('id="sceneAnswer"')&&r.app.innerHTML.includes(t.by[c.scenes[i].label].readings[0].split("/")[0]),"revealed scene "+ti+"/"+i);
+  }
+ }
+ check(t.getDiscovery().scenes===87&&t.getDiscovery().themes===35,"all scenes and themes");
+ const restored=make(store);check(restored.w.KAZOEKATA_TEST.getDiscovery().scenes===87,"restore discoveries");
+ r.go("#scene/bad");check(r.app.innerHTML.includes("みつからない"),"invalid scene path");
+ r.go("#record");check(r.app.innerHTML.includes("87 / 87"),"discovery record");
+ r.click({id:"resetRecord",dataset:{}});check(t.getDiscovery().scenes===0,"reset discoveries");
+ check(make(store).w.KAZOEKATA_TEST.getDiscovery().scenes===0,"reset persisted");
  r.go("#quiz");check(r.app.innerHTML.includes("level-action"),"level cards");
  t.start(1);r.go("#play");
  let q=t.getSession().questions[0];t.choose(q.choices.findIndex(a=>a!==q.correct));check(t.getSession().wrong.length===1,"wrong answer");

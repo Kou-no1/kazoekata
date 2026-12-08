@@ -1,0 +1,14 @@
+/* Data integrity checks, not linguistic expert verification. */
+const fs=require("node:fs"),path=require("node:path"),assert=require("node:assert/strict");
+const w={};for(const p of ["data.js","questions.js","illustrations.js"])new Function("window",fs.readFileSync(path.join(__dirname,"..",p),"utf8"))(w);
+function validateContent(w,check){
+ const counters=w.COUNTERS,comparisons=w.COMPARISONS,pools=w.QUESTION_POOLS,art=new Set(w.ART_KEYS),labels=new Set(counters.map(d=>d.label));
+ check(counters.length===148&&labels.size===148,"counter inventory");
+ check(counters.reduce((n,d)=>n+d.examples.length,0)===591,"example inventory");
+ check(comparisons.length===35&&comparisons.reduce((n,c)=>n+c.scenes.length,0)===87,"scene inventory");
+ check(art.size===139,"illustration inventory");
+ for(const d of counters){check(art.has(d.art)&&d.kana&&d.category&&d.examples.length&&d.readings.every(x=>typeof x==="string"&&x.trim())&&(d.rareReadings||d.readings.length===10),"counter "+d.label)}
+ for(const c of comparisons){check(c.name&&c.note&&c.scenes.length>=2,"comparison "+c.name);for(const s of c.scenes)check(labels.has(s.label)&&art.has(s.art)&&s.scene,"scene "+c.name+" "+s.scene)}
+ for(let l=1;l<=3;l++){const questions=pools[l];check(questions.length===[0,44,57,62][l]&&new Set(questions.map(q=>q.id)).size===questions.length,"question pool "+l);for(const q of questions)check(q.prompt&&q.note&&art.has(q.art)&&q.choices.length>=2&&new Set(q.choices).size===q.choices.length&&q.choices.includes(q.correct)&&(q.view==="reading"||q.view==="counter"&&q.choices.every(x=>labels.has(x))),"question "+q.id)}
+}
+let count=0;validateContent(w,(ok,msg)=>{assert.ok(ok,msg);count++});console.log(count+" content structure checks passed");

@@ -1,12 +1,12 @@
 {
   "name": "kazoekata",
-  "version": "2.3.1",
+  "version": "2.3.2",
   "private": true,
   "scripts": {
-    "test": "node tests/smoke.cjs && node tests/pwa.cjs",
+    "test": "node tests/smoke.cjs && node tests/pwa.cjs && node tests/content.cjs",
     "test:browser": "node tests/browser.cjs"
   },
   "devDependencies": {
-    "playwright": "^1.51.1"
+    "playwright": "1.51.1"
   }
 }
