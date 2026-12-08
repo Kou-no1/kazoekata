@@ -1,6 +1,6 @@
 {
   "name": "kazoekata",
-  "version": "2.5.1",
+  "version": "2.6.0",
   "private": true,
   "scripts": {
     "test": "node tests/smoke.cjs && node tests/pwa.cjs && node tests/content.cjs && node scripts/sync-art.cjs",

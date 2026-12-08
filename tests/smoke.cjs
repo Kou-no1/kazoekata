@@ -27,6 +27,21 @@ function runTests(make,check){
  r.click({dataset:{grade:"9"}});check(t.getGuide().grade==="free","invalid grade ignored");
  r.click({dataset:{grade:"1"}});r.click({dataset:{guideUnit:"quiz1",start:"1"}});check(t.getSession().level===1&&t.getGuide().last["1"]==="quiz1","start guide quiz");
  t.start(1);
+ check(t.missions.length===12&&new Set(t.missions.map(m=>m.id)).size===12,"mission inventory");
+ r.go("#mission");check(r.app.innerHTML.includes("ほんもの さがし")&&r.app.innerHTML.includes("0 / 12"),"mission menu");
+ for(const m of t.missions){
+  check(t.by[m.label]&&m.task&&m.reason,"mission data "+m.id);r.go("#mission/"+m.id);
+  check(r.app.innerHTML.includes("missionReveal")&&!r.app.innerHTML.includes('id="missionAnswer"'),"mission hidden "+m.id);
+  const before=t.getMissions().done.length;r.click({id:"missionDone",dataset:{}});check(t.getMissions().done.length===before,"unrevealed mission blocked "+m.id);
+  r.click({id:"missionReveal",dataset:{}});check(r.app.innerHTML.includes('id="missionAnswer"')&&r.app.innerHTML.includes(t.by[m.label].readings[0].split("/")[0]),"mission answer "+m.id);
+  r.click({id:"missionDone",dataset:{}});check(t.getMissions().done.includes(m.id)&&t.getMissions().done.length===before+1,"mission saved "+m.id);
+  r.click({id:"missionDone",dataset:{}});check(t.getMissions().done.length===before+1,"no double count "+m.id);
+ }
+ check(make(store).w.KAZOEKATA_TEST.getMissions().done.length===12,"mission restore");
+ r.go("#mission/constructor");check(r.app.innerHTML.includes("みつからない"),"invalid mission route");
+ r.go("#sample");check((r.app.innerHTML.match(/class="sample-sheet"/g)||[]).length===3&&r.app.innerHTML.includes("printSample"),"three page print sample");
+ r.go("#record");check(r.app.innerHTML.includes("12 / 12"),"mission record");
+ r.click({id:"resetRecord",dataset:{}});check(t.getMissions().done.length===0&&make(store).w.KAZOEKATA_TEST.getMissions().done.length===0,"mission reset");
  r.go("#reading");check(r.app.innerHTML.includes("いっぽん"),"reading initial");
  r.click({dataset:{labNumber:"3"},classList:{contains:()=>false}});check(r.app.innerHTML.includes("さんぼん")&&t.getLab().number===3,"reading 3");
  r.click({dataset:{labLabel:"匹"},classList:{contains:()=>false}});check(t.getLab().label==="匹"&&r.app.innerHTML.includes(t.by["匹"].readings[2].split("/")[0]),"reading counter change");

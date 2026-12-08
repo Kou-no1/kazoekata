@@ -31,7 +31,7 @@ const server=http.createServer((req,res)=>{
    await page.locator(".guide-unit[data-guide-unit='grapes']").click();await page.locator(".scene-lab").waitFor();assert.ok(page.url().endsWith("#scene/1"));
    await page.goto(url+"#home");await page.reload();await page.locator(".grade-button[data-grade='3'][aria-pressed='true']").waitFor();assert.ok((await page.locator(".guide-last").first().innerText()).includes("まえに"));
    await page.locator(".grade-free").click();assert.equal(await page.locator(".guide-recommend").count(),0);await page.locator(".action-card").first().waitFor();
-   for(const [route,selector] of [["home",".action-card"],["reading",".lab-number"],["book",".chip"],["compare",".scene-theme-card"],["scene/0",".scene-choice"],["quiz",".level-action"]]){
+   for(const [route,selector] of [["home",".action-card"],["reading",".lab-number"],["book",".chip"],["compare",".scene-theme-card"],["scene/0",".scene-choice"],["mission",".mission-card"],["mission/pencil","#missionReveal"],["quiz",".level-action"]]){
     await page.goto(url+"#"+route);await page.locator(selector).first().waitFor();
     const dimensions=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(dimensions.scroll<=dimensions.width+1,"horizontal overflow "+width+" "+route);
@@ -41,6 +41,7 @@ const server=http.createServer((req,res)=>{
    }
    await page.goto(url+"#scene/0");await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();assert.ok((await page.locator(".scene-reading").innerText()).includes("いっぴき"));
    await page.locator(".scene-choice[data-scene-index='2']").click();assert.equal(await page.locator("#sceneAnswer").count(),0);await page.locator("#sceneReveal").click();assert.ok((await page.locator(".scene-reading").innerText()).includes("ひときれ"));
+   await page.goto(url+"#mission/pencil");await page.locator("#missionReveal").click();assert.ok((await page.locator(".mission-reading").innerText()).includes("いっぽん"));await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("1 / 12"));
    await page.goto(url+"#reading");await page.locator(".lab-number[data-lab-number='3']").click();
    assert.equal(await page.locator(".lab-reading").textContent(),"さんぼん");
    assert.equal(await page.locator(".lab-number[data-lab-number='3']").getAttribute("aria-pressed"),"true");
@@ -55,10 +56,13 @@ const server=http.createServer((req,res)=>{
    await page.goto(url+"#compare");await page.locator(".comparecard").first().waitFor();assert.equal(await page.locator(".comparecard").count(),35);
    await page.goto(url+"#scene/0");await page.locator(".scene-choice[data-scene-index='1']").click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();
    assert.ok((await page.locator(".scene-progress").innerText()).includes("3 / 87"));
+   await page.goto(url+"#mission");await page.locator(".mission-card").first().waitFor();assert.ok((await page.locator(".mission-progress").innerText()).includes("1 / 12"));await page.goto(url+"#mission/shoes");await page.locator("#missionReveal").click();await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("2 / 12"));
    await page.goto(url+"#play");
    for(let i=1;i<10;i++){await page.locator(".choice").first().click();await page.locator("#next").click()}
    await page.locator(".result-score").waitFor();
    await page.goto(url+"#record");await page.locator(".recordrow").first().waitFor();assert.ok(await page.locator(".recordrow").count()>=1);
+   await page.goto(url+"#sample");await page.locator(".sample-sheet").first().waitFor();assert.equal(await page.locator(".sample-sheet").count(),3);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"sample overflow "+width);
+   if(width===1440){await page.emulateMedia({media:"print"});assert.equal(await page.locator(".sample-toolbar").isVisible(),false);const pdf=await page.pdf({path:path.join(target,"learning-pack-sample.pdf"),preferCSSPageSize:true,printBackground:true});assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,3,"A4 sample page count");await page.emulateMedia({media:"screen"})}
    await context.close();console.log("PASS "+width+"x"+height+" offline and layout");
   }
   assert.deepEqual(errors,[],"browser exceptions");
