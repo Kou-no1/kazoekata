@@ -35,6 +35,10 @@
 - おすすめカードから図鑑・読み方ラボ・場面探索・各レベル10問へ直接アクセス。学年を選ばない自由学習と既存モードを維持。
 - 学年と最後に選んだおすすめは端末内だけに保存。学年変更でも既存の学習・発見記録は維持。詳しくは [学習ナビ設計](docs/learning-guide-v2.5.md)。
 
+## v2.5.1 素材管理
+- 既存139素材の用途・優先順・承認状態の台帳と承認済みWebP差し替えの仕組み。未登録／読み込み失敗時は既存イラストを表示。
+- `npm run assets:check` で参照と承認済みWebPの寸法・容量・出典・レビュー情報を検査。生成素材の登録は [素材管理](assets/illustrations/README.md) を参照。実際の生成画像はまだ登録していない。
+
 ## 公開方法
 GitHub Pages の Settings → Pages → Build and deployment で Source を Deploy from a branch、Branch を main、Folder を / (root) に設定して保存してください。
 公開先予定: https://kou-no1.github.io/kazoekata/

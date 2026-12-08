@@ -127,3 +127,12 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .free-heading{margin:12px 0 10px}.free-heading h2{font-size:1.3rem}
 @media(max-width:780px){.guide-unit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.guide-unit{grid-template-columns:minmax(0,30%) minmax(0,1fr)}}
 @media(max-width:480px){.grade-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grade-button{min-height:56px}.grade-button b{font-size:1.35rem}.grade-button span{font-size:.83rem}.guide-unit-grid{grid-template-columns:1fr}.guide-unit{min-height:108px;grid-template-columns:80px minmax(0,1fr)}.guide-unit-copy strong{font-size:1.06rem}.guide-unit-copy>span{font-size:1rem}.guide-go{min-height:36px}.guide-heading p{font-size:1rem}}
+
+/* Approved raster art replaces the legacy image only after a successful load. */
+.art-layer{display:block;position:relative;width:100%;height:100%;min-width:0;overflow:hidden}
+.art-layer .generated-art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0}
+.art-layer .art-fallback{display:block;height:100%;width:100%}
+.art-layer.art-loaded .generated-art{opacity:1}.art-layer.art-loaded .art-fallback{visibility:hidden}
+.specimen .art-layer{height:clamp(76px,11vw,132px)}.mini-book .specimen .art-layer{height:66px}
+@media(max-width:780px){.mini-book .specimen .art-layer{height:54px}}
+@media(max-width:480px){.specimen .art-layer{height:60px}.mini-book .specimen .art-layer{height:42px}}

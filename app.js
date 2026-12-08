@@ -166,6 +166,7 @@ else if(el.id==="quit"){persistSession();goto("#quiz")}
 else if(el.id==="retryWrong"&&summary){start(summary.level,summary.wrong)}
 else if(el.id==="resetRecord"&&confirm("図鑑・クイズ・ばめんの発見記録と途中のクイズをすべて消しますか？")){seen=[];records=[];session=null;summary=null;discovered.clear();sceneRevealed=false;save(SCENE_KEY,[]);persistSession();save("kazoekata-seen-v1",seen);save("kazoekata-record-v1",records);render(false)}
 });
+document.addEventListener("load",e=>{if(e.target?.classList?.contains("generated-art"))e.target.parentElement?.classList.add("art-loaded")},true);
 document.addEventListener("input",e=>{if(e.target.id==="search"){search=e.target.value;bookResults()}});
 window.addEventListener("hashchange",()=>render());
 window.KAZOEKATA_TEST={data:D,comparisons,pools,by,match:matches,shuffle,render,start,choose,next,getSession:()=>session,getSummary:()=>summary,restoreSession,labLabels,getLab:()=>({label:labLabel,number:labNumber}),getDiscovery:()=>({scenes:discovered.size,themes:themeCount(),theme:currentTheme,index:currentScene,revealed:sceneRevealed}),getGuide:()=>({grade,units:unitsFor(grade).map(u=>u.id),last:{...lastUnitByGrade}})};

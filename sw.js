@@ -1,10 +1,11 @@
 /* Bump VERSION whenever any shell asset changes. */
-const VERSION="2.5.0";
+const VERSION="2.5.1";
 const BASE=new URL(self.registration.scope);
 const PREFIX="kazoekata-shell-"+BASE.pathname+"-";
 const CACHE=PREFIX+VERSION;
 const SHELL=["index.html","style.css","data.js","illustrations.js","questions.js","app.js","pwa.js","manifest.webmanifest","favicon.svg","icons/icon-192.png","icons/icon-512.png"];
-const urls=SHELL.map(p=>new URL(p,BASE).href);
+const GENERATED_SHELL=[]; // sync-art: verified derivatives only
+const urls=[...SHELL,...GENERATED_SHELL].map(p=>new URL(p,BASE).href);
 const allowed=new Set(urls);
 const indexURL=urls[0];
 self.addEventListener("install",event=>{
