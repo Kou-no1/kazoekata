@@ -1,10 +1,10 @@
 /* Bump VERSION whenever any shell asset changes. */
-const VERSION="2.6.0";
+const VERSION="2.6.1";
 const BASE=new URL(self.registration.scope);
 const PREFIX="kazoekata-shell-"+BASE.pathname+"-";
 const CACHE=PREFIX+VERSION;
 const SHELL=["index.html","style.css","data.js","illustrations.js","questions.js","app.js","pwa.js","manifest.webmanifest","favicon.svg","icons/icon-192.png","icons/icon-512.png"];
-const GENERATED_SHELL=[]; // sync-art: verified derivatives only
+const GENERATED_SHELL=["assets/illustrations/apple.webp","assets/illustrations/pencil.webp"]; // sync-art: verified derivatives only
 const urls=[...SHELL,...GENERATED_SHELL].map(p=>new URL(p,BASE).href);
 const allowed=new Set(urls);
 const indexURL=urls[0];

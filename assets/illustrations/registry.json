@@ -22,7 +22,7 @@
     {
       "assetId": "apple",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "個"
       ],
@@ -32,12 +32,34 @@
         "r10",
         "r11"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/apple.webp",
+        "masterRef": "2026-12-08 GPT Images 4-panel source / generation bff5dd31-d7d4-4c98-8e42-1ac23fa124cb (conversation source, not public repo)",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "sourceCrop": [
+          627,
+          0,
+          1254,
+          627
+        ],
+        "cropWidth": 627,
+        "cropHeight": 627,
+        "generatedAt": "2026-12-08",
+        "reviewedAt": "2026-12-08",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 35,
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "単独のりんご。学習対象に一致。読み方問題では例示画像として使用。ブランド表示なし。 内部確認。個別高解像度印刷用原本ではない。"
+      }
     },
     {
       "assetId": "pencil",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "本"
       ],
@@ -48,7 +70,29 @@
         "r1",
         "r2"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/pencil.webp",
+        "masterRef": "2026-12-08 GPT Images 4-panel source / generation bff5dd31-d7d4-4c98-8e42-1ac23fa124cb (conversation source, not public repo)",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "sourceCrop": [
+          0,
+          0,
+          627,
+          627
+        ],
+        "cropWidth": 627,
+        "cropHeight": 627,
+        "generatedAt": "2026-12-08",
+        "reviewedAt": "2026-12-08",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 55,
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "単独の鉛筆。学習対象に一致。読み方問題の絵は数そのものの根拠ではなく例示。ブランド表示なし。 内部確認。個別高解像度印刷用原本ではない。"
+      }
     },
     {
       "assetId": "paper",

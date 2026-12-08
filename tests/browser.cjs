@@ -2,7 +2,7 @@
 const {chromium}=require("playwright"),assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),http=require("node:http");
 const root=path.join(__dirname,".."),target=path.join(root,"test-results");
 fs.mkdirSync(target,{recursive:true});
-const mime={".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".css":"text/css; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".webmanifest":"application/manifest+json"};
+const mime={".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".css":"text/css; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".webp":"image/webp",".webmanifest":"application/manifest+json"};
 const server=http.createServer((req,res)=>{
  const url=new URL(req.url,"http://127.0.0.1"),scope="/kazoekata/";
  if(!url.pathname.startsWith(scope)){res.writeHead(404).end();return}
@@ -21,6 +21,8 @@ const server=http.createServer((req,res)=>{
    const context=await browser.newContext({viewport:{width,height},reducedMotion:"reduce",hasTouch:width<=768});
    const page=await context.newPage();page.on("pageerror",e=>errors.push(e.message));
    await page.goto(url+"#home");await page.locator(".action-card").first().waitFor();
+   await page.locator(".generated-art").first().waitFor({state:"attached"});
+   await page.waitForFunction(()=>Array.from(document.querySelectorAll(".generated-art")).every(i=>i.complete&&i.naturalWidth===480&&i.parentElement.classList.contains("art-loaded")));
    await page.locator(".grade-button[data-grade='3']").click();
    await page.locator(".guide-unit[data-guide-unit='grapes']").waitFor();
    assert.ok((await page.locator(".guide-recommend h3").innerText()).includes("3ねんせい"));
@@ -41,7 +43,7 @@ const server=http.createServer((req,res)=>{
    }
    await page.goto(url+"#scene/0");await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();assert.ok((await page.locator(".scene-reading").innerText()).includes("いっぴき"));
    await page.locator(".scene-choice[data-scene-index='2']").click();assert.equal(await page.locator("#sceneAnswer").count(),0);await page.locator("#sceneReveal").click();assert.ok((await page.locator(".scene-reading").innerText()).includes("ひときれ"));
-   await page.goto(url+"#mission/pencil");await page.locator("#missionReveal").click();assert.ok((await page.locator(".mission-reading").innerText()).includes("いっぽん"));await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("1 / 12"));
+   await page.goto(url+"#mission/pencil");await page.locator(".mission-hero .generated-art").waitFor({state:"attached"});await page.waitForFunction(()=>document.querySelector(".mission-hero .generated-art")?.parentElement.classList.contains("art-loaded"));await page.locator("#missionReveal").click();assert.ok((await page.locator(".mission-reading").innerText()).includes("いっぽん"));await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("1 / 12"));
    await page.goto(url+"#reading");await page.locator(".lab-number[data-lab-number='3']").click();
    assert.equal(await page.locator(".lab-reading").textContent(),"さんぼん");
    assert.equal(await page.locator(".lab-number[data-lab-number='3']").getAttribute("aria-pressed"),"true");
@@ -56,7 +58,7 @@ const server=http.createServer((req,res)=>{
    await page.goto(url+"#compare");await page.locator(".comparecard").first().waitFor();assert.equal(await page.locator(".comparecard").count(),35);
    await page.goto(url+"#scene/0");await page.locator(".scene-choice[data-scene-index='1']").click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();
    assert.ok((await page.locator(".scene-progress").innerText()).includes("3 / 87"));
-   await page.goto(url+"#mission");await page.locator(".mission-card").first().waitFor();assert.ok((await page.locator(".mission-progress").innerText()).includes("1 / 12"));await page.goto(url+"#mission/shoes");await page.locator("#missionReveal").click();await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("2 / 12"));
+   await page.goto(url+"#mission");await page.locator(".mission-card").first().waitFor();await page.waitForFunction(()=>Array.from(document.querySelectorAll(".mission-card .generated-art")).every(i=>i.complete&&i.naturalWidth===480&&i.parentElement.classList.contains("art-loaded")));assert.ok((await page.locator(".mission-progress").innerText()).includes("1 / 12"));await page.goto(url+"#mission/shoes");await page.locator("#missionReveal").click();await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("2 / 12"));
    await page.goto(url+"#play");
    for(let i=1;i<10;i++){await page.locator(".choice").first().click();await page.locator("#next").click()}
    await page.locator(".result-score").waitFor();
@@ -65,6 +67,9 @@ const server=http.createServer((req,res)=>{
    if(width===1440){await page.emulateMedia({media:"print"});assert.equal(await page.locator(".sample-toolbar").isVisible(),false);const pdf=await page.pdf({path:path.join(target,"learning-pack-sample.pdf"),preferCSSPageSize:true,printBackground:true});assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,3,"A4 sample page count");await page.emulateMedia({media:"screen"})}
    await context.close();console.log("PASS "+width+"x"+height+" offline and layout");
   }
+  const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
+  const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
+  await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallbackContext.close();
   assert.deepEqual(errors,[],"browser exceptions");
  }finally{if(browser)await browser.close();server.close()}
 })().catch(error=>{console.error(error);process.exitCode=1});

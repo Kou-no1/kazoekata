@@ -168,7 +168,7 @@ portion:ell(90,90,72,29,N)+ell(90,86,61,23,W)+path("M48 86Q52 34 88 35Q119 34 12
 telephone:rect(31,43,118,76,B,8)+path("M20 33Q25 10 50 10H130Q154 10 160 33L148 47L124 43V31H56V43L32 47Z",I)+rect(51,57,78,24,W,3)+[0,1,2].map(i=>[0,1,2].map(j=>rect(61+j*22,87+i*9,13,6,N,1)).join("")).join("")
 });
 
-const GENERATED_ART={}; // sync-art: verified derivatives only
+const GENERATED_ART={"apple":"assets/illustrations/apple.webp","pencil":"assets/illustrations/pencil.webp"}; // sync-art: verified derivatives only
 const legacyArt=(key,label="")=>'<svg viewBox="0 0 180 138" role="img" aria-label="'+label.replace(/[<>&"']/g,"")+'のイラスト" xmlns="http://www.w3.org/2000/svg"><g stroke="'+I+'" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">'+(art[key]||art.blocks)+'</g></svg>';
 window.counterArt=(key,label="")=>{
  if(!Object.hasOwn(GENERATED_ART,key))return legacyArt(key,label);
