@@ -2,16 +2,19 @@
 (() => {
 "use strict";
 const D=window.COUNTERS, comparisons=window.COMPARISONS,pools=window.QUESTION_POOLS;
-const by=Object.fromEntries(D.map((d,i)=>[d.label,{...d,id:i+1}]));
+const by=Object.assign(Object.create(null),Object.fromEntries(D.map((d,i)=>[d.label,{...d,id:i+1}])));
 const cats=["すべて",...new Set(D.map(d=>d.category))];
 const levels=[null,{name:"初級",kana:"しょきゅう",title:"ものと数え方",desc:"身近な物の数え方を、絵とことばでえらぼう。",art:"apple"},{name:"中級",kana:"ちゅうきゅう",title:"読み方のへんか",desc:"いっぽん・さんぼん・ろっぽん。数字で変わる音に挑戦。",art:"pencil"},{name:"上級",kana:"じょうきゅう",title:"場面で使い分け",desc:"同じ物でも形や場面で数え方が変わる。ちがいを見ぬこう。",art:"fish"}];
 const app=document.querySelector("#app");
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const hira=x=>String(x).normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60)).replace(/[\s・]/g,"");
-function load(key,def){try{return JSON.parse(localStorage.getItem(key))??def}catch{return def}}
-function save(key,val){try{localStorage.setItem(key,JSON.stringify(val))}catch{}}
+function storageWarning(){const el=document.querySelector("#storageNotice");if(el)el.hidden=false}
+function load(key,def){let raw;try{raw=localStorage.getItem(key)}catch{storageWarning();return def}try{return JSON.parse(raw)??def}catch{return def}}
+function save(key,val){try{localStorage.setItem(key,JSON.stringify(val))}catch{storageWarning()}}
 let kana=load("kazoekata-kana-v1",true),records=load("kazoekata-record-v1",[]),seen=load("kazoekata-seen-v1",[]);
-if(!Array.isArray(records))records=[];if(!Array.isArray(seen))seen=[];
+kana=typeof kana==="boolean"?kana:true;
+records=Array.isArray(records)?records.filter(r=>r&&[1,2,3].includes(r.level)&&Number.isInteger(r.total)&&r.total>=1&&r.total<=10&&Number.isInteger(r.score)&&r.score>=0&&r.score<=r.total&&typeof r.date==="string"&&Number.isFinite(Date.parse(r.date))).slice(0,100):[];
+seen=Array.isArray(seen)?[...new Set(seen.filter(label=>typeof label==="string"&&Object.hasOwn(by,label)))]:[];
 const SESSION_KEY="kazoekata-session-v2";
 let filter="すべて",search="",session=restoreSession(load(SESSION_KEY,null)),summary=null;
 const labLabels=["本","匹","杯","人","つ","個","枚","冊"].filter(label=>by[label]?.readings.length===10&&!by[label].rareReadings);
@@ -95,7 +98,7 @@ else if(ds.answer!==undefined){choose(+ds.answer)}
 else if(el.id==="next"){next()}
 else if(el.id==="quit"){persistSession();goto("#quiz")}
 else if(el.id==="retryWrong"&&summary){start(summary.level,summary.wrong)}
-else if(el.id==="resetRecord"&&confirm("図鑑とクイズの記録をすべて消しますか？")){seen=[];records=[];save("kazoekata-seen-v1",seen);save("kazoekata-record-v1",records);render(false)}
+else if(el.id==="resetRecord"&&confirm("図鑑・クイズの学習記録と途中のクイズをすべて消しますか？")){seen=[];records=[];session=null;summary=null;persistSession();save("kazoekata-seen-v1",seen);save("kazoekata-record-v1",records);render(false)}
 });
 document.addEventListener("input",e=>{if(e.target.id==="search"){search=e.target.value;bookResults()}});
 window.addEventListener("hashchange",()=>render());

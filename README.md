@@ -16,6 +16,14 @@
 - 既存の独自イラストを再利用し、新規SVG・外部素材・広告・課金は追加しない。
 - 設計、CTA台帳、商品仮説、QA項目は [docs/rebuild-v2.3.md](docs/rebuild-v2.3.md)。回帰テストは `node tests/smoke.cjs`（DOMスタブによるロジック・HTML検査。実ブラウザ検証とは区別）。
 
+## v2.3.1 PWA・検証強化
+- HTTPS／localhostで初回のオフライン準備後に図鑑・比較・読み方ラボ・クイズを再読込可能にするService Workerとマニフェスト。
+- 既存ロゴを192px・512pxのPNGに変換。ホーム画面追加は保護者・先生向けに分離。
+- 同一アプリのバージョン付きキャッシュのみ更新／削除。更新は学習の区切りで手動適用。公開する学習データを変更する際は `sw.js` の VERSION も更新する。
+- 保存エラーを表示。既存の保存キー、記録、URLを維持。全記録削除を選んだ場合は途中クイズも削除。
+- `npm test`：既存回帰とService Workerの回帰確認（スタブ）。
+- 実ブラウザ確認：`npm install` → `npx playwright install chromium` → `npm run test:browser`。端末幅別のスクリーンショットは `test-results/` に生成。実行前は合格未判定。
+
 ## 公開方法
 GitHub Pages の Settings → Pages → Build and deployment で Source を Deploy from a branch、Branch を main、Folder を / (root) に設定して保存してください。
 公開先予定: https://kou-no1.github.io/kazoekata/

@@ -7,16 +7,21 @@
 <meta name="description" content="148項目の助数詞図鑑、数字を選ぶ読み方ラボ、場面の比較、3段階クイズで楽しく学べる無料学習アプリ。">
 <title>かぞえかた名人 | ものの数え方ずかん</title>
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
 <link rel="stylesheet" href="./style.css">
 <script defer src="./data.js"></script>
 <script defer src="./illustrations.js"></script>
 <script defer src="./questions.js"></script>
 <script defer src="./app.js"></script>
+<script defer src="./pwa.js"></script>
 </head>
 <body>
 <header class="topbar"><a class="wordmark" href="#home" aria-label="かぞえかた名人 ホーム"><img src="./favicon.svg" alt="" width="42" height="42"><span><small>ことばの ずかん</small><b>かぞえかた名人</b></span></a><div class="top-actions"><button type="button" id="kanaToggle" class="minor">よみがな</button><a href="#record" class="minor">きろく</a></div></header>
 <nav class="nav" aria-label="メインメニュー"><a href="#home" data-nav="home">ホーム</a><a href="#book" data-nav="book">ずかん</a><a href="#compare" data-nav="compare">くらべる</a><a href="#quiz" data-nav="quiz">クイズ</a></nav>
+<div id="offlineNotice" class="notice-strip" role="status" hidden>オフライン中。保存済みの教材はそのまま使えます。</div>
+<div id="storageNotice" class="notice-strip" role="status" hidden>この端末では学習記録を保存できません。ページを閉じると記録が消えることがあります。</div>
 <main id="app" tabindex="-1"></main>
-<footer><a href="#about">このアプリについて・参考資料</a><span>© まなびたね</span></footer>
+<footer><a href="#about">このアプリについて・参考資料</a><span>© まなびたね</span><details class="pwa-panel"><summary>保護者・先生へ：ホーム画面に追加・オフライン利用</summary><p id="pwaStatus" role="status">オフライン機能を確認しています。</p><div class="pwa-actions"><button type="button" class="primary" id="pwaInstall" hidden>ホーム画面に追加</button><button type="button" class="primary" id="pwaUpdate" hidden>新しい版に更新</button></div><p>iPhone・iPadはSafariの共有メニューから「ホーム画面に追加」。Androidなどはブラウザのメニューから追加できます。初回はネット接続が必要です。端末の設定や保存領域により利用できない場合があります。</p></details></footer>
 <noscript>JavaScriptを有効にしてから、もう一度開いてください。</noscript>
 </body></html>

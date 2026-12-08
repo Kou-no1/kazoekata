@@ -1,0 +1,52 @@
+/* Chromium browser runner; pass/fail is not known until executed. */
+const {chromium}=require("playwright"),assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),http=require("node:http");
+const root=path.join(__dirname,".."),target=path.join(root,"test-results");
+fs.mkdirSync(target,{recursive:true});
+const mime={".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".css":"text/css; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".webmanifest":"application/manifest+json"};
+const server=http.createServer((req,res)=>{
+ const url=new URL(req.url,"http://127.0.0.1"),scope="/kazoekata/";
+ if(!url.pathname.startsWith(scope)){res.writeHead(404).end();return}
+ const file=path.resolve(root,url.pathname.slice(scope.length)||"index.html");
+ if(!file.startsWith(root+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404).end();return}
+ res.setHeader("Content-Type",mime[path.extname(file)]||"application/octet-stream");
+ res.setHeader("Cache-Control","no-store");fs.createReadStream(file).pipe(res);
+});
+(async()=>{
+ let browser;
+ try{
+  await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
+  const url="http://127.0.0.1:"+server.address().port+"/kazoekata/";
+  browser=await chromium.launch({headless:true});const errors=[];
+  for(const [width,height] of [[320,568],[375,667],[390,844],[768,1024],[1024,768],[1440,900],[844,390]]){
+   const context=await browser.newContext({viewport:{width,height},reducedMotion:"reduce",hasTouch:width<=768});
+   const page=await context.newPage();page.on("pageerror",e=>errors.push(e.message));
+   await page.goto(url+"#home");await page.locator(".action-card").first().waitFor();
+   for(const [route,selector] of [["home",".action-card"],["reading",".lab-number"],["book",".chip"],["compare",".scene"],["quiz",".level-action"]]){
+    await page.goto(url+"#"+route);await page.locator(selector).first().waitFor();
+    const dimensions=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}));
+    assert.ok(dimensions.scroll<=dimensions.width+1,"horizontal overflow "+width+" "+route);
+    const boxes=await page.locator(selector).evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
+    assert.ok(boxes.length&&boxes.every(b=>b.w>=47.5&&b.h>=47.5),"touch area "+width+" "+route);
+    await page.screenshot({path:path.join(target,width+"x"+height+"-"+route+".png"),fullPage:route!=="book"&&route!=="compare"});
+   }
+   await page.goto(url+"#reading");await page.locator(".lab-number[data-lab-number='3']").click();
+   assert.equal(await page.locator(".lab-reading").textContent(),"さんぼん");
+   assert.equal(await page.locator(".lab-number[data-lab-number='3']").getAttribute("aria-pressed"),"true");
+   await page.goto(url+"#book");await page.locator("#search").fill("えんぴつ");assert.ok(await page.locator(".entry").count()>0);
+   await page.goto(url+"#quiz");await page.locator(".level-action[data-start='1']").click();await page.locator(".choice").first().click();await page.locator("#next").waitFor();
+   await page.waitForFunction(()=>!!navigator.serviceWorker.controller,{},{timeout:15000});
+   await context.setOffline(true);await page.reload();await page.locator("#next").waitFor();
+   assert.ok(await page.locator("#offlineNotice").isVisible(),"offline notice");
+   await page.locator("#next").click();await page.locator(".choice").first().waitFor();
+   assert.ok((await page.locator(".progressrow").innerText()).includes("2 / 10"));
+   await page.goto(url+"#book");assert.equal(await page.locator(".entry").count(),148);
+   await page.goto(url+"#compare");assert.equal(await page.locator(".comparecard").count(),35);
+   await page.goto(url+"#play");
+   for(let i=1;i<10;i++){await page.locator(".choice").first().click();await page.locator("#next").click()}
+   await page.locator(".result-score").waitFor();
+   await page.goto(url+"#record");assert.ok(await page.locator(".recordrow").count()>=1);
+   await context.close();console.log("PASS "+width+"x"+height+" offline and layout");
+  }
+  assert.deepEqual(errors,[],"browser exceptions");
+ }finally{if(browser)await browser.close();server.close()}
+})().catch(error=>{console.error(error);process.exitCode=1});
