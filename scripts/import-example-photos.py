@@ -3,7 +3,7 @@
 No runtime third-party requests. All output is local, stripped of EXIF, and attributed.
 No automatic search or automatic approval of unrelated images.
 """
-import datetime, hashlib, html, io, json, re, time, urllib.parse, urllib.request
+import datetime, hashlib, html, io, json, re, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 from PIL import Image, ImageOps
 
@@ -13,12 +13,27 @@ CATALOG=DIR/"catalog.json"
 SELECTED=DIR/"selected-sources.json"
 AGENT="Manabitane-Kazoekata/2.7 (educational thumbnail preparation; https://github.com/Kou-no1/kazoekata)"
 DATE=datetime.date.today().isoformat()
+# Keep a conservative gap between all metadata and original-file requests.
+MIN_REQUEST_GAP=2.0
+_last_request=None
+class RateLimited(RuntimeError):
+    def __init__(self, retry_after=None):
+        self.retry_after=retry_after
+        super().__init__("Wikimedia returned HTTP 429; batch stopped"+(" (Retry-After: "+str(retry_after)+")" if retry_after else ""))
+def pace():
+    global _last_request
+    now=time.monotonic()
+    if _last_request is not None:
+        wait=MIN_REQUEST_GAP-(now-_last_request)
+        if wait>0: time.sleep(wait)
+    _last_request=time.monotonic()
 def fetch(url,limit=20_000_000):
     u=urllib.parse.urlsplit(url)
     if u.scheme!="https" or u.hostname not in {"commons.wikimedia.org","upload.wikimedia.org"}:
         raise ValueError("Unexpected host")
     for attempt in range(3):
         try:
+            pace()
             req=urllib.request.Request(url,headers={"User-Agent":AGENT,"Accept":"*/*"})
             with urllib.request.urlopen(req,timeout=25) as res:
                 host=urllib.parse.urlsplit(res.geturl()).hostname
@@ -26,9 +41,15 @@ def fetch(url,limit=20_000_000):
                 data=res.read(limit+1)
                 if len(data)>limit: raise ValueError("Too large")
                 return data
-        except Exception:
+        except urllib.error.HTTPError as e:
+            if e.code==429:
+                # Do not retry, switch endpoint or use the original-URL fallback.
+                raise RateLimited(e.headers.get("Retry-After") if e.headers else None) from e
+            if e.code<500 or attempt==2: raise
+            time.sleep(4*(attempt+1))
+        except (urllib.error.URLError, TimeoutError):
             if attempt==2: raise
-            time.sleep(2*(attempt+1))
+            time.sleep(4*(attempt+1))
 def text(value):
     return " ".join(html.unescape(re.sub(r"<[^>]+>"," ",value or "")).split())
 def canon_license(s):
@@ -134,7 +155,7 @@ def main():
     catalog=json.loads(CATALOG.read_text(encoding="utf-8"))
     selected=json.loads(SELECTED.read_text(encoding="utf-8"))
     index={i["name"]:i for i in catalog["items"]}
-    errors=[];added=0
+    errors=[];added=0;halted=None
     for s in selected:
         if s["reviewStatus"]=="blocked": continue
         if s["kind"] not in {"photo","scene"}: raise ValueError("Unsupported asset kind")
@@ -146,11 +167,15 @@ def main():
         try:
             p=import_one(item,s);item["photo"]=p;item["status"]="registered";added+=1
             print("OK",s["name"],p["license"],p["verification"],flush=True)
+        except RateLimited as e:
+            halted={"name":s["name"],"reason":"rate_limited","retryAfter":e.retry_after}
+            errors.append({"name":s["name"],"error":str(e)[:250]})
+            print("HALT",s["name"],str(e),flush=True)
+            break
         except Exception as e:
             errors.append({"name":s["name"],"error":str(e)[:250]});print("PENDING",s["name"],str(e)[:250],flush=True)
-        time.sleep(.4)
     if added: sync(catalog)
-    report={"registered":sum(i["status"]=="registered" for i in catalog["items"]),"added":added,"pending":sum(i["status"]=="pending" for i in catalog["items"]),"errors":errors}
+    report={"registered":sum(i["status"]=="registered" for i in catalog["items"]),"added":added,"pending":sum(i["status"]=="pending" for i in catalog["items"]),"errors":errors,"halted":halted}
     (ROOT/"photo-import-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False),flush=True)
 if __name__=="__main__":main()
