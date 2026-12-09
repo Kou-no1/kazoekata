@@ -340,8 +340,30 @@
       "counters": [
         "本"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-74f6-5165-308a-98f2-6599.webp",
+        "kind": "photo",
+        "author": "Shixart1985",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Juice_in_a_glass_bottle_on_a_table_with_an_open_book_and_a_camera_nearby.jpg",
+        "sourceFile": "File:Juice in a glass bottle on a table with an open book and a camera nearby.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Juice_in_a_glass_bottle_on_a_table_with_an_open_book_and_a_camera_nearby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4016,
+        "masterHeight": 6016,
+        "originalSha256": "d2d0659309998fa5cbf9c2bef21f8e88449e88e3fd4d730c224a3a12c357b7ff",
+        "width": 214,
+        "height": 320,
+        "sha256": "e875502f80e8ec037fb5c66bb7b969674f36e0190569c0e497f5302dbf24491c",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "瓶入りオレンジジュースの場面。",
+        "sourceDescription": "A glass bottle filled with orange juice sits on a table next to an open book and a small camera. The scene suggests a relaxing moment for reading and enjoying a drink.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-6620-753b",
@@ -444,8 +466,30 @@
         "筋",
         "条"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7159.webp",
+        "kind": "scene",
+        "author": "Pöllö",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Smoke_plume_from_chimney_of_power_plant.jpg",
+        "sourceFile": "File:Smoke plume from chimney of power plant.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Smoke_plume_from_chimney_of_power_plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2688,
+        "masterHeight": 3604,
+        "originalSha256": "5d771b06cc4d07dd8757aef3ecceb68dbb30cd110d13b6cfa0cd84e03b51d3f4",
+        "width": 239,
+        "height": 320,
+        "sha256": "f1fd0e11686444734320ccde847afe15729312a1b6ace04eac6ebcc201ea8a37",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "煙突から上る煙の場面例。",
+        "sourceDescription": "Smoke plumes from chimneys of a power plant in Helsinki, Finland.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30b9-30ab-30fc-30c8",
@@ -546,8 +590,30 @@
       "counters": [
         "本"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-96fb-8a71-56de-7dda.webp",
+        "kind": "scene",
+        "author": "Shaddack",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Photo-RJ11-MF.jpg",
+        "sourceFile": "File:Photo-RJ11-MF.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Photo-RJ11-MF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1256,
+        "masterHeight": 785,
+        "originalSha256": "980d5dd7c585964f91de53967dc606c8bf83e2c573c63851b52d7fa6d058df89",
+        "width": 320,
+        "height": 200,
+        "sha256": "33ed74d9be9da755e187c681006b3cdb746e4ba47a4d1c4b19a96e24d8797c32",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "電話回線の接続に使うRJ-11端子の例。回線そのものの写真ではない。",
+        "sourceDescription": "",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-901a-8a71",
@@ -556,8 +622,30 @@
         "本",
         "回"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-901a-8a71.webp",
+        "kind": "scene",
+        "author": "Diane A. Reid (Photographer)",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Man_responds_to_telephone_call.jpg",
+        "sourceFile": "File:Man responds to telephone call.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Man_responds_to_telephone_call.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2452,
+        "masterHeight": 1744,
+        "originalSha256": "4737f9a6f67923da3cdf6f946029d96311cb966cc67b84be9e24a5e3365b5144",
+        "width": 320,
+        "height": 228,
+        "sha256": "00c2c33cb3067e7fe999102e31ca489e1632ed453b6ecbc2fcd7c3524cf5e4f1",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "電話で会話している場面の例。",
+        "sourceDescription": "Title Man Responds to Telephone Call Description A Caucasian male information technology technician wearing a phone headset answers a call from a customer while typing at his keyboard. Topics/Categories Science and Technology -- Communications Science and Technology -- Computers Type Color, Photo Source National Cancer Institute",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-5200-5263",
@@ -567,8 +655,30 @@
         "口（器物）",
         "振り"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5200-5263.webp",
+        "kind": "photo",
+        "author": "https://www.flickr.com/photos/raybdbomb/ raybdbomb",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Antique_Japanese_%28samurai%29_katana_met_museum.jpg",
+        "sourceFile": "File:Antique Japanese (samurai) katana met museum.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Antique_Japanese_%28samurai%29_katana_met_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3716,
+        "masterHeight": 2462,
+        "originalSha256": "c62fde89ec4100a5744628ddf30d8c14da3c3ba58ed15635f1e85356761d2ad5",
+        "width": 320,
+        "height": 212,
+        "sha256": "6bd8ad5a0b9d16ea39bd000f418393871f97fd8d6a15e9df6f42b7f653a91b5c",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "博物館展示の日本刀。歴史資料の例。",
+        "sourceDescription": "Knife",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30c8-30f3-30cd-30eb",
@@ -576,8 +686,30 @@
       "counters": [
         "本"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30c8-30f3-30cd-30eb.webp",
+        "kind": "photo",
+        "author": "MaedaAkihiko",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Route360_Kagasawa-tunnel.jpg",
+        "sourceFile": "File:Route360 Kagasawa-tunnel.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Route360_Kagasawa-tunnel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 5472,
+        "masterHeight": 3648,
+        "originalSha256": "e7d8aa3a412c88bb7b7a3193056341a14caa1dd74467ed64a016142294495e9d",
+        "width": 320,
+        "height": 213,
+        "sha256": "558ae1f53f7fbe9a94075aa2ed8ba0c28c548a50d00e98f51231cc127b02a734",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "道路トンネルの入口。",
+        "sourceDescription": "Located in Miyagawa town, Hida City, Gifu Prefecture, Japan, the north (Toyama side) entrance of the Kagazawa Tunnel on Route 360",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30cd-30af-30bf-30a4",
@@ -714,8 +846,30 @@
         "流れ",
         "旒"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-65d7.webp",
+        "kind": "photo",
+        "author": "Mj-bird",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Waving_Japanese_flag.jpg",
+        "sourceFile": "File:Waving Japanese flag.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Waving_Japanese_flag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2592,
+        "masterHeight": 1944,
+        "originalSha256": "7b43c68c61032fc849ba2fe69322448415aa8cf6814edd2273155894f607ee11",
+        "width": 320,
+        "height": 240,
+        "sha256": "6696b4cc2f8d2746e7f1f968a5e7fc1311639a04df225e795b6a4008d456bea8",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "風になびく日本国旗。",
+        "sourceDescription": "Flag of Japan",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-82b1-8f2a",
@@ -724,8 +878,30 @@
         "本",
         "基"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-82b1-8f2a.webp",
+        "kind": "photo",
+        "author": "Gerda Arendt",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Flower_wreath%2C_Brockhagen.jpg",
+        "sourceFile": "File:Flower wreath, Brockhagen.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Flower_wreath%2C_Brockhagen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4000,
+        "masterHeight": 3000,
+        "originalSha256": "38b1e8845a99bfab5909b4f36f6d6c1803ff79c87262d4992faeb796f9b70617",
+        "width": 320,
+        "height": 240,
+        "sha256": "9dcf01cbd9a5fd58b0482ab20e41479d0f066e2a40f2c3737e29f1cbee84cae6",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "花や葉で作られた輪状の飾り。",
+        "sourceDescription": "Flower wreath from small flowers, ivy and other greens, on an embroidered white round tablecloth, Brockhagen",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-3072-3082",
@@ -735,8 +911,30 @@
         "筋",
         "条"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-3072-3082.webp",
+        "kind": "photo",
+        "author": "GlacierNPS",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Rope_Coil_%2820749461040%29.jpg",
+        "sourceFile": "File:Rope Coil (20749461040).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Rope_Coil_%2820749461040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 5760,
+        "masterHeight": 3840,
+        "originalSha256": "334fc7843d224f4632bdfb16f399656b1f7b2c39ae49f418cd8e22930064c5c4",
+        "width": 320,
+        "height": 213,
+        "sha256": "58d2efd7b3f137ba28aa36c783eed054e881c6456cdf0a39a7ab0894969bcac0",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "巻いたひも・ロープの実物例。",
+        "sourceDescription": "NPS / Jacob W. Frank",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30d5-30a3-30eb-30e0",
@@ -745,8 +943,30 @@
         "本",
         "巻"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d5-30a3-30eb-30e0.webp",
+        "kind": "photo",
+        "author": "Kotivalo",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Loading_35mm_film_into_old_SLR_camera.jpg",
+        "sourceFile": "File:Loading 35mm film into old SLR camera.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Loading_35mm_film_into_old_SLR_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3968,
+        "masterHeight": 2648,
+        "originalSha256": "119a85ed7d501739c09495373dd5862947405d056f59ab594c78a2f3216fa940",
+        "width": 320,
+        "height": 214,
+        "sha256": "0a6c81c19e52504155b25317721491b859428e9e05066dcd4b1ab3168b336eb8",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "カメラに入れたフィルムの例。",
+        "sourceDescription": "A roll of 135 film loaded into a camera, film door opened.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-5e55",
@@ -757,8 +977,30 @@
         "張り",
         "基"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5e55.webp",
+        "kind": "photo",
+        "author": "tommybuddy",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Curtain-939464.jpg",
+        "sourceFile": "File:Curtain-939464.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Curtain-939464.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3504,
+        "masterHeight": 2336,
+        "originalSha256": "a7de71928b61d3cd7cdc30743774f17ba9ffae332e9c7310ebd2b8bee3014692",
+        "width": 320,
+        "height": 213,
+        "sha256": "4ede1ddfcdacae9f2e17054ae53b25e921bafccd0e4206f423d3635e1c68ff26",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "舞台の赤い幕。",
+        "sourceDescription": "red curtain stage of theater",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-3088-3046-304b-3093",
@@ -799,8 +1041,30 @@
         "丁",
         "張り"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-3061-3087-3046-3061-3093.webp",
+        "kind": "photo",
+        "author": "Raphoxrr",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_Paper_Lantern.png",
+        "sourceFile": "File:Japanese Paper Lantern.png",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Japanese_Paper_Lantern.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1080,
+        "masterHeight": 1947,
+        "originalSha256": "cc0ed81151d6e508a7478d588a8e78b747ce3b7597d968b378d7f77aa9d4e3e6",
+        "width": 178,
+        "height": 320,
+        "sha256": "e2f4cac5fb8f763bde5f8959f85131f2e18a1f2a4b31dd0ac68a3154c58411fc",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "点灯した日本のちょうちん。",
+        "sourceDescription": "Illuminated Japanese paper lantern outside a restaurant",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-305f-3093-3059",
@@ -809,8 +1073,30 @@
         "本",
         "棹"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-305f-3093-3059.webp",
+        "kind": "photo",
+        "author": "Alexander Guy at English Wikipedia",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Tansu.jpg",
+        "sourceFile": "File:Tansu.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Tansu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1000,
+        "masterHeight": 1500,
+        "originalSha256": "4834ce5d03e48c1570b1a10c011e603e38574a622a7ec9ce3138c1040119018f",
+        "width": 213,
+        "height": 320,
+        "sha256": "c49199179560ba248da83d8efa299730c2005b9864fca5f30fa9485d9ae4c7c8",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "伝統的な収納家具の箪笥。",
+        "sourceDescription": "A picture I took of a Tansu.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-306f-304c-304d",
@@ -821,8 +1107,30 @@
         "通",
         "葉"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-306f-304c-304d.webp",
+        "kind": "scene",
+        "author": "ehagaki-nagasaki.com",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Hagaki_back.jpg",
+        "sourceFile": "File:Hagaki back.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Hagaki_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2998,
+        "masterHeight": 1920,
+        "originalSha256": "67705063ee03f68e8576fa86e1a40327143d5fa2d2de99e0fcdc65268ab033ab",
+        "width": 320,
+        "height": 205,
+        "sha256": "647c9bd8ae4871e0f0347d607455df091aaaf3d91efb5cc07a653b19fa694085",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "1904年の絵はがき裏面の資料画像。",
+        "sourceDescription": "Nagasaki Prefectual Government, Back of Postcard, Antique Hand-Tinted Postcards of Nagasaki",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-7d19-5dfb-304d-305f-3070-3053",
@@ -830,8 +1138,30 @@
       "counters": [
         "本"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7d19-5dfb-304d-305f-3070-3053.webp",
+        "kind": "photo",
+        "author": "Paolo Neo",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Cigarette_%281%29.jpg",
+        "sourceFile": "File:Cigarette (1).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Cigarette_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2100,
+        "masterHeight": 336,
+        "originalSha256": "620d010af0a77f810435e76b27dc3cb645239ef21ad14ecbeaf7b9a759efce16",
+        "width": 320,
+        "height": 51,
+        "sha256": "981cf49e46e1d117c6bce6e4fd608146122e329e648d18fa4f35846986652071",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "火をつけていない紙巻きたばこの教材用資料。喫煙・購入を勧めない。",
+        "sourceDescription": "Image title: Cigarette Image from Public domain images website, http://www.public-domain-image.com/full-image/objects-public-domain-images-pictures/cigarettes-public-domain-images-pictures/cigarette.jpg.html",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-7d19",
