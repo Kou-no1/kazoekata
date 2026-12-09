@@ -1,11 +1,11 @@
 /* Bump VERSION whenever any shell asset changes. */
-const VERSION="2.7.0-photos-6044911569";
+const VERSION="2.7.0-photos-fde27b7ea5";
 const BASE=new URL(self.registration.scope);
 const PREFIX="kazoekata-shell-"+BASE.pathname+"-";
 const CACHE=PREFIX+VERSION;
 const SHELL=["index.html","style.css","data.js","illustrations.js","questions.js","example-photos.js","app.js","pwa.js","manifest.webmanifest","favicon.svg","icons/icon-192.png","icons/icon-512.png"];
 const GENERATED_SHELL=["assets/illustrations/apple.webp","assets/illustrations/pencil.webp"]; // sync-art: verified derivatives only
-const PHOTO_SHELL=["assets/example-photos/object-308a-3093-3054.webp","assets/example-photos/object-925b-7b46.webp","assets/example-photos/object-30da-30f3.webp","assets/example-photos/object-5098.webp","assets/example-photos/object-6728.webp","assets/example-photos/object-30d0-30ca-30ca.webp","assets/example-photos/object-304d-3085-3046-308a.webp","assets/example-photos/object-30b9-30c8-30ed-30fc.webp","assets/example-photos/object-6620-753b.webp","assets/example-photos/object-30ab-30bb-30c3-30c8-30c6-30fc-30d7.webp","assets/example-photos/object-30ae-30bf-30fc.webp","assets/example-photos/object-30b9-30ab-30fc-30c8.webp","assets/example-photos/object-30ba-30dc-30f3.webp","assets/example-photos/object-30cd-30af-30bf-30a4.webp","assets/example-photos/object-30d0-30a4-30aa-30ea-30f3.webp","assets/example-photos/object-306f-3055-307f.webp"]; // synchronized from the local photo catalog
+const PHOTO_SHELL=["assets/example-photos/object-308a-3093-3054.webp","assets/example-photos/object-925b-7b46.webp","assets/example-photos/object-30da-30f3.webp","assets/example-photos/object-5098.webp","assets/example-photos/object-6728.webp","assets/example-photos/object-30d0-30ca-30ca.webp","assets/example-photos/object-304d-3085-3046-308a.webp","assets/example-photos/object-30b9-30c8-30ed-30fc.webp","assets/example-photos/object-6620-753b.webp","assets/example-photos/object-30ab-30bb-30c3-30c8-30c6-30fc-30d7.webp","assets/example-photos/object-30ae-30bf-30fc.webp","assets/example-photos/object-30b9-30ab-30fc-30c8.webp","assets/example-photos/object-30ba-30dc-30f3.webp","assets/example-photos/object-30bf-30aa-30eb.webp","assets/example-photos/object-30cd-30af-30bf-30a4.webp","assets/example-photos/object-30d0-30a4-30aa-30ea-30f3.webp","assets/example-photos/object-306f-3055-307f.webp","assets/example-photos/object-6a4b.webp","assets/example-photos/object-3088-3046-304b-3093.webp"]; // synchronized from the local photo catalog
 const urls=[...SHELL,...GENERATED_SHELL,...PHOTO_SHELL].map(p=>new URL(p,BASE).href);
 const allowed=new Set(urls);
 const indexURL=urls[0];
