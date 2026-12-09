@@ -91,7 +91,7 @@ function exampleCard(name,from){
 }
 function photoCredit(p){
  const license=p.licenseUrl?'<a href="'+esc(p.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(p.license)+'</a>':esc(p.license);
- return '<small class="photo-credit">画像：'+esc(p.author)+' ／ '+license+' ／ <a href="'+esc(p.source)+'" target="_blank" rel="noopener noreferrer">出典・原本</a>（縮小・WebP変換）</small>';
+ return '<small class="photo-credit">画像：'+esc(p.author)+' ／ '+license+' ／ <a href="'+esc(p.source)+'" target="_blank" rel="noopener noreferrer">出典・原本</a>（'+(p.cropBox?"トリミング・":"")+'縮小・WebP変換）</small>';
 }
 function objectPage(hash){
  let name="",from="";try{const parts=hash.split("/");name=decodeURIComponent(parts[1]||"");from=decodeURIComponent(parts[2]||"")}catch{}

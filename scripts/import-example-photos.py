@@ -92,7 +92,13 @@ def import_one(item,source):
     if image.format not in {None,"JPEG","PNG"}: raise ValueError("Unexpected image format")
     if image.width<160 or image.height<100: raise ValueError("Image too small")
     original_width,original_height=image.size
-    # preserve the original composition; contain on neutral background in CSS.
+    # Crop only a manually selected normalized box after orientation correction.
+    box=source.get("cropBox")
+    if box is not None:
+        if len(box)!=4 or not (0<=box[0]<box[2]<=1 and 0<=box[1]<box[3]<=1): raise ValueError("Invalid reviewed crop")
+        bounds=tuple(round(v*n) for v,n in zip(box,(original_width,original_height,original_width,original_height)))
+        image=image.crop(bounds)
+        if min(image.size)<100: raise ValueError("Crop too small")
     image=image.convert("RGB")
     image.thumbnail((320,320),Image.Resampling.LANCZOS)
     path="assets/example-photos/"+item["id"]+".webp"
@@ -109,7 +115,8 @@ def import_one(item,source):
       "sha256":hashlib.sha256(data).hexdigest(),"reviewedAt":source["reviewedAt"],"downloadedAt":DATE,
       "review":source["review"],"sourceDescription":desc[:500],"verification":method,
       "visualReview":source.get("visualReview","pending"),
-      "changes":"EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      **({"cropBox":box} if box is not None else {}),
+      "changes":"EXIF orientation, "+("reviewed crop, " if box is not None else "")+"proportional resize, WebP conversion; attribution and original license retained"
     }
 def sync(catalog):
     photos={i["name"]:i["photo"] for i in catalog["items"] if i["status"]=="registered"}
@@ -129,7 +136,7 @@ def main():
     for s in selected:
         if s["reviewStatus"]!="source-reviewed" or s["kind"] not in {"photo","scene"}: raise ValueError("Unreviewed source")
         item=index[s["name"]]
-        if item["status"]=="registered" and item["photo"]["sourceFile"]==s["file"]: continue
+        if item["status"]=="registered" and item["photo"]["sourceFile"]==s["file"] and item["photo"].get("cropBox")==s.get("cropBox"): continue
         try:
             p=import_one(item,s);item["photo"]=p;item["status"]="registered";added+=1
             print("OK",s["name"],p["license"],p["verification"],flush=True)

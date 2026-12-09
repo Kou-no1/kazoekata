@@ -96,8 +96,10 @@
         "review": "みかんの実。",
         "sourceDescription": "Mandarin orange",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "果実全体とみかんの皮が明瞭。"
       }
     },
     {
@@ -127,8 +129,10 @@
         "review": "白い鶏卵の実物。",
         "sourceDescription": "A generic white chicken egg .",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "白い鶏卵の全体。"
       }
     },
     {
@@ -189,8 +193,10 @@
         "review": "サッカーボールの実物。",
         "sourceDescription": "Spalding FootLoose(tm) Soccer Ball.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "サッカーボールの形と模様が明瞭。商標は実物に付随。"
       }
     },
     {
@@ -220,8 +226,10 @@
         "review": "固形石けん。",
         "sourceDescription": "A bar of soap.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "青い背景の固形石けん。"
       }
     },
     {
@@ -1356,8 +1364,10 @@
         "review": "白い紙1枚。",
         "sourceDescription": "Una hoja de papel.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "白い紙1枚の全体が明瞭。"
       }
     },
     {
@@ -1366,30 +1376,16 @@
       "counters": [
         "枚"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-6298-308a-7d19.webp",
-        "kind": "scene",
-        "author": "CellarDoor85 (Robert Aehnelt)",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Origami_Paper.png",
-        "sourceFile": "File:Origami Paper.png",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Origami_Paper.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1500,
-        "masterHeight": 1035,
-        "originalSha256": "0289b2058f8f85134d3e20aeea510d1034c70ad588d67cffde6fcd91c750e149",
-        "width": 320,
-        "height": 221,
-        "sha256": "a58cd609e4c34ca1577cd736c0a8e346e66e5a006e17ff3817d0d666caf89a40",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "折り紙の種類を示す素材候補。実写真かを取得後確認する。",
-        "sourceDescription": "Types of Origami paper (1) simple colored paper, (2) white-backed single color paper, (3) dual-color paper, (4) white-backed patterned paper, (5) solid color-backed patterned paper, (6) double patterned paper",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Origami_Paper.png",
+          "sourceFile": "File:Origami Paper.png",
+          "reviewedAt": "2026-12-09",
+          "reason": "番号付きの図解で実物写真ではないため。"
+        }
+      ]
     },
     {
       "id": "object-5199-771f",
@@ -1457,8 +1453,10 @@
         "review": "布製ハンカチの実物。",
         "sourceDescription": "Linen handkerchief decorated with hemstitching.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "白い布の縁と折り目が見える。"
       }
     },
     {
@@ -1616,30 +1614,16 @@
       "counters": [
         "冊"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-672c.webp",
-        "kind": "photo",
-        "author": "J.Dncsn",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Closed_book.jpg",
-        "sourceFile": "File:Closed book.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Closed_book.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3318,
-        "masterHeight": 2315,
-        "originalSha256": "9f47a74b0a6e94fedd8bb80d84a470a6ea859d5ebca2a2f22dad276007251016",
-        "width": 320,
-        "height": 223,
-        "sha256": "f9021338ff5be12df7cb2f9984036a4f2d14ee6da36a9f4b90e8b883ec78a4fd",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "閉じた本の実物。",
-        "sourceDescription": "Closed Book",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Closed_book.jpg",
+          "sourceFile": "File:Closed book.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "ページ断面だけの接写で本全体を識別できないため。"
+        }
+      ]
     },
     {
       "id": "object-6559-79d1-66f8",
@@ -1668,8 +1652,10 @@
         "review": "日本の高校教科書の例。",
         "sourceDescription": "Japanese high school textbooks",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "開いた教科書と背表紙。表紙等の権利は本番前に別途点検。"
       }
     },
     {
@@ -1699,8 +1685,10 @@
         "review": "リング式ノートの実物例。",
         "sourceDescription": "Two A7 (2.9\" X 4.1\") form factor spiral-bound notebooks on top of an A5 (5.8\" X 8.3\") form factor spiral-bound notebook.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "リング式ノートが明瞭。"
       }
     },
     {
@@ -1730,8 +1718,10 @@
         "review": "日本語のカラー図鑑の背表紙の例。",
         "sourceDescription": "新庄東山焼 Field guide = 図鑑",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "図鑑の背表紙を確認。表紙等の権利は本番前に別途点検。"
       }
     },
     {
@@ -1761,8 +1751,10 @@
         "review": "雑誌の束の例。",
         "sourceDescription": "Stack of Magazines Published by Honest History",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "複数の雑誌が明瞭。表紙等の権利は本番前に別途点検。"
       }
     },
     {
@@ -1793,8 +1785,10 @@
         "review": "図書館の絵本の場面例。",
         "sourceDescription": "Easy picture books for children inside the MDPLS Hispanic Branch in Miami, FL",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "図書館の絵本の棚の場面例。単独の絵本の実物写真は改善候補。"
       }
     },
     {

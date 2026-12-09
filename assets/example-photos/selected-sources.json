@@ -403,7 +403,13 @@
     "reviewStatus": "source-reviewed",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "cropBox": [
+      0.27,
+      0.2,
+      0.73,
+      0.9
+    ]
   },
   {
     "name": "ボール",
@@ -439,19 +445,13 @@
     "reviewStatus": "source-reviewed",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
-  },
-  {
-    "name": "本",
-    "file": "File:Closed book.jpg",
-    "review": "閉じた本の実物。",
-    "licenseHint": "CC BY-SA 3.0",
-    "authorHint": "J.Dncsn",
-    "kind": "photo",
-    "reviewStatus": "source-reviewed",
-    "reviewedAt": "2026-12-09",
-    "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "cropBox": [
+      0.34,
+      0.24,
+      0.66,
+      0.78
+    ]
   },
   {
     "name": "教科書",
@@ -538,12 +538,12 @@
     "strictMetadata": true
   },
   {
-    "name": "折り紙",
-    "file": "File:Origami Paper.png",
-    "review": "折り紙の種類を示す素材候補。実写真かを取得後確認する。",
-    "licenseHint": "api",
-    "authorHint": "",
-    "kind": "scene",
+    "name": "本",
+    "file": "File:Pediapress hardcover color2.jpg",
+    "review": "本の全体の形がわかるハードカバー本の写真候補。取得後に目視確認。",
+    "licenseHint": "CC BY-SA 3.0",
+    "authorHint": "He!ko",
+    "kind": "photo",
     "reviewStatus": "source-reviewed",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
