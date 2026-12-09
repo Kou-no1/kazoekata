@@ -1392,8 +1392,31 @@
       "counters": [
         "枚"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6298-308a-7d19.webp",
+        "kind": "photo",
+        "author": "Dean Hochman",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Colored_paper_-_Flickr_-_Dean_Hochman.jpg",
+        "sourceFile": "File:Colored paper - Flickr - Dean Hochman.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Colored_paper_-_Flickr_-_Dean_Hochman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3172,
+        "masterHeight": 2275,
+        "originalSha256": "ce5f8cfe3f0848d9582235b0ece361001fd997b11964080dbcbf46b216368b72",
+        "width": 320,
+        "height": 230,
+        "sha256": "5aca866a8442221b7351bb5df122918a89e57018930bc77fafe119c085857600",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "色紙の実物候補。折り紙として適切か、正方形の紙かを目視確認。",
+        "sourceDescription": "colored paper",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Origami_Paper.png",
@@ -1421,8 +1444,31 @@
         "枚",
         "客"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-76bf.webp",
+        "kind": "photo",
+        "author": "Brayandavidladino",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Empty_plate..jpg",
+        "sourceFile": "File:Empty plate..jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Empty_plate..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "968a34c521e30a5535639c98042bb6e8d904743e4d502f51f9b33ffe8d3edc82",
+        "width": 240,
+        "height": 320,
+        "sha256": "6060a7cb954d2e3031779a3ed37fe163b2fbebde1484d5dcb575ed21f3e67a98",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "料理を盛る前の空の皿。",
+        "sourceDescription": "A plate with not food above.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5207-624b",
@@ -1430,8 +1476,31 @@
       "counters": [
         "枚"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5207-624b.webp",
+        "kind": "scene",
+        "author": "Vijinvenu",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Penny_Black.jpg",
+        "sourceFile": "File:Penny Black.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Penny_Black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 288,
+        "masterHeight": 324,
+        "originalSha256": "b185c1e781b328aaf13a2713f169d2033dcc5cec06717caa57d612a56cbfa558",
+        "width": 284,
+        "height": 320,
+        "sha256": "822d3f7f7da8ba4bfd67b9f5582f88a184604addf3a4e55cb37c454a42aa04a8",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "歴史的な郵便切手の資料例。実物の撮影とは区別。",
+        "sourceDescription": "The Penny Black was the world's first adhesive postage stamp used in a public postal system. It was issued in Britain on 1 May 1840, for official use from 6 May of that year.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-8449",
@@ -1481,8 +1550,31 @@
       "counters": [
         "枚"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5207-3063-305f-98df-30d1-30f3.webp",
+        "kind": "photo",
+        "author": "Baoothersks",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sliced_sandwich_breads_2021-8-28.jpg",
+        "sourceFile": "File:Sliced sandwich breads 2021-8-28.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Sliced_sandwich_breads_2021-8-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4000,
+        "masterHeight": 3000,
+        "originalSha256": "0fdf954da8fb1a2fcdd2e7c3bb24b910a3d30c979c8ac810341931edaa6383ef",
+        "width": 320,
+        "height": 240,
+        "sha256": "ff9681dc05cfca04f9490541313fd462752f401873103a056371b43157e70884",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "薄切りの食パンの実物候補。",
+        "sourceDescription": "Sandwich bread",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30ab-30fc-30c6-30f3",
@@ -1491,8 +1583,31 @@
         "枚",
         "張り"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30ab-30fc-30c6-30f3.webp",
+        "kind": "photo",
+        "author": "Retired Fineboy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Curtains.jpg",
+        "sourceFile": "File:Curtains.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Curtains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3504,
+        "masterHeight": 4036,
+        "originalSha256": "2e361ecd25f29ba3c2015113b05e5488acb02e4037326bba94794ae4970518b0",
+        "width": 278,
+        "height": 320,
+        "sha256": "1cabfc016f6143478228af1b6c8c4bd3287948a9c560f46ac5ab06f743f6e774",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "窓に掛けられた布カーテンの実物候補。",
+        "sourceDescription": "Beautiful",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7d75-753b",
@@ -1511,8 +1626,31 @@
         "枚",
         "面"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-93e1.webp",
+        "kind": "photo",
+        "author": "David Ring",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hand_mirror.jpg",
+        "sourceFile": "File:Hand mirror.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Hand_mirror.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 734,
+        "masterHeight": 1026,
+        "originalSha256": "2b92a1ac183b922df26beb78e916c643ebe1d8829288b535c7d338a4291007c4",
+        "width": 229,
+        "height": 320,
+        "sha256": "50a146a58f38d0d3213fc1603aa5ea5c294e13540da510d320a8b5868ccc244e",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "手鏡の形が分かる実物候補。",
+        "sourceDescription": "The description of the concept in this drawing is: Small mirrors set in frames which have projecting handles, used mainly at a dressing table. (AAT)",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7b20",
@@ -1521,8 +1659,31 @@
         "枚",
         "蓋"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7b20.webp",
+        "kind": "photo",
+        "author": "Asturio Cantabrio",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sugegasa_ac_%281%29.jpg",
+        "sourceFile": "File:Sugegasa ac (1).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Sugegasa_ac_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3049,
+        "masterHeight": 4049,
+        "originalSha256": "0ba5f33fb291a6f0f793479e40de5967e53a1576280ea840693afbaee5f35dd3",
+        "width": 241,
+        "height": 320,
+        "sha256": "3e4ecc9e3ab3cff345984a1cab9eda2f59d8d7728eb878cf854b3923b9d6043c",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "菅笠の実物候補。",
+        "sourceDescription": "大阪府大阪市東成区深江南の深江郷土資料館に展示されている菅笠。",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-66f8-985e",
@@ -1542,8 +1703,31 @@
         "枚",
         "着"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30b7-30e3-30c4.webp",
+        "kind": "photo",
+        "author": "Elkagye",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:T-shirt2.jpg",
+        "sourceFile": "File:T-shirt2.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/T-shirt2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2048,
+        "masterHeight": 1536,
+        "originalSha256": "77f7caa3b19fad9231f777a9d0623a1a4d3fe609a7456c63309f60e65e95c25f",
+        "width": 320,
+        "height": 240,
+        "sha256": "c7caaa76ad2c5b00429f775ef495d88bfca0ced269a56cc75d6de6a14e465fee",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "床に広げた白いTシャツ。",
+        "sourceDescription": "A classical T-shirt",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-3059-3060-308c",
@@ -1573,8 +1757,31 @@
         "畳",
         "帖"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7573.webp",
+        "kind": "photo",
+        "author": "Immanuel Giel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tatami-Matten.jpg",
+        "sourceFile": "File:Tatami-Matten.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Tatami-Matten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3072,
+        "masterHeight": 2304,
+        "originalSha256": "885711fe6a3ab93e514897881765a19ae4bfff80201812cd7686a20c73ee7933",
+        "width": 320,
+        "height": 240,
+        "sha256": "fa4a954279fc032dbebfc20b9c0f42739f1e4e43f569afb3fc375abbb2754784",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "畳の実物候補。",
+        "sourceDescription": "Tatami",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-77ed-518a",
@@ -1583,8 +1790,31 @@
         "枚",
         "葉"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-77ed-518a.webp",
+        "kind": "photo",
+        "author": "Atsi Otani",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tanzaku.jpg",
+        "sourceFile": "File:Tanzaku.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Tanzaku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 624,
+        "masterHeight": 832,
+        "originalSha256": "65878d7e2f903ceaab2b1dd5414aae2665f185c7e52958149f850382cc4d91c3",
+        "width": 240,
+        "height": 320,
+        "sha256": "2c57fa6e3c2259fdfa5634de95676061ee9141f129f76162d3ae24eae9d9c573",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "七夕の短冊の実物。",
+        "sourceDescription": "",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-6d77-82d4",
@@ -1593,8 +1823,31 @@
         "枚",
         "帖"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6d77-82d4.webp",
+        "kind": "photo",
+        "author": "Alice Wiegand, ( Lyzzy )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Nori.jpg",
+        "sourceFile": "File:Nori.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1024,
+        "masterHeight": 812,
+        "originalSha256": "8cee707a26ac892e0dc13f9fc37bc58a4b0a403d1efac96dc37dceb2bf19494e",
+        "width": 320,
+        "height": 254,
+        "sha256": "7fcbdca1803074ff8f0905766e52e51c1679a21784bf1fd98b542b540e2924c8",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "海苔の板状の実物。",
+        "sourceDescription": "Nori , roasted sheets of seaweed used in Japanese cuisine for sushi . The smaller ones are already seasoned with sesame oil and spices.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5e72-7269",
@@ -1602,8 +1855,31 @@
       "counters": [
         "枚"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5e72-7269.webp",
+        "kind": "photo",
+        "author": "No machine-readable author provided. N yotarou assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "source": "https://commons.wikimedia.org/wiki/File:Himono_01.JPG",
+        "sourceFile": "File:Himono 01.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Himono_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 768,
+        "masterHeight": 576,
+        "originalSha256": "f1c506a7ce94fb9a6fbb94622d4b63d4c28b357c5cabdeaf643d10dee3a31314",
+        "width": 320,
+        "height": 240,
+        "sha256": "dd1286e56a0dd652842738730856af63673e5597cd62730b11b786570845e148",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "日本の干物の実物。",
+        "sourceDescription": "Himono is dried fish in Japanese.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5e03-56e3",
@@ -1612,8 +1888,31 @@
         "枚",
         "組"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5e03-56e3.webp",
+        "kind": "photo",
+        "author": "User: (WT-shared) Jpatokal at wts wikivoyage",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kappatengoku_Futon_Large.JPG",
+        "sourceFile": "File:Kappatengoku Futon Large.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Kappatengoku_Futon_Large.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1600,
+        "masterHeight": 1200,
+        "originalSha256": "f567208740e389d4627748c22fa0107a94f38c2e72c4d11d700eac5f6bcc6162",
+        "width": 320,
+        "height": 240,
+        "sha256": "b1ed20a54975ae8459e1899b5c7180fba32d1eb2681b2156f0044788a540653f",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "敷布団などの実物候補。",
+        "sourceDescription": "Tatami and futon, Kappatengoku.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-3056-308b-305d-3070",
@@ -1621,8 +1920,31 @@
       "counters": [
         "枚"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-3056-308b-305d-3070.webp",
+        "kind": "photo",
+        "author": "Evelyn-rose",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zaru-Soba-1.jpg",
+        "sourceFile": "File:Zaru-Soba-1.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Zaru-Soba-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2048,
+        "masterHeight": 1536,
+        "originalSha256": "de64adfb95c80c361ce8cec86254875632b8b60b464a456ebd7a84addfd9969f",
+        "width": 320,
+        "height": 240,
+        "sha256": "3a3ba0e350f75624e6d8656bb6373cfa8bd31ac6ef3de4eef7fc665419a97d2c",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "ざるそばの実物。",
+        "sourceDescription": "愛知県岡崎市康生通東の「丸長」のざる蕎麦。",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-672c",
@@ -1855,8 +2177,31 @@
       "counters": [
         "台"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30c6-30ec-30d3.webp",
+        "kind": "photo",
+        "author": "Bene Riobó",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Television.jpg",
+        "sourceFile": "File:Television.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Television.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4408,
+        "masterHeight": 2939,
+        "originalSha256": "2e4da67aec5ce459e280fdf14c09bc39e887b5295ebff986e1b3302ffd07f7af",
+        "width": 320,
+        "height": 213,
+        "sha256": "af1619e4fe280534aa0b6fc03c657a46c511c8179667ef447d60f47d3928208d",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "テレビ受像機の実物候補。画面内容は要確認。",
+        "sourceDescription": "Амерыканскі гурт «Television» на «NOS Primavera Sound» (2014, Порту).",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30d1-30bd-30b3-30f3",
@@ -1864,8 +2209,31 @@
       "counters": [
         "台"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d1-30bd-30b3-30f3.webp",
+        "kind": "photo",
+        "author": "KK IN HK",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Laptop_computer.jpg",
+        "sourceFile": "File:Laptop computer.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Laptop_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 5472,
+        "masterHeight": 3648,
+        "originalSha256": "d6a59362c177a501cdc35800a1c10677a59071f243da7b6905984d04a20f1c62",
+        "width": 320,
+        "height": 213,
+        "sha256": "c53655a71b6526955f42d732a905af1d0ca02257a2ca019105cd6b5c51eee7d2",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "ノート型パソコンの実物候補。",
+        "sourceDescription": "Laptop computer",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-51b7-8535-5eab",
@@ -1873,8 +2241,31 @@
       "counters": [
         "台"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-51b7-8535-5eab.webp",
+        "kind": "photo",
+        "author": "BehBeh",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Refrigerator.jpg",
+        "sourceFile": "File:Refrigerator.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 640,
+        "masterHeight": 480,
+        "originalSha256": "1c7fa26ad3bd331c960a30d79958285ba2b9e55e66e82655e244ae628edae710",
+        "width": 320,
+        "height": 240,
+        "sha256": "a5800213630e6bf36d97ce90735d94d104f59162475d03c4bdb7ea483f41050f",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "冷蔵庫の実物候補。",
+        "sourceDescription": "撮影者：BehBeh 撮影日：2001年7月14日 カメラ：Olympusデジタルカメラ DL340 キャンピングトレーラー 撮影者本人がwikiに掲載。",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30d4-30a2-30ce",
@@ -1882,8 +2273,31 @@
       "counters": [
         "台"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d4-30a2-30ce.webp",
+        "kind": "photo",
+        "author": "Absolute",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Grand_piano.jpg",
+        "sourceFile": "File:Grand piano.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Grand_piano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 500,
+        "masterHeight": 500,
+        "originalSha256": "06e9a56b10141218f73e9bf672450fe0c3c85af6380109733fa35dc92d516e8b",
+        "width": 320,
+        "height": 320,
+        "sha256": "e4aee15909e5eddcb54041f3f8d768de93dabac8fd162d0789a1a2610fa90914",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "グランドピアノの実物候補。",
+        "sourceDescription": "Grand piano white classic Used across the globe For training and professional shows",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30a8-30ec-30d9-30fc-30bf-30fc",
@@ -1892,8 +2306,31 @@
         "台",
         "基"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30a8-30ec-30d9-30fc-30bf-30fc.webp",
+        "kind": "photo",
+        "author": "Seebeer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Elevator.jpg",
+        "sourceFile": "File:Elevator.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Elevator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1600,
+        "masterHeight": 1200,
+        "originalSha256": "435793ee3ea395fbf54bb4ad6f85e46bd9f930e41a541c59018871c1a9ef7c53",
+        "width": 320,
+        "height": 240,
+        "sha256": "ae1677e4d3a191c809f2646df126dc8917989db033b9ab30b5cd73edd6b0a3fe",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "エレベーターの実物候補。",
+        "sourceDescription": "Elevator",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30ab-30e1-30e9",
@@ -1923,8 +2360,31 @@
         "丁",
         "挺"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-305d-308d-3070-3093.webp",
+        "kind": "photo",
+        "author": "Kowloonese",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Soroban.jpg",
+        "sourceFile": "File:Soroban.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Soroban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 629,
+        "masterHeight": 184,
+        "originalSha256": "472570c6f8b81bbe82ed3d35bad6ed623ba7e650fab234766ab45bb6f299bae5",
+        "width": 320,
+        "height": 94,
+        "sha256": "21c2c77face12904cd3d9874b63e20faccb591ee865fb5fac6eb72bff37532b7",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "そろばんの実物候補。",
+        "sourceDescription": "A Japanese soroban . The rightmost 10 columns are showing the number 1234567890.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-673a",
@@ -1933,8 +2393,31 @@
         "台",
         "脚"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-673a.webp",
+        "kind": "photo",
+        "author": "Jordan Fischer from Chicago",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Desk.jpg",
+        "sourceFile": "File:Desk.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1600,
+        "masterHeight": 1200,
+        "originalSha256": "4bbc2f7d2a939914b3866fe9351fd62f922fb87a29b596bc8a519fcbbe603465",
+        "width": 320,
+        "height": 240,
+        "sha256": "1764a632ae3bd0b01ced021e65f149cc9e3014a05ed43ee3c0087e3b50ed24dc",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "机の実物候補。",
+        "sourceDescription": "i built this desk, and modeled it off the Blue Dot Chicago Desk. The oriented strand board top was an idea that stemmed from a discussion with Paul Stockamore.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-96fb-8a71-6a5f",
@@ -1942,8 +2425,31 @@
       "counters": [
         "台"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-96fb-8a71-6a5f.webp",
+        "kind": "photo",
+        "author": "Tomomarusan",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "source": "https://commons.wikimedia.org/wiki/File:Telephone.jpg",
+        "sourceFile": "File:Telephone.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Telephone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1088,
+        "masterHeight": 1497,
+        "originalSha256": "3787386f90a0459700062fbeb4f7563ac19ae59534fd3691becdd5ac225c9b54",
+        "width": 233,
+        "height": 320,
+        "sha256": "7e8fa7ac181a50e8ba0c39fe3a62f791027a240f6f33b3b4119c2e45e3d4e551",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "電話機の実物候補。",
+        "sourceDescription": "telephone",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30d9-30c3-30c9",
@@ -1952,8 +2458,31 @@
         "台",
         "基"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d9-30c3-30c9.webp",
+        "kind": "photo",
+        "author": "Gausanchennai",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bed.jpg",
+        "sourceFile": "File:Bed.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Bed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4896,
+        "masterHeight": 3672,
+        "originalSha256": "63b308d4fbe0acd0c9512368552dfaf202e4826203cdd35bb7022fe1b8c6d021",
+        "width": 320,
+        "height": 240,
+        "sha256": "a033a144f98fbfa5b0868b5b7c270c77cdf3ba487478ea9b2d651a54225861de",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "ベッドの実物候補。",
+        "sourceDescription": "Sleeping bed",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7bb1-5165-308a-83d3-5b50",
@@ -2473,8 +3002,31 @@
       "counters": [
         "匹"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-72ac.webp",
+        "kind": "photo",
+        "author": "derivative work: Djmirko ( talk )wereweweewewewg.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:YellowLabradorLooking_new.jpg",
+        "sourceFile": "File:YellowLabradorLooking new.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/YellowLabradorLooking_new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 700,
+        "masterHeight": 577,
+        "originalSha256": "d4cb12ea8a768582562e1f1c0c930ea6fc4757f5b66551b986b41498efd75ca1",
+        "width": 320,
+        "height": 264,
+        "sha256": "65de2b549906e91182f47e0374ed36b57c7d5ab09b16d9c937ccf3826b0bada0",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "犬の実物候補。",
+        "sourceDescription": "A yellow labrador retriver dog with pink nose. Photo taken by en:User:Elf October 2004 in Turlock, California at the Nunes Agility Field. Originally uploaded to the English wikipedia.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30e1-30c0-30ab",
@@ -2482,8 +3034,31 @@
       "counters": [
         "匹"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30e1-30c0-30ab.webp",
+        "kind": "photo",
+        "author": "KKPCW",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Nihon_Medaka_in_Medaka_World_of_Higashiyama_Zoo_-_1.jpg",
+        "sourceFile": "File:Nihon Medaka in Medaka World of Higashiyama Zoo - 1.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Nihon_Medaka_in_Medaka_World_of_Higashiyama_Zoo_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2448,
+        "masterHeight": 1836,
+        "originalSha256": "656dd0d019448b3de223185d58edc8f84ae947d084e7ecd1f470724cb189feb1",
+        "width": 320,
+        "height": 240,
+        "sha256": "5bdcb8ef43b95ca8110380c4aabd94e38e85af9391519941042afb3d7659a87b",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "ニホンメダカ。",
+        "sourceDescription": "東山動植物園の「世界のメダカ館」に展示されてるニホンメダカ（ Oryzias latipes ）。",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-91d1-9b5a",
@@ -2491,8 +3066,31 @@
       "counters": [
         "匹"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-91d1-9b5a.webp",
+        "kind": "photo",
+        "author": "No machine-readable author provided. Tiefflieger~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "source": "https://commons.wikimedia.org/wiki/File:Goldfishes.jpg",
+        "sourceFile": "File:Goldfishes.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Goldfishes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1024,
+        "masterHeight": 768,
+        "originalSha256": "420adef9e394883b9b0e528cf7e9892498a6879ac79437d2566d260de958b2aa",
+        "width": 320,
+        "height": 240,
+        "sha256": "7fa0d07a786639f9a0b7d5f991ba0a9a91265dfe49f42f73f348717c0ce702cc",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "金魚の実物候補。",
+        "sourceDescription": "Carassius auratus auratus boqueando en la superficie",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30a2-30ea",
@@ -2509,8 +3107,31 @@
       "counters": [
         "匹"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30ab-30d6-30c8-30e0-30b7.webp",
+        "kind": "photo",
+        "author": "harum.koh from Kobe city, Japan",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_rhinoceros_beetle_%28Trypoxylus_dichotomus%29_%2820492490700%29.jpg",
+        "sourceFile": "File:Japanese rhinoceros beetle (Trypoxylus dichotomus) (20492490700).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Japanese_rhinoceros_beetle_%28Trypoxylus_dichotomus%29_%2820492490700%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4608,
+        "masterHeight": 3072,
+        "originalSha256": "7de6c9525656bffcde4fad43bd30da0b766dd0f4ec06bc78aa0b5c9234586f69",
+        "width": 320,
+        "height": 213,
+        "sha256": "f157508f3c61cb97849a4b52d5e91ef0c5119bfcc1b2f6610300b480944986a5",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "日本のカブトムシ。",
+        "sourceDescription": "カブトムシ.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30ab-30a8-30eb",
@@ -2518,8 +3139,31 @@
       "counters": [
         "匹"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30ab-30a8-30eb.webp",
+        "kind": "photo",
+        "author": "Richard Bartz, Munich Makro Freak",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rana_temporaria.jpg",
+        "sourceFile": "File:Rana temporaria.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Rana_temporaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2000,
+        "masterHeight": 1200,
+        "originalSha256": "ac185779ff2adb6a45cbb4c911ea489fd28b7c2f49f26ed7d1452376c8f47aee",
+        "width": 320,
+        "height": 192,
+        "sha256": "d854bda94576b1477bba0cea1b5d140e85dbef77e73f812f5cb810f761cbb7f4",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "カエルの実物候補。",
+        "sourceDescription": "Common Frogs ( Rana temporaria ) also known as European Common Frogs.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30d8-30d3",
@@ -2527,8 +3171,31 @@
       "counters": [
         "匹"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d8-30d3.webp",
+        "kind": "photo",
+        "author": "Sharunas Jurevic",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Grass_Snake.jpg",
+        "sourceFile": "File:Grass Snake.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Grass_Snake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3648,
+        "masterHeight": 2736,
+        "originalSha256": "f60a220379e8e995027a6820b73e1c99159f7184064d3fb697f5283a758eb86a",
+        "width": 320,
+        "height": 240,
+        "sha256": "0ffa8fb9cc9a14e62c5752f02dc29d36c25d598956868ef1174b1401f6e09498",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "ヘビの実物候補。",
+        "sourceDescription": "The grass snake (Natrix natrix) crossing the road in the forest, Lithuania.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30a4-30ab",
@@ -2537,8 +3204,31 @@
         "匹",
         "杯"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30a4-30ab.webp",
+        "kind": "photo",
+        "author": "Hans Hillewaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Loligo_vulgaris.jpg",
+        "sourceFile": "File:Loligo vulgaris.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Loligo_vulgaris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2400,
+        "masterHeight": 1800,
+        "originalSha256": "0d58cf8f15545147ab3e267fef4ccfaf99f5b9793127eabd11a3ba214cb3ebcd",
+        "width": 320,
+        "height": 240,
+        "sha256": "df078dd2f5fe5f88a3827b432ce23b0713304121cc535283394af8e277400207",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "イカの実物候補。",
+        "sourceDescription": "Common squid from the Belgian continental shelf. Picture taken in the lab on board of the RV Belgica , of a live specimen to preserve colour and structure of chromophores. Mantle: length= 138 mm, width= 39 mm.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30bf-30b3",
@@ -2557,8 +3247,31 @@
         "匹",
         "尾"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-9b5a.webp",
+        "kind": "photo",
+        "author": "USFWS",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Common_carp.jpg",
+        "sourceFile": "File:Common carp.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Common_carp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 914,
+        "masterHeight": 394,
+        "originalSha256": "905e723054bda5e38f4e97a4a2bf101e8a7322202a9318813be7ed0d6d3c996e",
+        "width": 320,
+        "height": 138,
+        "sha256": "4c262f280abc32bc2d560b6c0ac674eff4cd046c9b3824f76991fc47b48a7ba1",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "魚の実物候補。",
+        "sourceDescription": "Common carp ( Cyprinus carpio ). Public domain image from USFWS . Created by Duane Raver.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30a6-30b5-30ae",
@@ -2567,8 +3280,31 @@
         "匹",
         "羽"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30a6-30b5-30ae.webp",
+        "kind": "photo",
+        "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Tasmania_2.jpg",
+        "sourceFile": "File:Oryctolagus cuniculus Tasmania 2.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Oryctolagus_cuniculus_Tasmania_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1367,
+        "masterHeight": 1709,
+        "originalSha256": "7147cffceac5eb68a50db282579864767b456f9515f8cc42424653a9ccd69192",
+        "width": 256,
+        "height": 320,
+        "sha256": "1f6297b4ac89883885ead300480b47e962ad0f4e68f04f02ae56b38d54213953",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "ウサギの実物候補。",
+        "sourceDescription": "European rabbit ( Oryctolagus cuniculus ) in Austin's Ferry, Tasmania, Australia",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-99ac",
@@ -2587,8 +3323,31 @@
         "匹",
         "杯"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30ab-30cb.webp",
+        "kind": "photo",
+        "author": "Hans Hillewaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Carcinus_maenas.jpg",
+        "sourceFile": "File:Carcinus maenas.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Carcinus_maenas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2563,
+        "masterHeight": 1924,
+        "originalSha256": "cfba405b2f66e6b1e25673520d446813e7bc4189d676478a6d1ba745e22eb2f2",
+        "width": 320,
+        "height": 240,
+        "sha256": "755fa05f197e3d811a813e383d1c6b99977d7c6203d2385a8df7c94c197b8cc7",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "カニの実物候補。",
+        "sourceDescription": "Common shore crab from the Belgian coastal waters (Westdiep) on board of RV Belgica. Carapace width: 6.2 cm Lab image.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30be-30a6",
@@ -2650,8 +3409,31 @@
       "counters": [
         "羽"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30b9-30ba-30e1.webp",
+        "kind": "photo",
+        "author": "Adam Kumiszcza",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Passer_montanus.jpg",
+        "sourceFile": "File:Passer montanus.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Passer_montanus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 338,
+        "masterHeight": 253,
+        "originalSha256": "85ef96d2b5c9614b0999765d7395f0156da869e4802fad58dc890ba301d3a7d5",
+        "width": 320,
+        "height": 240,
+        "sha256": "bc78744c9035a7036a8e2b3e5d1456efc755bf285d31d3f8da7f3b3ad15f6383",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "スズメの実物候補。",
+        "sourceDescription": "A Eurasian Tree Sparrow in Rumia , Poland",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30cb-30ef-30c8-30ea",
@@ -2659,8 +3441,31 @@
       "counters": [
         "羽"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30cb-30ef-30c8-30ea.webp",
+        "kind": "photo",
+        "author": "Andrei Niemimäki from Turku, Finland",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg",
+        "sourceFile": "File:Male and female chicken sitting together.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Male_and_female_chicken_sitting_together.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 959,
+        "masterHeight": 1280,
+        "originalSha256": "ddefe3d7f922dd1d5fcf0c3834e4acf4288e3d36a2291e01605e89bf63bfbc5d",
+        "width": 240,
+        "height": 320,
+        "sha256": "63219959d131885746ac14cb43e9edcf865e0f2aa3b199c95b348132c41899ff",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "ニワトリの実物候補。",
+        "sourceDescription": "A rooster and a hen roosting together.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30cf-30c8",
@@ -2677,8 +3482,31 @@
       "counters": [
         "羽"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d5-30af-30ed-30a6.webp",
+        "kind": "photo",
+        "author": "Dean Eades BirdMad",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tawny_owl.jpg",
+        "sourceFile": "File:Tawny owl.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Tawny_owl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1600,
+        "masterHeight": 1066,
+        "originalSha256": "ca6b34b5d5403d80c4f715d08555a2781410332f5162221e215c602477d08a7b",
+        "width": 320,
+        "height": 213,
+        "sha256": "94e8ff11ba88c3144f51702033097a46b9de534f9d4c6196c98aa6f9f3bb9fd8",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "フクロウの実物候補。",
+        "sourceDescription": "Taken In the uk",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30da-30f3-30ae-30f3",
