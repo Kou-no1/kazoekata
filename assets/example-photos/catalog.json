@@ -2292,8 +2292,31 @@
       "counters": [
         "台"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-81ea-8ee2-8eca.webp",
+        "kind": "photo",
+        "author": "MartinThoma",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bike-side.jpg",
+        "sourceFile": "File:Bike-side.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bike-side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2560,
+        "masterHeight": 1920,
+        "originalSha256": "9fdfc70b606be4aaaac4d6266007b9d15908ed48021db5dd78dd662288e8dda9",
+        "width": 320,
+        "height": 240,
+        "sha256": "bc493f64803adc37b0793758f65a755a67c365f65011d9be1e31197f1fee5bb7",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "白い自転車の側面写真。以前は429で未取得。",
+        "sourceDescription": "White bike from the side",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-81ea-52d5-8eca",
@@ -2301,8 +2324,31 @@
       "counters": [
         "台"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-81ea-52d5-8eca.webp",
+        "kind": "photo",
+        "author": "Tegger",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Corolla-side.jpg",
+        "sourceFile": "File:Corolla-side.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Corolla-side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 780,
+        "masterHeight": 394,
+        "originalSha256": "bd94ca93da09d2522e0dc97393b78bd3dc1edba98bae5d3044d2c81c1a1e3a0f",
+        "width": 320,
+        "height": 162,
+        "sha256": "7b67bb14a0a2f82a9f0c5e9acfae326c52e3e81f04cab58fa3ee05650ff5f0f0",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "実車の側面写真。",
+        "sourceDescription": "1975 Toyota Corolla 1600 TE31 2T-C 2-door sedan side view - North American market",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Side-view.jpg",
@@ -2546,8 +2592,31 @@
         "台",
         "基"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30b3-30f3-30d4-30e5-30fc-30bf-30fc.webp",
+        "kind": "photo",
+        "author": "TJRP",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:HomebuiltPC.jpg",
+        "sourceFile": "File:HomebuiltPC.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/HomebuiltPC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3072,
+        "masterHeight": 2304,
+        "originalSha256": "c5afd7db838822bf942f0857b2282be45ff919c97bbe72d340a92b8d2bbce7ca",
+        "width": 320,
+        "height": 240,
+        "sha256": "c1bad2689cd0af51a12ed64fc9b7dd22301dc0bf538c7841b10869206bf55fae",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "デスクトップコンピューターの実物。",
+        "sourceDescription": "A typical \"home-built\" desktop PC. Intel Core 2 Duo E6600 2GB DDR3 RAM GeForce 8800 GTS",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
@@ -3401,8 +3470,31 @@
       "counters": [
         "匹"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30a2-30ea.webp",
+        "kind": "photo",
+        "author": "Alex Wild",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Formica_integroides_worker_ant.jpg",
+        "sourceFile": "File:Formica integroides worker ant.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Formica_integroides_worker_ant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 800,
+        "masterHeight": 529,
+        "originalSha256": "64fb7e27d7be575a6c2a03e4f83a6c8a58c029072dcbfe12dc7d12a68326a9b5",
+        "width": 320,
+        "height": 212,
+        "sha256": "4bf73f842684fb8fc27c90860bf6746af8c5d09492fdba8d62402252b32e3434",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "働きアリの実物写真。",
+        "sourceDescription": "Formica integroides worker ant",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Ant_Macro.jpg",
@@ -3607,8 +3699,31 @@
         "匹",
         "尾"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-9b5a.webp",
+        "kind": "photo",
+        "author": "Tetzner Tom, U.S. Fish and Wildlife Service",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Perch_fish_underwater_perca_fluviatilis.jpg",
+        "sourceFile": "File:Perch fish underwater perca fluviatilis.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Perch_fish_underwater_perca_fluviatilis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1500,
+        "masterHeight": 1125,
+        "originalSha256": "22a79a69c84a638303f875c9a4188ae4f202467a316f854bb6f41bb0c1a952c6",
+        "width": 320,
+        "height": 240,
+        "sha256": "431b47e9f588326b9113611f95ee1beecc2d842082f6c9b4d366c345e85648e9",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "水中のヨーロピアンパーチ（魚の例）。",
+        "sourceDescription": "Image title: Perch fish underwater perca fluviatilis Image from Public domain images website, http://www.public-domain-image.com/full-image/fauna-animals-public-domain-images-pictures/fishes-public-domain-images-pictures/perch-fish-underwater-perca-fluviatilis.jpg.html",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Common_carp.jpg",
@@ -3857,8 +3972,31 @@
       "counters": [
         "羽"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30cf-30c8.webp",
+        "kind": "photo",
+        "author": "Bramans",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rock_pigeon_or_common_pigeon_%28Columba_livia%29.jpg",
+        "sourceFile": "File:Rock pigeon or common pigeon (Columba livia).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Rock_pigeon_or_common_pigeon_%28Columba_livia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3000,
+        "masterHeight": 2000,
+        "originalSha256": "260550da5f8a60a3ef36ee9358a6375065cfaf48353f7b9c037c9b677e353125",
+        "width": 320,
+        "height": 213,
+        "sha256": "55e78f0bf310cabdac7d2c686232921163aa4a3e2f029269f0e2aa390977d564",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "カワラバトの写真。",
+        "sourceDescription": "The rock dove, rock pigeon, or common pigeon (Columba livia) is a member of the bird family Columbidae (doves and pigeons).In common usage, this bird is often simply referred to as the \"pigeon\". From this species the domestic pigeon descended. Escaped domestic pigeons have raised the populations of feral pigeons around the world. Wild rock doves are pale grey with two black bars on each wing, while domestic and feral pigeons are variable in colour and pattern. Few differences are seen between ma",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:ROCKPIGEON.jpg",
@@ -4146,8 +4284,31 @@
       "counters": [
         "杯"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6c34.webp",
+        "kind": "photo",
+        "author": "Derek Jensen ( Tysto )",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Glass-of-water.jpg",
+        "sourceFile": "File:Glass-of-water.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Glass-of-water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1573,
+        "masterHeight": 2302,
+        "originalSha256": "abeb89638e774d103a8f80730b303de033f84ae6cf438e1117384c2533c8ec14",
+        "width": 219,
+        "height": 320,
+        "sha256": "113608cb61389ddd3dddddd3d603e2f56bb0ce845dd695854b3c4e100c875d7c",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "無地のグラスに入った水の写真候補。",
+        "sourceDescription": "A glass of water, demonstrating the eternal conundrum of whether the glass is half full or half empty.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Glass_of_water.jpg",
@@ -4163,8 +4324,31 @@
       "counters": [
         "杯"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-725b-4e73.webp",
+        "kind": "photo",
+        "author": "Santeri Viinamäki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Glass_of_milk.jpg",
+        "sourceFile": "File:Glass of milk.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Glass_of_milk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4592,
+        "masterHeight": 3448,
+        "originalSha256": "de28a33fafeb6796d63236b0b286cf33b843d15ffc3b5f3e09562badeb5bcd2d",
+        "width": 320,
+        "height": 240,
+        "sha256": "3b3e824acb241c715adf061b40c6d10b4741dfd331bbc41be22e9a346a03be4e",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "グラスに入った牛乳の写真。以前は429で未取得。",
+        "sourceDescription": "Glass of milk on table.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-304a-8336",
@@ -4172,8 +4356,31 @@
       "counters": [
         "杯"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-304a-8336.webp",
+        "kind": "photo",
+        "author": "Douglas P Perkins",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:White_cup_with_green_tea_in_it.jpg",
+        "sourceFile": "File:White cup with green tea in it.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/White_cup_with_green_tea_in_it.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2400,
+        "masterHeight": 1800,
+        "originalSha256": "83b911e7fd20aec19bb9e2a7ab9427e48d3c25c09ec36b2ca8eeb62e322a6196",
+        "width": 320,
+        "height": 240,
+        "sha256": "4bbeb25f3aa2ebd54f988be3e6459710c5a960889703ca181c4f13ab2f6b18ba",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "白い茶碗に入った緑茶の写真。",
+        "sourceDescription": "A small white Japanese-style tea cup filled with green tea, photographed from diagonally above.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30b8-30e5-30fc-30b9",
@@ -4215,8 +4422,31 @@
       "counters": [
         "杯"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-3054-98ef.webp",
+        "kind": "photo",
+        "author": "Douglas Perkins",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:A_bowl_of_rice.jpg",
+        "sourceFile": "File:A bowl of rice.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/A_bowl_of_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1944,
+        "masterHeight": 1716,
+        "originalSha256": "a68b087e328255f6103af4e3a954beb833c8564721c3bf9b65a35a75f479100f",
+        "width": 320,
+        "height": 282,
+        "sha256": "beaec2fdd471f4d8cb6ffecfcfb195c1d3485d607335e0e5abca308f80e42405",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "白いご飯を盛った茶碗の写真。",
+        "sourceDescription": "A bowl of cooked white rice. The bowl is white with blue trim. It is sitting on a white table.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30e9-30fc-30e1-30f3",
@@ -4224,8 +4454,31 @@
       "counters": [
         "杯"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30e9-30fc-30e1-30f3.webp",
+        "kind": "photo",
+        "author": "Douglas Perkins",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bowl_of_ramen.jpg",
+        "sourceFile": "File:Bowl of ramen.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Bowl_of_ramen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3264,
+        "masterHeight": 1836,
+        "originalSha256": "1496dcb42ece4d1976a2bfb88dbb5982cfcb5911b4a1c0c85308514e26e9e3b5",
+        "width": 320,
+        "height": 180,
+        "sha256": "676ac1ee2a612386c47fd66c2dd7f1c6b1a3b21dd08ce715e0c867d706e13853",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "器に盛られたラーメンの写真。",
+        "sourceDescription": "A bowl of ramen sitting on a white counter. The ramen has water chestnuts and seaweed visible on top.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5c0f-821f",
@@ -4313,8 +4566,31 @@
       "counters": [
         "膳"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-914d-81b3-3055-308c-305f-98df-4e8b.webp",
+        "kind": "scene",
+        "author": "Brücke-Osteuropa Panasonic Lumix DMC-TZ3",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_breakfast.JPG",
+        "sourceFile": "File:Japanese breakfast.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Japanese_breakfast.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3328,
+        "masterHeight": 1872,
+        "originalSha256": "6844aa1ae7d9633d2e1ac275748859e69441377c4c1f0fcb1697072a251ddf6c",
+        "width": 320,
+        "height": 180,
+        "sha256": "77a24f3cbb65ddb4ce14fc58c37351173441f24c398ee9b6ce2cb598bc9b2137",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "和食の朝食の場面写真。",
+        "sourceDescription": "Japanese breakfast in Hamamatsu",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30b1-30fc-30ad",
@@ -4431,8 +4707,31 @@
       "counters": [
         "房"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d6-30c9-30a6.webp",
+        "kind": "photo",
+        "author": "United States Department of Agriculture",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:USDA_Eat_Healthy_Food_Group_Gallery_serving_size_medium_bunch_purple_grapes.jpg",
+        "sourceFile": "File:USDA Eat Healthy Food Group Gallery serving size medium bunch purple grapes.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/USDA_Eat_Healthy_Food_Group_Gallery_serving_size_medium_bunch_purple_grapes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 800,
+        "masterHeight": 650,
+        "originalSha256": "5bb94e1d4870d248330f58fb3f4d0b9eb6bae05a0c9579216eb031ad4df20fb2",
+        "width": 320,
+        "height": 260,
+        "sha256": "b321549da69fb43685b5accbc81389a26dfdae9804efc6e6c42eb6c910fda277",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "ブドウの房の写真。",
+        "sourceDescription": "Medium bunch of purple grapes (about 50 grapes), equal to 1.5 cups (375 mL) of fruits.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-3046-3069-3093-7389",
@@ -4848,8 +5147,31 @@
       "counters": [
         "足"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5c65-7269.webp",
+        "kind": "photo",
+        "author": "徐小学",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E5%8F%8C%E9%9E%8B.jpg",
+        "sourceFile": "File:一双鞋.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%E4%B8%80%E5%8F%8C%E9%9E%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "c0c131330b6dbd37c4611a77d9e19cebe779d6e8e0bcd70592335655d4eff292",
+        "width": 240,
+        "height": 320,
+        "sha256": "811d886d98f504afdb88e4fbe530ae8cfcc26862302d7e66bacf52a728c9035e",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "左右の靴1組の写真。履物の例。",
+        "sourceDescription": "shoes",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7740-7269",
