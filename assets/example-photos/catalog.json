@@ -9,8 +9,29 @@
         "つ",
         "個"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-308a-3093-3054.webp",
+        "kind": "photo",
+        "author": "Roma05082010",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Redapple.jpg",
+        "sourceFile": "File:Redapple.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Redapple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2141,
+        "masterHeight": 2100,
+        "originalSha256": "6a5d85f35711426890b176b0c0871b354f63f51bc9a9b0d5764c0b8047ede5be",
+        "width": 320,
+        "height": 314,
+        "sha256": "e970e60817b7f8fe3c2ac6974c4b97c1c0ea3c80099c8b3dcf77a95f4c8efc87",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "赤いリンゴの写真",
+        "sourceDescription": "red apple",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-77f3",
@@ -108,8 +129,29 @@
       "counters": [
         "本"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-925b-7b46.webp",
+        "kind": "photo",
+        "author": "999real",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Yellow_Faber_Castell_2B_pencil_side_no_logo.jpg",
+        "sourceFile": "File:Yellow Faber Castell 2B pencil side no logo.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Yellow_Faber_Castell_2B_pencil_side_no_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4000,
+        "masterHeight": 3000,
+        "originalSha256": "7a837387e0082c1a1795d8c270256ac7b527115093ec995a5b6fbe33ee0a8bbe",
+        "width": 320,
+        "height": 240,
+        "sha256": "c9de5e3175da8e8897c5c01e445c943cd88936013e15e2c8002289bb1c727375",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "鉛筆の全体、ロゴなしの撮影写真",
+        "sourceDescription": "A picture of a yellow 2B Faber Castell pencil with logo not visible.",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30da-30f3",
@@ -117,8 +159,29 @@
       "counters": [
         "本"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30da-30f3.webp",
+        "kind": "photo",
+        "author": "Ranjithkumar Murugesan",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:BALL_PEN.jpg",
+        "sourceFile": "File:BALL PEN.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/BALL_PEN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1839,
+        "masterHeight": 3305,
+        "originalSha256": "d9ff3e4fa6eb0f2e3e4c34d87b4d092aade30826f8d51ed3ee4932ba3919a6a2",
+        "width": 178,
+        "height": 320,
+        "sha256": "e1d54d6a31b4c504672ff5db410fecb41fbb33bbb3c567131b3c09f058eefd05",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "ボールペンの実物写真",
+        "sourceDescription": "BALL PEN",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-5098",
@@ -126,8 +189,29 @@
       "counters": [
         "本"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5098.webp",
+        "kind": "photo",
+        "author": "Swethasakthivel",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Folded_Umbrella.jpg",
+        "sourceFile": "File:Folded Umbrella.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Folded_Umbrella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1199,
+        "masterHeight": 1600,
+        "originalSha256": "e1446ccbb590a8d06c926281dad46657fceebc1be68942e6679dc6f01037db6a",
+        "width": 240,
+        "height": 320,
+        "sha256": "8eabd9201c80b25136f2f8b8a50d64d9fcffa81fc472d88a7c8dd4942b866c24",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "閉じた傘の実物写真",
+        "sourceDescription": "Folded Umbrella",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-6728",
@@ -135,8 +219,29 @@
       "counters": [
         "本"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6728.webp",
+        "kind": "photo",
+        "author": "Philippe Alès",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Arbre_seul_1.jpg",
+        "sourceFile": "File:Arbre seul 1.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Arbre_seul_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3609,
+        "masterHeight": 2205,
+        "originalSha256": "dca34a164df5475e44400ea4acb83756cac45b843b92b05cc3ee0cee146eb933",
+        "width": 320,
+        "height": 196,
+        "sha256": "cdcd897b7a7fe6b6831e7b1558e6fc311750a1fb6d1aa9be68a2685772bf57b6",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "独立して生えている木の写真",
+        "sourceDescription": "Pin solitaire dans les calanques de Marseille (Bouches-du-Rhône).",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30d0-30ca-30ca",
@@ -145,8 +250,29 @@
         "本",
         "房"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d0-30ca-30ca.webp",
+        "kind": "photo",
+        "author": "Anish Sheela",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Banana_Bunch.jpg",
+        "sourceFile": "File:Banana Bunch.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Banana_Bunch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4608,
+        "masterHeight": 3456,
+        "originalSha256": "242960783b6128d40e65d11404126a34c8307c77781c8ec9abb3ff90025237d8",
+        "width": 320,
+        "height": 240,
+        "sha256": "b430c0ad323d4061f784751cc92a8d0e6b08bde727715e3d2803d6c6b8e3af20",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "バナナのまとまりの写真。写真の個数は採点しない。",
+        "sourceDescription": "Banana Bunch",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-304d-3085-3046-308a",
@@ -154,8 +280,29 @@
       "counters": [
         "本"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-304d-3085-3046-308a.webp",
+        "kind": "photo",
+        "author": "Iyinolamercy",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cucumber_fresh_from_harvest.jpg",
+        "sourceFile": "File:Cucumber fresh from harvest.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Cucumber_fresh_from_harvest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "44e7e51f084025fa9942cc7d70b9246ca89cb9e1d3a94931e7babe817ff8042b",
+        "width": 240,
+        "height": 320,
+        "sha256": "695d6624a50f299e5aa091be12d18f85c83a26accc74110e8c724fee260048d7",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "収穫したキュウリの写真",
+        "sourceDescription": "Cucumber",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30b9-30c8-30ed-30fc",
@@ -163,8 +310,29 @@
       "counters": [
         "本"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30b9-30c8-30ed-30fc.webp",
+        "kind": "photo",
+        "author": "No machine-readable author provided. Xanthine Complex assumed (based on copyright claims).",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:DrinkingStraws.jpg",
+        "sourceFile": "File:DrinkingStraws.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/DrinkingStraws.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 640,
+        "masterHeight": 956,
+        "originalSha256": "283f1f1dc772131d378f8c9abc5fd35e75fd4ec322a4756b20af9b07710e17a2",
+        "width": 214,
+        "height": 320,
+        "sha256": "3f1b5776228c84c54ef9b1b404d8cfbc6866c6f362f35f3179736d931c764444",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "飲料用ストローの写真",
+        "sourceDescription": "Photograph of drinking straws taken by Athen Ananda.",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-74f6-5165-308a-98f2-6599",
@@ -213,8 +381,29 @@
         "本",
         "巻"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30ab-30bb-30c3-30c8-30c6-30fc-30d7.webp",
+        "kind": "photo",
+        "author": "Rumlin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Compact_Cassette_tape.jpg",
+        "sourceFile": "File:Compact Cassette tape.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Compact_Cassette_tape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 800,
+        "masterHeight": 600,
+        "originalSha256": "f9e07a70ea9c60e4948079990f21bf51aec039ed13d53b7dffcad8b5520ed542",
+        "width": 320,
+        "height": 240,
+        "sha256": "bf7e4e79c81d47d69a9d7ffa57910de072c2bd97ed5f861893f7190564eebdfc",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "コンパクトカセット実物",
+        "sourceDescription": "Аудио кассета Свема МК-60",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30ae-30bf-30fc",
@@ -223,8 +412,29 @@
         "本",
         "台"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30ae-30bf-30fc.webp",
+        "kind": "photo",
+        "author": "Massimo Giuliani",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Acoustic_guitar.jpg",
+        "sourceFile": "File:Acoustic guitar.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Acoustic_guitar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1600,
+        "masterHeight": 1200,
+        "originalSha256": "b5c53090eb163f73919022f3a6543348ae2dba97e6adbcf61bcc9c79e6c4bab3",
+        "width": 320,
+        "height": 240,
+        "sha256": "abf703dfe0054a4b8466e5bf7aa8ab01109ca70a5761fbb9b342b35f7dbcbd32",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "アコースティックギターの写真",
+        "sourceDescription": "Chitarra acustica Mantra / Acoustic Guitar (Mantra gts.)",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-7159",
@@ -244,8 +454,29 @@
         "本",
         "枚"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30b9-30ab-30fc-30c8.webp",
+        "kind": "photo",
+        "author": "Monsieur Duroc",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Full_pleated_skirt.jpg",
+        "sourceFile": "File:Full pleated skirt.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Full_pleated_skirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1080,
+        "masterHeight": 1350,
+        "originalSha256": "614f0ef9bcdd92043189527a4b7ed5977d199d958ed76ccf688737df7208380b",
+        "width": 256,
+        "height": 320,
+        "sha256": "48a002a267dbadba7d8811534779a1aaeb71b979dcc2907c72ab52aa90c3e384",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "着用したプリーツスカートの写真",
+        "sourceDescription": "Woman wearing full shiny pleated skirt",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30ba-30dc-30f3",
@@ -254,8 +485,29 @@
         "本",
         "枚"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30ba-30dc-30f3.webp",
+        "kind": "photo",
+        "author": "uploaded by Juanmak",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Jeans.jpg",
+        "sourceFile": "File:Jeans.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jeans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 435,
+        "masterHeight": 650,
+        "originalSha256": "b316902ad85e8ff46b164ceb7f2c38d3c1424c9d789703e0267e3dfce68fbe1c",
+        "width": 214,
+        "height": 320,
+        "sha256": "8a889f3ebe1504160be98f55f320f99bb299f3720f463e683b0005f6e1618647",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "床に置かれたジーンズの全体写真",
+        "sourceDescription": "Pantalón vaquero",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30bf-30aa-30eb",
@@ -313,8 +565,29 @@
         "本",
         "掛け"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30cd-30af-30bf-30a4.webp",
+        "kind": "photo",
+        "author": "Maskedbob",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:NECKTIE.jpg",
+        "sourceFile": "File:NECKTIE.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/NECKTIE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 320,
+        "masterHeight": 240,
+        "originalSha256": "69e992fe3ee9fbdaee731e8253952cd010073bfdaba809352744744f9b4c8eb6",
+        "width": 320,
+        "height": 240,
+        "sha256": "2c55d0247802c6f9ec7a4be0dacaed1c4a2465ff4e992c35d14ad1d471ca87c1",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "着用しているネクタイの接写",
+        "sourceDescription": "Closeup of a person's necktie.",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30d0-30a4-30aa-30ea-30f3",
@@ -324,8 +597,29 @@
         "丁",
         "挺"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d0-30a4-30aa-30ea-30f3.webp",
+        "kind": "photo",
+        "author": "Azfajodan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Viol%C3%ADn.jpg",
+        "sourceFile": "File:Violín.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Viol%C3%ADn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4989,
+        "masterHeight": 3201,
+        "originalSha256": "5c71828c517443c56f5d0cc79ad2a8fe3004afde73557052fdd13fead167568d",
+        "width": 320,
+        "height": 205,
+        "sha256": "d3fa02e04d929a8b23f17ea9b95b35016596ef276ae856e1a3503deff643c347",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "バイオリンの写真",
+        "sourceDescription": "Foto violín",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-306f-3055-307f",
@@ -335,8 +629,29 @@
         "丁",
         "挺"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-306f-3055-307f.webp",
+        "kind": "photo",
+        "author": "Zul32",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Common_Desktop_Scissors.JPG",
+        "sourceFile": "File:Common Desktop Scissors.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Common_Desktop_Scissors.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4608,
+        "masterHeight": 3456,
+        "originalSha256": "0a4199596d8f100b5a31df9869905c31a06f4e230c6d4a819992247294b2ad11",
+        "width": 320,
+        "height": 240,
+        "sha256": "f1c313d4b84c50ccfe4d6ca5d856b58b8d9200b081b75fdd8c918810de8a8d9c",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "日常用のはさみの写真",
+        "sourceDescription": "A pair of scissors for everyday use",
+        "verification": "commons-api-and-reviewed-source",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-6a4b",
