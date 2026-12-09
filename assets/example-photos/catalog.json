@@ -361,8 +361,10 @@
         "review": "瓶入りオレンジジュースの場面。",
         "sourceDescription": "A glass bottle filled with orange juice sits on a table next to an open book and a small camera. The scene suggests a relaxing moment for reading and enjoying a drink.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "飲料の入った透明瓶が中央にある。"
       }
     },
     {
@@ -487,8 +489,10 @@
         "review": "煙突から上る煙の場面例。",
         "sourceDescription": "Smoke plumes from chimneys of a power plant in Helsinki, Finland.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "煙突から上る煙が明瞭。場面例。"
       }
     },
     {
@@ -611,8 +615,10 @@
         "review": "電話回線の接続に使うRJ-11端子の例。回線そのものの写真ではない。",
         "sourceDescription": "",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "接続端子の資料例。回線そのものではない。"
       }
     },
     {
@@ -643,8 +649,10 @@
         "review": "電話で会話している場面の例。",
         "sourceDescription": "Title Man Responds to Telephone Call Description A Caucasian male information technology technician wearing a phone headset answers a call from a customer while typing at his keyboard. Topics/Categories Science and Technology -- Communications Science and Technology -- Computers Type Color, Photo Source National Cancer Institute",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "ヘッドセットを使う通話場面。"
       }
     },
     {
@@ -676,8 +684,10 @@
         "review": "博物館展示の日本刀。歴史資料の例。",
         "sourceDescription": "Knife",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "博物館の展示品。使用・購入の案内なし。"
       }
     },
     {
@@ -707,8 +717,10 @@
         "review": "道路トンネルの入口。",
         "sourceDescription": "Located in Miyagawa town, Hida City, Gifu Prefecture, Japan, the north (Toyama side) entrance of the Kagazawa Tunnel on Route 360",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "入口と内部が見える。"
       }
     },
     {
@@ -771,7 +783,10 @@
         "review": "白背景のバイオリン全体の撮影写真",
         "sourceDescription": "Violin after Jakobus Stainer 18th. century",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "白背景で楽器の全体が明瞭。"
       }
     },
     {
@@ -867,8 +882,10 @@
         "review": "風になびく日本国旗。",
         "sourceDescription": "Flag of Japan",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "日の丸がはっきり見える。"
       }
     },
     {
@@ -899,8 +916,10 @@
         "review": "花や葉で作られた輪状の飾り。",
         "sourceDescription": "Flower wreath from small flowers, ivy and other greens, on an embroidered white round tablecloth, Brockhagen",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "花の輪が明瞭。"
       }
     },
     {
@@ -932,8 +951,10 @@
         "review": "巻いたひも・ロープの実物例。",
         "sourceDescription": "NPS / Jacob W. Frank",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "巻いたロープの接写。より細いひもの例は今後改善候補。"
       }
     },
     {
@@ -964,8 +985,10 @@
         "review": "カメラに入れたフィルムの例。",
         "sourceDescription": "A roll of 135 film loaded into a camera, film door opened.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "カメラの中のフィルムが見える。"
       }
     },
     {
@@ -998,8 +1021,10 @@
         "review": "舞台の赤い幕。",
         "sourceDescription": "red curtain stage of theater",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "赤い舞台幕の布地が明瞭。"
       }
     },
     {
@@ -1062,8 +1087,10 @@
         "review": "点灯した日本のちょうちん。",
         "sourceDescription": "Illuminated Japanese paper lantern outside a restaurant",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "点灯した紙製ちょうちんが中央。"
       }
     },
     {
@@ -1094,8 +1121,10 @@
         "review": "伝統的な収納家具の箪笥。",
         "sourceDescription": "A picture I took of a Tansu.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "木製箪笥の全体。"
       }
     },
     {
@@ -1128,8 +1157,10 @@
         "review": "1904年の絵はがき裏面の資料画像。",
         "sourceDescription": "Nagasaki Prefectual Government, Back of Postcard, Antique Hand-Tinted Postcards of Nagasaki",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "歴史的絵はがきの宛名面の資料。実写写真とは区別。"
       }
     },
     {
@@ -1159,8 +1190,10 @@
         "review": "火をつけていない紙巻きたばこの教材用資料。喫煙・購入を勧めない。",
         "sourceDescription": "Image title: Cigarette Image from Public domain images website, http://www.public-domain-image.com/full-image/objects-public-domain-images-pictures/cigarettes-public-domain-images-pictures/cigarette.jpg.html",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "火をつけていない1本の資料画像。喫煙を促さない。"
       }
     },
     {

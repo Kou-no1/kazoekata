@@ -48,7 +48,7 @@ const server=http.createServer((req,res)=>{
    assert.equal(await page.locator(".example-card").count(),33);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"example cards overflow "+width);
    const objectBoxes=await page.locator(".example-card").evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
    assert.ok(objectBoxes.every(b=>b.w>=47.5&&b.h>=47.5),"example target sizes");
-   const photoCount=await page.locator(".example-card .object-photo").count();if(photoCount){await page.locator(".example-card .object-photo").first().scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.querySelector(".example-card .object-photo")?.naturalWidth>0)}
+   const photoCount=await page.locator(".example-card .object-photo").count();assert.equal(photoCount,33,"all hon thumbnails");await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0&&n.parentElement.classList.contains("photo-loaded")));
    await page.screenshot({path:path.join(target,width+"x"+height+"-example-cards.png"),fullPage:true});
    await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();assert.ok((await page.locator(".object-page h1").innerText()).includes("鉛筆"));await page.locator(".breadcrumb").click();await page.locator(".example-card").first().waitFor();
    await page.goto(url+"#reading");await page.locator(".lab-number[data-lab-number='3']").click();
@@ -62,7 +62,7 @@ const server=http.createServer((req,res)=>{
    await page.locator("#next").click();await page.locator(".choice").first().waitFor();
    assert.ok((await page.locator(".progressrow").innerText()).includes("2 / 10"));
    await page.goto(url+"#book");await page.locator(".entry").first().waitFor();assert.equal(await page.locator(".entry").count(),148);
-   await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();assert.equal(await page.locator(".example-card").count(),33);
+   await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();assert.equal(await page.locator(".example-card").count(),33);assert.equal(await page.locator(".example-card .object-photo").count(),33);await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0));
    await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();if(await page.locator(".object-page .object-photo").count())await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);
    await page.goto(url+"#compare");await page.locator(".comparecard").first().waitFor();assert.equal(await page.locator(".comparecard").count(),35);
    await page.goto(url+"#scene/0");await page.locator(".scene-choice[data-scene-index='1']").click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();
