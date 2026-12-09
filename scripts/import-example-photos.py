@@ -70,6 +70,7 @@ def import_one(item,source):
         if not author: author=source["authorHint"]
         if not author: raise ValueError("Author missing")
         url=i["url"]
+        if i.get("size",0)>20_000_000: raise ValueError("Original exceeds size limit")
         original=fetch(url)
         # Wikimedia exposes SHA-1 in base 36.
         raw_sha1=i.get("sha1","")
@@ -115,6 +116,7 @@ def import_one(item,source):
       "sha256":hashlib.sha256(data).hexdigest(),"reviewedAt":source["reviewedAt"],"downloadedAt":DATE,
       "review":source["review"],"sourceDescription":desc[:500],"verification":method,
       "visualReview":source.get("visualReview","pending"),
+      "selectionStatus":source["reviewStatus"],
       **({"cropBox":box} if box is not None else {}),
       "changes":"EXIF orientation, "+("reviewed crop, " if box is not None else "")+"proportional resize, WebP conversion; attribution and original license retained"
     }
@@ -134,7 +136,10 @@ def main():
     index={i["name"]:i for i in catalog["items"]}
     errors=[];added=0
     for s in selected:
-        if s["reviewStatus"]!="source-reviewed" or s["kind"] not in {"photo","scene"}: raise ValueError("Unreviewed source")
+        if s["kind"] not in {"photo","scene"}: raise ValueError("Unsupported asset kind")
+        if s["reviewStatus"]=="candidate":
+            if not s.get("strictMetadata") or s.get("visualReview")!="pending" or s.get("licenseHint")!="api": raise ValueError("Candidate must require API metadata and visual review")
+        elif s["reviewStatus"]!="source-reviewed": raise ValueError("Unreviewed source")
         item=index[s["name"]]
         if item["status"]=="registered" and item["photo"]["sourceFile"]==s["file"] and item["photo"].get("cropBox")==s.get("cropBox"): continue
         try:
