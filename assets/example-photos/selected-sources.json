@@ -2266,11 +2266,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_underwater_shot.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_underwater_shot.jpg",
+    "blockedReason": "取得ログで作者情報が不足したため未登録。別候補を選ぶ。"
   },
   {
     "name": "米粒",
@@ -2305,11 +2306,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "Quinn Dombrowski",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Close_up_of_single_Concord_grape_with_dusting.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Close_up_of_single_Concord_grape_with_dusting.jpg",
+    "blockedReason": "接写倍率が高く、実1粒の全体の形を小型表示で判別できない。"
   },
   {
     "name": "砂糖の粒",
@@ -2409,11 +2411,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E6%A0%A1%E5%86%85_%E7%94%B7%E5%A5%B3%E5%88%B6%E6%9C%8D%E8%A6%8B%E6%9C%AC_%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC_%E8%A1%A8%E5%BD%B0%E7%8A%B6_(30239587574).jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E6%A0%A1%E5%86%85_%E7%94%B7%E5%A5%B3%E5%88%B6%E6%9C%8D%E8%A6%8B%E6%9C%AC_%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC_%E8%A1%A8%E5%BD%B0%E7%8A%B6_(30239587574).jpg",
+    "blockedReason": "展示室の全景が中心で制服が小さい。表彰状・展示物等の写り込みもあるため制服単体の画像へ差し替える。"
   },
   {
     "name": "電車の車両",

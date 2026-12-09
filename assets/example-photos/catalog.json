@@ -3275,9 +3275,11 @@
         "review": "計量器でまとめた調理前の乾燥スパゲティ。束の形が確認できるか目視。",
         "sourceDescription": "1 portion dry spaghetti measured out with \"Spaghetti measure\"",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "計量器にまとめた乾燥スパゲティの長い麺と束の形を確認。調理済みではない。"
       },
       "rejectedSources": [
         {
@@ -3383,9 +3385,11 @@
         "review": "折りたたまれた衣服の実物。",
         "sourceDescription": "stacks of folded clothes on the floor",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "折りたたまれた上衣・ズボンなどの実物が確認できる。"
       }
     },
     {
@@ -4225,9 +4229,11 @@
         "review": "タンザニアのアフリカゾウの実写。",
         "sourceDescription": "African elephant ( Loxodonta africana ) in Tanzania",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "アフリカゾウの耳・長い鼻・牙・体の輪郭が明瞭。全身写真は改善候補。"
       }
     },
     {
@@ -5188,9 +5194,11 @@
         "review": "米の粒の実物写真。粒の輪郭を確認。",
         "sourceDescription": "Rice Grains",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "米の細長い粒の輪郭が確認できる。粒が独立して見える写真は改善候補。"
       }
     },
     {
@@ -5220,9 +5228,11 @@
         "review": "市場で販売される乾燥豆の実物写真。",
         "sourceDescription": "Dried beans on market",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "袋に入った調理前の乾燥豆の粒が確認できる。"
       },
       "rejectedSources": [
         {
@@ -5239,31 +5249,16 @@
       "counters": [
         "粒"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30d6-30c9-30a6-306e-5b9f.webp",
-        "kind": "photo",
-        "author": "Quinn Dombrowski",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Close_up_of_single_Concord_grape_with_dusting.jpg",
-        "sourceFile": "File:Close up of single Concord grape with dusting.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Close_up_of_single_Concord_grape_with_dusting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3888,
-        "masterHeight": 2592,
-        "originalSha256": "5df72193c011df552d89538a8b6fe29bc301bc27472132669e67e861ad07ffa4",
-        "width": 320,
-        "height": 213,
-        "sha256": "6104b021f8941a39e1d989f2db6ef7bfd93b5caf492cd1ec01b8b693e01db9cc",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-09",
-        "review": "コンコードブドウの実1粒の接写。",
-        "sourceDescription": "A single grape berry of the Vitis labrusca concord grape.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Close_up_of_single_Concord_grape_with_dusting.jpg",
+          "sourceFile": "File:Close up of single Concord grape with dusting.jpg",
+          "reviewedAt": "2026-12-10",
+          "reason": "接写倍率が高く、実1粒の全体の形を小型表示で判別できない。"
+        }
+      ]
     },
     {
       "id": "object-7802-7cd6-306e-7c92",
@@ -5292,9 +5287,11 @@
         "review": "粒状の砂糖の実物写真。",
         "sourceDescription": "Table Sugar",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "白い粒状砂糖の接写。結晶の形を確認した資料写真。"
       }
     },
     {
@@ -5324,9 +5321,11 @@
         "review": "固形の飴の写真。",
         "sourceDescription": "candy",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "複数の色の固形の飴が明瞭。"
       }
     },
     {
@@ -5391,9 +5390,11 @@
         "review": "錠剤の包装の資料写真。薬の購入・使用は勧めない。",
         "sourceDescription": "Tabletki, opakowanie",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "包装に入った丸い錠剤の形を確認。薬の使用や購入を促さない。"
       }
     },
     {
@@ -5692,9 +5693,11 @@
         "review": "デニムジャケットの全体写真。",
         "sourceDescription": "A jean jacket photographed for Wikipedia.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "デニムジャケットの襟・袖・身頃の全体が明瞭。"
       }
     },
     {
@@ -5724,9 +5727,15 @@
         "review": "展示された灰色のウールコート。人物の着用写真ではない。",
         "sourceDescription": "Grey wool coat worn by Vittorio De Sica on the set of Hello Elephant (Gianni Franciolini, 1952). Archivio Giuditta Rissone-Emi De Sica Archive. Cinema Modernissimo, Cineteca di Bologna.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "展示された長い灰色のコートの全体が確認できる。展示説明等は付随的。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "展示品・服飾デザイン等の付随著作物の利用条件の追加確認"
+        }
       }
     },
     {
@@ -5756,9 +5765,15 @@
         "review": "マネキンに着せた青い花柄のドレス。",
         "sourceDescription": "drap of blue floral evening dress",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "マネキンに展示した上下が一体の衣服の形が確認できる。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "展示品・服飾デザイン等の付随著作物の利用条件の追加確認"
+        }
       }
     },
     {
@@ -5767,31 +5782,16 @@
       "counters": [
         "着"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5236-670d.webp",
-        "kind": "photo",
-        "author": "Leo Rodman",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:%E6%A0%A1%E5%86%85_%E7%94%B7%E5%A5%B3%E5%88%B6%E6%9C%8D%E8%A6%8B%E6%9C%AC_%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC_%E8%A1%A8%E5%BD%B0%E7%8A%B6_%2830239587574%29.jpg",
-        "sourceFile": "File:校内 男女制服見本 トロフィー 表彰状 (30239587574).jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/%E6%A0%A1%E5%86%85_%E7%94%B7%E5%A5%B3%E5%88%B6%E6%9C%8D%E8%A6%8B%E6%9C%AC_%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC_%E8%A1%A8%E5%BD%B0%E7%8A%B6_%2830239587574%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 6000,
-        "masterHeight": 4000,
-        "originalSha256": "8386c357f1f3b7a7f9a33ffe22eec149e92ce4136eaf983e0717feb9dbbd9bd9",
-        "width": 320,
-        "height": 213,
-        "sha256": "0531ae0eb9cb5a9faacee6a7b6317c872555b11f4381ea38faad27b750ff9546",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-09",
-        "review": "日本の学校の制服見本の写真候補。制服の形・氏名等の写り込みを目視確認。",
-        "sourceDescription": "京都府立洛東高等学校 。京都市山科区。",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:%E6%A0%A1%E5%86%85_%E7%94%B7%E5%A5%B3%E5%88%B6%E6%9C%8D%E8%A6%8B%E6%9C%AC_%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC_%E8%A1%A8%E5%BD%B0%E7%8A%B6_%2830239587574%29.jpg",
+          "sourceFile": "File:校内 男女制服見本 トロフィー 表彰状 (30239587574).jpg",
+          "reviewedAt": "2026-12-10",
+          "reason": "展示室の全景が中心で制服が小さい。表彰状・展示物等の写り込みもあるため制服単体の画像へ差し替える。"
+        }
+      ]
     },
     {
       "id": "object-9774",
@@ -6035,9 +6035,11 @@
         "review": "JR東日本のクハ209-2007の実写。",
         "sourceDescription": "KUHA 209-2007 of JR East. This car has a truck monitoring device unit.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "電車の先頭車両の全体・窓・扉が分かる実写。"
       }
     },
     {
@@ -6067,9 +6069,11 @@
         "review": "JR貨物のワム80000形有蓋車の実写。",
         "sourceDescription": "JR Freight type Wamu 80000 freight wagon car.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "鉄道の青い貨車の車体と台車が明瞭。"
       }
     },
     {
@@ -6099,9 +6103,11 @@
         "review": "保存されている客車オハフ25 901の写真。",
         "sourceDescription": "Former \"Yume Kūkan\" lounge car OHaFu 25 901 preserved at the Kiyose Chūō Park in Kiyose city, Tokyo, Japan",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "保存された赤い客車の車体と窓が明瞭。"
       }
     },
     {
