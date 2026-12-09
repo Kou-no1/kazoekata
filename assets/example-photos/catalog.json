@@ -1417,31 +1417,16 @@
         "点",
         "葉"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5199-771f.webp",
-        "kind": "photo",
-        "author": "Mycommunitysg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Album_of_Photo_Prints.jpg",
-        "sourceFile": "File:Album of Photo Prints.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Album_of_Photo_Prints.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3024,
-        "masterHeight": 4032,
-        "originalSha256": "ceba4f87b3f00b7b825d05ceaf0b8d7687a5b9a33958b9b34a264293d28eecc2",
-        "width": 240,
-        "height": 320,
-        "sha256": "63ff5e34ae54381bdf8bb70c4440ee43c064db1ef0aea14ebbd84802554ab407",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "紙に印刷した写真の例。顔や個人情報の写り込みは確認。",
-        "sourceDescription": "The Quests were a popular band in Singapore during the 1960s. the band was formed by Jap Chong, Henry Chua, Raymond Leong, and Lim Wee Guan in 1961 and later included guitarist Reggie Verghese and singer Vernon Cornelius. The band was named after the school magazine of Queenstown Secondary Technical School (now Queenstown Secondary School), where Jap Chong and Raymond Leung were students. The Quests first shot to fame was at a Talentime programme while studying in Queenstown Secondary Technical ",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Album_of_Photo_Prints.jpg",
+          "sourceFile": "File:Album of Photo Prints.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "主に印刷された案内文が写り、紙に印刷された写真の具体例として不明瞭。"
+        }
+      ]
     },
     {
       "id": "object-76bf",
@@ -1540,9 +1525,11 @@
         "review": "白背景の葉1枚の資料写真。",
         "sourceDescription": "Image title: Single leaf Image from Public domain images website, http://www.public-domain-image.com/full-image/textures-and-patterns-public-domain-images-pictures/leaves-plants-patterns-textures/single-leaf.jpg.html",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "白い背景に葉1枚が写っており、葉の形と柄を判別できる。暗めの色は改善候補。"
       }
     },
     {
@@ -1662,31 +1649,16 @@
         "枚",
         "点"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-7d75-753b.webp",
-        "kind": "scene",
-        "author": "SMCurator",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Wall_Painting.jpg",
-        "sourceFile": "File:Wall Painting.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Wall_Painting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 700,
-        "masterHeight": 525,
-        "originalSha256": "1ae9ae23bb61dffe4a44ffbb94a4d5c5c9c5507950da94563cf9543c51939f00",
-        "width": 320,
-        "height": 240,
-        "sha256": "f091fe7e62fe652b4f78a756ee90e2acf19e2a3f2be6528308e1dfa75c0f0c32",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "博物館の歴史的な壁画の資料写真候補。",
-        "sourceDescription": "Details of a medieval wall-painting in the Museum reception area.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Wall_Painting.jpg",
+          "sourceFile": "File:Wall Painting.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "壁画の細部であり、枚で数える絵画作品の全体が分からない。"
+        }
+      ]
     },
     {
       "id": "object-93e1",
@@ -1852,31 +1824,16 @@
         "枚",
         "張り"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-3059-3060-308c.webp",
-        "kind": "scene",
-        "author": "Savannah Rivka",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Engawa%2C_sudare%2C_and_garasudo_-_Japan_%28138%29.jpg",
-        "sourceFile": "File:Engawa, sudare, and garasudo - Japan (138).jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Engawa%2C_sudare%2C_and_garasudo_-_Japan_%28138%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2976,
-        "masterHeight": 3968,
-        "originalSha256": "05284f5581fbf273943f06efdf4eef3e53e5fc60cfc62284b52beb4060771a3d",
-        "width": 240,
-        "height": 320,
-        "sha256": "3f5ddd3308669141038e1299ed06f56b82dce41b08d8492180175b392b4f2fd2",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "すだれのカテゴリ内の実写候補。",
-        "sourceDescription": "This photo has been taken in the country: Japan",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Engawa%2C_sudare%2C_and_garasudo_-_Japan_%28138%29.jpg",
+          "sourceFile": "File:Engawa, sudare, and garasudo - Japan (138).jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "画面端の一部分だけで、すだれの形を小さなサムネイルで判別しにくい。"
+        }
+      ]
     },
     {
       "id": "object-7530-3093-307c",
@@ -1906,9 +1863,11 @@
         "review": "越後平野の水田の撮影写真。",
         "sourceDescription": "越後平野に広がる水田",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "越後平野に広がる水を張った田んぼの区画を確認。稲の育った緑色の水田は追加候補。"
       }
     },
     {
@@ -2342,31 +2301,16 @@
       "counters": [
         "台"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-81ea-52d5-8eca.webp",
-        "kind": "photo",
-        "author": "N ngea",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Side-view.jpg",
-        "sourceFile": "File:Side-view.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Side-view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4128,
-        "masterHeight": 2322,
-        "originalSha256": "6c4bbdb288d182c7947a7744c8477982cb46d1e19fc5c3b5c211fb99b77d3b31",
-        "width": 320,
-        "height": 180,
-        "sha256": "55b9c5fd9e5b838e437d4a652ba0affcec9e928d228f1821dcad60283e7a29f0",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "自動車の側面写真。",
-        "sourceDescription": "car side view",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Side-view.jpg",
+          "sourceFile": "File:Side-view.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "玩具の車両が写り、実際の自動車の例と異なる。"
+        }
+      ]
     },
     {
       "id": "object-30c6-30ec-30d3",
@@ -2395,9 +2339,11 @@
         "review": "薄型テレビ本体。画面の内容を目視確認。",
         "sourceDescription": "Techwood flat screen televison from 2010",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "消灯したテレビ受像機の実物。放送映像が写っていないことを確認。"
       },
       "rejectedSources": [
         {
@@ -2586,9 +2532,11 @@
         "review": "レンズが出たデジタルカメラの正面写真。",
         "sourceDescription": "Canon A530 digital camera, seen from front with lens extended",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "コンパクトデジタルカメラの本体とレンズが明瞭。"
       }
     },
     {
@@ -2598,31 +2546,16 @@
         "台",
         "基"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30b3-30f3-30d4-30e5-30fc-30bf-30fc.webp",
-        "kind": "photo",
-        "author": "SankalpSasnur",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
-        "sourceFile": "File:RGB desktop computer setup with keyboard and monitor.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4000,
-        "masterHeight": 1796,
-        "originalSha256": "83724111d0021ece5719aeeb39b5ebd4c6a9f9f82111ad0a407d961c3b8822b4",
-        "width": 320,
-        "height": 144,
-        "sha256": "fcad042fe67da8c697e968fed44d4dd8a4e36515cb016325a05cdf29ed996a43",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "デスクトップPCと周辺機器の写真。画面内容を目視確認。",
-        "sourceDescription": "A photograph of a desktop computer setup with RGB lighting, including a monitor, keyboard, and PC components. The image shows a modern workstation environment with LED illumination.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
+          "sourceFile": "File:RGB desktop computer setup with keyboard and monitor.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "暗い照明と画面内容が目立つため、機器の全体像と画面内著作物の確認が不十分。"
+        }
+      ]
     },
     {
       "id": "object-305d-308d-3070-3093",
@@ -2852,31 +2785,16 @@
       "counters": [
         "束"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-82b1-675f.webp",
-        "kind": "photo",
-        "author": "Raghbirkhanna",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Flower_bouquet.jpg",
-        "sourceFile": "File:Flower bouquet.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Flower_bouquet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1836,
-        "masterHeight": 3264,
-        "originalSha256": "0fed33d09e4f9f08257b87a3d3399c88692c32561272327ef36513c55d5fc9cd",
-        "width": 180,
-        "height": 320,
-        "sha256": "825c21069d4b9f7166a00c50986b37c239e59378d3e2b96a7ba06c9271b8b391",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "花束の実物候補。",
-        "sourceDescription": "Flower bouquet",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Flower_bouquet.jpg",
+          "sourceFile": "File:Flower bouquet.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "花瓶に生けた花が中心で、手で束ねた花束の具体例として不明瞭。"
+        }
+      ]
     },
     {
       "id": "object-307b-3046-308c-3093-8349",
@@ -2905,9 +2823,11 @@
         "review": "ほうれん草の写真候補。",
         "sourceDescription": "1 kg of Spinach leaves separated from the stems. See Image:spinach_leaves_stems.jpg",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "ボウルに入ったほうれん草の葉の実物。束の形そのものの例ではない。"
       }
     },
     {
@@ -2946,9 +2866,11 @@
         "review": "薪の写真候補。",
         "sourceDescription": "firewood",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "積み重ねた薪の実物。複数の薪の写真で束の数を採点しない。"
       }
     },
     {
@@ -3364,9 +3286,11 @@
         "review": "座る猫の実写。Commonsの説明確認済み。",
         "sourceDescription": "A photo of a cat sitting down",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "座った猫の全身と尾が確認できる。"
       }
     },
     {
@@ -3477,31 +3401,16 @@
       "counters": [
         "匹"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30a2-30ea.webp",
-        "kind": "photo",
-        "author": "Adi 290117",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Ant_Macro.jpg",
-        "sourceFile": "File:Ant Macro.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Ant_Macro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1774,
-        "masterHeight": 2496,
-        "originalSha256": "a17244e047adf6c0809a5dea61aa5f17f74d8caf48aec372c6f3b6fd631ede0a",
-        "width": 227,
-        "height": 320,
-        "sha256": "a2cc5b08f486bcd1c9e4213e1b03e81bdcd58de2d67ec446ea8f04374669774c",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "アリの拡大写真。Commonsの説明確認済み。",
-        "sourceDescription": "A closer look at an ant.Macro photography.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Ant_Macro.jpg",
+          "sourceFile": "File:Ant Macro.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "画面内でアリが小さすぎる。小型表示では形を判別しにくい。"
+        }
+      ]
     },
     {
       "id": "object-30ab-30d6-30c8-30e0-30b7",
@@ -3684,9 +3593,11 @@
         "review": "水族館のマダコの実写。Commonsの説明確認済み。",
         "sourceDescription": "Photo of a water animal in sea life Munich",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "水中のマダコの体と巻いた腕が見える実写。より全体が明瞭な構図は改善候補。"
       }
     },
     {
@@ -3696,37 +3607,20 @@
         "匹",
         "尾"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-9b5a.webp",
-        "kind": "photo",
-        "author": "Goforgold23",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Fish_under_water.jpg",
-        "sourceFile": "File:Fish under water.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Fish_under_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 960,
-        "masterHeight": 720,
-        "originalSha256": "5adb4151628d98f09010db3c09dee60f8e604bc19beebb4db4a4df1877953b4f",
-        "width": 320,
-        "height": 240,
-        "sha256": "edbdcb1c5fbbb1600acbee09c36d57b3a7bf35ccc512a8018f2b911224693f3e",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "川の中の魚の撮影写真。",
-        "sourceDescription": "Fish in River underwater",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      },
+      "status": "pending",
+      "photo": null,
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Common_carp.jpg",
           "sourceFile": "File:Common carp.jpg",
           "reviewedAt": "2026-12-09",
           "reason": "コイの図版で、実物写真ではない。"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Fish_under_water.jpg",
+          "sourceFile": "File:Fish under water.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "淡い色の魚が背景に溶け込み、小型表示で体の形を判別しにくい。"
         }
       ]
     },
@@ -3793,9 +3687,11 @@
         "review": "牧草地の馬の撮影写真。",
         "sourceDescription": "Horse outside on pasture.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "牧草地に立つ馬の頭部と体、前脚を確認。全身が収まる写真は改善候補。"
       }
     },
     {
@@ -3961,31 +3857,16 @@
       "counters": [
         "羽"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30cf-30c8.webp",
-        "kind": "photo",
-        "author": "FNSIR",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:ROCKPIGEON.jpg",
-        "sourceFile": "File:ROCKPIGEON.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/ROCKPIGEON.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1600,
-        "masterHeight": 1480,
-        "originalSha256": "cfecf17c91dc41f8eab328f917436c548d21d512e0180f4fe8016a4a099e61df",
-        "width": 320,
-        "height": 296,
-        "sha256": "1692624739c16211ea71ef702aa916a184563e61400ce25334f9212b4142fbdb",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "ハトの撮影写真。",
-        "sourceDescription": "Rock Pigeon",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:ROCKPIGEON.jpg",
+          "sourceFile": "File:ROCKPIGEON.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "暗く不鮮明な構図でハトの全体像を判別しにくい。"
+        }
+      ]
     },
     {
       "id": "object-30d5-30af-30ed-30a6",
@@ -4048,9 +3929,11 @@
         "review": "水辺に立つケープペンギン。",
         "sourceDescription": "Jackass Penguin Spheniscus demersus standing at the side of the water.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "水辺に立つペンギンの全身が明瞭。"
       }
     },
     {
@@ -4263,31 +4146,16 @@
       "counters": [
         "杯"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-6c34.webp",
-        "kind": "photo",
-        "author": "deavmi",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Glass_of_water.jpg",
-        "sourceFile": "File:Glass of water.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Glass_of_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1936,
-        "masterHeight": 2592,
-        "originalSha256": "b0cb14817bdbb2cf375d9911c29b2ede16516d1eacda6944cc2a5c35d426f67a",
-        "width": 239,
-        "height": 320,
-        "sha256": "54cffd80d737f3225dabbea53b2ccf558fa7a3f899b958b324549bc8474ae9f3",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "コップに入った水の実物候補。",
-        "sourceDescription": "A glass of water.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Glass_of_water.jpg",
+          "sourceFile": "File:Glass of water.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "コップにキャラクターの絵柄が写るため、無地の透明なコップの写真を優先する。"
+        }
+      ]
     },
     {
       "id": "object-725b-4e73",
@@ -4334,9 +4202,11 @@
         "review": "オレンジジュースの実物候補。",
         "sourceDescription": "Fresh Orange Juice",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "コップに入ったオレンジ色のジュースと果実を確認。商品購入の案内はない。"
       }
     },
     {
@@ -4430,9 +4300,11 @@
         "review": "箸の実物候補。",
         "sourceDescription": "Ivory chopsticks象牙筷子",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "装飾のある箸の実物が確認できる。横長画像のため小型表示の識別性は追加改善候補。"
       }
     },
     {
@@ -4860,9 +4732,11 @@
         "review": "靴の一組の写真。",
         "sourceDescription": "One pair of shoes.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "左右の靴がそろっている実物写真。足元のみで人物の顔は写らない。"
       }
     },
     {
@@ -4874,7 +4748,7 @@
       "status": "registered",
       "photo": {
         "path": "assets/example-photos/object-9774-4e0b.webp",
-        "kind": "photo",
+        "kind": "scene",
         "author": "Loran Davis( Chocolatier )",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -4889,12 +4763,15 @@
         "sha256": "27ce68325bea70f7ce45571cf83b80e10681fa3919490f0882fe5695c5b8b843",
         "reviewedAt": "2026-12-09",
         "downloadedAt": "2026-12-09",
-        "review": "新しい靴下1組のスキャン資料。",
+        "review": "左右の実物の靴下をスキャンした資料画像。",
         "sourceDescription": "Image of a new pair of socks, created while experimenting with a new scanner",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "実物の靴下をスキャンした画像。布の形・左右の組が確認できる。撮影写真ではなくスキャン資料と区別。",
+        "sceneType": "document"
       }
     },
     {
@@ -4924,9 +4801,11 @@
         "review": "室内履きの写真候補。",
         "sourceDescription": "A pair of open-heeled slippers.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "室内履きの左右1組が明瞭。"
       }
     },
     {
@@ -4956,9 +4835,11 @@
         "review": "草履の写真候補。",
         "sourceDescription": "Shikinaen, Okinawa, JAPAN (Sony %u03B1900 / AF24-105mmF3.5-4.5D)",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "編んだ草履の左右1組が確認できる。"
       }
     },
     {

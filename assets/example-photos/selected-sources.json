@@ -1317,10 +1317,11 @@
     "licenseHint": "api",
     "authorHint": "Adi 290117",
     "expectedLicense": "CC BY-SA 4.0",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "画面内でアリが小さすぎる。小型表示では形を判別しにくい。"
   },
   {
     "name": "タコ",
@@ -1343,10 +1344,11 @@
     "licenseHint": "api",
     "authorHint": "Goforgold23",
     "expectedLicense": "CC0",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "淡い色の魚が背景に溶け込み、小型表示で体の形を判別しにくい。"
   },
   {
     "name": "馬",
@@ -1369,10 +1371,11 @@
     "licenseHint": "api",
     "authorHint": "FNSIR",
     "expectedLicense": "CC0",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "暗く不鮮明な構図でハトの全体像を判別しにくい。"
   },
   {
     "name": "ペンギン",
@@ -1421,10 +1424,11 @@
     "licenseHint": "api",
     "authorHint": "",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "画面端の一部分だけで、すだれの形を小さなサムネイルで判別しにくい。"
   },
   {
     "name": "写真",
@@ -1434,10 +1438,11 @@
     "licenseHint": "api",
     "authorHint": "Mycommunitysg",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "主に印刷された案内文が写り、紙に印刷された写真の具体例として不明瞭。"
   },
   {
     "name": "絵画",
@@ -1447,10 +1452,11 @@
     "licenseHint": "api",
     "authorHint": "SMCurator",
     "expectedLicense": "CC BY-SA 3.0",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "壁画の細部であり、枚で数える絵画作品の全体が分からない。"
   },
   {
     "name": "自転車",
@@ -1460,10 +1466,11 @@
     "licenseHint": "api",
     "authorHint": "MartinThoma",
     "expectedLicense": "CC0",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "今回の取り込みで登録に至らなかった。取得ログの理由を再確認し、別候補を選ぶ。"
   },
   {
     "name": "自動車",
@@ -1473,10 +1480,11 @@
     "licenseHint": "api",
     "authorHint": "N ngea",
     "expectedLicense": "CC BY-SA 3.0",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "玩具の車両が写り、実際の自動車の例と異なる。"
   },
   {
     "name": "テレビ",
@@ -1512,10 +1520,11 @@
     "licenseHint": "api",
     "authorHint": "SankalpSasnur",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "暗い照明と画面内容が目立つため、機器の全体像と画面内著作物の確認が不十分。"
   },
   {
     "name": "靴",
@@ -1577,10 +1586,11 @@
     "licenseHint": "api",
     "authorHint": "",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "今回の取り込みで登録に至らなかった。取得ログの理由を再確認し、別候補を選ぶ。"
   },
   {
     "name": "箸",
@@ -1603,10 +1613,11 @@
     "licenseHint": "api",
     "authorHint": "",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "今回の取り込みで登録に至らなかった。取得ログの理由を再確認し、別候補を選ぶ。"
   },
   {
     "name": "ブドウ",
@@ -1616,10 +1627,11 @@
     "licenseHint": "api",
     "authorHint": "",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "今回の取り込みで登録に至らなかった。取得ログの理由を再確認し、別候補を選ぶ。"
   },
   {
     "name": "花束",
@@ -1629,10 +1641,11 @@
     "licenseHint": "api",
     "authorHint": "",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "花瓶に生けた花が中心で、手で束ねた花束の具体例として不明瞭。"
   },
   {
     "name": "ほうれん草",
@@ -1668,10 +1681,11 @@
     "licenseHint": "api",
     "authorHint": "",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "今回の取り込みで登録に至らなかった。取得ログの理由を再確認し、別候補を選ぶ。"
   },
   {
     "name": "水",
@@ -1681,10 +1695,11 @@
     "licenseHint": "api",
     "authorHint": "",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "コップにキャラクターの絵柄が写るため、無地の透明なコップの写真を優先する。"
   },
   {
     "name": "牛乳",
@@ -1694,10 +1709,11 @@
     "licenseHint": "api",
     "authorHint": "",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "今回の取り込みで登録に至らなかった。取得ログの理由を再確認し、別候補を選ぶ。"
   },
   {
     "name": "お茶",
@@ -1707,10 +1723,11 @@
     "licenseHint": "api",
     "authorHint": "",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "今回の取り込みで登録に至らなかった。取得ログの理由を再確認し、別候補を選ぶ。"
   },
   {
     "name": "ジュース",
@@ -1733,10 +1750,11 @@
     "licenseHint": "api",
     "authorHint": "",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "今回の取り込みで登録に至らなかった。取得ログの理由を再確認し、別候補を選ぶ。"
   },
   {
     "name": "ラーメン",
@@ -1746,10 +1764,11 @@
     "licenseHint": "api",
     "authorHint": "",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "今回の取り込みで登録に至らなかった。取得ログの理由を再確認し、別候補を選ぶ。"
   },
   {
     "name": "小舟",
@@ -1759,9 +1778,10 @@
     "licenseHint": "api",
     "authorHint": "",
     "expectedLicense": null,
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "今回の取り込みで登録に至らなかった。取得ログの理由を再確認し、別候補を選ぶ。"
   }
 ]
