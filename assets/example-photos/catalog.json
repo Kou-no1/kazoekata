@@ -75,8 +75,30 @@
       "counters": [
         "個"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-307f-304b-3093.webp",
+        "kind": "photo",
+        "author": "claralieu",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Fruit_Reference_-55.jpg",
+        "sourceFile": "File:Fruit Reference -55.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Fruit_Reference_-55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4746,
+        "masterHeight": 4000,
+        "originalSha256": "a0999fe4173a482d147a78cc8738baa317c2592c72a471c9a57e5b3f70373f66",
+        "width": 320,
+        "height": 270,
+        "sha256": "6b8566b3b6edcd053dce99b2263609490868acd19eea42352295b2e8af196439",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "みかんの実。",
+        "sourceDescription": "Mandarin orange",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-5375",
@@ -84,8 +106,30 @@
       "counters": [
         "個"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5375.webp",
+        "kind": "photo",
+        "author": "Ren West",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:White_chicken_egg.jpg",
+        "sourceFile": "File:White chicken egg.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/White_chicken_egg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1024,
+        "masterHeight": 683,
+        "originalSha256": "ee0b73cd7e144e01cb08530278d27f09cc46b91000b29f30d064d8619ed6bdad",
+        "width": 320,
+        "height": 213,
+        "sha256": "0adea392b684dd8fd786199c724aa34c4553a0d3239f518343bd17b49cab1c3e",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "白い鶏卵の実物。",
+        "sourceDescription": "A generic white chicken egg .",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-6d88-3057-30b4-30e0",
@@ -93,8 +137,30 @@
       "counters": [
         "個"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6d88-3057-30b4-30e0.webp",
+        "kind": "photo",
+        "author": "Santeri Viinamäki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:White_eraser.jpg",
+        "sourceFile": "File:White eraser.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/White_eraser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4640,
+        "masterHeight": 2610,
+        "originalSha256": "74f3b46fa9a9897e491663c77976df99c8c8f2209b41c79b823b8ba6c0ba5003",
+        "width": 320,
+        "height": 180,
+        "sha256": "e92b5456f7a0c067847b7caffed4219d5040a99850680c5835523d01b49a7cfb",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "白い消しゴムの実物。",
+        "sourceDescription": "White eraser.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30dc-30fc-30eb",
@@ -102,8 +168,30 @@
       "counters": [
         "個"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30dc-30fc-30eb.webp",
+        "kind": "photo",
+        "author": "Taken by User:CAPS LOCK on July 7, 2005",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Soccerball.jpg",
+        "sourceFile": "File:Soccerball.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Soccerball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 235,
+        "masterHeight": 235,
+        "originalSha256": "6a36974911923a06c3b85f46608a8f1ce4c8eda84001f8e8a3c246a9b7b3ac26",
+        "width": 235,
+        "height": 235,
+        "sha256": "5b2516e5cefab5f48d245f92a05ae47d6d44418a7f2ccfc654bb193901e50f2f",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "サッカーボールの実物。",
+        "sourceDescription": "Spalding FootLoose(tm) Soccer Ball.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-77f3-3051-3093",
@@ -111,8 +199,30 @@
       "counters": [
         "個"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-77f3-3051-3093.webp",
+        "kind": "photo",
+        "author": "No machine-readable author provided. Lacrimosus assumed (based on copyright claims).",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:A_bar_of_soap.jpg",
+        "sourceFile": "File:A bar of soap.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/A_bar_of_soap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1256,
+        "masterHeight": 820,
+        "originalSha256": "3f3a2e763ae474e9f716940ae23b77297f7fe211a8286a32af96c7530ef66f3d",
+        "width": 320,
+        "height": 209,
+        "sha256": "5976223db3da932f79dca212a820d0a432d0e5db162600ccc002fb4c8f995f88",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "固形石けん。",
+        "sourceDescription": "A bar of soap.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-3055-3044-3053-308d",
@@ -120,8 +230,30 @@
       "counters": [
         "個"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-3055-3044-3053-308d.webp",
+        "kind": "photo",
+        "author": "Anton Ehrola",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dice_%28noppa%29.jpg",
+        "sourceFile": "File:Dice (noppa).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Dice_%28noppa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4272,
+        "masterHeight": 2848,
+        "originalSha256": "197a3fe76f0d125acd76596c36840d7f8a1bddf2ec1bc7cc3319cc4b912340e8",
+        "width": 320,
+        "height": 213,
+        "sha256": "2e0486f2664341d0d0c3e0c2c71d8626f8ab07bde85f14b003ddfc8c44638282",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "立方体のさいころの実物候補。",
+        "sourceDescription": "Dice.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-925b-7b46",
@@ -1203,8 +1335,30 @@
         "枚",
         "葉"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7d19.webp",
+        "kind": "photo",
+        "author": "Rfc1394",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Paper_450x450.jpg",
+        "sourceFile": "File:Paper 450x450.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Paper_450x450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 447,
+        "masterHeight": 477,
+        "originalSha256": "f586a9dabc2a5b20daa5dbaf0ce1df95b95b908801edfb978e8e9144a7dcc2f9",
+        "width": 300,
+        "height": 320,
+        "sha256": "95c304d0525365b6d5e637093cc1ae16f15d36ca9dbb3307deff3b1545279e71",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "白い紙1枚。",
+        "sourceDescription": "Una hoja de papel.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-6298-308a-7d19",
@@ -1212,8 +1366,30 @@
       "counters": [
         "枚"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6298-308a-7d19.webp",
+        "kind": "scene",
+        "author": "CellarDoor85 (Robert Aehnelt)",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Origami_Paper.png",
+        "sourceFile": "File:Origami Paper.png",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Origami_Paper.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1500,
+        "masterHeight": 1035,
+        "originalSha256": "0289b2058f8f85134d3e20aeea510d1034c70ad588d67cffde6fcd91c750e149",
+        "width": 320,
+        "height": 221,
+        "sha256": "a58cd609e4c34ca1577cd736c0a8e346e66e5a006e17ff3817d0d666caf89a40",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "折り紙の種類を示す素材候補。実写真かを取得後確認する。",
+        "sourceDescription": "Types of Origami paper (1) simple colored paper, (2) white-backed single color paper, (3) dual-color paper, (4) white-backed patterned paper, (5) solid color-backed patterned paper, (6) double patterned paper",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-5199-771f",
@@ -1260,8 +1436,30 @@
       "counters": [
         "枚"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30cf-30f3-30ab-30c1.webp",
+        "kind": "photo",
+        "author": "No machine-readable author provided. PKM assumed (based on copyright claims).",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Handkerchief.jpg",
+        "sourceFile": "File:Handkerchief.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Handkerchief.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 671,
+        "masterHeight": 606,
+        "originalSha256": "931d5299d355d2562b99ac697ec7153d0783b53b9af3d81fff35ff5c77652c36",
+        "width": 320,
+        "height": 289,
+        "sha256": "7fb971d413ac9cae17b730a0d21987ccb4196566db6f07e3d838454988af28da",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "布製ハンカチの実物。",
+        "sourceDescription": "Linen handkerchief decorated with hemstitching.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-5207-3063-305f-98df-30d1-30f3",
@@ -1418,8 +1616,30 @@
       "counters": [
         "冊"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-672c.webp",
+        "kind": "photo",
+        "author": "J.Dncsn",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Closed_book.jpg",
+        "sourceFile": "File:Closed book.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Closed_book.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3318,
+        "masterHeight": 2315,
+        "originalSha256": "9f47a74b0a6e94fedd8bb80d84a470a6ea859d5ebca2a2f22dad276007251016",
+        "width": 320,
+        "height": 223,
+        "sha256": "f9021338ff5be12df7cb2f9984036a4f2d14ee6da36a9f4b90e8b883ec78a4fd",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "閉じた本の実物。",
+        "sourceDescription": "Closed Book",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-6559-79d1-66f8",
@@ -1427,8 +1647,30 @@
       "counters": [
         "冊"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6559-79d1-66f8.webp",
+        "kind": "photo",
+        "author": "User:Asahiko",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_textbooks.jpg",
+        "sourceFile": "File:Japanese textbooks.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Japanese_textbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 640,
+        "masterHeight": 480,
+        "originalSha256": "9f52efab55935d7d2301dc87bb28f115c6790e705fb4e230f14a103cf3a182d9",
+        "width": 320,
+        "height": 240,
+        "sha256": "a87440295e2ad097ff4fea9d9f2bb6721e55cf58c08235b8215b3dc50dd99cef",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "日本の高校教科書の例。",
+        "sourceDescription": "Japanese high school textbooks",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30ce-30fc-30c8",
@@ -1436,8 +1678,30 @@
       "counters": [
         "冊"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30ce-30fc-30c8.webp",
+        "kind": "photo",
+        "author": "Mk2010",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Spiral-bound_notebooks.JPG",
+        "sourceFile": "File:Spiral-bound notebooks.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Spiral-bound_notebooks.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3000,
+        "masterHeight": 2249,
+        "originalSha256": "68aab9713e668dd2517f0e1b893f733d2aa65f713a63ee18fe07eef91fb423c2",
+        "width": 320,
+        "height": 240,
+        "sha256": "707c3b3f1fbd516db7b070f9498bc11a85590ebc1ad834ae609a689ed9ffd47a",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "リング式ノートの実物例。",
+        "sourceDescription": "Two A7 (2.9\" X 4.1\") form factor spiral-bound notebooks on top of an A5 (5.8\" X 8.3\") form factor spiral-bound notebook.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-56f3-9451",
@@ -1445,8 +1709,30 @@
       "counters": [
         "冊"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-56f3-9451.webp",
+        "kind": "photo",
+        "author": "Kentaro Takahashi",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_Color_Field_Guides.jpg",
+        "sourceFile": "File:Japanese Color Field Guides.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Japanese_Color_Field_Guides.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2048,
+        "masterHeight": 1536,
+        "originalSha256": "89825efe1b527ae1aa0a21c226e0b1a650f96401129cd4fdf711c04bafef3d58",
+        "width": 320,
+        "height": 240,
+        "sha256": "396a3ba52a792f3e8f3289bc1532e7ce33a724f486e71fd95a57791ba82a295e",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "日本語のカラー図鑑の背表紙の例。",
+        "sourceDescription": "新庄東山焼 Field guide = 図鑑",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-96d1-8a8c",
@@ -1454,8 +1740,30 @@
       "counters": [
         "冊"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-96d1-8a8c.webp",
+        "kind": "photo",
+        "author": "MonkediaAGCY",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:HonestHistoryMags.jpg",
+        "sourceFile": "File:HonestHistoryMags.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/HonestHistoryMags.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1920,
+        "masterHeight": 1679,
+        "originalSha256": "5d9804d22ae5125e8eaadb5e2826fc5ccf36a8363dcfabd3fce89dd2b8d66400",
+        "width": 320,
+        "height": 280,
+        "sha256": "a06450baaaa8e2955c25dbae6b55ef29da26fbfb0cc2d6590a4a1e4280c5710d",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "雑誌の束の例。",
+        "sourceDescription": "Stack of Magazines Published by Honest History",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-7d75-672c",
@@ -1464,8 +1772,30 @@
         "冊",
         "作"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7d75-672c.webp",
+        "kind": "scene",
+        "author": "EmerioJoelMendez",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Easy_picture_books_for_children.jpg",
+        "sourceFile": "File:Easy picture books for children.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Easy_picture_books_for_children.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3648,
+        "masterHeight": 2736,
+        "originalSha256": "19f75bad855e05609dd59039b44d4a026639094656b97395405c0f6a827e0ab3",
+        "width": 320,
+        "height": 240,
+        "sha256": "fc76bab806d4a244a5a97dbd9a905e96382071f2b7eae2eab1c792f9dc882693",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "図書館の絵本の場面例。",
+        "sourceDescription": "Easy picture books for children inside the MDPLS Hispanic Branch in Miami, FL",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-81ea-8ee2-8eca",
