@@ -155,15 +155,21 @@
         "masterHeight": 2610,
         "originalSha256": "74f3b46fa9a9897e491663c77976df99c8c8f2209b41c79b823b8ba6c0ba5003",
         "width": 320,
-        "height": 180,
-        "sha256": "e92b5456f7a0c067847b7caffed4219d5040a99850680c5835523d01b49a7cfb",
+        "height": 274,
+        "sha256": "0389d51569824459b9c063542bb0828ec9235d6c44f4f382c910cbc01e345ddf",
         "reviewedAt": "2026-12-09",
         "downloadedAt": "2026-12-09",
         "review": "白い消しゴムの実物。",
         "sourceDescription": "White eraser.",
         "verification": "commons-api-and-reviewed-source",
         "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "cropBox": [
+          0.27,
+          0.2,
+          0.73,
+          0.9
+        ],
+        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained"
       }
     },
     {
@@ -251,16 +257,22 @@
         "masterWidth": 4272,
         "masterHeight": 2848,
         "originalSha256": "197a3fe76f0d125acd76596c36840d7f8a1bddf2ec1bc7cc3319cc4b912340e8",
-        "width": 320,
-        "height": 213,
-        "sha256": "2e0486f2664341d0d0c3e0c2c71d8626f8ab07bde85f14b003ddfc8c44638282",
+        "width": 285,
+        "height": 320,
+        "sha256": "10128fcddc7f1115011d5cecbbf8aedfe77d4723621138408668fa54ff59a600",
         "reviewedAt": "2026-12-09",
         "downloadedAt": "2026-12-09",
         "review": "立方体のさいころの実物候補。",
         "sourceDescription": "Dice.",
         "verification": "commons-api-and-reviewed-source",
         "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "cropBox": [
+          0.34,
+          0.24,
+          0.66,
+          0.78
+        ],
+        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained"
       }
     },
     {
@@ -1614,8 +1626,30 @@
       "counters": [
         "冊"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-672c.webp",
+        "kind": "photo",
+        "author": "He!ko",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pediapress_hardcover_color2.jpg",
+        "sourceFile": "File:Pediapress hardcover color2.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pediapress_hardcover_color2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1000,
+        "masterHeight": 750,
+        "originalSha256": "a48ef534d4485149a86daf17ae18df77dfa951e84d8bee986044468ae05c48a8",
+        "width": 320,
+        "height": 240,
+        "sha256": "0bbd83770b2588801fc79c2fb61ec3f38ded45cafa674e29b45a62543d2c2941",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "本の全体の形がわかるハードカバー本の写真候補。取得後に目視確認。",
+        "sourceDescription": "PediaPress hardcover book with color interior",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Closed_book.jpg",
