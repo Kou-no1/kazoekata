@@ -1392,8 +1392,31 @@
       "counters": [
         "枚"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6298-308a-7d19.webp",
+        "kind": "photo",
+        "author": "Sandra Fauconnier",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Selection_of_origami_-_chiyogami_-_washi_papers.jpg",
+        "sourceFile": "File:Selection of origami - chiyogami - washi papers.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Selection_of_origami_-_chiyogami_-_washi_papers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "5152a75488d0165f526de3e278a88a51142de49746d705d2b6a2e1425ba3e85e",
+        "width": 240,
+        "height": 320,
+        "sha256": "64f3c7b872f4c7f9fc0efaffae4fb929c1974127582e54a5f26ef4c5b856b578",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "折り紙に用いる千代紙・和紙。折られた作品ではなく紙の全体を目視確認。",
+        "sourceDescription": "Selection of origami - chiyogami - washi papers",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Origami_Paper.png",
@@ -1417,8 +1440,31 @@
         "点",
         "葉"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5199-771f.webp",
+        "kind": "scene",
+        "author": "Beinecke Library",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_young_Chinese_boy_standing_next_to_a_table.jpg",
+        "sourceFile": "File:Photograph of a young Chinese boy standing next to a table.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Photograph_of_a_young_Chinese_boy_standing_next_to_a_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 475,
+        "masterHeight": 768,
+        "originalSha256": "5d70b7b535e67e82eaa82baa9f939bd70e3b96a79d1eafd61c332db1da57e688",
+        "width": 198,
+        "height": 320,
+        "sha256": "7c735cd0d3cfa9a8ea7a1c3151aa0f72e40fc447a67948506fc63979b7ac0186",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "古い紙焼き写真の資料。台紙・縁が視認できるか確認。",
+        "sourceDescription": "Author/Creator: Bradley & Rulofson. Part of: Carl Mautz collection of cartes-de-visite photographs created by California photographers. Physical Description: 1 photographic print cartes-de-visite, b&w approx. 9.0 x 5.7 cm. on mounts 10.7 x 6.5 cm. Folder or box number: Folder Bradley & Rulofson Subjects: Asian Americans--Pictorial subjects. Genre/Form: Photographs Cartes-de-visite Photographic prints Studio portraits Cite as: Yale Collection of Western Americana, Beinecke Rare Book and Manuscrip",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Album_of_Photo_Prints.jpg",
@@ -1649,8 +1695,31 @@
         "枚",
         "点"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7d75-753b.webp",
+        "kind": "scene",
+        "author": "Daderot",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Afternoon_by_George_Inness%2C_1846%2C_oil_on_canvas_-_New_Britain_Museum_of_American_Art_-_DSC09203.JPG",
+        "sourceFile": "File:Afternoon by George Inness, 1846, oil on canvas - New Britain Museum of American Art - DSC09203.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Afternoon_by_George_Inness%2C_1846%2C_oil_on_canvas_-_New_Britain_Museum_of_American_Art_-_DSC09203.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 5068,
+        "masterHeight": 3532,
+        "originalSha256": "3bc14a671bd9fba3e97d7bee909138ad9d91488311e3842f9e2dfcfd175e94dc",
+        "width": 320,
+        "height": 223,
+        "sha256": "a3f835d07360dff70e0a25c2ecff3543b3dc1382ef35690338239070f4231e33",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "パブリックドメインの風景画の資料画像。",
+        "sourceDescription": "",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Wall_Painting.jpg",
@@ -1824,8 +1893,31 @@
         "枚",
         "張り"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-3059-3060-308c.webp",
+        "kind": "photo",
+        "author": "Unknown artist Unknown artist",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Window_Shade_%28possibly_Japan%29%2C_1880%E2%80%931900_%28CH_18429951%29.jpg",
+        "sourceFile": "File:Window Shade (possibly Japan), 1880–1900 (CH 18429951).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Window_Shade_%28possibly_Japan%29%2C_1880%E2%80%931900_%28CH_18429951%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1679,
+        "masterHeight": 4095,
+        "originalSha256": "ff47736fe88ea06b7d9d49150b6da3ecaff8e5f7d680a65412698101637ccdd4",
+        "width": 131,
+        "height": 320,
+        "sha256": "a4ee75c878b77cae481e380163d597ce3a018d7807cce9d9b529bebb339d55ca",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "博物館収蔵の窓用日よけ資料。すだれとして形状を目視確認。",
+        "sourceDescription": "Large-scale water lily as central motif. Greek key design along left edge.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Engawa%2C_sudare%2C_and_garasudo_-_Japan_%28138%29.jpg",
@@ -2596,8 +2688,31 @@
         "台",
         "基"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30b3-30f3-30d4-30e5-30fc-30bf-30fc.webp",
+        "kind": "photo",
+        "author": "Masterandbeef",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:ABS_PC_and_monitor_setup.jpg",
+        "sourceFile": "File:ABS PC and monitor setup.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/ABS_PC_and_monitor_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3976,
+        "masterHeight": 2652,
+        "originalSha256": "0d8ece31fefec30609006888374eae9a3132fcfcb1fbaf33505edfcb67477a3a",
+        "width": 320,
+        "height": 213,
+        "sha256": "4159171bf9b9a9c995f3730d97fe7866ff696916edafb7059cffadf443ac0ec7",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "デスクトップPCとモニターの実物。画面内著作物の写り込みを目視確認。",
+        "sourceDescription": "ABS PC and monitor setup",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
@@ -2841,8 +2956,31 @@
       "counters": [
         "束"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-82b1-675f.webp",
+        "kind": "photo",
+        "author": "Ninix8",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bouquet_of_Red_Roses.jpg",
+        "sourceFile": "File:Bouquet of Red Roses.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bouquet_of_Red_Roses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3048,
+        "masterHeight": 4064,
+        "originalSha256": "dc6de0ef33eff20d03a82045b3b3bc62444b572261a77bc39837f5f65e813aef",
+        "width": 240,
+        "height": 320,
+        "sha256": "352901d7ceaa8a03839ad02d7ec4352cb2af009914da63a5f5cfddd019f36e0c",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "紙で包んだバラの花束の実写。",
+        "sourceDescription": "A bouquet of fresh red roses is wrapped in decorative paper.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Flower_bouquet.jpg",
@@ -2892,8 +3030,31 @@
       "counters": [
         "束"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-65b0-805e-7d19.webp",
+        "kind": "photo",
+        "author": "Daniel R. Blume from Orange County, California, USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:A_stack_of_newspapers_%28cropped%29.jpg",
+        "sourceFile": "File:A stack of newspapers (cropped).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/A_stack_of_newspapers_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 250,
+        "masterHeight": 129,
+        "originalSha256": "5758984d85c06f8e870ce0a7a542a1157df65e0596d477f2732a347f6900fd5d",
+        "width": 250,
+        "height": 129,
+        "sha256": "c7206e4210d8c374db9531d7d958d4d96e8ec66de3d49203c4dc66cad4be8f20",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "積まれた新聞紙の実物。紙面著作物の写り込みを確認。",
+        "sourceDescription": "LA Times",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-85aa",
@@ -2935,8 +3096,31 @@
       "counters": [
         "束"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7dda-9999.webp",
+        "kind": "photo",
+        "author": "Danielrosehill",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Frankincense_incense_sticks.jpg",
+        "sourceFile": "File:Frankincense incense sticks.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Frankincense_incense_sticks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4080,
+        "masterHeight": 3072,
+        "originalSha256": "b97e89e45537e90e2742ee9f2012ce440c5824e25160b5883b5fcd3cd64561e7",
+        "width": 320,
+        "height": 241,
+        "sha256": "d8564618f025a0815098858940b76f45de87c709c08481ebe317265d037ca41a",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "線香の束の実写候補。",
+        "sourceDescription": "Frankincense incense sticks for sale at a street market in Jerusalem",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-4e7e-9eba",
@@ -2945,8 +3129,31 @@
         "束",
         "把"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4e7e-9eba.webp",
+        "kind": "photo",
+        "author": "おにく",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Somen.jpg",
+        "sourceFile": "File:Somen.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Somen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4032,
+        "masterHeight": 3024,
+        "originalSha256": "0a030f940c1748de1f38aa944b49dbe0d91775a96f694eb7785cc1c25b3bf7cb",
+        "width": 320,
+        "height": 240,
+        "sha256": "f5c2c882592be122963a53cf1f07f5a91df477bc5c82a32af5bdb405b7f04219",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "そうめんの実写候補。乾麺かどうかを目視確認。",
+        "sourceDescription": "小豆島生そうめん（香川県小豆島町なかぶ庵）",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-624b-888b",
@@ -3850,8 +4057,31 @@
       "counters": [
         "頭"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-725b.webp",
+        "kind": "photo",
+        "author": "Keith Weller/USDA",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Cow_female_black_white.jpg",
+        "sourceFile": "File:Cow female black white.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Cow_female_black_white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2700,
+        "masterHeight": 1803,
+        "originalSha256": "e0972384d3151174d1450cff81bb19d1fc89519a5d1f6fc7ade5d710a89e56d8",
+        "width": 320,
+        "height": 214,
+        "sha256": "b170dd5918a43f5ae5f23be96713d2aa44749fef296dab685a7b2e26900c1677",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "牛の実写候補。",
+        "sourceDescription": "Holstein-Friesian milk cow Because much of the cost of a cow is the feed and labor needed to maintain her, fewer but higher yielding cows mean lower priced milk. Dairy herd improvement ultimately benefits consumers. That's why it's just as important to keep complete and accurate records as it is to keep the cows contented. The National Cooperative Dairy Herd Improvement Program has been tracking Bossy's milk yields since 1905. Over the years, this program has made enormous contributions to dairy",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30ad-30ea-30f3",
@@ -3859,8 +4089,31 @@
       "counters": [
         "頭"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30ad-30ea-30f3.webp",
+        "kind": "photo",
+        "author": "Miroslav Duchacek (from Czech Republic)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Giraffe_standing.jpg",
+        "sourceFile": "File:Giraffe standing.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Giraffe_standing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1712,
+        "masterHeight": 2288,
+        "originalSha256": "998ad77691ecb83c9d76de590a9467f6c15d1c1e9df489ffaa2fc102e6984573",
+        "width": 239,
+        "height": 320,
+        "sha256": "04e27aaa91f8f348a5a94f33573339ce6aa836a761a4ab44c02984e881b285fc",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "自然環境に立つキリン。許容ライセンスのAPI確認必須。",
+        "sourceDescription": "A bull giraffe in natural environment, South Africa",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30e9-30a4-30aa-30f3",
@@ -3868,8 +4121,31 @@
       "counters": [
         "頭"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30e9-30a4-30aa-30f3.webp",
+        "kind": "photo",
+        "author": "Kevin Pluck",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lion_waiting_in_Namibia.jpg",
+        "sourceFile": "File:Lion waiting in Namibia.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1280,
+        "masterHeight": 960,
+        "originalSha256": "564e2b276db9c097c0b1496fa2c60e092b971094f9c9de1dfa489f90add1686f",
+        "width": 320,
+        "height": 240,
+        "sha256": "a3c508f4515d679a042038eb2ccb6d01ceb04c4dee5c449df5c9503bb9a5bdea",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "ライオンの実写候補。",
+        "sourceDescription": "Lion ( Panthera leo ) lying down in Namibia. Photographer's comment : \"[I was] standing on a viewing platform about 25m away. He wasn't doing much at all other than looking regal. There where [sic] some lionesses down below growling and pacing but they were in the shade so I didn't get very good pictures of them. [...] They were from Okonjima AfriCat foundation who look after injured or orphaned cats until they can be returned to the wild. They also educate farmers on practices on how to raise s",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30af-30b8-30e9",
@@ -3877,8 +4153,31 @@
       "counters": [
         "頭"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30af-30b8-30e9.webp",
+        "kind": "photo",
+        "author": "Wilfredo Rodríguez (Wilfredor)",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Humpback_whale_surfacing_off_Arraial_do_Cabo%2C_Brazil.jpg",
+        "sourceFile": "File:Humpback whale surfacing off Arraial do Cabo, Brazil.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Humpback_whale_surfacing_off_Arraial_do_Cabo%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4709,
+        "masterHeight": 2975,
+        "originalSha256": "9d79b5eaaeb8392a995629e3c58f4925495cdb6708d4943a473049cad9fe62b2",
+        "width": 320,
+        "height": 202,
+        "sha256": "832c566fa1cee58516f0f76f95b5cf0675d26db67bd7df68fe4da8b388947e4d",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "海面に浮上するザトウクジラの写真。",
+        "sourceDescription": "Humpback whale (Megaptera novaeangliae) surfacing off Arraial do Cabo, Rio de Janeiro state, Brazil.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30a4-30eb-30ab",
@@ -3886,8 +4185,31 @@
       "counters": [
         "頭"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30a4-30eb-30ab.webp",
+        "kind": "photo",
+        "author": "NOAA Fisheries",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Common_bottlenose_dolphin_jumping.jpg",
+        "sourceFile": "File:Common bottlenose dolphin jumping.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Common_bottlenose_dolphin_jumping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 914,
+        "masterHeight": 604,
+        "originalSha256": "cd7753a63aa8f7706d599aaf4dea38a6d17cbb3c6e5e9e003e23e26fc4e0e4b2",
+        "width": 320,
+        "height": 211,
+        "sha256": "a78b081c5378bc043679b5dd810037b3c25716e5e96c7be2105acadf457c2326",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "海面から跳ぶハンドウイルカの写真。",
+        "sourceDescription": "A common bottlenose dolphin (Tursiops truncatus).",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30b9-30ba-30e1",
@@ -4490,8 +4812,31 @@
         "杯",
         "艘"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5c0f-821f.webp",
+        "kind": "photo",
+        "author": "PattayaPatrol",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:DFC_1525_A_small_blue_rowboat_tied_to_a_weathered_wooden_dock_gently_bobbing_among_the_rocky_shoreline.jpg",
+        "sourceFile": "File:DFC 1525 A small blue rowboat tied to a weathered wooden dock gently bobbing among the rocky shoreline.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/DFC_1525_A_small_blue_rowboat_tied_to_a_weathered_wooden_dock_gently_bobbing_among_the_rocky_shoreline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 5568,
+        "masterHeight": 3712,
+        "originalSha256": "4272627757ed1e2412fd6a4a8655b62cb1e920554ac7ce84600d03283c337bd9",
+        "width": 320,
+        "height": 213,
+        "sha256": "b4c5d95a70c6bbae6724069a1bbfe502273081a2a41ee930a65db0b7139cbaec",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "小型の手こぎ舟が岸辺に係留されている写真。",
+        "sourceDescription": "This photo shows a small blue rowboat with a white interior tied to a wooden dock or platform. The boat is partially in the water, resting against some large rocks along the shoreline. The boat has a simple design with wooden seats or thwarts visible inside. It appears to be secured with rope to the wooden structure, which is itself among rocky terrain. The water has a dark, rippled surface, suggesting it might be a lake or coastal area. The scene has a rustic, peaceful quality typical of fishin",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30ab-30ec-30fc",
@@ -4657,8 +5002,31 @@
       "counters": [
         "粒"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-8c46.webp",
+        "kind": "photo",
+        "author": "Kwabena",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Beans.jpg",
+        "sourceFile": "File:Beans.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 960,
+        "masterHeight": 960,
+        "originalSha256": "988c9a10ef715b1544afe5df361bb0ddf9b2aba55632b63601410f84f960b9a6",
+        "width": 320,
+        "height": 320,
+        "sha256": "b30b3edb9d3b640a8e841dfb6e72fc880ace302f1e01a27a6b76d876f4640ee0",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "豆の実写候補。",
+        "sourceDescription": "Beans with fried plantain and gari",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30d6-30c9-30a6-306e-5b9f",
@@ -4693,8 +5061,31 @@
       "counters": [
         "粒"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7a2e.webp",
+        "kind": "photo",
+        "author": "ABF",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunflower_seeds.jpg",
+        "sourceFile": "File:Sunflower seeds.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Sunflower_seeds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3625,
+        "masterHeight": 1900,
+        "originalSha256": "31ebcd0fee9759258e071cea490c46a5f90d92059115e29e04ba86a6fc4e4245",
+        "width": 320,
+        "height": 168,
+        "sha256": "e0561f675297ea16fa2565f6dfba9490ecd93b52b68a096279a351f883d2756c",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "種の実写候補。",
+        "sourceDescription": "Sunflower seeds",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-9320-5264",
@@ -5154,8 +5545,31 @@
       "counters": [
         "足"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5c65-7269.webp",
+        "kind": "photo",
+        "author": "Georget99",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Traditional_Japanese_Footwear.jpg",
+        "sourceFile": "File:Traditional Japanese Footwear.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Traditional_Japanese_Footwear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3648,
+        "masterHeight": 2736,
+        "originalSha256": "9b02a3284193a67560f0342625bf891424f78b5c9556ab03373e0581a8b4548d",
+        "width": 320,
+        "height": 240,
+        "sha256": "269a8448a7fcd6951959f388797cee0dc6cf42ef57079b8fc4c761d3485c7bec",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "下駄など伝統的な履物の複数の組の例。",
+        "sourceDescription": "Traditional Japanese footwear. Top: Plain geta with red straps, plain geta with black straps, tall geta, one-tooth Tengu geta. Bottom: tall ashida rain geta, Maiko's okobo (reproduction), tall Tengu geta.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E5%8F%8C%E9%9E%8B.jpg",
