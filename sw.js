@@ -1,5 +1,5 @@
 /* Bump VERSION whenever any shell asset changes. */
-const VERSION="2.7.0-photos-27bf57abe3";
+const VERSION="2.7.0-photos-reviewed-20261209-3";
 const BASE=new URL(self.registration.scope);
 const PREFIX="kazoekata-shell-"+BASE.pathname+"-";
 const CACHE=PREFIX+VERSION;

@@ -162,14 +162,16 @@
         "review": "白い消しゴムの実物。",
         "sourceDescription": "White eraser.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "cropBox": [
           0.27,
           0.2,
           0.73,
           0.9
         ],
-        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "トリミング後の消しゴム全体が明瞭。元写真の出典と利用条件を保持。"
       }
     },
     {
@@ -265,14 +267,16 @@
         "review": "立方体のさいころの実物候補。",
         "sourceDescription": "Dice.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "cropBox": [
           0.34,
           0.24,
           0.66,
           0.78
         ],
-        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "トリミング後に立方体と目が明瞭。元写真の出典と利用条件を保持。"
       }
     },
     {
@@ -1647,8 +1651,10 @@
         "review": "本の全体の形がわかるハードカバー本の写真候補。取得後に目視確認。",
         "sourceDescription": "PediaPress hardcover book with color interior",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "visualReview": "passed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "開いた本の綴じ・ページ・表紙が一目で確認できる。掲載された内容の権利は本番前に別途点検。"
       },
       "rejectedSources": [
         {
