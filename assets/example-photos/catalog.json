@@ -30,7 +30,10 @@
         "review": "赤いリンゴの写真",
         "sourceDescription": "red apple",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "赤いりんごの全体が明瞭。"
       }
     },
     {
@@ -306,7 +309,10 @@
         "review": "鉛筆の全体、ロゴなしの撮影写真",
         "sourceDescription": "A picture of a yellow 2B Faber Castell pencil with logo not visible.",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "鉛筆の先端と軸全体が明瞭。"
       }
     },
     {
@@ -336,7 +342,10 @@
         "review": "ボールペンの実物写真",
         "sourceDescription": "BALL PEN",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "ボールペンの全体が明瞭。"
       }
     },
     {
@@ -366,7 +375,10 @@
         "review": "開いた傘の形がわかる写真",
         "sourceDescription": "Colourwheel umbrella being held against a background of stacked firewood and a tarpaulin draped garage. Photo taken in Buckland Valley, near Bright, Victoria, Australia.",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "開いたカラフルな傘が確認できる。背景を減らした写真は改善候補。"
       }
     },
     {
@@ -396,7 +408,10 @@
         "review": "独立した木の姿がわかる写真",
         "sourceDescription": "Picture is depicting a tree in the sunrise.",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "樹木のシルエットを確認。明るい全体写真は改善候補。"
       }
     },
     {
@@ -427,7 +442,10 @@
         "review": "白背景でバナナ全体を確認できる写真",
         "sourceDescription": "Banane",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "白背景にバナナ1本が明瞭。"
       }
     },
     {
@@ -457,7 +475,10 @@
         "review": "キュウリの実物写真",
         "sourceDescription": "Cucumber",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "複数のきゅうりの形が確認できる。"
       }
     },
     {
@@ -487,7 +508,10 @@
         "review": "飲料用ストローの写真",
         "sourceDescription": "Photograph of drinking straws taken by Athen Ananda.",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "コップに入ったストローが明瞭。"
       }
     },
     {
@@ -551,7 +575,10 @@
         "review": "映画館のスクリーンという場面例。作品そのものの写真ではない。",
         "sourceDescription": "映画館のスクリーンという場面例。作品そのものの写真ではない。",
         "verification": "reviewed-source-page",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "映画館のスクリーンを撮影した場面例。作品そのものではない。APIによる原本照合は追加確認。"
       }
     },
     {
@@ -582,7 +609,10 @@
         "review": "コンパクトカセット実物",
         "sourceDescription": "Аудио кассета Свема МК-60",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "開いたカセットテープの部品が確認できる。外装が閉じた全体写真は改善候補。"
       }
     },
     {
@@ -613,7 +643,10 @@
         "review": "アコースティックギターの写真",
         "sourceDescription": "Chitarra acustica Mantra / Acoustic Guitar (Mantra gts.)",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "アコースティックギター全体が明瞭。"
       }
     },
     {
@@ -679,7 +712,14 @@
         "review": "着用したプリーツスカートの写真",
         "sourceDescription": "Woman wearing full shiny pleated skirt",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "着用したスカートの形が明瞭。人物が写るため追加の利用条件確認が必要。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "人物・衣服"
+        }
       }
     },
     {
@@ -710,7 +750,10 @@
         "review": "床に置かれたジーンズの全体写真",
         "sourceDescription": "Pantalón vaquero",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "平置きのジーンズの全体が明瞭。"
       }
     },
     {
@@ -741,7 +784,10 @@
         "review": "折りたたんだタオルの実物写真",
         "sourceDescription": "Folded Towels.",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "積み重ねた折りたたみタオルが明瞭。"
       }
     },
     {
@@ -808,7 +854,11 @@
         "visualReview": "passed",
         "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
         "visualReviewedAt": "2026-12-09",
-        "visualReviewNotes": "ヘッドセットを使う通話場面。"
+        "visualReviewNotes": "ヘッドセットを使う通話場面。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "人物・周囲の画面"
+        }
       }
     },
     {
@@ -907,7 +957,14 @@
         "review": "着用しているネクタイの接写",
         "sourceDescription": "Closeup of a person's necktie.",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "着用したネクタイを確認。柄や人物の追加利用条件は公開前に点検。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "人物・柄"
+        }
       }
     },
     {
@@ -974,7 +1031,10 @@
         "review": "日常用のはさみの写真",
         "sourceDescription": "A pair of scissors for everyday use",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "開いたはさみの形が明瞭。"
       }
     },
     {
@@ -1005,7 +1065,10 @@
         "review": "吊り橋の実物写真",
         "sourceDescription": "Suspension bridge for foot traffic at Newhalem, WA over Skagit River",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "吊り橋の床面と手すりが明瞭。"
       }
     },
     {
@@ -1211,7 +1274,10 @@
         "review": "ようかんの実物写真",
         "sourceDescription": "一般的な 羊羹 の参考画像",
         "verification": "commons-api-and-reviewed-source",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
+        "visualReview": "passed",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "皿に盛ったようかんの形が明瞭。"
       }
     },
     {
@@ -1413,9 +1479,11 @@
         "review": "折り紙に用いる千代紙・和紙。折られた作品ではなく紙の全体を目視確認。",
         "sourceDescription": "Selection of origami - chiyogami - washi papers",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "柄入りの折り紙用千代紙・和紙の実写。紙の複数の角と平面を確認。"
       },
       "rejectedSources": [
         {
@@ -1458,12 +1526,19 @@
         "sha256": "7c735cd0d3cfa9a8ea7a1c3151aa0f72e40fc447a67948506fc63979b7ac0186",
         "reviewedAt": "2026-12-10",
         "downloadedAt": "2026-12-09",
-        "review": "古い紙焼き写真の資料。台紙・縁が視認できるか確認。",
+        "review": "台紙の縁が残る歴史的な紙焼き写真の資料。現代のプリント写真は改善候補。",
         "sourceDescription": "Author/Creator: Bradley & Rulofson. Part of: Carl Mautz collection of cartes-de-visite photographs created by California photographers. Physical Description: 1 photographic print cartes-de-visite, b&w approx. 9.0 x 5.7 cm. on mounts 10.7 x 6.5 cm. Folder or box number: Folder Bradley & Rulofson Subjects: Asian Americans--Pictorial subjects. Genre/Form: Photographs Cartes-de-visite Photographic prints Studio portraits Cite as: Yale Collection of Western Americana, Beinecke Rare Book and Manuscrip",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "台紙の縁が残る歴史的な紙焼き写真の資料。現代のプリント写真は改善候補。",
+        "sceneType": "document",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "歴史資料の原著作権・利用条件"
+        }
       },
       "rejectedSources": [
         {
@@ -1713,12 +1788,15 @@
         "sha256": "a3f835d07360dff70e0a25c2ecff3543b3dc1382ef35690338239070f4231e33",
         "reviewedAt": "2026-12-10",
         "downloadedAt": "2026-12-09",
-        "review": "パブリックドメインの風景画の資料画像。",
+        "review": "風景画の作品全体が確認できる。作品の複製資料として区別。",
         "sourceDescription": "",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "風景画の作品全体が確認できる。作品の複製資料として区別。",
+        "sceneType": "document"
       },
       "rejectedSources": [
         {
@@ -1896,7 +1974,7 @@
       "status": "registered",
       "photo": {
         "path": "assets/example-photos/object-3059-3060-308c.webp",
-        "kind": "photo",
+        "kind": "scene",
         "author": "Unknown artist Unknown artist",
         "license": "PD",
         "licenseUrl": "",
@@ -1911,12 +1989,15 @@
         "sha256": "a4ee75c878b77cae481e380163d597ce3a018d7807cce9d9b529bebb339d55ca",
         "reviewedAt": "2026-12-10",
         "downloadedAt": "2026-12-09",
-        "review": "博物館収蔵の窓用日よけ資料。すだれとして形状を目視確認。",
+        "review": "窓用の編んだ日よけの収蔵資料。日本由来とは断定せず、形状の参考例として表示。",
         "sourceDescription": "Large-scale water lily as central motif. Greek key design along left edge.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "窓用の編んだ日よけの収蔵資料。日本由来とは断定せず、形状の参考例として表示。",
+        "sceneType": "document"
       },
       "rejectedSources": [
         {
@@ -2201,7 +2282,11 @@
         "visualReview": "passed",
         "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
         "visualReviewedAt": "2026-12-09",
-        "visualReviewNotes": "開いた本の綴じ・ページ・表紙が一目で確認できる。掲載された内容の権利は本番前に別途点検。"
+        "visualReviewNotes": "開いた本の綴じ・ページ・表紙が一目で確認できる。掲載された内容の権利は本番前に別途点検。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "出版物の掲載内容"
+        }
       },
       "rejectedSources": [
         {
@@ -2242,7 +2327,11 @@
         "visualReview": "passed",
         "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
         "visualReviewedAt": "2026-12-09",
-        "visualReviewNotes": "開いた教科書と背表紙。表紙等の権利は本番前に別途点検。"
+        "visualReviewNotes": "開いた教科書と背表紙。表紙等の権利は本番前に別途点検。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "出版物の表紙・内容"
+        }
       }
     },
     {
@@ -2308,7 +2397,11 @@
         "visualReview": "passed",
         "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
         "visualReviewedAt": "2026-12-09",
-        "visualReviewNotes": "図鑑の背表紙を確認。表紙等の権利は本番前に別途点検。"
+        "visualReviewNotes": "図鑑の背表紙を確認。表紙等の権利は本番前に別途点検。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "出版物の表紙"
+        }
       }
     },
     {
@@ -2341,7 +2434,11 @@
         "visualReview": "passed",
         "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
         "visualReviewedAt": "2026-12-09",
-        "visualReviewNotes": "複数の雑誌が明瞭。表紙等の権利は本番前に別途点検。"
+        "visualReviewNotes": "複数の雑誌が明瞭。表紙等の権利は本番前に別途点検。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "出版物の表紙"
+        }
       }
     },
     {
@@ -2375,7 +2472,11 @@
         "visualReview": "passed",
         "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained",
         "visualReviewedAt": "2026-12-09",
-        "visualReviewNotes": "図書館の絵本の棚の場面例。単独の絵本の実物写真は改善候補。"
+        "visualReviewNotes": "図書館の絵本の棚の場面例。単独の絵本の実物写真は改善候補。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "表紙の著作物"
+        }
       }
     },
     {
@@ -2533,7 +2634,11 @@
         "selectionStatus": "candidate",
         "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
         "visualReviewedAt": "2026-12-09",
-        "visualReviewNotes": "ノート型パソコンの画面とキーボードを確認。画面表示の権利は公開前に確認。"
+        "visualReviewNotes": "ノート型パソコンの画面とキーボードを確認。画面表示の権利は公開前に確認。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "画面表示"
+        }
       }
     },
     {
@@ -2709,9 +2814,15 @@
         "review": "デスクトップPCとモニターの実物。画面内著作物の写り込みを目視確認。",
         "sourceDescription": "ABS PC and monitor setup",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "モニター、キーボード、PC本体が一目で確認できる。画面には製品ロゴが写るが放送映像はない。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "画面・製品ロゴ"
+        }
       },
       "rejectedSources": [
         {
@@ -2977,9 +3088,15 @@
         "review": "紙で包んだバラの花束の実写。",
         "sourceDescription": "A bouquet of fresh red roses is wrapped in decorative paper.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "紙で包んだバラの花束が明瞭。カード等の付随する印刷物は公開前に追加確認。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "付随する印刷物"
+        }
       },
       "rejectedSources": [
         {
@@ -3051,9 +3168,15 @@
         "review": "積まれた新聞紙の実物。紙面著作物の写り込みを確認。",
         "sourceDescription": "LA Times",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "折り重ねた新聞紙の形が確認できる。紙面の文章や写真の権利は公開前に追加確認。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "新聞紙面の文章・写真"
+        }
       }
     },
     {
@@ -3117,9 +3240,11 @@
         "review": "線香の束の実写候補。",
         "sourceDescription": "Frankincense incense sticks for sale at a street market in Jerusalem",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "箱に並んだ点火前の線香の実物。線香の束を数えるときは画像内の本数を採点根拠にしない。"
       }
     },
     {
@@ -3129,31 +3254,16 @@
         "束",
         "把"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-4e7e-9eba.webp",
-        "kind": "photo",
-        "author": "おにく",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Somen.jpg",
-        "sourceFile": "File:Somen.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Somen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4032,
-        "masterHeight": 3024,
-        "originalSha256": "0a030f940c1748de1f38aa944b49dbe0d91775a96f694eb7785cc1c25b3bf7cb",
-        "width": 320,
-        "height": 240,
-        "sha256": "f5c2c882592be122963a53cf1f07f5a91df477bc5c82a32af5bdb405b7f04219",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-09",
-        "review": "そうめんの実写候補。乾麺かどうかを目視確認。",
-        "sourceDescription": "小豆島生そうめん（香川県小豆島町なかぶ庵）",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Somen.jpg",
+          "sourceFile": "File:Somen.jpg",
+          "reviewedAt": "2026-12-10",
+          "reason": "ゆでたそうめんの料理写真で、乾いた麺の実物とは異なる。"
+        }
+      ]
     },
     {
       "id": "object-624b-888b",
@@ -4078,9 +4188,11 @@
         "review": "牛の実写候補。",
         "sourceDescription": "Holstein-Friesian milk cow Because much of the cost of a cow is the feed and labor needed to maintain her, fewer but higher yielding cows mean lower priced milk. Dairy herd improvement ultimately benefits consumers. That's why it's just as important to keep complete and accurate records as it is to keep the cows contented. The National Cooperative Dairy Herd Improvement Program has been tracking Bossy's milk yields since 1905. Over the years, this program has made enormous contributions to dairy",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "白黒模様の牛の全身が明瞭。"
       }
     },
     {
@@ -4110,9 +4222,11 @@
         "review": "自然環境に立つキリン。許容ライセンスのAPI確認必須。",
         "sourceDescription": "A bull giraffe in natural environment, South Africa",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "草原に立つキリンの全身、長い首と脚が明瞭。"
       }
     },
     {
@@ -4142,9 +4256,11 @@
         "review": "ライオンの実写候補。",
         "sourceDescription": "Lion ( Panthera leo ) lying down in Namibia. Photographer's comment : \"[I was] standing on a viewing platform about 25m away. He wasn't doing much at all other than looking regal. There where [sic] some lionesses down below growling and pacing but they were in the shade so I didn't get very good pictures of them. [...] They were from Okonjima AfriCat foundation who look after injured or orphaned cats until they can be returned to the wild. They also educate farmers on practices on how to raise s",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "たてがみのあるライオンが草原に伏せている写真。"
       }
     },
     {
@@ -4153,31 +4269,16 @@
       "counters": [
         "頭"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30af-30b8-30e9.webp",
-        "kind": "photo",
-        "author": "Wilfredo Rodríguez (Wilfredor)",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Humpback_whale_surfacing_off_Arraial_do_Cabo%2C_Brazil.jpg",
-        "sourceFile": "File:Humpback whale surfacing off Arraial do Cabo, Brazil.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Humpback_whale_surfacing_off_Arraial_do_Cabo%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4709,
-        "masterHeight": 2975,
-        "originalSha256": "9d79b5eaaeb8392a995629e3c58f4925495cdb6708d4943a473049cad9fe62b2",
-        "width": 320,
-        "height": 202,
-        "sha256": "832c566fa1cee58516f0f76f95b5cf0675d26db67bd7df68fe4da8b388947e4d",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-09",
-        "review": "海面に浮上するザトウクジラの写真。",
-        "sourceDescription": "Humpback whale (Megaptera novaeangliae) surfacing off Arraial do Cabo, Rio de Janeiro state, Brazil.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Humpback_whale_surfacing_off_Arraial_do_Cabo%2C_Brazil.jpg",
+          "sourceFile": "File:Humpback whale surfacing off Arraial do Cabo, Brazil.jpg",
+          "reviewedAt": "2026-12-10",
+          "reason": "海面に背中と背びれだけが出ており、子どもが小型画像でクジラと識別しづらい。"
+        }
+      ]
     },
     {
       "id": "object-30a4-30eb-30ab",
@@ -4206,9 +4307,11 @@
         "review": "海面から跳ぶハンドウイルカの写真。",
         "sourceDescription": "A common bottlenose dolphin (Tursiops truncatus).",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "海面から出たイルカの頭部、背びれ、体の輪郭が明瞭。"
       }
     },
     {
@@ -4833,9 +4936,11 @@
         "review": "小型の手こぎ舟が岸辺に係留されている写真。",
         "sourceDescription": "This photo shows a small blue rowboat with a white interior tied to a wooden dock or platform. The boat is partially in the water, resting against some large rocks along the shoreline. The boat has a simple design with wooden seats or thwarts visible inside. It appears to be secured with rope to the wooden structure, which is itself among rocky terrain. The water has a dark, rippled surface, suggesting it might be a lake or coastal area. The scene has a rustic, peaceful quality typical of fishin",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "水辺に係留された小舟の船体と座板が明瞭。"
       }
     },
     {
@@ -5002,31 +5107,16 @@
       "counters": [
         "粒"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-8c46.webp",
-        "kind": "photo",
-        "author": "Kwabena",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Beans.jpg",
-        "sourceFile": "File:Beans.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 960,
-        "masterHeight": 960,
-        "originalSha256": "988c9a10ef715b1544afe5df361bb0ddf9b2aba55632b63601410f84f960b9a6",
-        "width": 320,
-        "height": 320,
-        "sha256": "b30b3edb9d3b640a8e841dfb6e72fc880ace302f1e01a27a6b76d876f4640ee0",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-09",
-        "review": "豆の実写候補。",
-        "sourceDescription": "Beans with fried plantain and gari",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Beans.jpg",
+          "sourceFile": "File:Beans.jpg",
+          "reviewedAt": "2026-12-10",
+          "reason": "調理した豆料理の写真で、粒としての豆の形が見分けにくい。"
+        }
+      ]
     },
     {
       "id": "object-30d6-30c9-30a6-306e-5b9f",
@@ -5082,9 +5172,11 @@
         "review": "種の実写候補。",
         "sourceDescription": "Sunflower seeds",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "ヒマワリの種のまとまり。異なる状態の種が並ぶ実写。"
       }
     },
     {
@@ -5566,9 +5658,11 @@
         "review": "下駄など伝統的な履物の複数の組の例。",
         "sourceDescription": "Traditional Japanese footwear. Top: Plain geta with red straps, plain geta with black straps, tall geta, one-tooth Tengu geta. Bottom: tall ashida rain geta, Maiko's okobo (reproduction), tall Tengu geta.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "博物館展示の下駄など複数の伝統的な履物を確認。履物の一例であり数量の採点には使わない。"
       },
       "rejectedSources": [
         {

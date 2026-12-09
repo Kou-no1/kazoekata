@@ -2118,11 +2118,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "Wilfredor",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Humpback_whale_surfacing_off_Arraial_do_Cabo%2C_Brazil.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Humpback_whale_surfacing_off_Arraial_do_Cabo%2C_Brazil.jpg",
+    "blockedReason": "海面に背中と背びれだけが出ており、子どもが小型画像でクジラと識別しづらい。"
   },
   {
     "name": "キリン",
@@ -2144,11 +2145,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:African_elephant_(Loxodonta_africana)_male.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:African_elephant_(Loxodonta_africana)_male.jpg",
+    "blockedReason": "今回の取得で登録に至らなかった。取得ログを確認して別の候補を選ぶ。"
   },
   {
     "name": "ライオン",
@@ -2183,11 +2185,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Somen.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Somen.jpg",
+    "blockedReason": "ゆでたそうめんの料理写真で、乾いた麺の実物とは異なる。"
   },
   {
     "name": "米粒",
@@ -2196,11 +2199,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rice_grains.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rice_grains.jpg",
+    "blockedReason": "今回の取得で登録に至らなかった。取得ログを確認して別の候補を選ぶ。"
   },
   {
     "name": "豆",
@@ -2209,11 +2213,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Beans.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Beans.jpg",
+    "blockedReason": "調理した豆料理の写真で、粒としての豆の形が見分けにくい。"
   },
   {
     "name": "種",
