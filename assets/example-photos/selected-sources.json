@@ -1830,11 +1830,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "徐小学",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E5%8F%8C%E9%9E%8B.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E5%8F%8C%E9%9E%8B.jpg",
+    "blockedReason": "片方の靴が中心で、履物の組や全体の形が分かりづらい。"
   },
   {
     "name": "自転車",
@@ -1869,11 +1870,12 @@
     "kind": "photo",
     "licenseHint": "PD",
     "authorHint": "TJRP",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:HomebuiltPC.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:HomebuiltPC.jpg",
+    "blockedReason": "内部部品の写真で、低学年がコンピューター本体の全体形状を識別しにくい。"
   },
   {
     "name": "水",

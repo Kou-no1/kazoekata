@@ -58,6 +58,22 @@ const server=http.createServer((req,res)=>{
    await page.goto(url+"#quiz");await page.locator(".level-action[data-start='1']").click();await page.locator(".choice").first().click();await page.locator("#next").waitFor();
    await page.waitForFunction(()=>!!navigator.serviceWorker.controller,{},{timeout:15000});
    await context.setOffline(true);await page.reload();await page.locator("#next").waitFor();
+   // Independently decode all registered images from the offline service-worker cache,
+   // not only the thumbnails already opened on the current route.
+   if(width===1440){
+    const expected=JSON.parse(fs.readFileSync(path.join(root,"assets/example-photos/catalog.json"),"utf8")).items.filter(i=>i.status==="registered").map(i=>({name:i.name,...i.photo}));
+    const decoded=await page.evaluate(async assets=>{
+     return Promise.all(assets.map(asset=>new Promise(resolve=>{
+      const img=new Image(),timer=setTimeout(()=>resolve({name:asset.name,ok:false,reason:"timeout"}),10000);
+      img.onload=()=>{clearTimeout(timer);resolve({name:asset.name,ok:img.naturalWidth===asset.width&&img.naturalHeight===asset.height,width:img.naturalWidth,height:img.naturalHeight})};
+      img.onerror=()=>{clearTimeout(timer);resolve({name:asset.name,ok:false,reason:"load error"})};
+      img.src=new URL(asset.path,location.href).href;
+     })));
+    },expected);
+    assert.equal(decoded.length,expected.length,"all catalog assets included");
+    assert.deepEqual(decoded.filter(x=>!x.ok),[],"all registered images must decode offline at recorded dimensions");
+    console.log("PASS "+decoded.length+" catalog images decoded offline");
+   }
    assert.ok(await page.locator("#offlineNotice").isVisible(),"offline notice");
    await page.locator("#next").click();await page.locator(".choice").first().waitFor();
    assert.ok((await page.locator(".progressrow").innerText()).includes("2 / 10"));

@@ -2313,9 +2313,11 @@
         "review": "白い自転車の側面写真。以前は429で未取得。",
         "sourceDescription": "White bike from the side",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "自転車全体、車輪・ハンドル・サドルが明瞭。"
       }
     },
     {
@@ -2345,9 +2347,11 @@
         "review": "実車の側面写真。",
         "sourceDescription": "1975 Toyota Corolla 1600 TE31 2T-C 2-door sedan side view - North American market",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "赤い乗用車の側面全体が明瞭。実車であることを確認。"
       },
       "rejectedSources": [
         {
@@ -2592,37 +2596,20 @@
         "台",
         "基"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30b3-30f3-30d4-30e5-30fc-30bf-30fc.webp",
-        "kind": "photo",
-        "author": "TJRP",
-        "license": "PD",
-        "licenseUrl": "",
-        "source": "https://commons.wikimedia.org/wiki/File:HomebuiltPC.jpg",
-        "sourceFile": "File:HomebuiltPC.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/HomebuiltPC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3072,
-        "masterHeight": 2304,
-        "originalSha256": "c5afd7db838822bf942f0857b2282be45ff919c97bbe72d340a92b8d2bbce7ca",
-        "width": 320,
-        "height": 240,
-        "sha256": "c1bad2689cd0af51a12ed64fc9b7dd22301dc0bf538c7841b10869206bf55fae",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "デスクトップコンピューターの実物。",
-        "sourceDescription": "A typical \"home-built\" desktop PC. Intel Core 2 Duo E6600 2GB DDR3 RAM GeForce 8800 GTS",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      },
+      "status": "pending",
+      "photo": null,
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
           "sourceFile": "File:RGB desktop computer setup with keyboard and monitor.jpg",
           "reviewedAt": "2026-12-09",
           "reason": "暗い照明と画面内容が目立つため、機器の全体像と画面内著作物の確認が不十分。"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:HomebuiltPC.jpg",
+          "sourceFile": "File:HomebuiltPC.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "内部部品の写真で、低学年がコンピューター本体の全体形状を識別しにくい。"
         }
       ]
     },
@@ -3491,9 +3478,11 @@
         "review": "働きアリの実物写真。",
         "sourceDescription": "Formica integroides worker ant",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "アリの頭部・胸部・腹部と脚が分かる拡大実写。"
       },
       "rejectedSources": [
         {
@@ -3720,9 +3709,11 @@
         "review": "水中のヨーロピアンパーチ（魚の例）。",
         "sourceDescription": "Image title: Perch fish underwater perca fluviatilis Image from Public domain images website, http://www.public-domain-image.com/full-image/fauna-animals-public-domain-images-pictures/fishes-public-domain-images-pictures/perch-fish-underwater-perca-fluviatilis.jpg.html",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "水中の魚の体とひれが判別できる。側面全体の明瞭な写真は改善候補。"
       },
       "rejectedSources": [
         {
@@ -3993,9 +3984,11 @@
         "review": "カワラバトの写真。",
         "sourceDescription": "The rock dove, rock pigeon, or common pigeon (Columba livia) is a member of the bird family Columbidae (doves and pigeons).In common usage, this bird is often simply referred to as the \"pigeon\". From this species the domestic pigeon descended. Escaped domestic pigeons have raised the populations of feral pigeons around the world. Wild rock doves are pale grey with two black bars on each wing, while domestic and feral pigeons are variable in colour and pattern. Few differences are seen between ma",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "ハトの体、頭部、羽、尾が明瞭な撮影写真。"
       },
       "rejectedSources": [
         {
@@ -4305,9 +4298,11 @@
         "review": "無地のグラスに入った水の写真候補。",
         "sourceDescription": "A glass of water, demonstrating the eternal conundrum of whether the glass is half full or half empty.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "無地の透明なコップと水面が明瞭。"
       },
       "rejectedSources": [
         {
@@ -4345,9 +4340,11 @@
         "review": "グラスに入った牛乳の写真。以前は429で未取得。",
         "sourceDescription": "Glass of milk on table.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "無地のグラスに入った牛乳が明瞭。"
       }
     },
     {
@@ -4377,9 +4374,11 @@
         "review": "白い茶碗に入った緑茶の写真。",
         "sourceDescription": "A small white Japanese-style tea cup filled with green tea, photographed from diagonally above.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "白い茶碗に入った緑茶が明瞭。"
       }
     },
     {
@@ -4443,9 +4442,11 @@
         "review": "白いご飯を盛った茶碗の写真。",
         "sourceDescription": "A bowl of cooked white rice. The bowl is white with blue trim. It is sitting on a white table.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "茶碗に盛った白いご飯が明瞭。"
       }
     },
     {
@@ -4475,9 +4476,11 @@
         "review": "器に盛られたラーメンの写真。",
         "sourceDescription": "A bowl of ramen sitting on a white counter. The ramen has water chestnuts and seaweed visible on top.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "器に盛られたラーメンを確認。器の模様は付随的。"
       }
     },
     {
@@ -4587,9 +4590,11 @@
         "review": "和食の朝食の場面写真。",
         "sourceDescription": "Japanese breakfast in Hamamatsu",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "盆に配膳された和食の朝食の場面。複数の器は数量の採点に使わない。"
       }
     },
     {
@@ -4728,9 +4733,11 @@
         "review": "ブドウの房の写真。",
         "sourceDescription": "Medium bunch of purple grapes (about 50 grapes), equal to 1.5 cups (375 mL) of fruits.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "白背景のブドウの房が明瞭。"
       }
     },
     {
@@ -5147,31 +5154,16 @@
       "counters": [
         "足"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5c65-7269.webp",
-        "kind": "photo",
-        "author": "徐小学",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E5%8F%8C%E9%9E%8B.jpg",
-        "sourceFile": "File:一双鞋.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%E4%B8%80%E5%8F%8C%E9%9E%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3024,
-        "masterHeight": 4032,
-        "originalSha256": "c0c131330b6dbd37c4611a77d9e19cebe779d6e8e0bcd70592335655d4eff292",
-        "width": 240,
-        "height": 320,
-        "sha256": "811d886d98f504afdb88e4fbe530ae8cfcc26862302d7e66bacf52a728c9035e",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "左右の靴1組の写真。履物の例。",
-        "sourceDescription": "shoes",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E5%8F%8C%E9%9E%8B.jpg",
+          "sourceFile": "File:一双鞋.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "片方の靴が中心で、履物の組や全体の形が分かりづらい。"
+        }
+      ]
     },
     {
       "id": "object-7740-7269",
