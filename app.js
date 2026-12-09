@@ -98,7 +98,8 @@ function objectPage(hash){
  const labels=objectCounters.get(name);if(!labels)return '<h1>ものが みつからないよ</h1><a class="primary" href="#book">ずかんへ</a>';
  const p=photoOf(name);
  const back=labels.includes(from)?jump(from):"#book";
- return '<a class="breadcrumb" href="'+back+'">← もとの ずかんへ</a><article class="object-page"><div class="object-hero">'+exampleThumb(name,true)+'<div><h1>'+exRub(name)+'</h1><p>'+(p?(p.kind==="scene"?"写真は 場面の れいだよ。":"ほんものの 写真だよ。"):(name==="鉛筆"||name==="りんご"?"これは 生成イラストだよ。写真は 準備中。":"写真は 準備中だよ。"))+'</p>'+speechButton(exampleKana[name]||name)+'</div></div><h2>どんな かぞえかたが あるかな？</h2><div class="object-counters">'+labels.map(label=>'<a class="object-counter-card" href="'+jump(label)+'"><strong>'+counter(label)+'</strong><span>'+esc(by[label].readings[0].split("/")[0])+'</span><small>くわしく みる →</small></a>').join("")+'</div><p class="small muted">かたちや ばめんによって、数え方が かわることも あるよ。</p>'+(p?photoCredit(p):"")+'</article>';
+ const safety=name==="紙巻きたばこ"?'<p class="small muted">たばこは健康を害するものだよ。数え方を知るための資料で、使うことをすすめるものではないよ。</p>':name==="刀剣"?'<p class="small muted">博物館などの展示で見られる歴史資料の例だよ。危ないので実物にさわらないでね。</p>':"";
+ return '<a class="breadcrumb" href="'+back+'">← もとの ずかんへ</a><article class="object-page"><div class="object-hero">'+exampleThumb(name,true)+'<div><h1>'+exRub(name)+'</h1><p>'+(p?(p.kind==="scene"?"写真は 場面の れいだよ。":"ほんものの 写真だよ。"):(name==="鉛筆"||name==="りんご"?"これは 生成イラストだよ。写真は 準備中。":"写真は 準備中だよ。"))+'</p>'+safety+speechButton(exampleKana[name]||name)+'</div></div><h2>どんな かぞえかたが あるかな？</h2><div class="object-counters">'+labels.map(label=>'<a class="object-counter-card" href="'+jump(label)+'"><strong>'+counter(label)+'</strong><span>'+esc(by[label].readings[0].split("/")[0])+'</span><small>くわしく みる →</small></a>').join("")+'</div><p class="small muted">かたちや ばめんによって、数え方が かわることも あるよ。</p>'+(p?photoCredit(p):"")+'</article>';
 }
 function photoCredits(){
  const photos=Object.entries(photoMap);

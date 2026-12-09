@@ -63,22 +63,24 @@ def direct_url(file):
     return "https://upload.wikimedia.org/wikipedia/commons/"+digest[0]+"/"+digest[:2]+"/"+urllib.parse.quote(filename,safe="")
 def import_one(item,source):
     expected=source["licenseHint"]
-    if not canon_license(expected): raise ValueError("Unapproved license")
+    if expected!="api" and not canon_license(expected): raise ValueError("Unapproved license")
     try:
         i,lic,author,desc=wikimedia_meta(source["file"])
-        if lic!=expected: raise ValueError("License mismatch: "+str(lic)+" vs "+expected)
+        if expected!="api" and lic!=expected: raise ValueError("License mismatch: "+str(lic)+" vs "+expected)
         if not author: author=source["authorHint"]
         if not author: raise ValueError("Author missing")
         url=i["url"]
         original=fetch(url)
         # Wikimedia exposes SHA-1 in base 36.
         raw_sha1=i.get("sha1","")
+        if source.get("strictMetadata") and not raw_sha1: raise ValueError("Missing original SHA-1")
         if raw_sha1:
             # Wikimedia API versions may expose hexadecimal or MediaWiki base-36 SHA-1.
             radix=16 if re.fullmatch(r"[0-9a-fA-F]{40}",raw_sha1) else 36
             if int(hashlib.sha1(original).hexdigest(),16)!=int(raw_sha1,radix): raise ValueError("Original checksum mismatch")
         method="commons-api-and-reviewed-source"
     except (urllib.error.URLError,TimeoutError) as e:
+        if source.get("strictMetadata") or expected=="api": raise
         # Do not infer a license. The exact source page and license were already reviewed
         # and recorded in selected-sources.json. If the API itself is unreachable, the
         # known original URL may still be retrieved. Label that verification level.
@@ -106,6 +108,7 @@ def import_one(item,source):
       "originalSha256":hashlib.sha256(original).hexdigest(),"width":image.width,"height":image.height,
       "sha256":hashlib.sha256(data).hexdigest(),"reviewedAt":source["reviewedAt"],"downloadedAt":DATE,
       "review":source["review"],"sourceDescription":desc[:500],"verification":method,
+      "visualReview":source.get("visualReview","pending"),
       "changes":"EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
     }
 def sync(catalog):
