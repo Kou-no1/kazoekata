@@ -118,5 +118,45 @@
     "kind": "scene",
     "reviewStatus": "source-reviewed",
     "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "ペン",
+    "file": "File:BALL PEN.jpg",
+    "review": "ボールペンの実物写真",
+    "licenseHint": "CC0",
+    "authorHint": "Ranjithkumar Murugesan",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "傘",
+    "file": "File:Folded Umbrella.jpg",
+    "review": "閉じた傘の実物写真",
+    "licenseHint": "CC0",
+    "authorHint": "Swethasakthivel",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "ズボン",
+    "file": "File:Jeans.jpg",
+    "review": "床に置かれたジーンズの全体写真",
+    "licenseHint": "PD",
+    "authorHint": "Oktaeder",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "スカート",
+    "file": "File:Full pleated skirt.jpg",
+    "review": "着用したプリーツスカートの写真",
+    "licenseHint": "CC BY-SA 2.0",
+    "authorHint": "Monsieur Duroc",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
   }
 ]

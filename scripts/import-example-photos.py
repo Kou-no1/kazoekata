@@ -73,7 +73,10 @@ def import_one(item,source):
         original=fetch(url)
         # Wikimedia exposes SHA-1 in base 36.
         raw_sha1=i.get("sha1","")
-        if raw_sha1 and int(hashlib.sha1(original).hexdigest(),16)!=int(raw_sha1,36): raise ValueError("Original checksum mismatch")
+        if raw_sha1:
+            # Wikimedia API versions may expose hexadecimal or MediaWiki base-36 SHA-1.
+            radix=16 if re.fullmatch(r"[0-9a-fA-F]{40}",raw_sha1) else 36
+            if int(hashlib.sha1(original).hexdigest(),16)!=int(raw_sha1,radix): raise ValueError("Original checksum mismatch")
         method="commons-api-and-reviewed-source"
     except (urllib.error.URLError,TimeoutError) as e:
         # Do not infer a license. The exact source page and license were already reviewed
