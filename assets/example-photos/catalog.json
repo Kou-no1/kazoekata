@@ -3254,8 +3254,31 @@
         "束",
         "把"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4e7e-9eba.webp",
+        "kind": "photo",
+        "author": "Bodhi Peace",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Spaghetti_measure.jpg",
+        "sourceFile": "File:Spaghetti measure.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Spaghetti_measure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 5152,
+        "masterHeight": 3864,
+        "originalSha256": "3cf310cc8996ef6cc00a495eabfffbd910b202cbae454aaa7058bbe0d8d9ceff",
+        "width": 320,
+        "height": 240,
+        "sha256": "c754473beff3ea93ecd7a441fffab4898e677ad994e831f50c7638f3b76efee9",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "計量器でまとめた調理前の乾燥スパゲティ。束の形が確認できるか目視。",
+        "sourceDescription": "1 portion dry spaghetti measured out with \"Spaghetti measure\"",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Somen.jpg",
@@ -3339,8 +3362,31 @@
         "組",
         "着"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6d0b-670d.webp",
+        "kind": "photo",
+        "author": "Ejdowning00",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Jeans_and_brown_shirt_folded.jpg",
+        "sourceFile": "File:Jeans and brown shirt folded.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Jeans_and_brown_shirt_folded.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1125,
+        "masterHeight": 816,
+        "originalSha256": "b29debbc4efa1943b685aff61acb38a97f2c734541d4885559c231ad21ee3575",
+        "width": 320,
+        "height": 232,
+        "sha256": "aca8976e0247a80c401344603244ec52b7f9eaa95f3e0abe2ec5d9fe5014ae0e",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "折りたたまれた衣服の実物。",
+        "sourceDescription": "stacks of folded clothes on the floor",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-82b1-74f6-306e-5bfe",
@@ -4158,8 +4204,31 @@
       "counters": [
         "頭"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30be-30a6.webp",
+        "kind": "photo",
+        "author": "Gary M. Stolz/U.S. Fish and Wildlife Service",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:African_elephant.jpg",
+        "sourceFile": "File:African elephant.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/African_elephant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1004,
+        "masterHeight": 680,
+        "originalSha256": "b34f1710ffe5b43f23127df0748cab308b8093bd0ea17d747e82fd429f4f7ad1",
+        "width": 320,
+        "height": 217,
+        "sha256": "1d9b7e99884ca7a1f360b02800cd3c79a6656b0fac625bd5522d6608e5fdd78e",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "タンザニアのアフリカゾウの実写。",
+        "sourceDescription": "African elephant ( Loxodonta africana ) in Tanzania",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-725b",
@@ -5098,8 +5167,31 @@
       "counters": [
         "粒"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7c73-7c92.webp",
+        "kind": "photo",
+        "author": "Gaurav_Dhwaj_Khadka",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rice_Grains_1.jpg",
+        "sourceFile": "File:Rice Grains 1.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Rice_Grains_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "e1c204a798acb4dc07442639f0d488c322a8dd10fe54222b19626f73b1d55d94",
+        "width": 240,
+        "height": 320,
+        "sha256": "88dfccabfac2c0ad68df5ac1da070a44d4f7c2bc95e195602c4218929dcc466a",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "米の粒の実物写真。粒の輪郭を確認。",
+        "sourceDescription": "Rice Grains",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-8c46",
@@ -5107,8 +5199,31 @@
       "counters": [
         "粒"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-8c46.webp",
+        "kind": "photo",
+        "author": "Ssemmanda will",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dried_beans_%2C.jpg",
+        "sourceFile": "File:Dried beans ,.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Dried_beans_%2C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3144,
+        "masterHeight": 3072,
+        "originalSha256": "83af3cff6c3efc07e8257ea30f9967efaaf03a19b30da72e022647794db8bdd8",
+        "width": 320,
+        "height": 313,
+        "sha256": "c536aa32633fefba154ea84864d52fa4e81d04c14339caf77e4f6aaace8c9fa1",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "市場で販売される乾燥豆の実物写真。",
+        "sourceDescription": "Dried beans on market",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Beans.jpg",
@@ -5124,8 +5239,31 @@
       "counters": [
         "粒"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d6-30c9-30a6-306e-5b9f.webp",
+        "kind": "photo",
+        "author": "Quinn Dombrowski",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Close_up_of_single_Concord_grape_with_dusting.jpg",
+        "sourceFile": "File:Close up of single Concord grape with dusting.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Close_up_of_single_Concord_grape_with_dusting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3888,
+        "masterHeight": 2592,
+        "originalSha256": "5df72193c011df552d89538a8b6fe29bc301bc27472132669e67e861ad07ffa4",
+        "width": 320,
+        "height": 213,
+        "sha256": "6104b021f8941a39e1d989f2db6ef7bfd93b5caf492cd1ec01b8b693e01db9cc",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "コンコードブドウの実1粒の接写。",
+        "sourceDescription": "A single grape berry of the Vitis labrusca concord grape.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7802-7cd6-306e-7c92",
@@ -5133,8 +5271,31 @@
       "counters": [
         "粒"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7802-7cd6-306e-7c92.webp",
+        "kind": "photo",
+        "author": "Muralikrishna m",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sugar_crystals%2C_granulated.jpg",
+        "sourceFile": "File:Sugar crystals, granulated.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Sugar_crystals%2C_granulated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1412,
+        "masterHeight": 1315,
+        "originalSha256": "04738f6c3e4c804db1c4ab43c5c3ebe6347d3ccd400e70c767334e2065c413d8",
+        "width": 320,
+        "height": 298,
+        "sha256": "6e9df8d9b19d42e4fb65e271a1bc08ee78227d73391479317b34670ca04e4cfb",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "粒状の砂糖の実物写真。",
+        "sourceDescription": "Table Sugar",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-3042-3081",
@@ -5142,8 +5303,31 @@
       "counters": [
         "粒"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-3042-3081.webp",
+        "kind": "photo",
+        "author": "Assianir",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Candy_5086.jpg",
+        "sourceFile": "File:Candy 5086.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Candy_5086.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 5472,
+        "masterHeight": 3648,
+        "originalSha256": "e6826b1cbaba91b8e0ca695fd69b17e1e175c120fb7ce38c905fc6fef34c848e",
+        "width": 320,
+        "height": 213,
+        "sha256": "32d01d597a5a6df073d65dd323f7cb190af85e5d68143bcef3ae3f8f62dae9da",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "固形の飴の写真。",
+        "sourceDescription": "candy",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7a2e",
@@ -5186,8 +5370,31 @@
         "粒",
         "錠"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-9320-5264.webp",
+        "kind": "photo",
+        "author": "Alina Zienowicz ( Ala z ), e-mail",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tabletki_-_pills.jpg",
+        "sourceFile": "File:Tabletki - pills.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Tabletki_-_pills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1600,
+        "masterHeight": 976,
+        "originalSha256": "299e1ec4b5d7e8d30acf8a24ff220441876934b4b9097690c96c6f7bb2c47e4c",
+        "width": 320,
+        "height": 195,
+        "sha256": "a2f640e1fe857f3eb93c5ceb5ef7b6ced3dd78bbd685eda3cf702c1823f1b259",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "錠剤の包装の資料写真。薬の購入・使用は勧めない。",
+        "sourceDescription": "Tabletki, opakowanie",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30d6-30c9-30a6",
@@ -5464,8 +5671,31 @@
       "counters": [
         "着"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4e0a-7740.webp",
+        "kind": "photo",
+        "author": "NikosLikomitros",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Jean_jacket.jpg",
+        "sourceFile": "File:Jean jacket.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Jean_jacket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2520,
+        "masterHeight": 2250,
+        "originalSha256": "838002e0e4862b250eed78cdb73f351708e8d99d1e0894dd5468dcdd0b18ed93",
+        "width": 320,
+        "height": 286,
+        "sha256": "fc6bb1a8eebaa2f29041b00586527a82c0f0949759693b379d511aa68e42d91d",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "デニムジャケットの全体写真。",
+        "sourceDescription": "A jean jacket photographed for Wikipedia.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30b3-30fc-30c8",
@@ -5473,8 +5703,31 @@
       "counters": [
         "着"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30b3-30fc-30c8.webp",
+        "kind": "photo",
+        "author": "SunOfErat",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cinema_Modernissimo_-_Vittorio_De_Sica%2C_cappotto_01.jpg",
+        "sourceFile": "File:Cinema Modernissimo - Vittorio De Sica, cappotto 01.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Cinema_Modernissimo_-_Vittorio_De_Sica%2C_cappotto_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2268,
+        "masterHeight": 4032,
+        "originalSha256": "07f14b6eac9c6fd186bc20b169ee95b2da94c1ab26a456296078055928157129",
+        "width": 180,
+        "height": 320,
+        "sha256": "e5ffc5010c169f47cb8f7de0553d7d1bdddd11f673146aa6b9d972e9112641e1",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "展示された灰色のウールコート。人物の着用写真ではない。",
+        "sourceDescription": "Grey wool coat worn by Vittorio De Sica on the set of Hello Elephant (Gianni Franciolini, 1952). Archivio Giuditta Rissone-Emi De Sica Archive. Cinema Modernissimo, Cineteca di Bologna.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30ef-30f3-30d4-30fc-30b9",
@@ -5482,8 +5735,31 @@
       "counters": [
         "着"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30ef-30f3-30d4-30fc-30b9.webp",
+        "kind": "photo",
+        "author": "Sandhiya madhaiyan",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mannequin_display.jpg",
+        "sourceFile": "File:Mannequin display.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Mannequin_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 960,
+        "masterHeight": 1280,
+        "originalSha256": "657347ace8f36d1601f101162bbb475245c51ee8f2cb7b2690a2bc9b11b3e55f",
+        "width": 240,
+        "height": 320,
+        "sha256": "86c7b87cb1e61afe1a13eafe645f6b3561fdef00e8e927b20479929d1a7de823",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "マネキンに着せた青い花柄のドレス。",
+        "sourceDescription": "drap of blue floral evening dress",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5236-670d",
@@ -5491,8 +5767,31 @@
       "counters": [
         "着"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5236-670d.webp",
+        "kind": "photo",
+        "author": "Leo Rodman",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%A0%A1%E5%86%85_%E7%94%B7%E5%A5%B3%E5%88%B6%E6%9C%8D%E8%A6%8B%E6%9C%AC_%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC_%E8%A1%A8%E5%BD%B0%E7%8A%B6_%2830239587574%29.jpg",
+        "sourceFile": "File:校内 男女制服見本 トロフィー 表彰状 (30239587574).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/%E6%A0%A1%E5%86%85_%E7%94%B7%E5%A5%B3%E5%88%B6%E6%9C%8D%E8%A6%8B%E6%9C%AC_%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC_%E8%A1%A8%E5%BD%B0%E7%8A%B6_%2830239587574%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 6000,
+        "masterHeight": 4000,
+        "originalSha256": "8386c357f1f3b7a7f9a33ffe22eec149e92ce4136eaf983e0717feb9dbbd9bd9",
+        "width": 320,
+        "height": 213,
+        "sha256": "0531ae0eb9cb5a9faacee6a7b6317c872555b11f4381ea38faad27b750ff9546",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "日本の学校の制服見本の写真候補。制服の形・氏名等の写り込みを目視確認。",
+        "sourceDescription": "京都府立洛東高等学校 。京都市山科区。",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-9774",
@@ -5715,8 +6014,31 @@
       "counters": [
         "両"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-96fb-8eca-306e-8eca-4e21.webp",
+        "kind": "photo",
+        "author": "KoroKoroColon",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:JRE_KUHA209-2007.jpg",
+        "sourceFile": "File:JRE KUHA209-2007.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/JRE_KUHA209-2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4000,
+        "masterHeight": 2250,
+        "originalSha256": "c778b0a8931bdbc841a5918a51db9265df90f5c2f9a1f1995c5b279d24185fcb",
+        "width": 320,
+        "height": 180,
+        "sha256": "3e48d21260294f263c54aaca1caec90eee40cd89f4106678d2891a4f6c2e9809",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "JR東日本のクハ209-2007の実写。",
+        "sourceDescription": "KUHA 209-2007 of JR East. This car has a truck monitoring device unit.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-8ca8-8eca",
@@ -5724,8 +6046,31 @@
       "counters": [
         "両"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-8ca8-8eca.webp",
+        "kind": "photo",
+        "author": "Rs1421",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:JRF-Wamu-380292.jpg",
+        "sourceFile": "File:JRF-Wamu-380292.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/JRF-Wamu-380292.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1200,
+        "masterHeight": 800,
+        "originalSha256": "1518d4353467c37274faf37f19d5f14600f7641eabdcadfda1d7c8c226c195e8",
+        "width": 320,
+        "height": 213,
+        "sha256": "a5eea21388147ec933f29cb0af2ae0bf4900530e21d2d10850752150974dda2a",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "JR貨物のワム80000形有蓋車の実写。",
+        "sourceDescription": "JR Freight type Wamu 80000 freight wagon car.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5ba2-8eca",
@@ -5733,8 +6078,31 @@
       "counters": [
         "両"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5ba2-8eca.webp",
+        "kind": "photo",
+        "author": "LERK",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:JREast-Ohafu25-901-20260712-092346.jpg",
+        "sourceFile": "File:JREast-Ohafu25-901-20260712-092346.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/JREast-Ohafu25-901-20260712-092346.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 6000,
+        "masterHeight": 3375,
+        "originalSha256": "00de970edcce24f22cdbe252cd709d770c57b469f99d3c835443b89a77273f2d",
+        "width": 320,
+        "height": 180,
+        "sha256": "3abba04bc9a9c2b29d2d9e2bbe6551d4588a7a26ff2db373d7ce8247b1182bce",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-09",
+        "review": "保存されている客車オハフ25 901の写真。",
+        "sourceDescription": "Former \"Yume Kūkan\" lounge car OHaFu 25 901 preserved at the Kiyose Chūō Park in Kiyose city, Tokyo, Japan",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30d8-30ea-30b3-30d7-30bf-30fc",
