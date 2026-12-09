@@ -1,11 +1,11 @@
 /* Bump VERSION whenever any shell asset changes. */
-const VERSION="2.7.0";
+const VERSION="2.7.0-photos-020b2ac61d";
 const BASE=new URL(self.registration.scope);
 const PREFIX="kazoekata-shell-"+BASE.pathname+"-";
 const CACHE=PREFIX+VERSION;
 const SHELL=["index.html","style.css","data.js","illustrations.js","questions.js","example-photos.js","app.js","pwa.js","manifest.webmanifest","favicon.svg","icons/icon-192.png","icons/icon-512.png"];
 const GENERATED_SHELL=["assets/illustrations/apple.webp","assets/illustrations/pencil.webp"]; // sync-art: verified derivatives only
-const PHOTO_SHELL=[]; // synchronized from the local photo catalog
+const PHOTO_SHELL=["assets/example-photos/object-6620-753b.webp"]; // synchronized from the local photo catalog
 const urls=[...SHELL,...GENERATED_SHELL,...PHOTO_SHELL].map(p=>new URL(p,BASE).href);
 const allowed=new Set(urls);
 const indexURL=urls[0];

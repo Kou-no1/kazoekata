@@ -182,8 +182,29 @@
         "本",
         "作"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6620-753b.webp",
+        "kind": "scene",
+        "author": "Adbh266",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cinema_theatre_screen.jpg",
+        "sourceFile": "File:Cinema theatre screen.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Cinema_theatre_screen.jpg",
+        "masterWidth": 4160,
+        "masterHeight": 3120,
+        "originalSha256": "4b7c7fcd4b7f8cef6234047b22d73062659eb0f2490791beb5f2b63e835c696a",
+        "width": 320,
+        "height": 240,
+        "sha256": "39c7a8a57169165408bef51ae8daf15ea92028f01c249b9fdc4fce3ed4ccc049",
+        "reviewedAt": "2026-12-09",
+        "downloadedAt": "2026-12-09",
+        "review": "映画館のスクリーンという場面例。作品そのものの写真ではない。",
+        "sourceDescription": "映画館のスクリーンという場面例。作品そのものの写真ではない。",
+        "verification": "reviewed-source-page",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+      }
     },
     {
       "id": "object-30ab-30bb-30c3-30c8-30c6-30fc-30d7",
