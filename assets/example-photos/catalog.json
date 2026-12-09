@@ -1392,37 +1392,20 @@
       "counters": [
         "枚"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-6298-308a-7d19.webp",
-        "kind": "photo",
-        "author": "Dean Hochman",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Colored_paper_-_Flickr_-_Dean_Hochman.jpg",
-        "sourceFile": "File:Colored paper - Flickr - Dean Hochman.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Colored_paper_-_Flickr_-_Dean_Hochman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3172,
-        "masterHeight": 2275,
-        "originalSha256": "ce5f8cfe3f0848d9582235b0ece361001fd997b11964080dbcbf46b216368b72",
-        "width": 320,
-        "height": 230,
-        "sha256": "5aca866a8442221b7351bb5df122918a89e57018930bc77fafe119c085857600",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "色紙の実物候補。折り紙として適切か、正方形の紙かを目視確認。",
-        "sourceDescription": "colored paper",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      },
+      "status": "pending",
+      "photo": null,
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Origami_Paper.png",
           "sourceFile": "File:Origami Paper.png",
           "reviewedAt": "2026-12-09",
           "reason": "番号付きの図解で実物写真ではないため。"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Colored_paper_-_Flickr_-_Dean_Hochman.jpg",
+          "sourceFile": "File:Colored paper - Flickr - Dean Hochman.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "色紙の角の接写のみで、折り紙の全体・形状が確認できない。"
         }
       ]
     },
@@ -1465,9 +1448,11 @@
         "review": "料理を盛る前の空の皿。",
         "sourceDescription": "A plate with not food above.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "上から見た空の皿の輪郭が明瞭。"
       }
     },
     {
@@ -1497,9 +1482,12 @@
         "review": "歴史的な郵便切手の資料例。実物の撮影とは区別。",
         "sourceDescription": "The Penny Black was the world's first adhesive postage stamp used in a public postal system. It was issued in Britain on 1 May 1840, for official use from 6 May of that year.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "歴史的な郵便切手の資料画像。実写ではないため資料例と明記。",
+        "sceneType": "document"
       }
     },
     {
@@ -1571,9 +1559,11 @@
         "review": "薄切りの食パンの実物候補。",
         "sourceDescription": "Sandwich bread",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "薄切りの食パンの重なりが分かる。"
       }
     },
     {
@@ -1583,31 +1573,16 @@
         "枚",
         "張り"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30ab-30fc-30c6-30f3.webp",
-        "kind": "photo",
-        "author": "Retired Fineboy",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Curtains.jpg",
-        "sourceFile": "File:Curtains.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Curtains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3504,
-        "masterHeight": 4036,
-        "originalSha256": "2e361ecd25f29ba3c2015113b05e5488acb02e4037326bba94794ae4970518b0",
-        "width": 278,
-        "height": 320,
-        "sha256": "1cabfc016f6143478228af1b6c8c4bd3287948a9c560f46ac5ab06f743f6e774",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "窓に掛けられた布カーテンの実物候補。",
-        "sourceDescription": "Beautiful",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Curtains.jpg",
+          "sourceFile": "File:Curtains.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "装飾用留め具の接写で、カーテン全体が分からない。"
+        }
+      ]
     },
     {
       "id": "object-7d75-753b",
@@ -1626,31 +1601,16 @@
         "枚",
         "面"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-93e1.webp",
-        "kind": "photo",
-        "author": "David Ring",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Hand_mirror.jpg",
-        "sourceFile": "File:Hand mirror.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Hand_mirror.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 734,
-        "masterHeight": 1026,
-        "originalSha256": "2b92a1ac183b922df26beb78e916c643ebe1d8829288b535c7d338a4291007c4",
-        "width": 229,
-        "height": 320,
-        "sha256": "50a146a58f38d0d3213fc1603aa5ea5c294e13540da510d320a8b5868ccc244e",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "手鏡の形が分かる実物候補。",
-        "sourceDescription": "The description of the concept in this drawing is: Small mirrors set in frames which have projecting handles, used mainly at a dressing table. (AAT)",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Hand_mirror.jpg",
+          "sourceFile": "File:Hand mirror.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "手鏡の線画で、実物写真ではない。"
+        }
+      ]
     },
     {
       "id": "object-7b20",
@@ -1659,31 +1619,16 @@
         "枚",
         "蓋"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-7b20.webp",
-        "kind": "photo",
-        "author": "Asturio Cantabrio",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Sugegasa_ac_%281%29.jpg",
-        "sourceFile": "File:Sugegasa ac (1).jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Sugegasa_ac_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3049,
-        "masterHeight": 4049,
-        "originalSha256": "0ba5f33fb291a6f0f793479e40de5967e53a1576280ea840693afbaee5f35dd3",
-        "width": 241,
-        "height": 320,
-        "sha256": "3e4ecc9e3ab3cff345984a1cab9eda2f59d8d7728eb878cf854b3923b9d6043c",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "菅笠の実物候補。",
-        "sourceDescription": "大阪府大阪市東成区深江南の深江郷土資料館に展示されている菅笠。",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Sugegasa_ac_%281%29.jpg",
+          "sourceFile": "File:Sugegasa ac (1).jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "展示物は笠の装着用途を初見で判別しにくく、傘と混同しやすい。"
+        }
+      ]
     },
     {
       "id": "object-66f8-985e",
@@ -1724,9 +1669,11 @@
         "review": "床に広げた白いTシャツ。",
         "sourceDescription": "A classical T-shirt",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "広げたTシャツの全体を確認。"
       }
     },
     {
@@ -1778,9 +1725,11 @@
         "review": "畳の実物候補。",
         "sourceDescription": "Tatami",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "畳の縁と敷き方が判別可能。より明るい写真は改善候補。"
       }
     },
     {
@@ -1811,9 +1760,11 @@
         "review": "七夕の短冊の実物。",
         "sourceDescription": "",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "七夕の細長い紙が確認できる。文字は写真の一部であり採点に使わない。"
       }
     },
     {
@@ -1844,9 +1795,11 @@
         "review": "海苔の板状の実物。",
         "sourceDescription": "Nori , roasted sheets of seaweed used in Japanese cuisine for sushi . The smaller ones are already seasoned with sesame oil and spices.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "板状の海苔の形が明瞭。"
       }
     },
     {
@@ -1876,9 +1829,11 @@
         "review": "日本の干物の実物。",
         "sourceDescription": "Himono is dried fish in Japanese.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "干している魚の実物写真。複数の魚を含む。"
       }
     },
     {
@@ -1909,9 +1864,11 @@
         "review": "敷布団などの実物候補。",
         "sourceDescription": "Tatami and futon, Kappatengoku.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "畳の上に敷いた布団が確認できる。"
       }
     },
     {
@@ -1941,9 +1898,11 @@
         "review": "ざるそばの実物。",
         "sourceDescription": "愛知県岡崎市康生通東の「丸長」のざる蕎麦。",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "ざるに盛ったそばが明瞭。"
       }
     },
     {
@@ -2177,31 +2136,16 @@
       "counters": [
         "台"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30c6-30ec-30d3.webp",
-        "kind": "photo",
-        "author": "Bene Riobó",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Television.jpg",
-        "sourceFile": "File:Television.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Television.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4408,
-        "masterHeight": 2939,
-        "originalSha256": "2e4da67aec5ce459e280fdf14c09bc39e887b5295ebff986e1b3302ffd07f7af",
-        "width": 320,
-        "height": 213,
-        "sha256": "af1619e4fe280534aa0b6fc03c657a46c511c8179667ef447d60f47d3928208d",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "テレビ受像機の実物候補。画面内容は要確認。",
-        "sourceDescription": "Амерыканскі гурт «Television» на «NOS Primavera Sound» (2014, Порту).",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Television.jpg",
+          "sourceFile": "File:Television.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "同名の音楽バンドの写真で、テレビ受像機ではない。"
+        }
+      ]
     },
     {
       "id": "object-30d1-30bd-30b3-30f3",
@@ -2230,9 +2174,11 @@
         "review": "ノート型パソコンの実物候補。",
         "sourceDescription": "Laptop computer",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "ノート型パソコンの画面とキーボードを確認。画面表示の権利は公開前に確認。"
       }
     },
     {
@@ -2262,9 +2208,11 @@
         "review": "冷蔵庫の実物候補。",
         "sourceDescription": "撮影者：BehBeh 撮影日：2001年7月14日 カメラ：Olympusデジタルカメラ DL340 キャンピングトレーラー 撮影者本人がwikiに掲載。",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "扉を開いた冷蔵庫を確認。家庭用の全体写真へ改善の余地あり。"
       }
     },
     {
@@ -2294,9 +2242,11 @@
         "review": "グランドピアノの実物候補。",
         "sourceDescription": "Grand piano white classic Used across the globe For training and professional shows",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "鍵盤・脚・蓋の形が分かるピアノの実物。"
       }
     },
     {
@@ -2306,31 +2256,16 @@
         "台",
         "基"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30a8-30ec-30d9-30fc-30bf-30fc.webp",
-        "kind": "photo",
-        "author": "Seebeer",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Elevator.jpg",
-        "sourceFile": "File:Elevator.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Elevator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1600,
-        "masterHeight": 1200,
-        "originalSha256": "435793ee3ea395fbf54bb4ad6f85e46bd9f930e41a541c59018871c1a9ef7c53",
-        "width": 320,
-        "height": 240,
-        "sha256": "ae1677e4d3a191c809f2646df126dc8917989db033b9ab30b5cd73edd6b0a3fe",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "エレベーターの実物候補。",
-        "sourceDescription": "Elevator",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Elevator.jpg",
+          "sourceFile": "File:Elevator.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "港の荷役設備の写真で、建物内の昇降機ではない。"
+        }
+      ]
     },
     {
       "id": "object-30ab-30e1-30e9",
@@ -2381,9 +2316,11 @@
         "review": "そろばんの実物候補。",
         "sourceDescription": "A Japanese soroban . The rightmost 10 columns are showing the number 1234567890.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "そろばんの枠と珠を確認。"
       }
     },
     {
@@ -2414,9 +2351,11 @@
         "review": "机の実物候補。",
         "sourceDescription": "i built this desk, and modeled it off the Blue Dot Chicago Desk. The oriented strand board top was an idea that stemmed from a discussion with Paul Stockamore.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "机とその周囲の実物写真。机を対象とする。"
       }
     },
     {
@@ -2446,9 +2385,11 @@
         "review": "電話機の実物候補。",
         "sourceDescription": "telephone",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "受話器とボタンのある電話機が明瞭。"
       }
     },
     {
@@ -2479,9 +2420,11 @@
         "review": "ベッドの実物候補。",
         "sourceDescription": "Sleeping bed",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "展示されているベッドの実物。包装のない寝具写真は改善候補。"
       }
     },
     {
@@ -3023,9 +2966,11 @@
         "review": "犬の実物候補。",
         "sourceDescription": "A yellow labrador retriver dog with pink nose. Photo taken by en:User:Elf October 2004 in Turlock, California at the Nunes Agility Field. Originally uploaded to the English wikipedia.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "犬1匹の全身が明瞭。"
       }
     },
     {
@@ -3055,9 +3000,11 @@
         "review": "ニホンメダカ。",
         "sourceDescription": "東山動植物園の「世界のメダカ館」に展示されてるニホンメダカ（ Oryzias latipes ）。",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "水槽内のニホンメダカを確認。複数個体。"
       }
     },
     {
@@ -3087,9 +3034,11 @@
         "review": "金魚の実物候補。",
         "sourceDescription": "Carassius auratus auratus boqueando en la superficie",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "水面にいる金魚を確認。複数個体。"
       }
     },
     {
@@ -3128,9 +3077,11 @@
         "review": "日本のカブトムシ。",
         "sourceDescription": "カブトムシ.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "枝にいるカブトムシの実物。より明るい全身写真へ改善の余地あり。"
       }
     },
     {
@@ -3139,31 +3090,16 @@
       "counters": [
         "匹"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30ab-30a8-30eb.webp",
-        "kind": "photo",
-        "author": "Richard Bartz, Munich Makro Freak",
-        "license": "CC BY-SA 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
-        "source": "https://commons.wikimedia.org/wiki/File:Rana_temporaria.jpg",
-        "sourceFile": "File:Rana temporaria.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Rana_temporaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2000,
-        "masterHeight": 1200,
-        "originalSha256": "ac185779ff2adb6a45cbb4c911ea489fd28b7c2f49f26ed7d1452376c8f47aee",
-        "width": 320,
-        "height": 192,
-        "sha256": "d854bda94576b1477bba0cea1b5d140e85dbef77e73f812f5cb810f761cbb7f4",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "カエルの実物候補。",
-        "sourceDescription": "Common Frogs ( Rana temporaria ) also known as European Common Frogs.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Rana_temporaria.jpg",
+          "sourceFile": "File:Rana temporaria.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "2匹が繁殖行動中の場面で、単独の全体写真として不適切。"
+        }
+      ]
     },
     {
       "id": "object-30d8-30d3",
@@ -3171,31 +3107,16 @@
       "counters": [
         "匹"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30d8-30d3.webp",
-        "kind": "photo",
-        "author": "Sharunas Jurevic",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Grass_Snake.jpg",
-        "sourceFile": "File:Grass Snake.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Grass_Snake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3648,
-        "masterHeight": 2736,
-        "originalSha256": "f60a220379e8e995027a6820b73e1c99159f7184064d3fb697f5283a758eb86a",
-        "width": 320,
-        "height": 240,
-        "sha256": "0ffa8fb9cc9a14e62c5752f02dc29d36c25d598956868ef1174b1401f6e09498",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "ヘビの実物候補。",
-        "sourceDescription": "The grass snake (Natrix natrix) crossing the road in the forest, Lithuania.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Grass_Snake.jpg",
+          "sourceFile": "File:Grass Snake.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "対象が画面内で小さく、サムネイルでは判別しにくい。"
+        }
+      ]
     },
     {
       "id": "object-30a4-30ab",
@@ -3225,9 +3146,11 @@
         "review": "イカの実物候補。",
         "sourceDescription": "Common squid from the Belgian continental shelf. Picture taken in the lab on board of the RV Belgica , of a live specimen to preserve colour and structure of chromophores. Mantle: length= 138 mm, width= 39 mm.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "イカの胴体と腕が明瞭な標本写真。"
       }
     },
     {
@@ -3247,31 +3170,16 @@
         "匹",
         "尾"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-9b5a.webp",
-        "kind": "photo",
-        "author": "USFWS",
-        "license": "PD",
-        "licenseUrl": "",
-        "source": "https://commons.wikimedia.org/wiki/File:Common_carp.jpg",
-        "sourceFile": "File:Common carp.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Common_carp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 914,
-        "masterHeight": 394,
-        "originalSha256": "905e723054bda5e38f4e97a4a2bf101e8a7322202a9318813be7ed0d6d3c996e",
-        "width": 320,
-        "height": 138,
-        "sha256": "4c262f280abc32bc2d560b6c0ac674eff4cd046c9b3824f76991fc47b48a7ba1",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "魚の実物候補。",
-        "sourceDescription": "Common carp ( Cyprinus carpio ). Public domain image from USFWS . Created by Duane Raver.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Common_carp.jpg",
+          "sourceFile": "File:Common carp.jpg",
+          "reviewedAt": "2026-12-09",
+          "reason": "コイの図版で、実物写真ではない。"
+        }
+      ]
     },
     {
       "id": "object-30a6-30b5-30ae",
@@ -3301,9 +3209,11 @@
         "review": "ウサギの実物候補。",
         "sourceDescription": "European rabbit ( Oryctolagus cuniculus ) in Austin's Ferry, Tasmania, Australia",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "ウサギ1匹の全身が明瞭。"
       }
     },
     {
@@ -3344,9 +3254,11 @@
         "review": "カニの実物候補。",
         "sourceDescription": "Common shore crab from the Belgian coastal waters (Westdiep) on board of RV Belgica. Carapace width: 6.2 cm Lab image.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "カニの甲羅と脚、はさみが明瞭な標本写真。"
       }
     },
     {
@@ -3430,9 +3342,11 @@
         "review": "スズメの実物候補。",
         "sourceDescription": "A Eurasian Tree Sparrow in Rumia , Poland",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "枝にとまるスズメの実物。"
       }
     },
     {
@@ -3462,9 +3376,11 @@
         "review": "ニワトリの実物候補。",
         "sourceDescription": "A rooster and a hen roosting together.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "雌雄のニワトリが明瞭。複数個体。"
       }
     },
     {
@@ -3503,9 +3419,11 @@
         "review": "フクロウの実物候補。",
         "sourceDescription": "Taken In the uk",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "翼を広げるフクロウが明瞭。"
       }
     },
     {

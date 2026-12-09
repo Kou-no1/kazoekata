@@ -136,6 +136,7 @@ def main():
     index={i["name"]:i for i in catalog["items"]}
     errors=[];added=0
     for s in selected:
+        if s["reviewStatus"]=="blocked": continue
         if s["kind"] not in {"photo","scene"}: raise ValueError("Unsupported asset kind")
         if s["reviewStatus"]=="candidate":
             if not s.get("strictMetadata") or s.get("visualReview")!="pending" or s.get("licenseHint")!="api": raise ValueError("Candidate must require API metadata and visual review")

@@ -66,8 +66,9 @@
     "licenseHint": "CC BY-SA 2.5",
     "authorHint": "Thegreenj",
     "kind": "photo",
-    "reviewStatus": "source-reviewed",
-    "reviewedAt": "2026-12-09"
+    "reviewStatus": "blocked",
+    "reviewedAt": "2026-12-09",
+    "blockedReason": "代替素材のライセンス不一致。旧登録画像を保持。"
   },
   {
     "name": "ギター",
@@ -556,10 +557,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "Dean Hochman",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "色紙の角の接写のみで、折り紙の全体・形状が確認できない。"
   },
   {
     "name": "写真",
@@ -568,10 +570,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "ファイルが存在しない"
   },
   {
     "name": "皿",
@@ -604,10 +607,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "ファイルが存在しない"
   },
   {
     "name": "切った食パン",
@@ -628,10 +632,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "装飾用留め具の接写で、カーテン全体が分からない。"
   },
   {
     "name": "絵画",
@@ -640,10 +645,11 @@
     "kind": "scene",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "原本が20MB上限を超える"
   },
   {
     "name": "鏡",
@@ -652,10 +658,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "手鏡の線画で、実物写真ではない。"
   },
   {
     "name": "笠",
@@ -664,10 +671,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "展示物は笠の装着用途を初見で判別しにくく、傘と混同しやすい。"
   },
   {
     "name": "書類",
@@ -676,10 +684,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "ファイルが存在しない"
   },
   {
     "name": "シャツ",
@@ -700,10 +709,11 @@
     "kind": "scene",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "作者情報なし"
   },
   {
     "name": "田んぼ",
@@ -712,10 +722,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "ファイルが存在しない"
   },
   {
     "name": "畳",
@@ -796,10 +807,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "許容ライセンス外（GFDL）"
   },
   {
     "name": "犬",
@@ -844,10 +856,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "許容ライセンス外（GFDL）"
   },
   {
     "name": "カブトムシ",
@@ -868,10 +881,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "2匹が繁殖行動中の場面で、単独の全体写真として不適切。"
   },
   {
     "name": "ヘビ",
@@ -880,10 +894,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "対象が画面内で小さく、サムネイルでは判別しにくい。"
   },
   {
     "name": "イカ",
@@ -904,10 +919,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "別ファイルへのリダイレクト"
   },
   {
     "name": "魚",
@@ -916,10 +932,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "コイの図版で、実物写真ではない。"
   },
   {
     "name": "ウサギ",
@@ -940,10 +957,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "作者情報なし"
   },
   {
     "name": "カニ",
@@ -988,10 +1006,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "ファイルが存在しない"
   },
   {
     "name": "フクロウ",
@@ -1012,10 +1031,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "作者情報なし"
   },
   {
     "name": "自転車",
@@ -1024,10 +1044,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "別ファイルへのリダイレクト"
   },
   {
     "name": "自動車",
@@ -1036,10 +1057,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "ファイルが存在しない"
   },
   {
     "name": "テレビ",
@@ -1048,10 +1070,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "同名の音楽バンドの写真で、テレビ受像機ではない。"
   },
   {
     "name": "パソコン",
@@ -1096,10 +1119,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "港の荷役設備の写真で、建物内の昇降機ではない。"
   },
   {
     "name": "カメラ",
@@ -1108,10 +1132,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "別ファイルへのリダイレクト"
   },
   {
     "name": "コンピューター",
@@ -1120,10 +1145,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "ファイルが存在しない"
   },
   {
     "name": "そろばん",
@@ -1168,6 +1194,102 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-09",
+    "visualReview": "pending",
+    "strictMetadata": true
+  },
+  {
+    "name": "カーテン",
+    "file": "File:Window with red curtains.jpg",
+    "review": "窓に掛かった赤いカーテン。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "محمد بوعلام عصامي",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-09",
+    "visualReview": "pending",
+    "strictMetadata": true
+  },
+  {
+    "name": "鏡",
+    "file": "File:Handspiegel Bader vorn.jpg",
+    "review": "手鏡の表面の写真。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-09",
+    "visualReview": "pending",
+    "strictMetadata": true
+  },
+  {
+    "name": "笠",
+    "file": "File:TaroTokyo-2012-HenroGasa-IMG 0437.jpg",
+    "review": "遍路笠の実物候補。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-09",
+    "visualReview": "pending",
+    "strictMetadata": true
+  },
+  {
+    "name": "テレビ",
+    "file": "File:Televisor LCD.JPG",
+    "review": "液晶テレビ受像機の写真候補。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-09",
+    "visualReview": "pending",
+    "strictMetadata": true
+  },
+  {
+    "name": "エレベーター",
+    "file": "File:Elevator to community centers in TRA Qidu Station 20181027.jpg",
+    "review": "建物用エレベーターの入口の写真候補。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-09",
+    "visualReview": "pending",
+    "strictMetadata": true
+  },
+  {
+    "name": "カエル",
+    "file": "File:Common frog rana temporaria.jpg",
+    "review": "単独のカエルの写真候補。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Charles J. Sharp",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-09",
+    "visualReview": "pending",
+    "strictMetadata": true
+  },
+  {
+    "name": "ヘビ",
+    "file": "File:Grass snake (Natrix natrix).jpg",
+    "review": "とぐろを巻くヘビの写真候補。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Forza1000",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-09",
+    "visualReview": "pending",
+    "strictMetadata": true
+  },
+  {
+    "name": "書類",
+    "file": "File:Stacks of printed documents.jpg",
+    "review": "印刷された書類のまとまり。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Maggie McCain",
     "reviewStatus": "candidate",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",

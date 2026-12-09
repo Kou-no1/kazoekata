@@ -87,7 +87,7 @@ function exampleThumb(name,large=false){
 }
 function exampleCard(name,from){
  const p=photoOf(name),fallback=name==="鉛筆"||name==="りんご";
- return '<a class="example-card" href="'+objectLink(name,from)+'" data-object-name="'+esc(name)+'" aria-label="'+esc(name+'の数え方を見る')+'">'+exampleThumb(name)+'<span class="example-name">'+exRub(name)+(p?.kind==="scene"?'<small class="example-kind">'+(name==="はがき"?"資料例":"場面例")+'</small>':!p&&fallback?'<span class="example-kind">イラスト</span>':'')+'</span></a>';
+ return '<a class="example-card" href="'+objectLink(name,from)+'" data-object-name="'+esc(name)+'" aria-label="'+esc(name+'の数え方を見る')+'">'+exampleThumb(name)+'<span class="example-name">'+exRub(name)+(p?.kind==="scene"?'<small class="example-kind">'+((name==="はがき"||p.sceneType==="document")?"資料例":"場面例")+'</small>':!p&&fallback?'<span class="example-kind">イラスト</span>':'')+'</span></a>';
 }
 function photoCredit(p){
  const license=p.licenseUrl?'<a href="'+esc(p.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(p.license)+'</a>':esc(p.license);
@@ -99,7 +99,7 @@ function objectPage(hash){
  const p=photoOf(name);
  const back=labels.includes(from)?jump(from):"#book";
  const safety=name==="紙巻きたばこ"?'<p class="small muted">たばこは健康を害するものだよ。数え方を知るための資料で、使うことをすすめるものではないよ。</p>':name==="刀剣"?'<p class="small muted">博物館などの展示で見られる歴史資料の例だよ。危ないので実物にさわらないでね。</p>':"";
- return '<a class="breadcrumb" href="'+back+'">← もとの ずかんへ</a><article class="object-page"><div class="object-hero">'+exampleThumb(name,true)+'<div><h1>'+exRub(name)+'</h1><p>'+(p?(p.kind==="scene"?(name==="はがき"?"むかしの はがきの 資料だよ。":"この画像は 場面の れいだよ。"):"ほんものの 写真だよ。"):(name==="鉛筆"||name==="りんご"?"これは 生成イラストだよ。写真は 準備中。":"写真は 準備中だよ。"))+'</p>'+(p?.kind==="scene"?'<p class="small muted">'+esc(p.review)+'</p>':'')+safety+speechButton(exampleKana[name]||name)+'</div></div><h2>どんな かぞえかたが あるかな？</h2><div class="object-counters">'+labels.map(label=>'<a class="object-counter-card" href="'+jump(label)+'"><strong>'+counter(label)+'</strong><span>'+esc(by[label].readings[0].split("/")[0])+'</span><small>くわしく みる →</small></a>').join("")+'</div><p class="small muted">かたちや ばめんによって、数え方が かわることも あるよ。</p>'+(p?photoCredit(p):"")+'</article>';
+ return '<a class="breadcrumb" href="'+back+'">← もとの ずかんへ</a><article class="object-page"><div class="object-hero">'+exampleThumb(name,true)+'<div><h1>'+exRub(name)+'</h1><p>'+(p?(p.kind==="scene"?(name==="はがき"?"むかしの はがきの 資料だよ。":p.sceneType==="document"?"むかしの ものの 資料だよ。":"この画像は 場面の れいだよ。"):"ほんものの 写真だよ。"):(name==="鉛筆"||name==="りんご"?"これは 生成イラストだよ。写真は 準備中。":"写真は 準備中だよ。"))+'</p>'+(p?.kind==="scene"?'<p class="small muted">'+esc(p.review)+'</p>':'')+safety+speechButton(exampleKana[name]||name)+'</div></div><h2>どんな かぞえかたが あるかな？</h2><div class="object-counters">'+labels.map(label=>'<a class="object-counter-card" href="'+jump(label)+'"><strong>'+counter(label)+'</strong><span>'+esc(by[label].readings[0].split("/")[0])+'</span><small>くわしく みる →</small></a>').join("")+'</div><p class="small muted">かたちや ばめんによって、数え方が かわることも あるよ。</p>'+(p?photoCredit(p):"")+'</article>';
 }
 function photoCredits(){
  const photos=Object.entries(photoMap);
