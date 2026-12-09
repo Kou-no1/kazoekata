@@ -1,0 +1,137 @@
+"""Import only explicitly selected, source-reviewed Wikimedia Commons photographs.
+
+No runtime third-party requests. All output is local, stripped of EXIF, and attributed.
+No automatic search or automatic approval of unrelated images.
+"""
+import datetime, hashlib, html, io, json, re, time, urllib.parse, urllib.request
+from pathlib import Path
+from PIL import Image, ImageOps
+
+ROOT=Path(__file__).resolve().parent.parent
+DIR=ROOT/"assets/example-photos"
+CATALOG=DIR/"catalog.json"
+SELECTED=DIR/"selected-sources.json"
+AGENT="Manabitane-Kazoekata/2.7 (educational thumbnail preparation; https://github.com/Kou-no1/kazoekata)"
+DATE=datetime.date.today().isoformat()
+def fetch(url,limit=20_000_000):
+    u=urllib.parse.urlsplit(url)
+    if u.scheme!="https" or u.hostname not in {"commons.wikimedia.org","upload.wikimedia.org"}:
+        raise ValueError("Unexpected host")
+    for attempt in range(3):
+        try:
+            req=urllib.request.Request(url,headers={"User-Agent":AGENT,"Accept":"*/*"})
+            with urllib.request.urlopen(req,timeout=25) as res:
+                host=urllib.parse.urlsplit(res.geturl()).hostname
+                if host not in {"commons.wikimedia.org","upload.wikimedia.org"}: raise ValueError("Redirect host")
+                data=res.read(limit+1)
+                if len(data)>limit: raise ValueError("Too large")
+                return data
+        except Exception:
+            if attempt==2: raise
+            time.sleep(2*(attempt+1))
+def text(value):
+    return " ".join(html.unescape(re.sub(r"<[^>]+>"," ",value or "")).split())
+def canon_license(s):
+    s=text(s).strip().lower()
+    if "noncommercial" in s or "-nc" in s or "no derivatives" in s or "-nd" in s: return None
+    if s in {"public domain","pd"}: return "PD"
+    if s in {"cc0","cc0 1.0","cc zero"}: return "CC0"
+    m=re.fullmatch(r"cc by(-sa)? (2\.0|2\.5|3\.0|4\.0)",s)
+    return ("CC BY-SA " if m and m[1] else "CC BY ")+m[2] if m else None
+def license_url(license):
+    if license=="PD": return ""
+    if license=="CC0": return "https://creativecommons.org/publicdomain/zero/1.0/"
+    bits=license.split(" ")
+    return "https://creativecommons.org/licenses/"+bits[1].lower()+"/"+bits[2]+"/"
+def wikimedia_meta(file):
+    q=urllib.parse.urlencode({"action":"query","format":"json","formatversion":"2","titles":file,"prop":"imageinfo","iiprop":"url|size|mime|sha1|extmetadata","redirects":"1"})
+    obj=json.loads(fetch("https://commons.wikimedia.org/w/api.php?"+q,4_000_000))
+    p=obj["query"]["pages"][0]
+    if p.get("missing") or not p.get("imageinfo"): raise ValueError("Missing file "+file)
+    if p["title"].replace("_"," ")!=file.replace("_"," "): raise ValueError("Unexpected redirect")
+    i=p["imageinfo"][0]
+    m=i.get("extmetadata",{})
+    def val(key): return m.get(key,{}).get("value","")
+    lic=canon_license(val("LicenseShortName"))
+    if not lic: raise ValueError("Unsupported license "+text(val("LicenseShortName")))
+    if i.get("mime") not in {"image/jpeg","image/png"}: raise ValueError("Not a raster source")
+    return i,lic,text(val("Artist")),text(val("ImageDescription"))
+def direct_url(file):
+    # Wikimedia original file path from the explicitly reviewed Commons title.
+    filename=file.removeprefix("File:").replace(" ","_")
+    digest=hashlib.md5(filename.encode("utf-8")).hexdigest()
+    return "https://upload.wikimedia.org/wikipedia/commons/"+digest[0]+"/"+digest[:2]+"/"+urllib.parse.quote(filename,safe="")
+def import_one(item,source):
+    expected=source["licenseHint"]
+    if not canon_license(expected): raise ValueError("Unapproved license")
+    try:
+        i,lic,author,desc=wikimedia_meta(source["file"])
+        if lic!=expected: raise ValueError("License mismatch: "+str(lic)+" vs "+expected)
+        if not author: author=source["authorHint"]
+        if not author: raise ValueError("Author missing")
+        url=i["url"]
+        original=fetch(url)
+        # Wikimedia exposes SHA-1 in base 36.
+        raw_sha1=i.get("sha1","")
+        if raw_sha1 and int(hashlib.sha1(original).hexdigest(),16)!=int(raw_sha1,36): raise ValueError("Original checksum mismatch")
+        method="commons-api-and-reviewed-source"
+    except (urllib.error.URLError,TimeoutError) as e:
+        # Do not infer a license. The exact source page and license were already reviewed
+        # and recorded in selected-sources.json. If the API itself is unreachable, the
+        # known original URL may still be retrieved. Label that verification level.
+        lic=expected;author=source["authorHint"];desc=source["review"]
+        url=direct_url(source["file"])
+        original=fetch(url)
+        method="reviewed-source-page"
+    image=ImageOps.exif_transpose(Image.open(io.BytesIO(original)))
+    if image.format not in {None,"JPEG","PNG"}: raise ValueError("Unexpected image format")
+    if image.width<160 or image.height<100: raise ValueError("Image too small")
+    original_width,original_height=image.size
+    # preserve the original composition; contain on neutral background in CSS.
+    image=image.convert("RGB")
+    image.thumbnail((320,320),Image.Resampling.LANCZOS)
+    path="assets/example-photos/"+item["id"]+".webp"
+    output=ROOT/path
+    buf=io.BytesIO();image.save(buf,format="WEBP",quality=78,method=6)
+    data=buf.getvalue()
+    if len(data)>100000: raise ValueError("Thumbnail too large")
+    output.write_bytes(data)
+    return {
+      "path":path,"kind":source["kind"],"author":author,"license":lic,"licenseUrl":license_url(lic),
+      "source":"https://commons.wikimedia.org/wiki/"+urllib.parse.quote(source["file"].replace(" ","_"),safe=":"),
+      "sourceFile":source["file"],"originalUrl":url,"masterWidth":original_width,"masterHeight":original_height,
+      "originalSha256":hashlib.sha256(original).hexdigest(),"width":image.width,"height":image.height,
+      "sha256":hashlib.sha256(data).hexdigest(),"reviewedAt":source["reviewedAt"],"downloadedAt":DATE,
+      "review":source["review"],"sourceDescription":desc[:500],"verification":method,
+      "changes":"EXIF orientation, proportional resize, WebP conversion; no crop; attribution and original license retained"
+    }
+def sync(catalog):
+    photos={i["name"]:i["photo"] for i in catalog["items"] if i["status"]=="registered"}
+    (ROOT/"example-photos.js").write_text("/* Generated from the example photo catalog; only registered local assets. */\nwindow.EXAMPLE_PHOTOS="+json.dumps(photos,ensure_ascii=False,separators=(",",":"))+";\n",encoding="utf-8")
+    CATALOG.write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    sw=ROOT/"sw.js";s=sw.read_text(encoding="utf-8")
+    s=re.sub(r"const PHOTO_SHELL=\[[^\n]*\];","const PHOTO_SHELL="+json.dumps([p["path"] for p in photos.values()],separators=(",",":"))+";",s)
+    # Cache must change whenever photo bundle changes.
+    digest=hashlib.sha256(json.dumps(photos,ensure_ascii=False,sort_keys=True).encode("utf-8")).hexdigest()[:10]
+    s=re.sub(r'const VERSION="[^"]+";',f'const VERSION="2.7.0-photos-{digest}";',s)
+    sw.write_text(s,encoding="utf-8")
+def main():
+    catalog=json.loads(CATALOG.read_text(encoding="utf-8"))
+    selected=json.loads(SELECTED.read_text(encoding="utf-8"))
+    index={i["name"]:i for i in catalog["items"]}
+    errors=[];added=0
+    for s in selected:
+        if s["reviewStatus"]!="source-reviewed" or s["kind"] not in {"photo","scene"}: raise ValueError("Unreviewed source")
+        item=index[s["name"]]
+        if item["status"]=="registered": continue
+        try:
+            p=import_one(item,s);item["photo"]=p;item["status"]="registered";added+=1
+            print("OK",s["name"],p["license"],p["verification"],flush=True)
+        except Exception as e:
+            errors.append({"name":s["name"],"error":str(e)[:250]});print("PENDING",s["name"],str(e)[:250],flush=True)
+        time.sleep(.4)
+    if added: sync(catalog)
+    report={"registered":sum(i["status"]=="registered" for i in catalog["items"]),"added":added,"pending":sum(i["status"]=="pending" for i in catalog["items"]),"errors":errors}
+    (ROOT/"photo-import-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    print(json.dumps(report,ensure_ascii=False),flush=True)
+if __name__=="__main__":main()
