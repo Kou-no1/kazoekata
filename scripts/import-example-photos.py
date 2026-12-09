@@ -126,7 +126,7 @@ def main():
     for s in selected:
         if s["reviewStatus"]!="source-reviewed" or s["kind"] not in {"photo","scene"}: raise ValueError("Unreviewed source")
         item=index[s["name"]]
-        if item["status"]=="registered": continue
+        if item["status"]=="registered" and item["photo"]["sourceFile"]==s["file"]: continue
         try:
             p=import_one(item,s);item["photo"]=p;item["status"]="registered";added+=1
             print("OK",s["name"],p["license"],p["verification"],flush=True)
