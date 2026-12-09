@@ -44,6 +44,13 @@ const server=http.createServer((req,res)=>{
    await page.goto(url+"#scene/0");await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();assert.ok((await page.locator(".scene-reading").innerText()).includes("いっぴき"));
    await page.locator(".scene-choice[data-scene-index='2']").click();assert.equal(await page.locator("#sceneAnswer").count(),0);await page.locator("#sceneReveal").click();assert.ok((await page.locator(".scene-reading").innerText()).includes("ひときれ"));
    await page.goto(url+"#mission/pencil");await page.locator(".mission-hero .generated-art").waitFor({state:"attached"});await page.waitForFunction(()=>document.querySelector(".mission-hero .generated-art")?.parentElement.classList.contains("art-loaded"));await page.locator("#missionReveal").click();assert.ok((await page.locator(".mission-reading").innerText()).includes("いっぽん"));await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("1 / 12"));
+   await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();
+   assert.equal(await page.locator(".example-card").count(),33);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"example cards overflow "+width);
+   const objectBoxes=await page.locator(".example-card").evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
+   assert.ok(objectBoxes.every(b=>b.w>=47.5&&b.h>=47.5),"example target sizes");
+   const photoCount=await page.locator(".example-card .object-photo").count();if(photoCount){await page.locator(".example-card .object-photo").first().scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.querySelector(".example-card .object-photo")?.naturalWidth>0)}
+   await page.screenshot({path:path.join(target,width+"x"+height+"-example-cards.png"),fullPage:true});
+   await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();assert.ok((await page.locator(".object-page h1").innerText()).includes("鉛筆"));await page.locator(".breadcrumb").click();await page.locator(".example-card").first().waitFor();
    await page.goto(url+"#reading");await page.locator(".lab-number[data-lab-number='3']").click();
    assert.equal(await page.locator(".lab-reading").textContent(),"さんぼん");
    assert.equal(await page.locator(".lab-number[data-lab-number='3']").getAttribute("aria-pressed"),"true");
@@ -55,6 +62,8 @@ const server=http.createServer((req,res)=>{
    await page.locator("#next").click();await page.locator(".choice").first().waitFor();
    assert.ok((await page.locator(".progressrow").innerText()).includes("2 / 10"));
    await page.goto(url+"#book");await page.locator(".entry").first().waitFor();assert.equal(await page.locator(".entry").count(),148);
+   await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();assert.equal(await page.locator(".example-card").count(),33);
+   await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();if(await page.locator(".object-page .object-photo").count())await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);
    await page.goto(url+"#compare");await page.locator(".comparecard").first().waitFor();assert.equal(await page.locator(".comparecard").count(),35);
    await page.goto(url+"#scene/0");await page.locator(".scene-choice[data-scene-index='1']").click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();
    assert.ok((await page.locator(".scene-progress").innerText()).includes("3 / 87"));
@@ -69,7 +78,7 @@ const server=http.createServer((req,res)=>{
   }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
-  await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallbackContext.close();
+  await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallbackContext.close();
   assert.deepEqual(errors,[],"browser exceptions");
  }finally{if(browser)await browser.close();server.close()}
 })().catch(error=>{console.error(error);process.exitCode=1});

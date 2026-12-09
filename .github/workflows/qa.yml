@@ -4,6 +4,7 @@ on:
     branches:
       - main
       - rebuild/master-v2.3-kazoekata
+      - rebuild/example-photo-cards
   workflow_dispatch:
 permissions:
   contents: read

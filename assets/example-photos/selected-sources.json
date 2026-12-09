@@ -1,0 +1,122 @@
+[
+  {
+    "name": "鉛筆",
+    "file": "File:Yellow Faber Castell 2B pencil side no logo.jpg",
+    "review": "鉛筆の全体、ロゴなしの撮影写真",
+    "licenseHint": "CC0",
+    "authorHint": "999real",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "りんご",
+    "file": "File:Redapple.jpg",
+    "review": "赤いリンゴの写真",
+    "licenseHint": "PD",
+    "authorHint": "Roma05082010",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "木",
+    "file": "File:Arbre seul 1.jpg",
+    "review": "独立して生えている木の写真",
+    "licenseHint": "CC BY-SA 4.0",
+    "authorHint": "Philippe Alès",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "バナナ",
+    "file": "File:Banana Bunch.jpg",
+    "review": "バナナのまとまりの写真。写真の個数は採点しない。",
+    "licenseHint": "CC BY 4.0",
+    "authorHint": "Anish Sheela",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "きゅうり",
+    "file": "File:Cucumber fresh from harvest.jpg",
+    "review": "収穫したキュウリの写真",
+    "licenseHint": "CC0",
+    "authorHint": "Iyinolamercy",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "ストロー",
+    "file": "File:DrinkingStraws.jpg",
+    "review": "飲料用ストローの写真",
+    "licenseHint": "PD",
+    "authorHint": "Athen Ananda / Xanthine Complex",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "カセットテープ",
+    "file": "File:Compact Cassette tape.jpg",
+    "review": "コンパクトカセット実物",
+    "licenseHint": "CC BY-SA 3.0",
+    "authorHint": "Rumlin",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "ギター",
+    "file": "File:Acoustic guitar.jpg",
+    "review": "アコースティックギターの写真",
+    "licenseHint": "PD",
+    "authorHint": "Massimo Giuliani",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "ネクタイ",
+    "file": "File:NECKTIE.jpg",
+    "review": "着用しているネクタイの接写",
+    "licenseHint": "CC BY-SA 4.0",
+    "authorHint": "Maskedbob",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "バイオリン",
+    "file": "File:Violín.jpg",
+    "review": "バイオリンの写真",
+    "licenseHint": "CC BY-SA 3.0",
+    "authorHint": "Azfajodan",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "はさみ",
+    "file": "File:Common Desktop Scissors.JPG",
+    "review": "日常用のはさみの写真",
+    "licenseHint": "CC BY-SA 4.0",
+    "authorHint": "Zul32",
+    "kind": "photo",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "name": "映画",
+    "file": "File:Cinema theatre screen.jpg",
+    "review": "映画館のスクリーンという場面例。作品そのものの写真ではない。",
+    "licenseHint": "CC BY-SA 3.0",
+    "authorHint": "Adbh266",
+    "kind": "scene",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-09"
+  }
+]

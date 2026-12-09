@@ -17,7 +17,7 @@ async function runPwaTests(manifest,worker,exists,check,URLImpl){
  check(manifest.scope==="./"&&manifest.start_url==="./#home","relative manifest scope");
  check(manifest.display==="standalone","standalone");
  for(const icon of manifest.icons)check(exists(icon.src),"icon "+icon.src);
- const required=["index.html","style.css","data.js","questions.js","illustrations.js","app.js","pwa.js","manifest.webmanifest","favicon.svg","icons/icon-192.png","icons/icon-512.png",...JSON.parse(worker.match(/const GENERATED_SHELL=(\[[^\n]*\]);/)?.[1]||"[]")];
+ const required=["index.html","style.css","data.js","questions.js","illustrations.js","example-photos.js","app.js","pwa.js","manifest.webmanifest","favicon.svg","icons/icon-192.png","icons/icon-512.png",...JSON.parse(worker.match(/const GENERATED_SHELL=(\[[^\n]*\]);/)?.[1]||"[]"),...JSON.parse(worker.match(/const PHOTO_SHELL=(\[[^\n]*\]);/)?.[1]||"[]")];
  for(const p of required)check(exists(p),"asset "+p);
  failInstall=true;let rejected=false;try{await dispatch("install")}catch{rejected=true}
  check(rejected&&names.has(old)&&names.has(unrelated)&&names.size===2,"failed installation preserves existing caches");
