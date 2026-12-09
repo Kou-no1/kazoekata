@@ -1242,10 +1242,11 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-09",
     "visualReview": "pending",
-    "strictMetadata": true
+    "strictMetadata": true,
+    "blockedReason": "受像機は正しいが放送映像が画面に写るため、権利確認済みの本体のみの写真へ変更する。"
   },
   {
     "name": "エレベーター",

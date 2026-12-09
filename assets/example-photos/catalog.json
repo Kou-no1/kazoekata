@@ -1594,9 +1594,11 @@
         "review": "窓に掛かった赤いカーテン。",
         "sourceDescription": "window with red curtains",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "窓に掛かった赤い布カーテンの形が明瞭。"
       },
       "rejectedSources": [
         {
@@ -1645,9 +1647,11 @@
         "review": "手鏡の表面の写真。",
         "sourceDescription": "Handspiegel 50 Jahre Bader-Katalog (Vorderseite)",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "手鏡の枠・反射面・柄が分かる実物写真。"
       },
       "rejectedSources": [
         {
@@ -1686,9 +1690,11 @@
         "review": "遍路笠の実物候補。",
         "sourceDescription": "お遍路で使用する笠を上から撮影。",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "伝統的な編み笠の形が明瞭。写真内の文字は採点対象としない。"
       },
       "rejectedSources": [
         {
@@ -1728,9 +1734,11 @@
         "review": "印刷された書類のまとまり。",
         "sourceDescription": "Stacks of printed documents from an eighteenth century printing press.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "印刷された紙のまとまりが確認できる実物写真。明るい簡潔な構図は改善候補。"
       }
     },
     {
@@ -2228,37 +2236,20 @@
       "counters": [
         "台"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30c6-30ec-30d3.webp",
-        "kind": "photo",
-        "author": "ShaliPuga",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Televisor_LCD.JPG",
-        "sourceFile": "File:Televisor LCD.JPG",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Televisor_LCD.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 478,
-        "masterHeight": 346,
-        "originalSha256": "d243167010ee43c97fd6e9fed07eaea235882140d1bb6f45050242459e34d426",
-        "width": 320,
-        "height": 232,
-        "sha256": "b739110644884127c60cccb0f9bbccd54d1b3fafc26b8f58d4b21ff1bff3a9b4",
-        "reviewedAt": "2026-12-09",
-        "downloadedAt": "2026-12-09",
-        "review": "液晶テレビ受像機の写真候補。",
-        "sourceDescription": "Gran calidad y extrafina comparado con las antiguas televisores domesticas",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      },
+      "status": "pending",
+      "photo": null,
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Television.jpg",
           "sourceFile": "File:Television.jpg",
           "reviewedAt": "2026-12-09",
           "reason": "同名の音楽バンドの写真で、テレビ受像機ではない。"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Televisor_LCD.JPG",
+          "sourceFile": "File:Televisor LCD.JPG",
+          "reviewedAt": "2026-12-09",
+          "reason": "受像機は正しいが放送映像が画面に写るため、権利確認済みの本体のみの写真へ変更する。"
         }
       ]
     },
@@ -2392,9 +2383,11 @@
         "review": "建物用エレベーターの入口の写真候補。",
         "sourceDescription": "​臺灣鐵路管理局七堵車站1樓，通往正明里里民活動中心與正光里里民活動中心的電梯。",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "建物内のエレベーター入口、扉と階数表示が分かる。"
       },
       "rejectedSources": [
         {
@@ -3249,9 +3242,11 @@
         "review": "単独のカエルの写真候補。",
         "sourceDescription": "Common, or grass, frog (rana temporaria) photographed in Oxfordshire",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "草の中の単独のカエルの頭部と体の形が明瞭。"
       },
       "rejectedSources": [
         {
@@ -3289,9 +3284,11 @@
         "review": "とぐろを巻くヘビの写真候補。",
         "sourceDescription": "A coiled up grass snake is sunning itself on a pontoon.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-09",
+        "visualReviewNotes": "頭部と体の鱗が明瞭なヘビの写真。全身写真は今後の改善候補。"
       },
       "rejectedSources": [
         {
