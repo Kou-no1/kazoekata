@@ -2473,7 +2473,7 @@
   {
     "name": "ブドウの実",
     "file": "File:Grape on a saucer.jpg",
-    "review": "皿の上に置いた1粒のブドウ。粒の形が見えるか目視確認。",
+    "review": "皿上の1粒のブドウ。周囲の余白を減らし小型カードで見分けやすくする。再取得後目視確認。",
     "kind": "photo",
     "licenseHint": "CC BY-SA 3.0",
     "authorHint": "Lcarsdata",
@@ -2481,7 +2481,13 @@
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Grape_on_a_saucer.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Grape_on_a_saucer.jpg",
+    "cropBox": [
+      0.32,
+      0.23,
+      0.68,
+      0.62
+    ]
   },
   {
     "name": "制服",

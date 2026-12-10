@@ -3578,9 +3578,11 @@
         "review": "メトロポリタン美術館所蔵の1891年の三味線の実物写真。楽器全体が識別できるか要確認。",
         "sourceDescription": "Japanese; Shamisen; Chordophone-Lute-plucked-unfretted",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "白い背景で棹・糸巻き・胴を含む楽器の全体が明瞭。"
       }
     },
     {
@@ -4388,9 +4390,11 @@
         "review": "水中のザトウクジラの撮影写真。全身または輪郭が小型表示で分かるか要目視確認。",
         "sourceDescription": "Humpback Whale in Antarctica . The picture is a scan of an old film picture. The picture was taken by Brocken Inaglory",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "水面近くの頭・胴体・白い胸びれが確認できる。尾部は不鮮明だがクジラの形態を識別可能。"
       },
       "rejectedSources": [
         {
@@ -4640,9 +4644,11 @@
         "review": "殻と頭を含むエビ全体の撮影写真。小型カードで識別できるか要確認。",
         "sourceDescription": "A complete shrimp",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "頭・殻・脚・触角と体全体が明瞭。"
       }
     },
     {
@@ -5895,9 +5901,15 @@
         "review": "頭部のないマネキンに着せた日本の冬用制服。制服の全体と写り込みを要確認。",
         "sourceDescription": "en:Sailor-fuku (Japanese school uniform for girls) for winter.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "マネキンの前後から冬用セーラー服の形が確認できる。人物の写り込みなし。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "制服の服飾デザイン等の付随する権利の確認"
+        }
       },
       "rejectedSources": [
         {
