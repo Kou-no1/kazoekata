@@ -3439,8 +3439,31 @@
       "counters": [
         "組"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-98df-5668-30bb-30c3-30c8.webp",
+        "kind": "scene",
+        "author": "Silar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:020210817_dinner_service%2C_a_set_of_matching_dishes_for_serving_a_meal%2C_Modern%2C_Imperial_Alma%2C_1930s%2C_Poland.jpg",
+        "sourceFile": "File:020210817 dinner service, a set of matching dishes for serving a meal, Modern, Imperial Alma, 1930s, Poland.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/020210817_dinner_service%2C_a_set_of_matching_dishes_for_serving_a_meal%2C_Modern%2C_Imperial_Alma%2C_1930s%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3648,
+        "masterHeight": 2736,
+        "originalSha256": "79b028be483b442eada7d6648169a66e8ac64eb69b482ae4a409a9b26ba2c668",
+        "width": 320,
+        "height": 240,
+        "sha256": "8429aae311d493fb441c886683939b8fcce0895b37d9ffb7f625ce269f0e733f",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "揃いの食器の資料写真。複数の同じシリーズの器が識別できるか確認。",
+        "sourceDescription": "dinner service, a set of matching dishes for serving a meal",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-89aa-5b50-30da-30a2",
@@ -3560,8 +3583,31 @@
       "counters": [
         "対"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-82b1-74f6-306e-5bfe.webp",
+        "kind": "scene",
+        "author": "Thomas Tucker / Tucker China Factory",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Vase_MET_255804.jpg",
+        "sourceFile": "File:Vase MET 255804.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Vase_MET_255804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2230,
+        "masterHeight": 1740,
+        "originalSha256": "a35fce20dd0e398bbdd4f9cf461f608b1bc437ace7e39b6dd3bafcd3de8719a4",
+        "width": 320,
+        "height": 250,
+        "sha256": "410bffc89b3a36d2650b5aff182fa2c3389b3e1aac3d9354b4d7d6cf25ba508e",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "METの一対の花瓶のグループ写真。両方の形が写ることを配信用画像で確認する。",
+        "sourceDescription": "American; Vase; Ceramics",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Pair_of_vases_MET_DP106588.jpg",
@@ -3576,8 +3622,31 @@
       "counters": [
         "対"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5bfe-306e-7f6e-7269.webp",
+        "kind": "photo",
+        "author": "Pekachu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hizen_Komainu_at_Yasaka_Shrine_Hasuike_Saga.jpeg",
+        "sourceFile": "File:Hizen Komainu at Yasaka Shrine Hasuike Saga.jpeg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Hizen_Komainu_at_Yasaka_Shrine_Hasuike_Saga.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2048,
+        "masterHeight": 1628,
+        "originalSha256": "8ce14e52a7aef3289025e16a55ca2a61b84685ccb4c924b2f48eea5e9612b56a",
+        "width": 320,
+        "height": 254,
+        "sha256": "547d115699474eaa935fab6fac7b726afd756357aa892e1fb867a4570e2ce141",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "対の肥前狛犬の像。2体の関係、人物の写り込みを目視確認する。",
+        "sourceDescription": "A pair of Hizen-type Komainu statures at Yasaka Shrine, in Hasuike, Saga City.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5de6-53f3-306e-50cf",
@@ -3585,8 +3654,31 @@
       "counters": [
         "対"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5de6-53f3-306e-50cf.webp",
+        "kind": "photo",
+        "author": "Urashimataro",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:A-un-pair.jpg",
+        "sourceFile": "File:A-un-pair.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/A-un-pair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3872,
+        "masterHeight": 2592,
+        "originalSha256": "efa14ac4027ee7c5c8c72b40b5bc1e0d36fa6e1539f969fa1ffec6cf0372dc38",
+        "width": 320,
+        "height": 214,
+        "sha256": "0b5e45b3cb6fecf7465753a7a1f2fff59d3323b13dccdb16edf7e58ff7335a7a",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "阿吽の狛犬の対を近くから撮影した資料。左右の像が見分けられるか確認。",
+        "sourceDescription": "A closeup of a pair of \"komainu\" meant to emphasize the open and closed mouth of the animals, to illustrate the idea of an \"a-un\" pair.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Komainu-pair.jpg",
@@ -9052,8 +9144,31 @@
       "counters": [
         "折"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7bb1-306b-8a70-3081-305f-83d3-5b50.webp",
+        "kind": "photo",
+        "author": "Kyoww",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hishiya_itokirimochi.jpg",
+        "sourceFile": "File:Hishiya itokirimochi.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Hishiya_itokirimochi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4032,
+        "masterHeight": 3024,
+        "originalSha256": "85b646c7213aeeeea9ab0070d9ba866e47cabe14ed71edf4c88e431521bc639c",
+        "width": 320,
+        "height": 240,
+        "sha256": "b24a2145771f2c1efb9504bcfdaec433e61805f52c470d8a50bb887163689b87",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "箱入りの糸切餅。開いた箱と菓子が両方見えるか確認。",
+        "sourceDescription": "A box of itokiri-mochi sold at the Hishiya, a Japanese-style confectionary store in Taga, Shiga",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Eniwa_dorayaki1.jpg",
@@ -9481,8 +9596,31 @@
       "counters": [
         "重ね"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-91cd-306d-305f-5e03-56e3.webp",
+        "kind": "photo",
+        "author": "Ruizo at French Wikipedia",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Futons_ranges.jpg",
+        "sourceFile": "File:Futons ranges.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Futons_ranges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 404,
+        "masterHeight": 366,
+        "originalSha256": "c85d698520516487949f90f39ccc4825adaa1a37e9dd1d4d4db2b79e21898535",
+        "width": 320,
+        "height": 290,
+        "sha256": "3a0b232bd8af448af2a874a4686e683b9b259d06713fffe3d8e70cfeb1dfe31e",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "布団カテゴリ掲載の布団の写真候補。実写で重なっていることが明瞭か確認し、図や見本の別対象なら不採用。",
+        "sourceDescription": "cliché personnel.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%83%A8%E5%B1%8B_%E5%B8%83%E5%9B%A3_%286093270762%29.jpg",
@@ -9766,8 +9904,31 @@
       "counters": [
         "腹"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-305f-3089-3053.webp",
+        "kind": "photo",
+        "author": "yuko_photonote from Tokyo",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tarako_by_yuko_photonote.jpg",
+        "sourceFile": "File:Tarako by yuko photonote.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Tarako_by_yuko_photonote.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 500,
+        "masterHeight": 375,
+        "originalSha256": "8c06204022f2e16cecb0083269a107675b08ec2bd731fb3b078d6ba86d11d434",
+        "width": 320,
+        "height": 240,
+        "sha256": "0e390ce31037b7392dc0b9896bb2b5064eef9d7ba784fd19644de6fdcf6dac5a",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "たらこカテゴリ掲載の写真。膜に包まれた全体像が分かるか確認。",
+        "sourceDescription": "激ウマなタラコ。超デカい。魚卵最高。 061008_Yoyogi-koen park",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Tarako.jpg",
@@ -9782,8 +9943,31 @@
       "counters": [
         "腹"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-660e-592a-5b50.webp",
+        "kind": "photo",
+        "author": "Blue Lotus",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mentaiko.jpg",
+        "sourceFile": "File:Mentaiko.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mentaiko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1413,
+        "masterHeight": 1296,
+        "originalSha256": "19964891019e49f36c1a6e7af3ac3d2927361b9c18e4371083f28080dde7703d",
+        "width": 320,
+        "height": 294,
+        "sha256": "a0f883706e065415f8e61f628cc3d90fed5323905878cd15078e3941b3e13bac",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "辛子明太子の実物写真。切り分け前の形かを目視確認する。",
+        "sourceDescription": "",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Mentaiko_by_ayustety_in_Tokyo.jpg",
@@ -9938,8 +10122,31 @@
       "counters": [
         "梱"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-68b1-5305-3057-305f-8377-7269.webp",
+        "kind": "scene",
+        "author": "Meanwell Packaging",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sealing_a_package_with_plastic_tape_for_shipping.jpg",
+        "sourceFile": "File:Sealing a package with plastic tape for shipping.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Sealing_a_package_with_plastic_tape_for_shipping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4000,
+        "masterHeight": 2667,
+        "originalSha256": "1f0ff7c9fa33babf63fdf0bd330ae7e0b43b93c983034dc4fc79618789da6dca",
+        "width": 320,
+        "height": 213,
+        "sha256": "20b2cd10b31042f7a843f8b6c4e8dcbf94c40df1e08047a577a1935233acabea",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "配送用の箱をテープで閉じる場面例。箱の全体・梱包の状態、人物や宛名の写り込みを確認。",
+        "sourceDescription": "A photograph showing a man sealing a slightly misshapen cardboard box ready to ship it out. He is using tape to secure the lid. A pink and white pair of scissors are sitting next to him on the table alongside another cardboard box. There is a plant in the background. This picture if free to use under the Creative Commons Attribution Licence. If you use this image, please link back to us at meanwell-packaging.co.uk/",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Box_of_thread_%28AM_1995.177.195-1%29.jpg",
@@ -9954,8 +10161,31 @@
       "counters": [
         "梱"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-8377-7269.webp",
+        "kind": "photo",
+        "author": "Nikowsk",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Post_package.png",
+        "sourceFile": "File:Post package.png",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Post_package.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1792,
+        "masterHeight": 988,
+        "originalSha256": "2c89a1d8565f792e24f27e0df2f7cf70c66b23b4e0a5f56ab1ce98cfa6be866d",
+        "width": 320,
+        "height": 176,
+        "sha256": "fa48aa0c428ee2ec518ae9398b53fde2032278f8c35d28889e32a3ccaf24525a",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "郵送用の箱・荷物の候補。実物写真であること、宛名等の個人情報がないことを確認。",
+        "sourceDescription": "Post, package, box",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Box_package.jpg",
@@ -10042,8 +10272,31 @@
       "counters": [
         "揃い"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5e03-56e3-306e-30bb-30c3-30c8.webp",
+        "kind": "photo",
+        "author": "Christian Kadluba from Vienna, Austria",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Futons_in_a_Ryokan_-_2.jpg",
+        "sourceFile": "File:Futons in a Ryokan - 2.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Futons_in_a_Ryokan_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3888,
+        "masterHeight": 2592,
+        "originalSha256": "e654d778671c9eb3b4972d52ccf002cec0e05b0c7db29839e18920777c7a44cc",
+        "width": 320,
+        "height": 213,
+        "sha256": "079142446e6179139f68612e19aaa7046cc43f416b4451c09856b11e92ee7b3f",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "旅館の布団。敷布団・掛布団・枕の構成が明瞭か確認。",
+        "sourceDescription": "奈良市 内の旅館の客室。",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Ryokan_bedding.jpg",
@@ -10058,8 +10311,31 @@
       "counters": [
         "揃い"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-98df-5668-4e00-5f0f.webp",
+        "kind": "scene",
+        "author": "Crown Lynn Potteries Ltd",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dinner_set_%28AM_2017.80.1-6%29.jpg",
+        "sourceFile": "File:Dinner set (AM 2017.80.1-6).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Dinner_set_%28AM_2017.80.1-6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 5184,
+        "masterHeight": 3456,
+        "originalSha256": "da6bd714ed00be33482addd5a504e394b09c0f2086e3b8a23059ee4bbb74145a",
+        "width": 320,
+        "height": 213,
+        "sha256": "23257e5a7d2f3d8fcffed2b0c76e2e0ea36ff34dd52478917d5ccd8177741131",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "皿・鉢・カップ等の一人分の食器セットの収蔵資料。複数の器が同時に写るか確認。",
+        "sourceDescription": "Dinner set, one place setting consisting of dinner plate, bread plate, bowl, cup and saucer, Sonata, all the plates a grey cross hatch underglaze all over print, clear underneath, with floral motif of two pink rose buds on grey and green stems as an onglaze transfer decoration, cup is black on the outside and white inside",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-9244-6a4b",
