@@ -2456,5 +2456,70 @@
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:JREast-Ohafu25-901-20260712-092346.jpg"
+  },
+  {
+    "name": "クジラ",
+    "file": "File:Humpback wale under water.jpg",
+    "review": "水中のザトウクジラの撮影写真。全身または輪郭が小型表示で分かるか要目視確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Brocken Inaglory",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Humpback_wale_under_water.jpg"
+  },
+  {
+    "name": "ブドウの実",
+    "file": "File:Grape on a saucer.jpg",
+    "review": "皿の上に置いた1粒のブドウ。粒の形が見えるか目視確認。",
+    "kind": "photo",
+    "licenseHint": "CC BY-SA 3.0",
+    "authorHint": "Lcarsdata",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Grape_on_a_saucer.jpg"
+  },
+  {
+    "name": "制服",
+    "file": "File:Sailor-fuku for winter.jpg",
+    "review": "頭部のないマネキンに着せた日本の冬用制服。制服の全体と写り込みを要確認。",
+    "kind": "photo",
+    "licenseHint": "CC BY 3.0",
+    "authorHint": "Masami.H",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sailor-fuku_for_winter.jpg"
+  },
+  {
+    "name": "三味線",
+    "file": "File:Shamisen MET 192825.jpg",
+    "review": "メトロポリタン美術館所蔵の1891年の三味線の実物写真。楽器全体が識別できるか要確認。",
+    "kind": "photo",
+    "licenseHint": "CC0",
+    "authorHint": "Metropolitan Museum of Art",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shamisen_MET_192825.jpg"
+  },
+  {
+    "name": "エビ",
+    "file": "File:Shrimp, whole.jpg",
+    "review": "殻と頭を含むエビ全体の撮影写真。小型カードで識別できるか要確認。",
+    "kind": "photo",
+    "licenseHint": "CC BY-SA 4.0",
+    "authorHint": "Jud McCranie",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shrimp%2C_whole.jpg"
   }
 ]
