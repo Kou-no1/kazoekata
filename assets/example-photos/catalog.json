@@ -5390,8 +5390,31 @@
       "counters": [
         "株"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-82d7.webp",
+        "kind": "photo",
+        "author": "daSupremo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Seedling.jpg",
+        "sourceFile": "File:Seedling.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Seedling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 768,
+        "masterHeight": 1024,
+        "originalSha256": "4dfdc6aff9039665234edab621e85b6e6209e1597ac748c650de66f47ccd367f",
+        "width": 240,
+        "height": 320,
+        "sha256": "89398a74729fea33e4eadae2d53c7084b7357deb4d23b87083f6cb09aecb0f62",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "植物の苗の写真。株の単位が識別できるか確認。",
+        "sourceDescription": "Plant seedling",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-91ce-83dc-306e-82d7",
@@ -5399,8 +5422,31 @@
       "counters": [
         "株"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-91ce-83dc-306e-82d7.webp",
+        "kind": "photo",
+        "author": "Mmaua1",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Okra_seedling.jpg",
+        "sourceFile": "File:Okra seedling.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Okra_seedling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4160,
+        "masterHeight": 1872,
+        "originalSha256": "31b64df0e7c55744e0bde1928273e1d394331231da863a4fb1eb35a315995cef",
+        "width": 320,
+        "height": 144,
+        "sha256": "f736182683b1095b0ccfedb815a2a9ca4b34fc361c7af7d8a787e8cac485ea24",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "鉢に植えたオクラの苗。根元と葉が見えるか確認。",
+        "sourceDescription": "Okra seedling in a pot",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-8349-82b1",
@@ -5408,8 +5454,31 @@
       "counters": [
         "株"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-8349-82b1.webp",
+        "kind": "photo",
+        "author": "Vanadium Erbium",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:A_flowering_plant_in_full_bloom.jpg",
+        "sourceFile": "File:A flowering plant in full bloom.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/A_flowering_plant_in_full_bloom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4000,
+        "masterHeight": 1848,
+        "originalSha256": "8fd0152a49fe78510d8057d5008527cd5c9b7f6232f5c0678d00c38747a2fe52",
+        "width": 320,
+        "height": 148,
+        "sha256": "0e6915a771da81b4b017e03787e02cc065d1e5a9c3a08d9185ba1a3255b30f8c",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "花が咲いた植物の実写。花だけの接写でなく株全体が分かるか確認。",
+        "sourceDescription": "A flowering plant in full bloom",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-690d-6728",
@@ -5417,8 +5486,31 @@
       "counters": [
         "株"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-690d-6728.webp",
+        "kind": "photo",
+        "author": "Z3lvs",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Vine-covered_white_wall_and_potted_tree_in_a_pebble_courtyard%2C_Lan_Su_Chinese_Garden.jpg",
+        "sourceFile": "File:Vine-covered white wall and potted tree in a pebble courtyard, Lan Su Chinese Garden.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Vine-covered_white_wall_and_potted_tree_in_a_pebble_courtyard%2C_Lan_Su_Chinese_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "f0c02433dece9c1b99542ef766f23d96b9bf87fdea3b5cc233facdf75802ab97",
+        "width": 240,
+        "height": 320,
+        "sha256": "40e83a41444bdbcb6b42f2e3f5cee8c2abd04153264bc5c3ab3eb26057ec8138",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "鉢植えの木が写る庭園写真。植木が主役として識別できるか確認。",
+        "sourceDescription": "Vine climbing a white wall above a potted tree and rockery, in a pebble mosaic courtyard, Lan Su Chinese Garden, Portland, Oregon, 2022-05-29.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-6c34",
@@ -5673,8 +5765,31 @@
       "counters": [
         "皿"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30ab-30ec-30fc.webp",
+        "kind": "photo",
+        "author": "Dllu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_curry_with_nori_and_furikake.jpg",
+        "sourceFile": "File:Japanese curry with nori and furikake.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Japanese_curry_with_nori_and_furikake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 7360,
+        "masterHeight": 4912,
+        "originalSha256": "fdb88b9e3d4b8e6f95a8457617ed934a5c84fc4981224ed98faa6f3bd45f0b67",
+        "width": 320,
+        "height": 214,
+        "sha256": "e068621e76e6ef5a9260d77492df268c0c70a407f989f97be398720bf0a59785",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "皿に盛った日本のカレーライス。料理と皿の輪郭を確認。",
+        "sourceDescription": "A plate of rice with Japanese curry that I cooked.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30b5-30e9-30c0",
@@ -5682,8 +5797,31 @@
       "counters": [
         "皿"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30b5-30e9-30c0.webp",
+        "kind": "photo",
+        "author": "Dharmadhyaksha",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Salad_plate.JPG",
+        "sourceFile": "File:Salad plate.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Salad_plate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3072,
+        "masterHeight": 2304,
+        "originalSha256": "5a4d84a2dba169f520d8a9f79b4b5d97ab3d77df625814e04dc9bbcafa7e968a",
+        "width": 320,
+        "height": 240,
+        "sha256": "bb688b81df3c2afa0de69056da6940e638f96953d4af0bc29ddb8fdc31643985",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "野菜を盛った皿の写真。小型表示でも料理と皿を確認できるか。",
+        "sourceDescription": "Salad plate, beet roots, cucumbers, tomatoes and raw mangoes",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30d1-30b9-30bf",
@@ -5691,8 +5829,31 @@
       "counters": [
         "皿"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d1-30b9-30bf.webp",
+        "kind": "photo",
+        "author": "La Mantis",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Plate_of_Spaghetti.jpg",
+        "sourceFile": "File:Plate of Spaghetti.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Plate_of_Spaghetti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 500,
+        "masterHeight": 375,
+        "originalSha256": "59a60442881425f2039451942194726d460832d6b197fd43a1e1905df892a38f",
+        "width": 320,
+        "height": 240,
+        "sha256": "a69c1963a8cb10be0c76f7d8e33be057f7243c1f832ff2ec9d9b7b7bee2d7ca1",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "皿に盛ったスパゲッティの写真。皿と料理の識別性を確認。",
+        "sourceDescription": "Photo Spaghetti",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-76db-308a-3064-3051-305f-6599-7406",
@@ -5700,8 +5861,31 @@
       "counters": [
         "皿"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-76db-308a-3064-3051-305f-6599-7406.webp",
+        "kind": "photo",
+        "author": "HaJunkiyada",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Grilled_chicken_with_majadra_and_vegetables.jpg",
+        "sourceFile": "File:Liat Portal for Foodie Disorder - Grilled chicken with majadra and vegetables.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Liat_Portal_for_Foodie_Disorder_-_Grilled_chicken_with_majadra_and_vegetables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "da10147295562dfbf51fd9435cea0f12767257ea78f0f5557774c856957adc53",
+        "width": 240,
+        "height": 320,
+        "sha256": "7025981ec3f3ca4e696403f5455634afb69a6abc4e4b4e03c4be3be32c6a97dc",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "鶏肉・豆ご飯・野菜を盛った一皿の写真。皿の全体が分かるか確認。",
+        "sourceDescription": "High-quality photograph by Liat Portal showing a homemade lunch plate she cooked with grilled chicken thigh, majadra made from rice and lentils, peas and carrots in sauce, and sautéed onions. This image documents a home-cooked meal as part of the Foodie Disorder global food culture archive.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7bb8",
@@ -9223,8 +9407,31 @@
       "counters": [
         "客"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30c6-30a3-30fc-30ab-30c3-30d7.webp",
+        "kind": "scene",
+        "author": "Attributed to Johann Gregorius Höroldt",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Teacup_with_a_saucer.jpg",
+        "sourceFile": "File:Teacup with a saucer.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Teacup_with_a_saucer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4000,
+        "masterHeight": 2694,
+        "originalSha256": "23bdc32456ded7baddb5c13617526f8eae84933b23d4825a93748b0055d3ddd9",
+        "width": 320,
+        "height": 216,
+        "sha256": "a39ff18754a2b7b882b7bc53f2d5709215d0b9c5f02adc603c5726fadfd37d2a",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "18世紀のティーカップと受け皿の博物館資料。器の形状を確認。",
+        "sourceDescription": "Teacup with a saucer, decoration attributed to Johann Gregor Höroldt. Meissen, c. 1730. Czartoryski Museum MNK XIII-1918/6/a-b",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-8336-308f-3093",
@@ -9232,8 +9439,31 @@
       "counters": [
         "客"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-8336-308f-3093.webp",
+        "kind": "photo",
+        "author": "サフィル",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_rice_bowl_chawan.JPG",
+        "sourceFile": "File:Japanese rice bowl chawan.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Japanese_rice_bowl_chawan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3072,
+        "masterHeight": 2304,
+        "originalSha256": "7af3d7a11034c79cd65b3e0ed735991e8619c9dab52b6494c8e9ce3d6952176a",
+        "width": 320,
+        "height": 240,
+        "sha256": "ace9937cf23aa136d490e8288c7421105d55e2235474ee2132eed5b935a5b086",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "日本の飯碗の実物写真。形状と用途を確認。",
+        "sourceDescription": "日本の飯碗",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-6c41-6900",
@@ -10357,8 +10587,31 @@
       "counters": [
         "揃い"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-98df-5668-4e00-5f0f.webp",
+        "kind": "photo",
+        "author": "Hopefulromntic",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Formal_Place_Setting.jpg",
+        "sourceFile": "File:Formal Place Setting.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Formal_Place_Setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 960,
+        "masterHeight": 574,
+        "originalSha256": "6e6a91170f26ecab5b7bc4febbaf3d8e370c8a32ac7d6f6fb281727e3aed0d5d",
+        "width": 320,
+        "height": 191,
+        "sha256": "a547e190cb8aa5da1de63a8f34d17bd7e2216bcd43d5ce4642cac576537812ef",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "1人分の食卓に配置された皿・器・カトラリー。複数の器が同時に識別できるか確認。",
+        "sourceDescription": "Place setting with place card holder, individual salt cellar and pepper shaker, utensil setting for 8 courses (charger plate, dinner napkin in napkin ring, bread plate, individual butter dish with lid, butter spreader on crystal knife rest, cocktail fork, soup spoon, fish knife and fork and crescent shaped bone dish for fish bones, entrée knife and fork, ice cream fork (for sorbet during palate cleansing course), relevé (main) course knife and fork, salad knife and fork, dessert fork and dessert",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Dinner_set_%28AM_2017.80.1-6%29.jpg",
@@ -10921,8 +11174,31 @@
       "counters": [
         "人前"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4e00-4eba-5206-306e-98df-4e8b.webp",
+        "kind": "photo",
+        "author": "HaJunkiyada",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Grilled_chicken_with_rice%2C_potatoes_and_vegetables.jpg",
+        "sourceFile": "File:Liat Portal for Foodie Disorder - Grilled chicken with rice, potatoes and vegetables.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Liat_Portal_for_Foodie_Disorder_-_Grilled_chicken_with_rice%2C_potatoes_and_vegetables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "4ad6b95a2b4bd189cb70fa54b0695c8397ee2da72be06f4948c797edc4d2a52c",
+        "width": 240,
+        "height": 320,
+        "sha256": "3a9b5b2f2cb776770d4c31f41df5e6d9a800bad851b88d4936b2f1077de6151b",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "鶏肉とご飯・野菜を一皿に盛った食事の実例。人数の数量を測定した資料ではない。",
+        "sourceDescription": "High-quality photograph by Liat Portal showing a plated home-cooked meal served in a white bowl. The dish includes grilled chicken with golden skin, white rice, roasted potato slices, caramelized onions with whole garlic cloves, steamed broccoli florets, and roasted cauliflower. The image documents balanced plate composition, protein and vegetable pairing, mixed cooking methods, and home-scale meal presentation. The photograph records grilled poultry preparation, carbohydrate and protein balance",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-9eba-6599-7406",
