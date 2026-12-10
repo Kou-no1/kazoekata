@@ -3596,8 +3596,31 @@
       "counters": [
         "脚"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6905-5b50.webp",
+        "kind": "photo",
+        "author": "Onyebuchi Echezona",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Chair_from_wood.jpg",
+        "sourceFile": "File:Chair from wood.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Chair_from_wood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3096,
+        "masterHeight": 3769,
+        "originalSha256": "40e896d56053eba744052b34eb0be960749263af2a704be0601b9deb4aa5bd48",
+        "width": 263,
+        "height": 320,
+        "sha256": "5f2b4d3027b44d68caff4657f542860dc5e6bbd5486a1846bc64adc410986397",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "木製の椅子。背もたれ、座面、脚の全体が明瞭か確認。",
+        "sourceDescription": "Chair from wood",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30b9-30c4-30fc-30eb",
@@ -3605,8 +3628,31 @@
       "counters": [
         "脚"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30b9-30c4-30fc-30eb.webp",
+        "kind": "photo",
+        "author": "Nabunje Leticia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Handmade_Wooden_Stool.jpg",
+        "sourceFile": "File:Handmade Wooden Stool.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Handmade_Wooden_Stool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 960,
+        "masterHeight": 1280,
+        "originalSha256": "5fd98026b69170b4fcf5beee26f444e007f883cc47e9adf3db38fbc75419a910",
+        "width": 240,
+        "height": 320,
+        "sha256": "495b711dc4928639b679e39c4786864b0d9ece6b882712c97799f0d5aa82585b",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "木製のスツール。背もたれがない座面と脚を確認。",
+        "sourceDescription": "A handmade stool, crafted from wood. Such stools are commonly used for seating in homes or gatherings",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30c6-30fc-30d6-30eb",
@@ -3614,8 +3660,31 @@
       "counters": [
         "脚"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30c6-30fc-30d6-30eb.webp",
+        "kind": "photo",
+        "author": "Mycommunitysg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Wooden_table.jpg",
+        "sourceFile": "File:Wooden table.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Wooden_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "bc4f61a4378c63f6293d8a74e4838871a456f47bd0fd2fa6fbf03878b616b1d0",
+        "width": 240,
+        "height": 320,
+        "sha256": "8c6246f87bab8595c7cfb66944ff53446720e91198665cc9b39bca6a4ea9d979",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "木製テーブルの写真。天板と脚の形が識別できるか確認。",
+        "sourceDescription": "A small round wooden table",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30c6-30cb-30b9-30b3-30fc-30c8",
@@ -3848,8 +3917,31 @@
         "基",
         "機"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-98db-884c-6a5f.webp",
+        "kind": "photo",
+        "author": "Paul Brennan",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Airplane-in-flight.jpg",
+        "sourceFile": "File:Airplane-in-flight.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Airplane-in-flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1920,
+        "masterHeight": 1276,
+        "originalSha256": "585b4b89c516e2d7f077cd02b4a7b6ef698d942c175d9ddc99b8eddc105dc875",
+        "width": 320,
+        "height": 213,
+        "sha256": "82c59217a0b3ff78f4dbf6e62ed0046361af8a7ccb67b845de48d8d84463e7e1",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "飛行中の飛行機の写真。翼・胴体・尾翼の輪郭を確認。",
+        "sourceDescription": "airplane in flight",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-82b1",
@@ -6546,8 +6638,31 @@
       "counters": [
         "機"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d8-30ea-30b3-30d7-30bf-30fc.webp",
+        "kind": "photo",
+        "author": "Hans",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rescue_Helicopter.jpg",
+        "sourceFile": "File:Rescue Helicopter.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Rescue_Helicopter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3264,
+        "masterHeight": 2448,
+        "originalSha256": "d0a3e0855c3444db1b0b43aa307f2dd769463158014bc04ee22b24786d52c89a",
+        "width": 320,
+        "height": 240,
+        "sha256": "6ffc76d63b266c355b3ef78691f084aabd094dce66e305827d96450a41c43f19",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "救難ヘリコプターの実写。回転翼・機体の全体と写り込みを確認。",
+        "sourceDescription": "I-TNBB",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30c9-30ed-30fc-30f3",
@@ -6555,8 +6670,31 @@
       "counters": [
         "機"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30c9-30ed-30fc-30f3.webp",
+        "kind": "photo",
+        "author": "Josh Sorenson",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg",
+        "sourceFile": "File:Quadcopter camera drone in flight.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Quadcopter_camera_drone_in_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 5472,
+        "masterHeight": 3648,
+        "originalSha256": "512ec63254f2fc941e96bf51e8452b61aef44ef95e64bae7aacd77850e980adc",
+        "width": 320,
+        "height": 213,
+        "sha256": "caba7bd734557f3e1045f319b45dd29db0d7558d1ca1e2efa696d14745f352f8",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "飛行する4枚ローターのカメラドローン。機体全体の視認性を確認。",
+        "sourceDescription": "A quadcopter camera drone in flight.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5ba2-8239",
@@ -6743,8 +6881,31 @@
         "軒",
         "棟"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5bb6.webp",
+        "kind": "photo",
+        "author": "Chacmool",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:House_in_japan_sep09.jpg",
+        "sourceFile": "File:House in japan sep09.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/House_in_japan_sep09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4320,
+        "masterHeight": 3240,
+        "originalSha256": "74e0920a725b62fb4fd701e84dd5564cddf6c0e02f27ecc61b495ae7af4ecaa2",
+        "width": 320,
+        "height": 240,
+        "sha256": "a03a9a721843d2cb540f7a9077b0c568fd9cf2ffd17079225f769a9a82cd887e",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "日本の戸建て住宅の外観。住所・表札・人物等の写り込みも確認。",
+        "sourceDescription": "日本の戸建て住宅。撮影地 兵庫県姫路市。",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5e97",
@@ -6752,8 +6913,31 @@
       "counters": [
         "軒"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5e97.webp",
+        "kind": "photo",
+        "author": "Jim Epler",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_Storefront.jpg",
+        "sourceFile": "File:Japanese Storefront.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Japanese_Storefront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1740,
+        "masterHeight": 1159,
+        "originalSha256": "4cc9a6557801eef3c8457e074718fc42fcc74c9fbd24bf532d4638ba8aa54384",
+        "width": 320,
+        "height": 213,
+        "sha256": "408adba17ffceb02d0abc17479c215554a1b3845516919655ba40949a20831e4",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "日本の小さな食料品店の店頭。看板・人物・付随著作物も確認。",
+        "sourceDescription": "A small grocery store in Ōmiya, Japan.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30ec-30b9-30c8-30e9-30f3",
@@ -6761,8 +6945,31 @@
       "counters": [
         "軒"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30ec-30b9-30c8-30e9-30f3.webp",
+        "kind": "photo",
+        "author": "HAGAT hOMSZE",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_17pm_June_2026_N13P_105.jpg",
+        "sourceFile": "File:JP 日本 Japan 京都 Kyoto 四條 Shijo side Sukiya Restaurant 17pm June 2026 N13P 105.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_17pm_June_2026_N13P_105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4080,
+        "masterHeight": 3060,
+        "originalSha256": "74bc537a715077296d142936aa58ee50770e9b6ceadcf26559e9208a9c0cfb8f",
+        "width": 320,
+        "height": 240,
+        "sha256": "cba22aa413493da1180e36e1b7549709ae2dd04121e599b89dad67c832ab6054",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "飲食店の外観写真。店の形と入口が明瞭か、商標・通行人の写り込みを確認。",
+        "sourceDescription": "JP 日本 Japan 京都 Kyoto 四條 Shijo side Sukiya Restaurant in June 2026",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-4f4f-5b85",
@@ -8177,8 +8384,31 @@
         "山",
         "岳"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5c71.webp",
+        "kind": "photo",
+        "author": "Dandy1022",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_%28Japan%29.jpg",
+        "sourceFile": "File:Mount Fuji (Japan).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Mount_Fuji_%28Japan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2944,
+        "masterHeight": 2208,
+        "originalSha256": "05bc1f73563bfa684361af0395e6c7a1f88ce34025bd4c83ccf689ccb3494b46",
+        "width": 320,
+        "height": 240,
+        "sha256": "505f981ae97849f7ff429582418185e84690f0393e8e3412874127c7fb1447da",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "富士宮の田園地帯から見た富士山。山の全体形状が確認できるか。",
+        "sourceDescription": "A spectacular view of Mt. Fuji ( 富士山 , Fujisan ) from the countryside in Fujinomiya City , [1] Shizuoka Prefecture .",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5287-56e3",
@@ -9187,8 +9417,31 @@
       "counters": [
         "峰"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5cf0-3005.webp",
+        "kind": "photo",
+        "author": "BehBeh",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japan_Alps.jpg",
+        "sourceFile": "File:Japan Alps.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Japan_Alps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2816,
+        "masterHeight": 2112,
+        "originalSha256": "e00f722a281dc2fe73e65681a9b76e07270b25fd8cae6200ce1a1452643a9a86",
+        "width": 320,
+        "height": 240,
+        "sha256": "baedab22672972fdeffa5596e23ddfccebb32943b021782cf7f4f21cf653d9cf",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "日本アルプス等の山脈・複数の峰を望む写真。頂の形が小型表示で見えるか確認。",
+        "sourceDescription": "手前から北アルプス（ 飛騨山脈 ）、 御嶽山 、中央アルプス（ 木曽山脈 ）、南アルプス（ 赤石山脈 ）、 富士山 、（2006年11月撮影）、撮影者本人が投稿。",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5c71-5cb3",
@@ -9196,8 +9449,31 @@
       "counters": [
         "岳"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5c71-5cb3.webp",
+        "kind": "photo",
+        "author": "Koda6029",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%E9%B7%B2%E3%83%B6%E5%B2%B3%E3%81%8B%E3%82%89%E5%8C%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%E3%82%92%E6%9C%9B%E3%82%80.jpg",
+        "sourceFile": "File:鷲ヶ岳から北アルプスを望む.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E9%B7%B2%E3%83%B6%E5%B2%B3%E3%81%8B%E3%82%89%E5%8C%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%E3%82%92%E6%9C%9B%E3%82%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 5472,
+        "masterHeight": 3648,
+        "originalSha256": "04916a36a3bf0965530e435f8ff6610c47cb9c103f63d5eee8b3bde35c1ad34d",
+        "width": 320,
+        "height": 213,
+        "sha256": "d522186ad68e04bd6b5a0b6bf070e6f395ddf746c6020202309e476f45dfda73",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "鷲ヶ岳から見た北アルプスの山々。山岳の景観例。",
+        "sourceDescription": "鷲ヶ岳 山頂から北東に北アルプスを望む。右奥が乗鞍岳。",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-6599-7406-306e-7a2e-985e",
