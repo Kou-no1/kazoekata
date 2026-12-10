@@ -97,9 +97,11 @@
         "review": "木製積み木セット。形が見分けやすいか確認。",
         "sourceDescription": "Set of wooden blocks.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "白背景に複数の木製ブロックがまとまって写り、積み木の形が識別できる。"
       }
     },
     {
@@ -129,9 +131,15 @@
         "review": "子ども向け木製自動車のおもちゃ。外形と写り込みを確認。",
         "sourceDescription": "Children are fond of various types of toys. Some children are fond of toys representing cars and such toys are available as plastic toys; metal toys; aluminum toys and wooden toys. Wooden toys present enhanced look",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "木で作られた自動車のおもちゃの全体が確認できる。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "玩具の意匠・付随著作物の確認"
+        }
       }
     },
     {
@@ -161,9 +169,15 @@
         "review": "開いた段ボール箱の実物写真。",
         "sourceDescription": "Small, open cardboard box",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "開いた段ボール箱の底面・側面・ふたが明瞭。側面にロゴあり。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "箱側面の商標・ロゴの確認"
+        }
       }
     },
     {
@@ -6846,12 +6860,14 @@
         "sha256": "1c310b38e9bce0e2105b4f9f3c8bef538fcd3e825ebe0a3656a29cc395734c11",
         "reviewedAt": "2026-12-10",
         "downloadedAt": "2026-12-10",
-        "review": "空室の内部から共用廊下と別の住戸の扉を望む場面。住戸の独立性を示す例として視認性を確認。",
+        "review": "住戸の玄関から共用廊下と別の住戸の入口が見える場面例。住戸とは独立した生活の単位であり、写真に写った部屋や入口の数だけを数えるわけではない。",
         "sourceDescription": "Looking through an empty apartment to the hall and the door to another apartment, Los Angeles, CA",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "空室の玄関を通して共用廊下と別の住戸の扉が見える。住戸の全体像ではなく、独立した入口を理解する場面例。"
       },
       "rejectedSources": [
         {
@@ -6888,9 +6904,15 @@
         "review": "日本の中学校の教室。机と黒板の形、個人情報が写らないことを確認。",
         "sourceDescription": "Classroom in a junior high school in Japan. The uploader has removed all identifiable personal information from the image. The school shown in this photo has moved since the photo was taken.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "黒板と並んだ机・椅子で日本の教室と分かる。配信用画像では氏名を判読できない。元画像の掲示物・個人情報も公開前に確認。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "掲示物の著作権および原本の個人情報・学校識別情報の追加確認"
+        }
       }
     },
     {
@@ -6959,9 +6981,11 @@
         "review": "机と複数の椅子がある会議室。",
         "sourceDescription": "Crew, Montréal, Canada",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "会議用テーブルと周囲の椅子が確認できる。"
       }
     },
     {
@@ -8201,9 +8225,11 @@
         "review": "岐阜県のごろごろの滝。水が落ちる様子を確認。",
         "sourceDescription": "Gorogoro Waterfall of Kanzaki River in Kanzaki, Yamagata, Gifu prefecture, Japan.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "岩壁から水が落ちる様子がはっきり見える。"
       }
     },
     {
@@ -8233,9 +8259,11 @@
         "review": "木々の間を通る太陽光の筋の場面例。",
         "sourceDescription": "image of sun rays coming through trees",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "木々の間を通る複数の光の筋が明瞭な場面例。"
       }
     },
     {
@@ -8265,9 +8293,11 @@
         "review": "Cub Runの川で岩の周囲を流れる水の実写。川の流れの場面例。",
         "sourceDescription": "Water in Cub Run flowing around rocks partially submerged in the creek.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "川の岩の間を通る水が写り、水面の波紋で流れを識別できる場面例。"
       },
       "rejectedSources": [
         {
@@ -8863,9 +8893,15 @@
         "review": "相撲ののぼり旗。のぼりと同義なので目視確認済みの同一題材を共用し、出典と権利確認を維持する。",
         "sourceDescription": "Sumo nobori flags outside the Ryōgoku Kokugikan , at the 2014 May Grand Sumo Tournament in Tokyo, Japan.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "前回目視合格済みののぼりと同一出典・同一画像。色とりどりの縦長の旗が明瞭。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "共用元の「のぼり」と同じ旗の書体・デザイン等の付随著作物の確認"
+        }
       },
       "rejectedSources": [
         {
@@ -8902,9 +8938,11 @@
         "review": "無人の病院の病床が複数並ぶ場面例。",
         "sourceDescription": "Hospital beds in the empty section of a hospital in Kharkiv , Ukraine .",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "無人の病室に複数のベッドが並ぶ様子が確認できる。"
       }
     },
     {
@@ -8934,9 +8972,15 @@
         "review": "無人の病室の病院用ベッド。",
         "sourceDescription": "Title Patient Room with Hospital Bed Description A single empty hospital bed in a patient room, located in the Clinical Research Center, National Institutes of Health (NIH), Bethesda, Md. Topics/Categories Locations, Clinic/Hospital Locations, NIH Type Color, Photo Source National Cancer Institute",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "高さ調節式の病院用ベッドと設備が明瞭で、患者は写っていない。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "医療機器の商標・画面の写り込みの追加確認"
+        }
       }
     },
     {
