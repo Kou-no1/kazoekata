@@ -3497,9 +3497,15 @@
         "review": "博物館収蔵の漆器の重箱。段の重なりが判別できるか確認。",
         "sourceDescription": "Japan; Box; Lacquer",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "金色の漆器で複数の段が重なる構造が分かる博物館資料。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "収蔵資料と原著作物の利用条件の追加確認"
+        }
       }
     },
     {
@@ -6073,9 +6079,15 @@
         "review": "果汁飲料の缶の写真。容器の全体像、飲料との対応、包装権利を確認。",
         "sourceDescription": "Canned fruit juices by Britvic.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "白背景に果汁飲料の金属缶が3本並ぶ。側面・上端が明瞭。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "缶の包装デザイン・商標の確認"
+        }
       },
       "rejectedSources": [
         {
@@ -7218,9 +7230,15 @@
         "review": "クルーズ客船Royal Princessの側面。船全体が小型表示で判別できるか確認。",
         "sourceDescription": "Side View of Cruise Ship Royal Princess",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "青空と水面を背景に大型客船の側面全体が明瞭。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "船体の標章・デザイン等の追加確認"
+        }
       },
       "rejectedSources": [
         {
@@ -7295,9 +7313,15 @@
         "review": "フィヨルドを航行する大型クルーズ船MSC Virtuosaの側面・船尾。船全体の視認性を確認。",
         "sourceDescription": "Cruise ship MSC Virtuosa passing Homlung in Geiranger Fjord - stern and starboard side view",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "フィヨルドを航行する大型クルーズ船の船体と甲板が見える。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "船体の標章・デザイン等の追加確認"
+        }
       },
       "rejectedSources": [
         {
@@ -7503,31 +7527,8 @@
       "counters": [
         "軒"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5e97.webp",
-        "kind": "photo",
-        "author": "m-louis .®",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:%E3%81%88%E3%81%88%E3%81%A8%E3%81%93%E8%B1%86%E5%86%A8.jpg",
-        "sourceFile": "File:ええとこ豆冨.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/%E3%81%88%E3%81%88%E3%81%A8%E3%81%93%E8%B1%86%E5%86%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 5568,
-        "masterHeight": 3712,
-        "originalSha256": "0ae9660a6da6596b17f62f62c5eec733aefd60423bced324e799e5a18b396b46",
-        "width": 320,
-        "height": 213,
-        "sha256": "3d39ae2d3fbd4fed3b5f397b7599eab40e2b062d1045a0f34ac19fd2752d2525",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "日本の店頭カテゴリに掲載された店舗の写真候補。外観・入口・看板の視認性と人物の写り込みを確認。",
-        "sourceDescription": "Jun 14, 2017 at 13:55, Osaka 三国",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      },
+      "status": "pending",
+      "photo": null,
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Japanese_Storefront.jpg",
@@ -7547,6 +7548,11 @@
         {
           "source": "https://commons.wikimedia.org/wiki/File:%E8%BE%B2%E5%AE%B6%E3%81%AE%E7%9B%B4%E5%A3%B2%E6%89%80.jpg",
           "reason": "野菜売り場の商品の接写で、店全体や外観を識別できない。",
+          "reviewedAt": "2026-12-10"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:%E3%81%88%E3%81%88%E3%81%A8%E3%81%93%E8%B1%86%E5%86%A8.jpg",
+          "reason": "店員の顔が明瞭で、肖像・プライバシーの追加リスクがある。無人の店頭外観に差し替える。",
           "reviewedAt": "2026-12-10"
         }
       ]
@@ -7658,9 +7664,15 @@
         "review": "小学校の校舎外観。校舎の輪郭・原本の人物や掲示物を確認。",
         "sourceDescription": "常総市立飯沼小学校の校舎",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "校庭から見た校舎全体を確認できる。児童は配信用画像で確認できない。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "原本の人物・掲示物・校名の追加確認"
+        }
       }
     },
     {
@@ -7690,9 +7702,15 @@
         "review": "日本の集合住宅の外観。建物全体と個人情報等の写り込みを確認。",
         "sourceDescription": "東京都中野区本町2-46-3にあるレジデンス中野坂上。中野坂上交差点南西角のサンブライト再開発地区にある集合住宅。",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "集合住宅の外観、窓やバルコニーが確認できる。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "住人・表札・個人情報の写り込みの追加確認"
+        }
       }
     },
     {
@@ -7757,9 +7775,15 @@
         "review": "東京のオフィスビル外観。建物の形が明瞭か確認。",
         "sourceDescription": "E Space Tower (Office building in Tokyo, Japan)",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "高層ビルの外観が明瞭。地上部分の細部は追加点検。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "地上の掲示物・商標・人物の追加確認"
+        }
       }
     },
     {
@@ -8113,9 +8137,15 @@
         "review": "企業の事務所建物の写真。会社を建物だけと誤解させないよう会社の施設の場面例と明記。",
         "sourceDescription": "クレディセゾン ユビキタス（東京都中野区江原町1-13-22）",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "企業施設の建物の場面例。会社そのものが建物という意味ではない。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "企業の標章・表示・人物等の追加確認"
+        }
       }
     },
     {
@@ -9431,9 +9461,11 @@
         "review": "重ねたステンレス製の器。重なっている状態が明瞭か確認。",
         "sourceDescription": "Stacked stainless steel bowls",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "複数の金属製器が積み重なった状態を識別できる。器以外のカップも写る。"
       }
     },
     {
@@ -9535,9 +9567,11 @@
         "review": "日本の貯蔵建物カテゴリに掲載された店蔵。建物の形と用途をAPI・実画像で確認。",
         "sourceDescription": "Store of the Earthen kura style, Kikyō-ya in Fujisawa City , Kanagawa Prefecture , Japan",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "瓦屋根・重厚な壁・なまこ壁をもつ店蔵の外観。"
       },
       "rejectedSources": [
         {
@@ -9574,9 +9608,11 @@
         "review": "大阪府の蔵カテゴリに掲載された土蔵候補。土蔵の形と構造が判別できるか確認。",
         "sourceDescription": "登録有形文化財",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "白壁と瓦屋根の伝統的な土蔵の外観。"
       },
       "rejectedSources": [
         {
