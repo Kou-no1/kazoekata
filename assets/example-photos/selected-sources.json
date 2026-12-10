@@ -2535,11 +2535,12 @@
     "kind": "photo",
     "licenseHint": "CC BY-SA 3.0",
     "authorHint": "Mizu basyo",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shiroishi_washi_letter_paper.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shiroishi_washi_letter_paper.jpg",
+    "blockedReason": "無地の和紙のみの写真で、普通の紙と便箋の区別が幼児には難しい。"
   },
   {
     "name": "折り本",
@@ -2548,11 +2549,12 @@
     "kind": "photo",
     "licenseHint": "PD",
     "authorHint": "ウィキ太郎(Wiki Taro)",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E6%96%B9%E4%BE%BF%E5%93%81%E7%AC%AC%E4%BA%8C_Big_Accordion_Book_of_Hokekyou_or_Lotus_Sutra_printed_in_Edo_Era_28cm_%E6%B3%95%E8%8F%AF%E7%B5%8C_%E6%8A%98%E3%82%8A%E6%9C%AC_%E6%B1%9F%E6%88%B8%E6%9C%9F_%E5%88%8A%E6%9C%AC_03.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E6%96%B9%E4%BE%BF%E5%93%81%E7%AC%AC%E4%BA%8C_Big_Accordion_Book_of_Hokekyou_or_Lotus_Sutra_printed_in_Edo_Era_28cm_%E6%B3%95%E8%8F%AF%E7%B5%8C_%E6%8A%98%E3%82%8A%E6%9C%AC_%E6%B1%9F%E6%88%B8%E6%9C%9F_%E5%88%8A%E6%9C%AC_03.jpg",
+    "blockedReason": "経文の接写で折り本の蛇腹状の構造・本全体が見えない。"
   },
   {
     "name": "手袋",
@@ -2600,11 +2602,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Phayao_-_Small_rowing_boat_moored_on_shores_of_Phayao_Lake_Jan_2024.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Phayao_-_Small_rowing_boat_moored_on_shores_of_Phayao_Lake_Jan_2024.jpg",
+    "blockedReason": "舟が遠景で小さく、櫂や手でこぐ構造が見えない。"
   },
   {
     "name": "ボート",
@@ -2657,5 +2660,135 @@
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cherry_Blossoms%2C_pair_of_anonymous_two-panel_folding_screens%2C_Honolulu_Museum_of_Art.jpg"
+  },
+  {
+    "name": "折り本",
+    "file": "File:Livre-eventail-Japon.jpg",
+    "review": "折り本の写真候補。蛇腹状の構造と本全体が確認できるか目視する。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Livre-eventail-Japon.jpg"
+  },
+  {
+    "name": "手こぎ舟",
+    "file": "File:Rowboat.jpg",
+    "review": "手こぎ舟・櫂の写真候補。舟の形と櫂が確認できるか目視する。",
+    "kind": "photo",
+    "licenseHint": "PD",
+    "authorHint": "Hyena",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rowboat.jpg"
+  },
+  {
+    "name": "米",
+    "file": "File:Uncooked ST25 rice on bamboo surface.jpg",
+    "review": "陶器の器に入った未調理の米。粒の集まりが明瞭か確認。一合の実測写真ではない。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "VinhNguyen.1257",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Uncooked_ST25_rice_on_bamboo_surface.jpg"
+  },
+  {
+    "name": "和室",
+    "file": "File:Japanese room with tatami mats.jpg",
+    "review": "畳と障子のある和室の写真。畳と部屋全体を確認。",
+    "kind": "photo",
+    "licenseHint": "PD",
+    "authorHint": "Fg2",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Japanese_room_with_tatami_mats.jpg"
+  },
+  {
+    "name": "部屋",
+    "file": "File:Living room in Showa era 2024-12-22.jpg",
+    "review": "昭和の一般家庭の居間の再現展示。部屋の形を学ぶ場面例。展示品の権利・写り込みも要確認。",
+    "kind": "scene",
+    "licenseHint": "api",
+    "authorHint": "Asanagi",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Living_room_in_Showa_era_2024-12-22.jpg"
+  },
+  {
+    "name": "住宅",
+    "file": "File:Traditional japanese house.jpg",
+    "review": "茅葺き屋根の日本の伝統的住宅。家の外観全体が識別できるか確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Cy21",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Traditional_japanese_house.jpg"
+  },
+  {
+    "name": "鉄橋",
+    "file": "File:Yodogawa Railway bridge of Kintetsu 001 KYOTO JPN.jpg",
+    "review": "近鉄京都線の淀川橋梁。橋の鋼材と全体の形が明瞭か確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "ignis",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yodogawa_Railway_bridge_of_Kintetsu_001_KYOTO_JPN.jpg"
+  },
+  {
+    "name": "陸橋",
+    "file": "File:石山通跨道橋 01.jpg",
+    "review": "陸橋カテゴリ掲載の跨道橋写真候補。道路を越える橋の構造が分かるか確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E5%B1%B1%E9%80%9A%E8%B7%A8%E9%81%93%E6%A9%8B_01.jpg"
+  },
+  {
+    "name": "着物",
+    "file": "File:Kimono display in a museum in Japan (115).jpg",
+    "review": "博物館展示の着物。全体の形と柄、付随権利を確認する。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Savannah Rivka",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kimono_display_in_a_museum_in_Japan_(115).jpg"
+  },
+  {
+    "name": "列車",
+    "file": "File:Kotoden-1256 (one man train).jpg",
+    "review": "高松琴平電気鉄道1200形1255編成の列車写真。車両全体と表示の写り込みを確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "御門桜",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kotoden-1256_(one_man_train).jpg"
   }
 ]

@@ -3318,9 +3318,11 @@
         "review": "編み手袋の写真候補。左右の対が写るか要確認。",
         "sourceDescription": "Gebreide handschoenen",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "左右2つの手袋が並び、指と手首の形が明瞭。"
       }
     },
     {
@@ -3469,9 +3471,15 @@
         "review": "一対の二曲屏風の資料写真候補。二つの屏風の全体が分かるか確認。",
         "sourceDescription": "Cherry Blossoms, pair of anonymous two-panel folding screens, ink, color and gold leaf on paper, Japan, Edo period, early 19th century, Honolulu Museum of Art accessions 12286.1-2",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "左右の屏風が並ぶ江戸期の収蔵資料画像。資料例として区別する。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "歴史的屏風の原著作物・撮影画像の利用条件の確認"
+        }
       }
     },
     {
@@ -3762,9 +3770,11 @@
         "review": "白背景の赤いバラの花。花一輪を識別できるか確認。",
         "sourceDescription": "a picture of a red rose on a white background",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "白背景の赤いバラ1輪。花と茎・葉の形が明瞭。"
       }
     },
     {
@@ -3794,9 +3804,11 @@
         "review": "木製の荷車の車輪。円形全体が判別できるか確認。",
         "sourceDescription": "Wooden Wagon Wheel",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "木製の車輪の輪郭と放射状のスポークを識別できる。左端の一部は画面外。"
       }
     },
     {
@@ -6409,9 +6421,11 @@
         "review": "係留された小型木製ボート。舟体が見分けやすいか確認。",
         "sourceDescription": "A colorful small wooden boat moored near the Vasa Museum in Stockholm, Sweden.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "水面に浮かぶ木製の小型舟の輪郭と船内が明瞭。"
       }
     },
     {
@@ -6420,31 +6434,15 @@
       "counters": [
         "艘"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-624b-3053-304e-821f.webp",
-        "kind": "photo",
-        "author": "Dominic Nelson",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Phayao_-_Small_rowing_boat_moored_on_shores_of_Phayao_Lake_Jan_2024.jpg",
-        "sourceFile": "File:Phayao - Small rowing boat moored on shores of Phayao Lake Jan 2024.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Phayao_-_Small_rowing_boat_moored_on_shores_of_Phayao_Lake_Jan_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 6000,
-        "masterHeight": 4000,
-        "originalSha256": "e7ef5c0fc693b1d13ebe92f269ff4c35ecfebeb89d29158f03a31e57a2fea789",
-        "width": 320,
-        "height": 213,
-        "sha256": "0b222bfd3c2fe321394a2c882b5a44b5a4c4a56330cb1d55b1466e5088840238",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "湖岸の小型木製手こぎ舟。舟の全体を目視確認。",
-        "sourceDescription": "Small wooden rowing boat chained to a mooring post on the shores of Phayao Lake (Kwan Phayao, Thai: กว๊านพะเยา) close to Wat Si Khom Kham, around 1km northwest of Phayao town centre. The outlines of the mountains of Doi Luang National Park are visible in the far distance.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Phayao_-_Small_rowing_boat_moored_on_shores_of_Phayao_Lake_Jan_2024.jpg",
+          "reason": "舟が遠景で小さく、櫂や手でこぐ構造が見えない。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-5217-8eca",
@@ -7612,31 +7610,15 @@
       "counters": [
         "葉"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-4fbf-7b8b.webp",
-        "kind": "photo",
-        "author": "Mizu basyo",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Shiroishi_washi_letter_paper.jpg",
-        "sourceFile": "File:Shiroishi washi letter paper.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Shiroishi_washi_letter_paper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2300,
-        "masterHeight": 2910,
-        "originalSha256": "47c6134069c32dba085312b6d03f918e81b027415ba15da8170b846f568a7694",
-        "width": 253,
-        "height": 320,
-        "sha256": "af8cec69b7e4232ce8348177604b0a87385c65ec761207bd2de91078e02618bd",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "白石和紙の便箋の実写。便箋そのものの形が分かるか確認。",
-        "sourceDescription": "\"Shiroishi washi\" letter paper. Traditional Japanese paper. Shiroishi city, Miyagi pref, Japan. Craftsman: Ms. ENDOH Mashiko",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Shiroishi_washi_letter_paper.jpg",
+          "reason": "無地の和紙のみの写真で、普通の紙と便箋の区別が幼児には難しい。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-9280-884c",
@@ -7934,31 +7916,15 @@
       "counters": [
         "帖"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-6298-308a-672c.webp",
-        "kind": "photo",
-        "author": "ウィキ太郎(Wiki Taro)",
-        "license": "PD",
-        "licenseUrl": "",
-        "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B9%E4%BE%BF%E5%93%81%E7%AC%AC%E4%BA%8C_Big_Accordion_Book_of_Hokekyou_or_Lotus_Sutra_printed_in_Edo_Era_28cm_%E6%B3%95%E8%8F%AF%E7%B5%8C_%E6%8A%98%E3%82%8A%E6%9C%AC_%E6%B1%9F%E6%88%B8%E6%9C%9F_%E5%88%8A%E6%9C%AC_03.jpg",
-        "sourceFile": "File:方便品第二 Big Accordion Book of Hokekyou or Lotus Sutra printed in Edo Era 28cm 法華経 折り本 江戸期 刊本 03.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%E6%96%B9%E4%BE%BF%E5%93%81%E7%AC%AC%E4%BA%8C_Big_Accordion_Book_of_Hokekyou_or_Lotus_Sutra_printed_in_Edo_Era_28cm_%E6%B3%95%E8%8F%AF%E7%B5%8C_%E6%8A%98%E3%82%8A%E6%9C%AC_%E6%B1%9F%E6%88%B8%E6%9C%9F_%E5%88%8A%E6%9C%AC_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2128,
-        "masterHeight": 3280,
-        "originalSha256": "e73820fed0ecd1837fe306f0d2728896462fe5244319a3e0542d38e2001deae9",
-        "width": 208,
-        "height": 320,
-        "sha256": "3236a285b6de6867c574b0a49fffc25446cfca3f8d4c6a0f6b2ba29ced0aaf91",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "江戸期の折り本の実物写真。蛇腹状の折り方が分かるか確認。宗教的な教示ではなく書物の形の資料。",
-        "sourceDescription": "This ORIHON, or traditional accordion book in Japan, is one of my collection. Publication of year is unknown, but obviously used by buddhist priests in Edo era. The size is 28cm tall. They wrote KANA letters on either side of each KANJI character; HIRAGANA letters written along right side of KANJI shows how to read it on ONYOMI or Chinese-derived character reading, and KATAKANA letters and marks written in left side shows how to read them on KANBUN-KUNDOKU or traditional translating system for r",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B9%E4%BE%BF%E5%93%81%E7%AC%AC%E4%BA%8C_Big_Accordion_Book_of_Hokekyou_or_Lotus_Sutra_printed_in_Edo_Era_28cm_%E6%B3%95%E8%8F%AF%E7%B5%8C_%E6%8A%98%E3%82%8A%E6%9C%AC_%E6%B1%9F%E6%88%B8%E6%9C%9F_%E5%88%8A%E6%9C%AC_03.jpg",
+          "reason": "経文の接写で折り本の蛇腹状の構造・本全体が見えない。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-5916-7bb1-5165-308a-306e-5546-54c1",
@@ -8359,9 +8325,15 @@
         "review": "店頭のホウレンソウの束。まとまり・束ね方が判別できるか確認。",
         "sourceDescription": "Spinach bunches in a stack at a grocery store.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "ホウレンソウの根元がまとめられている様子と複数の束が確認できる。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "包装ラベル等の写り込みの追加確認"
+        }
       }
     },
     {
@@ -8391,9 +8363,11 @@
         "review": "束ねた薪の実物写真。まとまりが明瞭か確認。",
         "sourceDescription": "This media file was uploaded as a part of the TamilWiki Media Contest .",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "複数の薪をひもで束ねた状態が確認できる。"
       }
     },
     {
