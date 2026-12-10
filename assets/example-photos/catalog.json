@@ -3460,9 +3460,15 @@
         "review": "揃いの食器の資料写真。複数の同じシリーズの器が識別できるか確認。",
         "sourceDescription": "dinner service, a set of matching dishes for serving a meal",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "同じ意匠の複数の器・皿が同時に写る収蔵資料。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "収蔵資料と食器意匠の利用条件の確認"
+        }
       }
     },
     {
@@ -3604,9 +3610,15 @@
         "review": "METの一対の花瓶のグループ写真。両方の形が写ることを配信用画像で確認する。",
         "sourceDescription": "American; Vase; Ceramics",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "左右に並ぶ2個の花瓶が明瞭な博物館資料。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "収蔵資料と原著作物の利用条件の確認"
+        }
       },
       "rejectedSources": [
         {
@@ -3625,7 +3637,7 @@
       "status": "registered",
       "photo": {
         "path": "assets/example-photos/object-5bfe-306e-7f6e-7269.webp",
-        "kind": "photo",
+        "kind": "scene",
         "author": "Pekachu",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -3640,12 +3652,14 @@
         "sha256": "547d115699474eaa935fab6fac7b726afd756357aa892e1fb867a4570e2ce141",
         "reviewedAt": "2026-12-10",
         "downloadedAt": "2026-12-10",
-        "review": "対の肥前狛犬の像。2体の関係、人物の写り込みを目視確認する。",
+        "review": "2体の像を並べて示した比較資料。撮影位置・向きや実際の配置の証拠としては扱わない。",
         "sourceDescription": "A pair of Hizen-type Komainu statures at Yasaka Shrine, in Hasuike, Saga City.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "同じ型の2体の狛犬を並べた比較写真。別々の撮影を並べた資料例として扱う。"
       }
     },
     {
@@ -3657,7 +3671,7 @@
       "status": "registered",
       "photo": {
         "path": "assets/example-photos/object-5de6-53f3-306e-50cf.webp",
-        "kind": "photo",
+        "kind": "scene",
         "author": "Urashimataro",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -3672,12 +3686,14 @@
         "sha256": "0b5e45b3cb6fecf7465753a7a1f2fff59d3323b13dccdb16edf7e58ff7335a7a",
         "reviewedAt": "2026-12-10",
         "downloadedAt": "2026-12-10",
-        "review": "阿吽の狛犬の対を近くから撮影した資料。左右の像が見分けられるか確認。",
+        "review": "2体の像を並べて示した比較資料。撮影位置・向きや実際の配置の証拠としては扱わない。",
         "sourceDescription": "A closeup of a pair of \"komainu\" meant to emphasize the open and closed mouth of the animals, to illustrate the idea of an \"a-un\" pair.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "口の開閉が異なる2体の狛犬を並べた比較写真。左右の像の資料例として扱う。"
       },
       "rejectedSources": [
         {
@@ -9165,9 +9181,15 @@
         "review": "箱入りの糸切餅。開いた箱と菓子が両方見えるか確認。",
         "sourceDescription": "A box of itokiri-mochi sold at the Hishiya, a Japanese-style confectionary store in Taga, Shiga",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "開いた箱に並べられた菓子が明瞭。包装が写る。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "包装の図柄・商標等の確認"
+        }
       },
       "rejectedSources": [
         {
@@ -9617,9 +9639,11 @@
         "review": "布団カテゴリ掲載の布団の写真候補。実写で重なっていることが明瞭か確認し、図や見本の別対象なら不採用。",
         "sourceDescription": "cliché personnel.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "押入れの上下段に積み重ねた布団が写る。"
       },
       "rejectedSources": [
         {
@@ -9925,9 +9949,11 @@
         "review": "たらこカテゴリ掲載の写真。膜に包まれた全体像が分かるか確認。",
         "sourceDescription": "激ウマなタラコ。超デカい。魚卵最高。 061008_Yoyogi-koen park",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "切り分けていない膜状のまとまりを識別できる。写真だけから腹の数は判定しない。"
       },
       "rejectedSources": [
         {
@@ -9964,9 +9990,11 @@
         "review": "辛子明太子の実物写真。切り分け前の形かを目視確認する。",
         "sourceDescription": "",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "切り分けていない明太子の全体が皿に載る。腹の数の採点根拠には使わない。"
       },
       "rejectedSources": [
         {
@@ -10143,9 +10171,15 @@
         "review": "配送用の箱をテープで閉じる場面例。箱の全体・梱包の状態、人物や宛名の写り込みを確認。",
         "sourceDescription": "A photograph showing a man sealing a slightly misshapen cardboard box ready to ship it out. He is using tape to secure the lid. A pink and white pair of scissors are sitting next to him on the table alongside another cardboard box. There is a plant in the background. This picture if free to use under the Creative Commons Attribution Licence. If you use this image, please link back to us at meanwell-packaging.co.uk/",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "配送用の箱をテープで閉じる場面例。作業者の顔は写らない。出典の指定リンクを維持する。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "作業者の写り込みと出典の指定クレジット条件の追加確認"
+        }
       },
       "rejectedSources": [
         {
@@ -10182,9 +10216,15 @@
         "review": "郵送用の箱・荷物の候補。実物写真であること、宛名等の個人情報がないことを確認。",
         "sourceDescription": "Post, package, box",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "梱包済みの配送用箱が写る。宛名は配信用画像では確認できない。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "原本の宛名・ラベル・識別情報の追加確認"
+        }
       },
       "rejectedSources": [
         {
@@ -10293,9 +10333,15 @@
         "review": "旅館の布団。敷布団・掛布団・枕の構成が明瞭か確認。",
         "sourceDescription": "奈良市 内の旅館の客室。",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "敷布団・掛布団・枕を含む寝具のまとまりが確認できる。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "寝具の柄等の付随著作物の確認"
+        }
       },
       "rejectedSources": [
         {
@@ -10311,31 +10357,15 @@
       "counters": [
         "揃い"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-98df-5668-4e00-5f0f.webp",
-        "kind": "scene",
-        "author": "Crown Lynn Potteries Ltd",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Dinner_set_%28AM_2017.80.1-6%29.jpg",
-        "sourceFile": "File:Dinner set (AM 2017.80.1-6).jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Dinner_set_%28AM_2017.80.1-6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 5184,
-        "masterHeight": 3456,
-        "originalSha256": "da6bd714ed00be33482addd5a504e394b09c0f2086e3b8a23059ee4bbb74145a",
-        "width": 320,
-        "height": 213,
-        "sha256": "23257e5a7d2f3d8fcffed2b0c76e2e0ea36ff34dd52478917d5ccd8177741131",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "皿・鉢・カップ等の一人分の食器セットの収蔵資料。複数の器が同時に写るか確認。",
-        "sourceDescription": "Dinner set, one place setting consisting of dinner plate, bread plate, bowl, cup and saucer, Sonata, all the plates a grey cross hatch underglaze all over print, clear underneath, with floral motif of two pink rose buds on grey and green stems as an onglaze transfer decoration, cup is black on the outside and white inside",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Dinner_set_%28AM_2017.80.1-6%29.jpg",
+          "reason": "資料名は食器一式だが配信用画像は白い皿1点のみ。複数の器が写る写真へ差し替える。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-9244-6a4b",
