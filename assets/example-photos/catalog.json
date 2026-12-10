@@ -5849,9 +5849,11 @@
         "review": "陶器の器に入った未調理の米。粒の集まりが明瞭か確認。一合の実測写真ではない。",
         "sourceDescription": "Uncooked ST25 rice grains in a ceramic bowl on a bamboo surface.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "器に入った未調理の米の粒が明瞭。一合の量を実測した資料ではない。"
       }
     },
     {
@@ -6261,9 +6263,15 @@
         "review": "博物館展示の着物。全体の形と柄、付随権利を確認する。",
         "sourceDescription": "This photo has been taken in the country: Japan",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "着物の長い袖・身頃・裾が判別できる展示写真。柄や展示物の付随権利を確認する。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "着物の柄・展示資料の権利を確認"
+        }
       }
     },
     {
@@ -6501,9 +6509,11 @@
         "review": "手こぎ舟・櫂の写真候補。舟の形と櫂が確認できるか目視する。",
         "sourceDescription": "",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "水上の木製舟の全体と2本の櫂が明瞭。前回の遠景写真に比べ識別しやすい。"
       },
       "rejectedSources": [
         {
@@ -6540,9 +6550,15 @@
         "review": "高松琴平電気鉄道1200形1255編成の列車写真。車両全体と表示の写り込みを確認。",
         "sourceDescription": "Takamatsu Kotohira Electric Railway 1200 series train 1255 formation. \"There is a one-man train display.\"",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "駅に停車した電車の先頭車と車体側面が明瞭。車両の形式を限定せず列車の実例として使う。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "車体ロゴ・表示等の権利を確認"
+        }
       }
     },
     {
@@ -6610,9 +6626,11 @@
         "review": "茅葺き屋根の日本の伝統的住宅。家の外観全体が識別できるか確認。",
         "sourceDescription": "Traditional Japanese house with thatched roof",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "茅葺き屋根を備えた伝統的住宅の外観が確認できる。"
       }
     },
     {
@@ -6718,9 +6736,15 @@
         "review": "昭和の一般家庭の居間の再現展示。部屋の形を学ぶ場面例。展示品の権利・写り込みも要確認。",
         "sourceDescription": "昭和時代の一般家庭の居間 杉並区立郷土博物館での再現展示",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "居間の床・壁・天井、机と生活用品が一体として写る。昭和の生活再現展示という場面例。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "再現展示・画面・掲示物の権利を確認"
+        }
       }
     },
     {
@@ -8075,9 +8099,15 @@
         "review": "折り本の写真候補。蛇腹状の構造と本全体が確認できるか目視する。",
         "sourceDescription": "Livre en éventail",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "広げた本の蛇腹状の折り目と表紙が明瞭で、前回の文字接写より構造が分かりやすい。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "書画の原著作物の権利を確認"
+        }
       },
       "rejectedSources": [
         {
@@ -8369,9 +8399,11 @@
         "review": "近鉄京都線の淀川橋梁。橋の鋼材と全体の形が明瞭か確認。",
         "sourceDescription": "Yodogawa Railway Bridge of Kintetsu Kyoto line (over Uji River) (Kyoto, Japan). Yodogawa Kyôryô railway bridge of Kintetsu Kyoto Line was built in 1928 over Uji River. This bridge is the longest simple truss bridge in Japan.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "川に架かる鉄道用の鋼製トラス橋の全体が見える。"
       }
     },
     {
@@ -8401,9 +8433,11 @@
         "review": "陸橋カテゴリ掲載の跨道橋写真候補。道路を越える橋の構造が分かるか確認。",
         "sourceDescription": "石山通跨道橋",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "道路を越える橋の桁・支柱と下の道路が確認できる。"
       }
     },
     {
@@ -8469,9 +8503,11 @@
         "review": "畳と障子のある和室の写真。畳と部屋全体を確認。",
         "sourceDescription": "Tatami room with shoji I took this photograph and contribute it to the public domain.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "畳敷きの床と障子が明瞭。畳数の確定資料にはしない。"
       }
     },
     {
