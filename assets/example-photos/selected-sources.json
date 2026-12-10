@@ -3087,11 +3087,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "Onyebuchi Echezona",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Chair_from_wood.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Chair_from_wood.jpg",
+    "blockedReason": "加工途中と思われる装飾椅子で座面が不明瞭。日常的な椅子に差し替える。"
   },
   {
     "name": "スツール",
@@ -3100,11 +3101,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "Nabunje Leticia",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Handmade_Wooden_Stool.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Handmade_Wooden_Stool.jpg",
+    "blockedReason": "編みかけのような座面で座る家具の形が幼児に分かりづらい。"
   },
   {
     "name": "テーブル",
@@ -3113,11 +3115,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "Mycommunitysg",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wooden_table.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wooden_table.jpg",
+    "blockedReason": "収納付きの小型家具で通常のテーブルと見分けづらい。"
   },
   {
     "name": "家",
@@ -3139,11 +3142,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Japanese_Storefront.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Japanese_Storefront.jpg",
+    "blockedReason": "店舗の形は分かるが説明は食料品店、画像は中華料理店の看板で一致しない。"
   },
   {
     "name": "レストラン",
@@ -3152,11 +3156,12 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "HAGAT hOMSZE",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_17pm_June_2026_N13P_105.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_17pm_June_2026_N13P_105.jpg",
+    "blockedReason": "料理の接写で店舗の形・入口が写っていない。"
   },
   {
     "name": "飛行機",
@@ -3230,10 +3235,167 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
+    "reviewStatus": "blocked",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Japan_Alps.jpg",
+    "blockedReason": "空と雲の割合が大きく、複数の峰が識別しにくい。"
+  },
+  {
+    "name": "椅子",
+    "file": "File:Wooden Dining Chair.jpg",
+    "review": "木製の食卓用椅子。背もたれ・座面・脚が明瞭か確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Wikiediter2029",
     "reviewStatus": "candidate",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Japan_Alps.jpg"
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wooden_Dining_Chair.jpg"
+  },
+  {
+    "name": "スツール",
+    "file": "File:Wooden stool.jpg",
+    "review": "背もたれのない四脚の木製スツール。座面と脚が見えるか確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Sashatrk",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wooden_stool.jpg"
+  },
+  {
+    "name": "テーブル",
+    "file": "File:Dinner table.jpg",
+    "review": "食卓の実物写真。天板と脚を確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "deavmi",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dinner_table.jpg"
+  },
+  {
+    "name": "店",
+    "file": "File:Parnasse（Cake shop）-01.jpg",
+    "review": "日本の店舗外観の候補。Commonsの日本の店頭カテゴリに掲載。店頭・入口・写り込みを確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Parnasse%EF%BC%88Cake_shop%EF%BC%89-01.jpg"
+  },
+  {
+    "name": "レストラン",
+    "file": "File:Chinese restaurant Katsushika-ku Tokyo Japan 2006-12-23.jpg",
+    "review": "中華料理店の正面入口とショーウィンドウ。看板等の付随権利も確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Tomgally",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Chinese_restaurant_Katsushika-ku_Tokyo_Japan_2006-12-23.jpg"
+  },
+  {
+    "name": "峰々",
+    "file": "File:Alpen Panorama.jpg",
+    "review": "ベルナー・ペンニネアルプスの複数の山頂を写したパノラマ。峰々の輪郭が明瞭か確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Alpen_Panorama.jpg"
+  },
+  {
+    "name": "鳥の群れ",
+    "file": "File:Flock-of-birds-flying.jpg",
+    "review": "飛翔する鳥の群れ。個体と集まりがサムネイルで識別できるか確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "A1000",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Flock-of-birds-flying.jpg"
+  },
+  {
+    "name": "魚の群れ",
+    "file": "File:Schooling Fish.jpg",
+    "review": "水中の魚の群れの写真。個体の形と群れを確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Syahrul Harijo",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Schooling_Fish.jpg"
+  },
+  {
+    "name": "羊の群れ",
+    "file": "File:A flock of sheep on a pasture.jpg",
+    "review": "牧草地の羊の群れ。複数の羊が識別できるか確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Eka Samkharadze",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_flock_of_sheep_on_a_pasture.jpg"
+  },
+  {
+    "name": "缶詰",
+    "file": "File:Armour Potted Meat Food Product can.jpg",
+    "review": "開封した食品缶詰の写真。容器と中身が分かるか、包装の付随権利を確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Ll1324",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Armour_Potted_Meat_Food_Product_can.jpg"
+  },
+  {
+    "name": "瓶入り牛乳",
+    "file": "File:Milk and straw.jpg",
+    "review": "ストローが挿されたガラス瓶入りの牛乳。容器と牛乳を確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "FreeFOODPhotos",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Milk_and_straw.jpg"
+  },
+  {
+    "name": "ジャム瓶",
+    "file": "File:Home-canned strawberry jam.jpg",
+    "review": "家庭で瓶詰めされたイチゴジャム。瓶と内容物が明瞭か確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "Nutrition, Food Safety & Health",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-10",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Home-canned_strawberry_jam.jpg"
   }
 ]

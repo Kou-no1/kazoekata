@@ -3596,31 +3596,15 @@
       "counters": [
         "脚"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-6905-5b50.webp",
-        "kind": "photo",
-        "author": "Onyebuchi Echezona",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Chair_from_wood.jpg",
-        "sourceFile": "File:Chair from wood.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Chair_from_wood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3096,
-        "masterHeight": 3769,
-        "originalSha256": "40e896d56053eba744052b34eb0be960749263af2a704be0601b9deb4aa5bd48",
-        "width": 263,
-        "height": 320,
-        "sha256": "5f2b4d3027b44d68caff4657f542860dc5e6bbd5486a1846bc64adc410986397",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "木製の椅子。背もたれ、座面、脚の全体が明瞭か確認。",
-        "sourceDescription": "Chair from wood",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Chair_from_wood.jpg",
+          "reason": "加工途中と思われる装飾椅子で座面が不明瞭。日常的な椅子に差し替える。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-30b9-30c4-30fc-30eb",
@@ -3628,31 +3612,15 @@
       "counters": [
         "脚"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30b9-30c4-30fc-30eb.webp",
-        "kind": "photo",
-        "author": "Nabunje Leticia",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Handmade_Wooden_Stool.jpg",
-        "sourceFile": "File:Handmade Wooden Stool.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Handmade_Wooden_Stool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 960,
-        "masterHeight": 1280,
-        "originalSha256": "5fd98026b69170b4fcf5beee26f444e007f883cc47e9adf3db38fbc75419a910",
-        "width": 240,
-        "height": 320,
-        "sha256": "495b711dc4928639b679e39c4786864b0d9ece6b882712c97799f0d5aa82585b",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "木製のスツール。背もたれがない座面と脚を確認。",
-        "sourceDescription": "A handmade stool, crafted from wood. Such stools are commonly used for seating in homes or gatherings",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Handmade_Wooden_Stool.jpg",
+          "reason": "編みかけのような座面で座る家具の形が幼児に分かりづらい。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-30c6-30fc-30d6-30eb",
@@ -3660,31 +3628,15 @@
       "counters": [
         "脚"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30c6-30fc-30d6-30eb.webp",
-        "kind": "photo",
-        "author": "Mycommunitysg",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Wooden_table.jpg",
-        "sourceFile": "File:Wooden table.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Wooden_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3024,
-        "masterHeight": 4032,
-        "originalSha256": "bc4f61a4378c63f6293d8a74e4838871a456f47bd0fd2fa6fbf03878b616b1d0",
-        "width": 240,
-        "height": 320,
-        "sha256": "8c6246f87bab8595c7cfb66944ff53446720e91198665cc9b39bca6a4ea9d979",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "木製テーブルの写真。天板と脚の形が識別できるか確認。",
-        "sourceDescription": "A small round wooden table",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Wooden_table.jpg",
+          "reason": "収納付きの小型家具で通常のテーブルと見分けづらい。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-30c6-30cb-30b9-30b3-30fc-30c8",
@@ -3938,9 +3890,11 @@
         "review": "飛行中の飛行機の写真。翼・胴体・尾翼の輪郭を確認。",
         "sourceDescription": "airplane in flight",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "青空を飛行する飛行機の胴体・翼・尾翼・車輪が見える。"
       }
     },
     {
@@ -6659,9 +6613,15 @@
         "review": "救難ヘリコプターの実写。回転翼・機体の全体と写り込みを確認。",
         "sourceDescription": "I-TNBB",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "黄色い救難ヘリの機体と回転翼が識別できる。尾部は画面端で切れる。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "機体の標章・機体番号などの追加確認"
+        }
       }
     },
     {
@@ -6691,9 +6651,15 @@
         "review": "飛行する4枚ローターのカメラドローン。機体全体の視認性を確認。",
         "sourceDescription": "A quadcopter camera drone in flight.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "白いカメラドローンの機体とローターが明瞭。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "製品の外観・商標等の追加確認"
+        }
       }
     },
     {
@@ -6902,9 +6868,15 @@
         "review": "日本の戸建て住宅の外観。住所・表札・人物等の写り込みも確認。",
         "sourceDescription": "日本の戸建て住宅。撮影地 兵庫県姫路市。",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "住宅の屋根・窓・玄関が明瞭で戸建て住宅の一例として使える。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "個人宅の表札・位置情報・プライバシーに関する追加確認"
+        }
       }
     },
     {
@@ -6913,31 +6885,15 @@
       "counters": [
         "軒"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5e97.webp",
-        "kind": "photo",
-        "author": "Jim Epler",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Japanese_Storefront.jpg",
-        "sourceFile": "File:Japanese Storefront.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Japanese_Storefront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1740,
-        "masterHeight": 1159,
-        "originalSha256": "4cc9a6557801eef3c8457e074718fc42fcc74c9fbd24bf532d4638ba8aa54384",
-        "width": 320,
-        "height": 213,
-        "sha256": "408adba17ffceb02d0abc17479c215554a1b3845516919655ba40949a20831e4",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "日本の小さな食料品店の店頭。看板・人物・付随著作物も確認。",
-        "sourceDescription": "A small grocery store in Ōmiya, Japan.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Japanese_Storefront.jpg",
+          "reason": "店舗の形は分かるが説明は食料品店、画像は中華料理店の看板で一致しない。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-30ec-30b9-30c8-30e9-30f3",
@@ -6945,31 +6901,15 @@
       "counters": [
         "軒"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30ec-30b9-30c8-30e9-30f3.webp",
-        "kind": "photo",
-        "author": "HAGAT hOMSZE",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_17pm_June_2026_N13P_105.jpg",
-        "sourceFile": "File:JP 日本 Japan 京都 Kyoto 四條 Shijo side Sukiya Restaurant 17pm June 2026 N13P 105.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_17pm_June_2026_N13P_105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4080,
-        "masterHeight": 3060,
-        "originalSha256": "74bc537a715077296d142936aa58ee50770e9b6ceadcf26559e9208a9c0cfb8f",
-        "width": 320,
-        "height": 240,
-        "sha256": "cba22aa413493da1180e36e1b7549709ae2dd04121e599b89dad67c832ab6054",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "飲食店の外観写真。店の形と入口が明瞭か、商標・通行人の写り込みを確認。",
-        "sourceDescription": "JP 日本 Japan 京都 Kyoto 四條 Shijo side Sukiya Restaurant in June 2026",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%9B%9B%E6%A2%9D_Shijo_side_Sukiya_Restaurant_17pm_June_2026_N13P_105.jpg",
+          "reason": "料理の接写で店舗の形・入口が写っていない。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-4f4f-5b85",
@@ -8405,9 +8345,11 @@
         "review": "富士宮の田園地帯から見た富士山。山の全体形状が確認できるか。",
         "sourceDescription": "A spectacular view of Mt. Fuji ( 富士山 , Fujisan ) from the countryside in Fujinomiya City , [1] Shizuoka Prefecture .",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "富士山の円錐形の山容と山頂の雪が明瞭。"
       }
     },
     {
@@ -9417,31 +9359,15 @@
       "counters": [
         "峰"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5cf0-3005.webp",
-        "kind": "photo",
-        "author": "BehBeh",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Japan_Alps.jpg",
-        "sourceFile": "File:Japan Alps.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Japan_Alps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2816,
-        "masterHeight": 2112,
-        "originalSha256": "e00f722a281dc2fe73e65681a9b76e07270b25fd8cae6200ce1a1452643a9a86",
-        "width": 320,
-        "height": 240,
-        "sha256": "baedab22672972fdeffa5596e23ddfccebb32943b021782cf7f4f21cf653d9cf",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "日本アルプス等の山脈・複数の峰を望む写真。頂の形が小型表示で見えるか確認。",
-        "sourceDescription": "手前から北アルプス（ 飛騨山脈 ）、 御嶽山 、中央アルプス（ 木曽山脈 ）、南アルプス（ 赤石山脈 ）、 富士山 、（2006年11月撮影）、撮影者本人が投稿。",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Japan_Alps.jpg",
+          "reason": "空と雲の割合が大きく、複数の峰が識別しにくい。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-5c71-5cb3",
@@ -9470,9 +9396,11 @@
         "review": "鷲ヶ岳から見た北アルプスの山々。山岳の景観例。",
         "sourceDescription": "鷲ヶ岳 山頂から北東に北アルプスを望む。右奥が乗鞍岳。",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "前景の山並みと奥の複数の山の稜線が分かる。"
       }
     },
     {
