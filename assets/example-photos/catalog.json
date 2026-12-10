@@ -5390,31 +5390,15 @@
       "counters": [
         "株"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-82d7.webp",
-        "kind": "photo",
-        "author": "daSupremo",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Seedling.jpg",
-        "sourceFile": "File:Seedling.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Seedling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 768,
-        "masterHeight": 1024,
-        "originalSha256": "4dfdc6aff9039665234edab621e85b6e6209e1597ac748c650de66f47ccd367f",
-        "width": 240,
-        "height": 320,
-        "sha256": "89398a74729fea33e4eadae2d53c7084b7357deb4d23b87083f6cb09aecb0f62",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "植物の苗の写真。株の単位が識別できるか確認。",
-        "sourceDescription": "Plant seedling",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Seedling.jpg",
+          "reason": "葉の接写が中心で、根元・土との関係や幼植物の全体が判別しづらい。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-91ce-83dc-306e-82d7",
@@ -5443,9 +5427,11 @@
         "review": "鉢に植えたオクラの苗。根元と葉が見えるか確認。",
         "sourceDescription": "Okra seedling in a pot",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "土から生える複数のオクラの幼植物の葉と茎が識別できる。写真から株数を採点しない。"
       }
     },
     {
@@ -5454,31 +5440,15 @@
       "counters": [
         "株"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-8349-82b1.webp",
-        "kind": "photo",
-        "author": "Vanadium Erbium",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:A_flowering_plant_in_full_bloom.jpg",
-        "sourceFile": "File:A flowering plant in full bloom.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/A_flowering_plant_in_full_bloom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4000,
-        "masterHeight": 1848,
-        "originalSha256": "8fd0152a49fe78510d8057d5008527cd5c9b7f6232f5c0678d00c38747a2fe52",
-        "width": 320,
-        "height": 148,
-        "sha256": "0e6915a771da81b4b017e03787e02cc065d1e5a9c3a08d9185ba1a3255b30f8c",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "花が咲いた植物の実写。花だけの接写でなく株全体が分かるか確認。",
-        "sourceDescription": "A flowering plant in full bloom",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:A_flowering_plant_in_full_bloom.jpg",
+          "reason": "赤い苞と葉の接写が中心で、株全体の形や根元が見えづらい。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-690d-6728",
@@ -5507,9 +5477,11 @@
         "review": "鉢植えの木が写る庭園写真。植木が主役として識別できるか確認。",
         "sourceDescription": "Vine climbing a white wall above a potted tree and rockery, in a pebble mosaic courtyard, Lan Su Chinese Garden, Portland, Oregon, 2022-05-29.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "鉢植えの木と鉢の全体が確認できる。"
       }
     },
     {
@@ -5786,9 +5758,11 @@
         "review": "皿に盛った日本のカレーライス。料理と皿の輪郭を確認。",
         "sourceDescription": "A plate of rice with Japanese curry that I cooked.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "白背景に青い皿とカレーライスの全体が写る。"
       }
     },
     {
@@ -5797,31 +5771,15 @@
       "counters": [
         "皿"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30b5-30e9-30c0.webp",
-        "kind": "photo",
-        "author": "Dharmadhyaksha",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Salad_plate.JPG",
-        "sourceFile": "File:Salad plate.JPG",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Salad_plate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3072,
-        "masterHeight": 2304,
-        "originalSha256": "5a4d84a2dba169f520d8a9f79b4b5d97ab3d77df625814e04dc9bbcafa7e968a",
-        "width": 320,
-        "height": 240,
-        "sha256": "bb688b81df3c2afa0de69056da6940e638f96953d4af0bc29ddb8fdc31643985",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "野菜を盛った皿の写真。小型表示でも料理と皿を確認できるか。",
-        "sourceDescription": "Salad plate, beet roots, cucumbers, tomatoes and raw mangoes",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Salad_plate.JPG",
+          "reason": "食材の形は明瞭だが、皿の輪郭が見えず「皿」を学ぶ用例には不向き。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-30d1-30b9-30bf",
@@ -5850,9 +5808,15 @@
         "review": "皿に盛ったスパゲッティの写真。皿と料理の識別性を確認。",
         "sourceDescription": "Photo Spaghetti",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "皿に盛りつけられたスパゲッティが明瞭。皿・背景の柄が写る。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "皿の絵柄・テーブルクロスの意匠などの付随権利確認"
+        }
       }
     },
     {
@@ -5882,9 +5846,11 @@
         "review": "鶏肉・豆ご飯・野菜を盛った一皿の写真。皿の全体が分かるか確認。",
         "sourceDescription": "High-quality photograph by Liat Portal showing a homemade lunch plate she cooked with grilled chicken thigh, majadra made from rice and lentils, peas and carrots in sauce, and sautéed onions. This image documents a home-cooked meal as part of the Foodie Disorder global food culture archive.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "白い皿と複数の料理の盛りつけが明瞭。"
       }
     },
     {
@@ -9407,31 +9373,15 @@
       "counters": [
         "客"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30c6-30a3-30fc-30ab-30c3-30d7.webp",
-        "kind": "scene",
-        "author": "Attributed to Johann Gregorius Höroldt",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Teacup_with_a_saucer.jpg",
-        "sourceFile": "File:Teacup with a saucer.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Teacup_with_a_saucer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4000,
-        "masterHeight": 2694,
-        "originalSha256": "23bdc32456ded7baddb5c13617526f8eae84933b23d4825a93748b0055d3ddd9",
-        "width": 320,
-        "height": 216,
-        "sha256": "a39ff18754a2b7b882b7bc53f2d5709215d0b9c5f02adc603c5726fadfd37d2a",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "18世紀のティーカップと受け皿の博物館資料。器の形状を確認。",
-        "sourceDescription": "Teacup with a saucer, decoration attributed to Johann Gregor Höroldt. Meissen, c. 1730. Czartoryski Museum MNK XIII-1918/6/a-b",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Teacup_with_a_saucer.jpg",
+          "reason": "蓋つき両手取っ手の歴史的器で、日常的なティーカップと受け皿の形を識別しづらい。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-8336-308f-3093",
@@ -9460,9 +9410,11 @@
         "review": "日本の飯碗の実物写真。形状と用途を確認。",
         "sourceDescription": "日本の飯碗",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "飯碗の口縁・高台を含む器の形状が明瞭。"
       }
     },
     {
@@ -10608,9 +10560,15 @@
         "review": "1人分の食卓に配置された皿・器・カトラリー。複数の器が同時に識別できるか確認。",
         "sourceDescription": "Place setting with place card holder, individual salt cellar and pepper shaker, utensil setting for 8 courses (charger plate, dinner napkin in napkin ring, bread plate, individual butter dish with lid, butter spreader on crystal knife rest, cocktail fork, soup spoon, fish knife and fork and crescent shaped bone dish for fish bones, entrée knife and fork, ice cream fork (for sorbet during palate cleansing course), relevé (main) course knife and fork, salad knife and fork, dessert fork and dessert",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "一人分の席に複数の皿・カトラリー・グラスが揃う様子を確認できる。奥に別の席も写るため数量の判定には使わない。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "食器の絵柄・席札等の識別情報および付随権利の確認"
+        }
       },
       "rejectedSources": [
         {
@@ -11195,9 +11153,11 @@
         "review": "鶏肉とご飯・野菜を一皿に盛った食事の実例。人数の数量を測定した資料ではない。",
         "sourceDescription": "High-quality photograph by Liat Portal showing a plated home-cooked meal served in a white bowl. The dish includes grilled chicken with golden skin, white rice, roasted potato slices, caramelized onions with whole garlic cloves, steamed broccoli florets, and roasted cauliflower. The image documents balanced plate composition, protein and vegetable pairing, mixed cooking methods, and home-scale meal presentation. The photograph records grilled poultry preparation, carbohydrate and protein balance",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "一皿に盛られたご飯・肉・野菜を識別できる。人数や適切な食事量の判定根拠には使わない。"
       }
     },
     {
