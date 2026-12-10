@@ -42,8 +42,31 @@
       "counters": [
         "つ"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-77f3.webp",
+        "kind": "photo",
+        "author": "Bordercolliez",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Chrysoprase_stone_with_white_background.jpg",
+        "sourceFile": "File:Chrysoprase stone with white background.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Chrysoprase_stone_with_white_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2792,
+        "masterHeight": 2232,
+        "originalSha256": "8aa58e11524dccbd698bcecf649c39d00a983492a3074bd45eead18d5c57011f",
+        "width": 320,
+        "height": 256,
+        "sha256": "fde64ce4b416be232c9b2708ac0c4b38a57e45abbd050c549989b50aa0880ffe",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "白背景の研磨された石。輪郭が明瞭か確認。",
+        "sourceDescription": "A polished chrysoprasestone stone on a white background.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7a4d-307f-6728",
@@ -6280,8 +6303,31 @@
       "counters": [
         "領"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-3088-308d-3044.webp",
+        "kind": "scene",
+        "author": "Unknown author Unknown author",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Armour%2C_samurai_%28AM_1935.119-2%29.jpg",
+        "sourceFile": "File:Armour, samurai (AM 1935.119-2).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Armour%2C_samurai_%28AM_1935.119-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1944,
+        "masterHeight": 2592,
+        "originalSha256": "f1443cb97ad0f58cef3f58de54c354f0323f7121a06133987a100c3bf7b4e2bb",
+        "width": 240,
+        "height": 320,
+        "sha256": "534b4587c6a7ec45269778e6581ada4c06e6e6a5d5c3b219f29b3d13e9b35ebe",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "博物館収蔵の日本の甲冑。胴・兜・全体が分かるか確認。",
+        "sourceDescription": "A suit of Japanese Samurai armour, 15 pieces.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-53cd-7269",
@@ -6567,8 +6613,31 @@
       "counters": [
         "編成"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-9023-7d50-3057-305f-96fb-8eca.webp",
+        "kind": "photo",
+        "author": "Rsa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:E6-E5-Coupling_in_omiya_20130320.jpg",
+        "sourceFile": "File:E6-E5-Coupling in omiya 20130320.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/E6-E5-Coupling_in_omiya_20130320.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4920,
+        "masterHeight": 3380,
+        "originalSha256": "eed74d1fa771faaa2b0aeca987892dfe2f3053578456dd69e884405eabdeb274",
+        "width": 320,
+        "height": 220,
+        "sha256": "6f3b837b95f07b8a428bb9a1debd2089cddd102705696a1fb9919d9a8cb87f8b",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "連結された新幹線E6系とE5系。連結部分が見えるか確認。",
+        "sourceDescription": "JR East E6 series shinkansen set Z5 approaching Omiya Station on a down Tohoku Shinkansen service coupled to an E5 series set",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5bb6",
@@ -6676,8 +6745,31 @@
       "counters": [
         "戸"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-96c6-5408-4f4f-5b85-306e-4f4f-6238.webp",
+        "kind": "scene",
+        "author": "August Schwerdfeger",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Riverside_Plaza_2014-08-26_-_apartment_interior_1.jpg",
+        "sourceFile": "File:Riverside Plaza 2014-08-26 - apartment interior 1.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Riverside_Plaza_2014-08-26_-_apartment_interior_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3680,
+        "masterHeight": 2456,
+        "originalSha256": "628db840668ece921a73129d232db16fadbe01a10c47506c8dc12563c9a79c70",
+        "width": 320,
+        "height": 214,
+        "sha256": "02339e5df343b28b2fe62ba9641ca1f35250f4def55d8b04da195ae0b39cc982",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "集合住宅内の空室。独立した住戸内の実例。部屋との違いを説明するための場面例。",
+        "sourceDescription": "A vacant apartment inside Riverside Plaza, Minneapolis.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-6559-5ba4",
@@ -6695,8 +6787,31 @@
         "室",
         "部屋"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5ba2-5ba4.webp",
+        "kind": "photo",
+        "author": "Kurt Kaiser",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bed_in_hotel_room.jpg",
+        "sourceFile": "File:Bed in hotel room.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bed_in_hotel_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3036,
+        "masterHeight": 4048,
+        "originalSha256": "e539153bb977fff4e25ace0786c480c880518475ae2a158844a2b08c59121a50",
+        "width": 240,
+        "height": 320,
+        "sha256": "1b940d60295ee715cfe9cf611a18a965eaa9868ea4ebbb2be6e0b1cef21a5110",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "ホテルの客室の写真。宿泊する部屋として識別できるか確認。",
+        "sourceDescription": "queen bed",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-4f1a-8b70-5ba4",
@@ -6807,8 +6922,31 @@
       "counters": [
         "社"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-795e-793e.webp",
+        "kind": "photo",
+        "author": "nnh",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Himekoso_Shrine_haiden.jpeg",
+        "sourceFile": "File:Himekoso Shrine haiden.jpeg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Himekoso_Shrine_haiden.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2048,
+        "masterHeight": 1536,
+        "originalSha256": "25065e0bd723896237252f890766f564ecc62b27e30311a6fa454e5bca4a3f35",
+        "width": 320,
+        "height": 240,
+        "sha256": "316a2d60e43f233d6765f443d8bd005d08434aba3cf91a61ea3875f424907265",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "神社の拝殿の外観。建物として識別できるか確認。",
+        "sourceDescription": "the haiden of Himekoso Shrine, Higashinari, Ōsaka, Japan w:ja:比売許曽神社 拝殿（大阪市東成区）",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5834-6240",
@@ -7916,8 +8054,31 @@
       "counters": [
         "条"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5ddd-306e-6d41-308c.webp",
+        "kind": "scene",
+        "author": "Bilal026",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Water_flow.jpg",
+        "sourceFile": "File:Water flow.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Water_flow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4608,
+        "masterHeight": 3072,
+        "originalSha256": "1a57c17de6dbce7de30ffc49bd0c2faf84b1516026b4471bff34ca42830e3894",
+        "width": 320,
+        "height": 213,
+        "sha256": "b5ca218ca2338bed4b7010f34725b03652719250002666e70c3c6d673a138229",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "河川の流れの場面例。水の流動を写真で理解できるか確認。",
+        "sourceDescription": "the water flow in the river like the blood in ower body",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5c06-68cb-306e-5bfe-5c40",
@@ -8446,8 +8607,31 @@
       "counters": [
         "流れ"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-306e-307c-308a.webp",
+        "kind": "photo",
+        "author": "Simon Q",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Nobori_flags_outside_the_Kokugikan_May_2014_001.jpg",
+        "sourceFile": "File:Nobori flags outside the Kokugikan May 2014 001.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nobori_flags_outside_the_Kokugikan_May_2014_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4855,
+        "masterHeight": 3456,
+        "originalSha256": "33716ba4083a57436368e6f6a7d52a629996e8b4508a6b16e65f2e9e54d7fc41",
+        "width": 320,
+        "height": 228,
+        "sha256": "f4786999afcef4527f68182594e6cee2e15eec9e5311ee71505153ffcef6e1a1",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "両国国技館前の相撲ののぼり。布と竿の形が明瞭か、文字の権利も確認。",
+        "sourceDescription": "Sumo nobori flags outside the Ryōgoku Kokugikan , at the 2014 May Grand Sumo Tournament in Tokyo, Japan.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5e5f",
@@ -8455,8 +8639,31 @@
       "counters": [
         "旒"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5e5f.webp",
+        "kind": "photo",
+        "author": "Mila Lai",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Nobori_flags_outside_the_Kokugikan_May_2014_002.jpg",
+        "sourceFile": "File:Nobori flags outside the Kokugikan May 2014 002.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Nobori_flags_outside_the_Kokugikan_May_2014_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2448,
+        "masterHeight": 3264,
+        "originalSha256": "5709d88c603a25c30d5e32978c72454f4e31e21756478764eaff91c7028073f4",
+        "width": 240,
+        "height": 320,
+        "sha256": "184214b99d816804b79efd76efe85020b003b475f59c31280489a275cf1d5e0f",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "相撲ののぼり旗の実例。旗の構造が明瞭か、文字の権利も確認。",
+        "sourceDescription": "Sumo nobori flags outside the Ryōgoku Kokugikan , at the 2014 May Grand Sumo Tournament in Tokyo, Japan.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-75c5-5e8a",
@@ -8516,8 +8723,31 @@
       "counters": [
         "部屋"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5bdd-5ba4.webp",
+        "kind": "photo",
+        "author": "Jean7031",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:A_bedroom.JPG",
+        "sourceFile": "File:A bedroom.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/A_bedroom.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1280,
+        "masterHeight": 960,
+        "originalSha256": "92e601e34841f9d18e396adc2a4d05277b6d4aa165390c264befe91380971963",
+        "width": 320,
+        "height": 240,
+        "sha256": "d893399c6af7d9775acbb539cfe8c66959805727e3633b155652397a2510b0b1",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "住宅の寝室。ベッドと室内の形状が分かるか確認。",
+        "sourceDescription": "Bedroom of house.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5e97-8217",
