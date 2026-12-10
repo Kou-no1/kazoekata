@@ -63,9 +63,11 @@
         "review": "白背景の研磨された石。輪郭が明瞭か確認。",
         "sourceDescription": "A polished chrysoprasestone stone on a white background.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "白背景に研磨した緑色の石が1個。外形が明瞭。研磨石の一例であり一般的な石すべての外観とはしない。"
       }
     },
     {
@@ -6324,9 +6326,15 @@
         "review": "博物館収蔵の日本の甲冑。胴・兜・全体が分かるか確認。",
         "sourceDescription": "A suit of Japanese Samurai armour, 15 pieces.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "兜・胴・肩・腕・脚の甲冑の形を判別できる収蔵資料。下部に反射あり。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "収蔵品・撮影画像の利用条件と反射の追加確認"
+        }
       }
     },
     {
@@ -6634,9 +6642,15 @@
         "review": "連結された新幹線E6系とE5系。連結部分が見えるか確認。",
         "sourceDescription": "JR East E6 series shinkansen set Z5 approaching Omiya Station on a down Tohoku Shinkansen service coupled to an E5 series set",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "赤いE6系と緑のE5系が連結している列車の実写。連結の接合位置は遠景。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "車体の標章・デザイン等の追加確認"
+        }
       }
     },
     {
@@ -6745,31 +6759,15 @@
       "counters": [
         "戸"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-96c6-5408-4f4f-5b85-306e-4f4f-6238.webp",
-        "kind": "scene",
-        "author": "August Schwerdfeger",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Riverside_Plaza_2014-08-26_-_apartment_interior_1.jpg",
-        "sourceFile": "File:Riverside Plaza 2014-08-26 - apartment interior 1.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Riverside_Plaza_2014-08-26_-_apartment_interior_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3680,
-        "masterHeight": 2456,
-        "originalSha256": "628db840668ece921a73129d232db16fadbe01a10c47506c8dc12563c9a79c70",
-        "width": 320,
-        "height": 214,
-        "sha256": "02339e5df343b28b2fe62ba9641ca1f35250f4def55d8b04da195ae0b39cc982",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "集合住宅内の空室。独立した住戸内の実例。部屋との違いを説明するための場面例。",
-        "sourceDescription": "A vacant apartment inside Riverside Plaza, Minneapolis.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Riverside_Plaza_2014-08-26_-_apartment_interior_1.jpg",
+          "reason": "室内の一部のみで、独立した住戸と普通の部屋の違いが伝わらない。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-6559-5ba4",
@@ -6808,9 +6806,15 @@
         "review": "ホテルの客室の写真。宿泊する部屋として識別できるか確認。",
         "sourceDescription": "queen bed",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "ホテルのベッドと入口・室内設備が確認できる。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "壁の絵画等の付随著作物の確認"
+        }
       }
     },
     {
@@ -6943,9 +6947,11 @@
         "review": "神社の拝殿の外観。建物として識別できるか確認。",
         "sourceDescription": "the haiden of Himekoso Shrine, Higashinari, Ōsaka, Japan w:ja:比売許曽神社 拝殿（大阪市東成区）",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "拝殿の屋根としめ縄・入口が明瞭。"
       }
     },
     {
@@ -8054,31 +8060,15 @@
       "counters": [
         "条"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5ddd-306e-6d41-308c.webp",
-        "kind": "scene",
-        "author": "Bilal026",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Water_flow.jpg",
-        "sourceFile": "File:Water flow.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Water_flow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4608,
-        "masterHeight": 3072,
-        "originalSha256": "1a57c17de6dbce7de30ffc49bd0c2faf84b1516026b4471bff34ca42830e3894",
-        "width": 320,
-        "height": 213,
-        "sha256": "b5ca218ca2338bed4b7010f34725b03652719250002666e70c3c6d673a138229",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "河川の流れの場面例。水の流動を写真で理解できるか確認。",
-        "sourceDescription": "the water flow in the river like the blood in ower body",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Water_flow.jpg",
+          "reason": "狭い人工水路のように見え、川の例として判別しづらい。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-5c06-68cb-306e-5bfe-5c40",
@@ -8628,9 +8618,15 @@
         "review": "両国国技館前の相撲ののぼり。布と竿の形が明瞭か、文字の権利も確認。",
         "sourceDescription": "Sumo nobori flags outside the Ryōgoku Kokugikan , at the 2014 May Grand Sumo Tournament in Tokyo, Japan.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "色とりどりの縦長の布の旗が連続して並ぶ。相撲ののぼりの例。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "旗の書体・デザイン等の付随著作物の確認"
+        }
       }
     },
     {
@@ -8639,31 +8635,15 @@
       "counters": [
         "旒"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5e5f.webp",
-        "kind": "photo",
-        "author": "Mila Lai",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Nobori_flags_outside_the_Kokugikan_May_2014_002.jpg",
-        "sourceFile": "File:Nobori flags outside the Kokugikan May 2014 002.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Nobori_flags_outside_the_Kokugikan_May_2014_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2448,
-        "masterHeight": 3264,
-        "originalSha256": "5709d88c603a25c30d5e32978c72454f4e31e21756478764eaff91c7028073f4",
-        "width": 240,
-        "height": 320,
-        "sha256": "184214b99d816804b79efd76efe85020b003b475f59c31280489a275cf1d5e0f",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "相撲ののぼり旗の実例。旗の構造が明瞭か、文字の権利も確認。",
-        "sourceDescription": "Sumo nobori flags outside the Ryōgoku Kokugikan , at the 2014 May Grand Sumo Tournament in Tokyo, Japan.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Nobori_flags_outside_the_Kokugikan_May_2014_002.jpg",
+          "reason": "櫓が主役で旗が周辺に小さく写る。のぼりと同義のため、旗が主役の写真を共用する。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-75c5-5e8a",
@@ -8744,9 +8724,15 @@
         "review": "住宅の寝室。ベッドと室内の形状が分かるか確認。",
         "sourceDescription": "Bedroom of house.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "ベッドと家具が写り、寝室の用途が分かる。私物の写り込みと画面等の権利は追加点検する。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "室内の私物・書籍・画面等の追加確認"
+        }
       }
     },
     {
