@@ -5338,16 +5338,22 @@
         "masterHeight": 1479,
         "originalSha256": "94232bacef52db367b791da53670c31426074fe467d8d98539c41b380da204b6",
         "width": 320,
-        "height": 245,
-        "sha256": "cdca12fdc86bb8a2d331efe573cd2b47d773654b5e4a3c51e3ff272805413ca8",
+        "height": 265,
+        "sha256": "b9b4cb99875392f934d8539e5d158c025e5fd4591fc3ea420c79c9f79e2a82dd",
         "reviewedAt": "2026-12-10",
         "downloadedAt": "2026-12-10",
-        "review": "皿の上に置いた1粒のブドウ。粒の形が見えるか目視確認。",
+        "review": "皿上の1粒のブドウ。周囲の余白を減らし小型カードで見分けやすくする。再取得後目視確認。",
         "sourceDescription": "A single grape on a yellow and white saucer.",
         "verification": "commons-api-and-reviewed-source",
         "visualReview": "pending",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "cropBox": [
+          0.32,
+          0.23,
+          0.68,
+          0.62
+        ],
+        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained"
       },
       "rejectedSources": [
         {
