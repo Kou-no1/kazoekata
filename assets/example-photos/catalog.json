@@ -3557,8 +3557,31 @@
         "挺",
         "棹"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4e09-5473-7dda.webp",
+        "kind": "photo",
+        "author": "Creator:Takechi Matsukawa Creator:Wakamura workshop",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Shamisen_MET_192825.jpg",
+        "sourceFile": "File:Shamisen MET 192825.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Shamisen_MET_192825.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1907,
+        "masterHeight": 1451,
+        "originalSha256": "e4215daed0d8e113fa9176582db53c0e4f291bc96accac59040f73e723017c3e",
+        "width": 320,
+        "height": 243,
+        "sha256": "575b048f853bdf42e22a2b6352892fbde03f76fab3b85438f14009ad724dca68",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "メトロポリタン美術館所蔵の1891年の三味線の実物写真。楽器全体が識別できるか要確認。",
+        "sourceDescription": "Japanese; Shamisen; Chordophone-Lute-plucked-unfretted",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-9283",
@@ -4344,8 +4367,31 @@
       "counters": [
         "頭"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30af-30b8-30e9.webp",
+        "kind": "photo",
+        "author": "Brocken Inaglory",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Humpback_wale_under_water.jpg",
+        "sourceFile": "File:Humpback wale under water.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Humpback_wale_under_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1536,
+        "masterHeight": 1037,
+        "originalSha256": "c16d821668a61858695331a642bdb91a05b56e9112ea68b00603c844e575fdbf",
+        "width": 320,
+        "height": 216,
+        "sha256": "c1664f5792a689897fc5498c4a9a3b53b9225ae87f8e42485feba1893a319d2b",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "水中のザトウクジラの撮影写真。全身または輪郭が小型表示で分かるか要目視確認。",
+        "sourceDescription": "Humpback Whale in Antarctica . The picture is a scan of an old film picture. The picture was taken by Brocken Inaglory",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Humpback_whale_surfacing_off_Arraial_do_Cabo%2C_Brazil.jpg",
@@ -4573,8 +4619,31 @@
       "counters": [
         "尾"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30a8-30d3.webp",
+        "kind": "photo",
+        "author": "Jud McCranie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Shrimp%2C_whole.jpg",
+        "sourceFile": "File:Shrimp, whole.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Shrimp%2C_whole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 5718,
+        "masterHeight": 3729,
+        "originalSha256": "99c45961d26e22a33d87fd9b9346828681de34fb1a4ec695b1c622097cf64a24",
+        "width": 320,
+        "height": 209,
+        "sha256": "a4016ecfdd4160e1bc10f29878e88fd3e9b2b5e78eab5834ef7d5a2ee6e89701",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "殻と頭を含むエビ全体の撮影写真。小型カードで識別できるか要確認。",
+        "sourceDescription": "A complete shrimp",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5b50-3069-3082",
@@ -5249,8 +5318,31 @@
       "counters": [
         "粒"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30d6-30c9-30a6-306e-5b9f.webp",
+        "kind": "photo",
+        "author": "User:Lcarsdata",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Grape_on_a_saucer.jpg",
+        "sourceFile": "File:Grape on a saucer.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Grape_on_a_saucer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1932,
+        "masterHeight": 1479,
+        "originalSha256": "94232bacef52db367b791da53670c31426074fe467d8d98539c41b380da204b6",
+        "width": 320,
+        "height": 245,
+        "sha256": "cdca12fdc86bb8a2d331efe573cd2b47d773654b5e4a3c51e3ff272805413ca8",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "皿の上に置いた1粒のブドウ。粒の形が見えるか目視確認。",
+        "sourceDescription": "A single grape on a yellow and white saucer.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Close_up_of_single_Concord_grape_with_dusting.jpg",
@@ -5782,8 +5874,31 @@
       "counters": [
         "着"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5236-670d.webp",
+        "kind": "photo",
+        "author": "Masami.H.M",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sailor-fuku_for_winter.jpg",
+        "sourceFile": "File:Sailor-fuku for winter.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Sailor-fuku_for_winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2400,
+        "masterHeight": 2544,
+        "originalSha256": "0ea47aae311556bd80b62a21097c5d9082ab3e6f7716b5a35ba63f42286657dc",
+        "width": 302,
+        "height": 320,
+        "sha256": "d14b46d3804d818dc03928fb30ce0dae991c80108296a49f61d7e2eb26c182ad",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "頭部のないマネキンに着せた日本の冬用制服。制服の全体と写り込みを要確認。",
+        "sourceDescription": "en:Sailor-fuku (Japanese school uniform for girls) for winter.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:%E6%A0%A1%E5%86%85_%E7%94%B7%E5%A5%B3%E5%88%B6%E6%9C%8D%E8%A6%8B%E6%9C%AC_%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC_%E8%A1%A8%E5%BD%B0%E7%8A%B6_%2830239587574%29.jpg",
