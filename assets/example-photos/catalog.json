@@ -76,8 +76,31 @@
       "counters": [
         "つ"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7a4d-307f-6728.webp",
+        "kind": "photo",
+        "author": "Pastel Toys",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Blocks_set.jpg",
+        "sourceFile": "File:Blocks set.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Blocks_set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 800,
+        "masterHeight": 533,
+        "originalSha256": "9dd05710a8414272211c4542614740ce9a1b353e6f1b8d188d875d66fa28c094",
+        "width": 320,
+        "height": 213,
+        "sha256": "8b5b8e68638b2b3152b52c555405ce29ef75f428ec79411144e93b58a61d54a1",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "木製積み木セット。形が見分けやすいか確認。",
+        "sourceDescription": "Set of wooden blocks.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-304a-3082-3061-3083",
@@ -85,8 +108,31 @@
       "counters": [
         "つ"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-304a-3082-3061-3083.webp",
+        "kind": "photo",
+        "author": "Gausanchennai",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Wooden_toy_models.jpg",
+        "sourceFile": "File:Wooden toy models.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Wooden_toy_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4896,
+        "masterHeight": 3672,
+        "originalSha256": "0c117d611221970d10a678baf3b495ba870e8d7d55b135a2d67a2547301925ed",
+        "width": 320,
+        "height": 240,
+        "sha256": "033491d6d27d8731be16ea33bf8c4eb49fee377a5b93d15d5e71c965cd6f7b8b",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "子ども向け木製自動車のおもちゃ。外形と写り込みを確認。",
+        "sourceDescription": "Children are fond of various types of toys. Some children are fond of toys representing cars and such toys are available as plastic toys; metal toys; aluminum toys and wooden toys. Wooden toys present enhanced look",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7bb1",
@@ -94,8 +140,31 @@
       "counters": [
         "つ"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7bb1.webp",
+        "kind": "photo",
+        "author": "Meathead Movers",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Small_box%2C_open.jpg",
+        "sourceFile": "File:Small box, open.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Small_box%2C_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3900,
+        "masterHeight": 3300,
+        "originalSha256": "02afa6464d265e3313be35ad9074348bd9f335290c6643cd22251b956b90c66d",
+        "width": 320,
+        "height": 271,
+        "sha256": "7b8d523b3bb855607a5d3036df5fd1ada488d896d261e60bf858de8bf83e2345",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "開いた段ボール箱の実物写真。",
+        "sourceDescription": "Small, open cardboard box",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-307f-304b-3093",
@@ -6759,8 +6828,31 @@
       "counters": [
         "戸"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-96c6-5408-4f4f-5b85-306e-4f4f-6238.webp",
+        "kind": "scene",
+        "author": "Downtowngal",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Apartment_doors.jpg",
+        "sourceFile": "File:Apartment doors.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Apartment_doors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3281,
+        "masterHeight": 4395,
+        "originalSha256": "a5b482b20330276cf31366745ee3f1156d9e30e888385b042df229177ec5c736",
+        "width": 239,
+        "height": 320,
+        "sha256": "1c310b38e9bce0e2105b4f9f3c8bef538fcd3e825ebe0a3656a29cc395734c11",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "空室の内部から共用廊下と別の住戸の扉を望む場面。住戸の独立性を示す例として視認性を確認。",
+        "sourceDescription": "Looking through an empty apartment to the hall and the door to another apartment, Los Angeles, CA",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Riverside_Plaza_2014-08-26_-_apartment_interior_1.jpg",
@@ -6775,8 +6867,31 @@
       "counters": [
         "室"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6559-5ba4.webp",
+        "kind": "photo",
+        "author": "Darklanlan",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Classroom2.jpg",
+        "sourceFile": "File:Classroom2.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Classroom2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1600,
+        "masterHeight": 1200,
+        "originalSha256": "1a813deafe3c698c17782abce878ba730ab0afef514f485746b1b9f5920e29ad",
+        "width": 320,
+        "height": 240,
+        "sha256": "a0e17ad2b28545bbec14a51107265b44698e933f500eda7799cf91b29e959a20",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "日本の中学校の教室。机と黒板の形、個人情報が写らないことを確認。",
+        "sourceDescription": "Classroom in a junior high school in Japan. The uploader has removed all identifiable personal information from the image. The school shown in this photo has moved since the photo was taken.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5ba2-5ba4",
@@ -6823,8 +6938,31 @@
       "counters": [
         "室"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4f1a-8b70-5ba4.webp",
+        "kind": "photo",
+        "author": "Crew crew",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Small_conference_room_%28Unsplash%29.jpg",
+        "sourceFile": "File:Small conference room (Unsplash).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Small_conference_room_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4000,
+        "masterHeight": 1819,
+        "originalSha256": "203461ad1c94ff00d1fba328cf7ae5ecd75e8b381b88084e1395e74a06534f15",
+        "width": 320,
+        "height": 146,
+        "sha256": "f05d4c7503fd4dc13bbbdab8dcf69b885929bc047aa8d664e2fb318a6856a403",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "机と複数の椅子がある会議室。",
+        "sourceDescription": "Crew, Montréal, Canada",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-90e8-5c4b",
@@ -8042,8 +8180,31 @@
       "counters": [
         "筋"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6edd.webp",
+        "kind": "photo",
+        "author": "Alpsdake",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Gorogoro_Waterfall.jpg",
+        "sourceFile": "File:Gorogoro Waterfall.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Gorogoro_Waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4000,
+        "masterHeight": 6000,
+        "originalSha256": "806b9bf4163b5177d84b32ce99c313e1919d5c184a781fc3de37c20d37e4af82",
+        "width": 213,
+        "height": 320,
+        "sha256": "7dce1f890bdbed6ed6911e2ecceda97b25ee8cec7e1f126d3254121871b4a3b2",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "岐阜県のごろごろの滝。水が落ちる様子を確認。",
+        "sourceDescription": "Gorogoro Waterfall of Kanzaki River in Kanzaki, Yamagata, Gifu prefecture, Japan.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5149-306e-7b4b",
@@ -8051,8 +8212,31 @@
       "counters": [
         "条"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5149-306e-7b4b.webp",
+        "kind": "scene",
+        "author": "SAMIUR22",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:The_rays_of_sunlight.jpg",
+        "sourceFile": "File:The rays of sunlight.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/The_rays_of_sunlight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4096,
+        "masterHeight": 2304,
+        "originalSha256": "f3875a50e684bd6d4cd6d436b47b6f72617fd00ace1fe163a2a4484fca54daf5",
+        "width": 320,
+        "height": 180,
+        "sha256": "14406719e96b76b32bdb6f485a8652507cb31647f9a9ca4e3b78e4f5ce7d05af",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "木々の間を通る太陽光の筋の場面例。",
+        "sourceDescription": "image of sun rays coming through trees",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5ddd-306e-6d41-308c",
@@ -8060,8 +8244,31 @@
       "counters": [
         "条"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5ddd-306e-6d41-308c.webp",
+        "kind": "scene",
+        "author": "Kenneth Hawes",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Water_flowing_around_rocks.JPG",
+        "sourceFile": "File:Water flowing around rocks.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Water_flowing_around_rocks.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2816,
+        "masterHeight": 2112,
+        "originalSha256": "38d1b8a01176ec200d2e04c16b867407ad01eea0331379e6ed219963ca149272",
+        "width": 320,
+        "height": 240,
+        "sha256": "0f3615c142c87ed52b8f7d1f8fceb8f41bf71650a156222074a03be7c04cf33c",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "Cub Runの川で岩の周囲を流れる水の実写。川の流れの場面例。",
+        "sourceDescription": "Water in Cub Run flowing around rocks partially submerged in the creek.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Water_flow.jpg",
@@ -8635,8 +8842,31 @@
       "counters": [
         "旒"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5e5f.webp",
+        "kind": "photo",
+        "author": "Simon Q",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Nobori_flags_outside_the_Kokugikan_May_2014_001.jpg",
+        "sourceFile": "File:Nobori flags outside the Kokugikan May 2014 001.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nobori_flags_outside_the_Kokugikan_May_2014_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4855,
+        "masterHeight": 3456,
+        "originalSha256": "33716ba4083a57436368e6f6a7d52a629996e8b4508a6b16e65f2e9e54d7fc41",
+        "width": 320,
+        "height": 228,
+        "sha256": "f4786999afcef4527f68182594e6cee2e15eec9e5311ee71505153ffcef6e1a1",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "相撲ののぼり旗。のぼりと同義なので目視確認済みの同一題材を共用し、出典と権利確認を維持する。",
+        "sourceDescription": "Sumo nobori flags outside the Ryōgoku Kokugikan , at the 2014 May Grand Sumo Tournament in Tokyo, Japan.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Nobori_flags_outside_the_Kokugikan_May_2014_002.jpg",
@@ -8651,8 +8881,31 @@
       "counters": [
         "床"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-75c5-5e8a.webp",
+        "kind": "scene",
+        "author": "Канопус Киля",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Hospital_beds.jpg",
+        "sourceFile": "File:Hospital beds.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Hospital_beds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2048,
+        "masterHeight": 1536,
+        "originalSha256": "b0e56a3a2137daad420eedc991aa7f58de68527d6a935d24f68488fa837f75db",
+        "width": 320,
+        "height": 240,
+        "sha256": "3d5c709b8eed940b7f56650eac414448ce17703bb6933d3c7d7bc14ea91031d2",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "無人の病院の病床が複数並ぶ場面例。",
+        "sourceDescription": "Hospital beds in the empty section of a hospital in Kharkiv , Ukraine .",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-75c5-9662-306e-30d9-30c3-30c9",
@@ -8660,8 +8913,31 @@
       "counters": [
         "床"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-75c5-9662-306e-30d9-30c3-30c9.webp",
+        "kind": "photo",
+        "author": "Diane A. Reid (Photographer)",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Patient_room_with_hospital_bed.jpg",
+        "sourceFile": "File:Patient room with hospital bed.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Patient_room_with_hospital_bed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2000,
+        "masterHeight": 3008,
+        "originalSha256": "972c1aa5284dbed1798ec8efb7e5bb207cd99e47688eddd53948c2bac6e0d132",
+        "width": 213,
+        "height": 320,
+        "sha256": "88f3075da14e748ce312ea808f37326d2aee2d66c7947b576d025da5ac7764eb",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "無人の病室の病院用ベッド。",
+        "sourceDescription": "Title Patient Room with Hospital Bed Description A single empty hospital bed in a patient room, located in the Clinical Research Center, National Institutes of Health (NIH), Bethesda, Md. Topics/Categories Locations, Clinic/Hospital Locations, NIH Type Color, Photo Source National Cancer Institute",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-548c-5ba4",
