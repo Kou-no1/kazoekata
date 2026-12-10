@@ -5828,8 +5828,31 @@
       "counters": [
         "合"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7c73.webp",
+        "kind": "photo",
+        "author": "VinhNguyen.1257",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Uncooked_ST25_rice_on_bamboo_surface.jpg",
+        "sourceFile": "File:Uncooked ST25 rice on bamboo surface.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Uncooked_ST25_rice_on_bamboo_surface.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2633,
+        "masterHeight": 3464,
+        "originalSha256": "11dac84ddfd7fa55c66ec6f01a46c583acdcb61bab24050b953e8d8e2e35d53b",
+        "width": 243,
+        "height": 320,
+        "sha256": "a33d7bc0b598294d86410afe81594b20d53b453c16d54c29453ea4dc916b7e53",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "陶器の器に入った未調理の米。粒の集まりが明瞭か確認。一合の実測写真ではない。",
+        "sourceDescription": "Uncooked ST25 rice grains in a ceramic bowl on a bamboo surface.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-8a08-91cf-3057-305f-9152",
@@ -6217,8 +6240,31 @@
       "counters": [
         "領"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7740-7269.webp",
+        "kind": "photo",
+        "author": "Savannah Rivka",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kimono_display_in_a_museum_in_Japan_%28115%29.jpg",
+        "sourceFile": "File:Kimono display in a museum in Japan (115).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kimono_display_in_a_museum_in_Japan_%28115%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2976,
+        "masterHeight": 3968,
+        "originalSha256": "a1961d0bd7dfd58566e51e0166fbfc28a96697a81b08535ece545716b4cf42a8",
+        "width": 240,
+        "height": 320,
+        "sha256": "146e2c9bd6dec6a01dc696e9cf76ca1b0ae3e06d34829c4f111fe534c382a4e0",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "博物館展示の着物。全体の形と柄、付随権利を確認する。",
+        "sourceDescription": "This photo has been taken in the country: Japan",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-3088-308d-3044",
@@ -6434,8 +6480,31 @@
       "counters": [
         "艘"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-624b-3053-304e-821f.webp",
+        "kind": "photo",
+        "author": "Hyena",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Rowboat.jpg",
+        "sourceFile": "File:Rowboat.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Rowboat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3264,
+        "masterHeight": 2448,
+        "originalSha256": "3bf730d712266fcd16309a124f7212b1fa8bada8d59fc63fcbc6b95b664cbd99",
+        "width": 320,
+        "height": 240,
+        "sha256": "e60ee23ca063a718725bdcc735eb45d26fe2e4dfd711aab7755b897202661e31",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "手こぎ舟・櫂の写真候補。舟の形と櫂が確認できるか目視する。",
+        "sourceDescription": "",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Phayao_-_Small_rowing_boat_moored_on_shores_of_Phayao_Lake_Jan_2024.jpg",
@@ -6450,8 +6519,31 @@
       "counters": [
         "編成"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5217-8eca.webp",
+        "kind": "photo",
+        "author": "御門桜",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kotoden-1256_%28one_man_train%29.jpg",
+        "sourceFile": "File:Kotoden-1256 (one man train).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Kotoden-1256_%28one_man_train%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3968,
+        "masterHeight": 2452,
+        "originalSha256": "1183a0c04d1bcfbd898413083213296e0361b6c1f3c91f3be6235577b1af93a7",
+        "width": 320,
+        "height": 198,
+        "sha256": "e0b008cedea70991e2494aa9de91b72e725fe87e4d424e4411da10e059d9d45b",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "高松琴平電気鉄道1200形1255編成の列車写真。車両全体と表示の写り込みを確認。",
+        "sourceDescription": "Takamatsu Kotohira Electric Railway 1200 series train 1255 formation. \"There is a one-man train display.\"",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-9023-7d50-3057-305f-96fb-8eca",
@@ -6497,8 +6589,31 @@
         "軒",
         "戸"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4f4f-5b85.webp",
+        "kind": "photo",
+        "author": "Cy21",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Traditional_japanese_house.jpg",
+        "sourceFile": "File:Traditional japanese house.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Traditional_japanese_house.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2048,
+        "masterHeight": 1536,
+        "originalSha256": "3f482c2678c819e7b896f95bbf70cbb0eebd11eb5f29811a901c51d2a3a38c29",
+        "width": 320,
+        "height": 240,
+        "sha256": "a24dd7cc4a6dbb606502bc222c2f515fef7c29fd07032e56535bf5cd62e795ae",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "茅葺き屋根の日本の伝統的住宅。家の外観全体が識別できるか確認。",
+        "sourceDescription": "Traditional Japanese house with thatched roof",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-6821-820e",
@@ -6582,8 +6697,31 @@
         "間",
         "部屋"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-90e8-5c4b.webp",
+        "kind": "scene",
+        "author": "Asanagi",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Living_room_in_Showa_era_2024-12-22.jpg",
+        "sourceFile": "File:Living room in Showa era 2024-12-22.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Living_room_in_Showa_era_2024-12-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4032,
+        "masterHeight": 3024,
+        "originalSha256": "2c3d7007e0a680d7561382fe592e7bf7f51d115ec332e6755903cb7c5dcc3530",
+        "width": 320,
+        "height": 240,
+        "sha256": "e60c7314c20bc6a5d80b0a0249709b2f089c6dda4c52c30cf82f676fd3cd6505",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "昭和の一般家庭の居間の再現展示。部屋の形を学ぶ場面例。展示品の権利・写り込みも要確認。",
+        "sourceDescription": "昭和時代の一般家庭の居間 杉並区立郷土博物館での再現展示",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5efa-7269-306e-968e",
@@ -7916,8 +8054,31 @@
       "counters": [
         "帖"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6298-308a-672c.webp",
+        "kind": "photo",
+        "author": "Codex",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Livre-eventail-Japon.jpg",
+        "sourceFile": "File:Livre-eventail-Japon.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Livre-eventail-Japon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1200,
+        "masterHeight": 800,
+        "originalSha256": "2e3c35d6cbf102c2c90d3a0eb7f5716b5f549839c2450c89490d0cf88aa211b3",
+        "width": 320,
+        "height": 213,
+        "sha256": "67e7c7346b0ff85e1d1d93bcdebd11d41cfd498e15694cc63c2658a2e88516e9",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "折り本の写真候補。蛇腹状の構造と本全体が確認できるか目視する。",
+        "sourceDescription": "Livre en éventail",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B9%E4%BE%BF%E5%93%81%E7%AC%AC%E4%BA%8C_Big_Accordion_Book_of_Hokekyou_or_Lotus_Sutra_printed_in_Edo_Era_28cm_%E6%B3%95%E8%8F%AF%E7%B5%8C_%E6%8A%98%E3%82%8A%E6%9C%AC_%E6%B1%9F%E6%88%B8%E6%9C%9F_%E5%88%8A%E6%9C%AC_03.jpg",
@@ -8187,8 +8348,31 @@
       "counters": [
         "橋"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-9244-6a4b.webp",
+        "kind": "photo",
+        "author": "ignis",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Yodogawa_Railway_bridge_of_Kintetsu_001_KYOTO_JPN.jpg",
+        "sourceFile": "File:Yodogawa Railway bridge of Kintetsu 001 KYOTO JPN.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Yodogawa_Railway_bridge_of_Kintetsu_001_KYOTO_JPN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3456,
+        "masterHeight": 1729,
+        "originalSha256": "57ee12d2aaa3dceb44227573aae793e1d8cd216fa1b6f3a76e92cf963de7c624",
+        "width": 320,
+        "height": 160,
+        "sha256": "73d422062d1f635e61185d6d832bfb42f826dd6b7bfba268994d50ad97024ae0",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "近鉄京都線の淀川橋梁。橋の鋼材と全体の形が明瞭か確認。",
+        "sourceDescription": "Yodogawa Railway Bridge of Kintetsu Kyoto line (over Uji River) (Kyoto, Japan). Yodogawa Kyôryô railway bridge of Kintetsu Kyoto Line was built in 1928 over Uji River. This bridge is the longest simple truss bridge in Japan.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-9678-6a4b",
@@ -8196,8 +8380,31 @@
       "counters": [
         "橋"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-9678-6a4b.webp",
+        "kind": "photo",
+        "author": "ノボホショコロトソ",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E5%B1%B1%E9%80%9A%E8%B7%A8%E9%81%93%E6%A9%8B_01.jpg",
+        "sourceFile": "File:石山通跨道橋 01.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E7%9F%B3%E5%B1%B1%E9%80%9A%E8%B7%A8%E9%81%93%E6%A9%8B_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4032,
+        "masterHeight": 3024,
+        "originalSha256": "60acb7a183c60ac6efd7de7db9084c89924a642f31092698da5f24bb76bada8f",
+        "width": 320,
+        "height": 240,
+        "sha256": "90046494c670ef6daf54b5d7eab1ac66e40fe3fd8c555eb13e2a3bdec1dee755",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "陸橋カテゴリ掲載の跨道橋写真候補。道路を越える橋の構造が分かるか確認。",
+        "sourceDescription": "石山通跨道橋",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-306e-307c-308a",
@@ -8241,8 +8448,31 @@
       "counters": [
         "間"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-548c-5ba4.webp",
+        "kind": "photo",
+        "author": "No machine-readable author provided. Fg2 assumed (based on copyright claims).",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_room_with_tatami_mats.jpg",
+        "sourceFile": "File:Japanese room with tatami mats.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Japanese_room_with_tatami_mats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 616,
+        "masterHeight": 459,
+        "originalSha256": "dbc1e6ec6135f3742d57e3f05aeae7e1fc026ec39fe2848256bddc7b0f84fc9b",
+        "width": 320,
+        "height": 238,
+        "sha256": "b8fc2e06b1374ce009322f419b029bb6c9242c67bad7117e0a5d6db69af7a195",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "畳と障子のある和室の写真。畳と部屋全体を確認。",
+        "sourceDescription": "Tatami room with shoji I took this photograph and contribute it to the public domain.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5bdd-5ba4",
