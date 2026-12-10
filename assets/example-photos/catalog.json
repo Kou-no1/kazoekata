@@ -3297,8 +3297,31 @@
         "組",
         "双"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-624b-888b.webp",
+        "kind": "photo",
+        "author": "Algont",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Handschoenen-gebreid0860.JPG",
+        "sourceFile": "File:Handschoenen-gebreid0860.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Handschoenen-gebreid0860.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2062,
+        "masterHeight": 1576,
+        "originalSha256": "c35ba38a9d44b548ad4033f37a61973edb5abb79ead961b188c5d674cc56d8b8",
+        "width": 320,
+        "height": 245,
+        "sha256": "fba61c7ab6f1f23f22b7a520d9128fa2675914587fc8d33640346f73067bf85c",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "編み手袋の写真候補。左右の対が写るか要確認。",
+        "sourceDescription": "Gebreide handschoenen",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-98df-5668-30bb-30c3-30c8",
@@ -3425,8 +3448,31 @@
       "counters": [
         "双"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4e00-5bfe-306e-5c4f-98a8.webp",
+        "kind": "scene",
+        "author": "Hiart",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cherry_Blossoms%2C_pair_of_anonymous_two-panel_folding_screens%2C_Honolulu_Museum_of_Art.jpg",
+        "sourceFile": "File:Cherry Blossoms, pair of anonymous two-panel folding screens, Honolulu Museum of Art.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Cherry_Blossoms%2C_pair_of_anonymous_two-panel_folding_screens%2C_Honolulu_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3615,
+        "masterHeight": 1677,
+        "originalSha256": "f1f624bd837309c104c7ad1bda9dc20ebd376f88a5a0910a7c46582f9175bb3c",
+        "width": 320,
+        "height": 148,
+        "sha256": "ff5405defd4eefafb09ccb1ddf640972df98cce281d58c1043da608c27259fdb",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "一対の二曲屏風の資料写真候補。二つの屏風の全体が分かるか確認。",
+        "sourceDescription": "Cherry Blossoms, pair of anonymous two-panel folding screens, ink, color and gold leaf on paper, Japan, Edo period, early 19th century, Honolulu Museum of Art accessions 12286.1-2",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-6905-5b50",
@@ -3695,8 +3741,31 @@
       "counters": [
         "輪"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-82b1.webp",
+        "kind": "photo",
+        "author": "Paolo Neo",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Rose-on-white-background.jpg",
+        "sourceFile": "File:Rose-on-white-background.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Rose-on-white-background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 980,
+        "masterHeight": 1036,
+        "originalSha256": "147f5bf9dad8202264aef23f589c936373730d4b193b56c3f4ed9d21c899773e",
+        "width": 303,
+        "height": 320,
+        "sha256": "e420f475f097ebfd890839a74abb58d5c95ba491c9d3ab256fd334acfdcf74da",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "白背景の赤いバラの花。花一輪を識別できるか確認。",
+        "sourceDescription": "a picture of a red rose on a white background",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-8eca-8f2a",
@@ -3704,8 +3773,31 @@
       "counters": [
         "輪"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-8eca-8f2a.webp",
+        "kind": "photo",
+        "author": "পাপৰি বৰা",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Wooden_Wagon_Wheel.jpg",
+        "sourceFile": "File:Wooden Wagon Wheel.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Wooden_Wagon_Wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "409d05fa7222b5985545ba899479705702a23e483d9f7c9ee1754f8f70196587",
+        "width": 240,
+        "height": 320,
+        "sha256": "100f0d4f2cca214e6d8c535dbc48dd3e021fae4c25879355d1bca10aa7f8a02e",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "木製の荷車の車輪。円形全体が判別できるか確認。",
+        "sourceDescription": "Wooden Wagon Wheel",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-732b",
@@ -6296,8 +6388,31 @@
       "counters": [
         "艘"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30dc-30fc-30c8.webp",
+        "kind": "photo",
+        "author": "Lisafern",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Viking_row_boat.jpg",
+        "sourceFile": "File:Viking row boat.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Viking_row_boat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2944,
+        "masterHeight": 3536,
+        "originalSha256": "22aa2bc5d1490dfa2fa0ea0ea543e4cade5796f2ea4c6b13f78d3635e5b40b51",
+        "width": 266,
+        "height": 320,
+        "sha256": "a83c8688ef07718fa0f9b7783e7b862c6fe8c402a5f5cd688992019d1568489c",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "係留された小型木製ボート。舟体が見分けやすいか確認。",
+        "sourceDescription": "A colorful small wooden boat moored near the Vasa Museum in Stockholm, Sweden.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-624b-3053-304e-821f",
@@ -6305,8 +6420,31 @@
       "counters": [
         "艘"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-624b-3053-304e-821f.webp",
+        "kind": "photo",
+        "author": "Dominic Nelson",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Phayao_-_Small_rowing_boat_moored_on_shores_of_Phayao_Lake_Jan_2024.jpg",
+        "sourceFile": "File:Phayao - Small rowing boat moored on shores of Phayao Lake Jan 2024.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Phayao_-_Small_rowing_boat_moored_on_shores_of_Phayao_Lake_Jan_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 6000,
+        "masterHeight": 4000,
+        "originalSha256": "e7ef5c0fc693b1d13ebe92f269ff4c35ecfebeb89d29158f03a31e57a2fea789",
+        "width": 320,
+        "height": 213,
+        "sha256": "0b222bfd3c2fe321394a2c882b5a44b5a4c4a56330cb1d55b1466e5088840238",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "湖岸の小型木製手こぎ舟。舟の全体を目視確認。",
+        "sourceDescription": "Small wooden rowing boat chained to a mooring post on the shores of Phayao Lake (Kwan Phayao, Thai: กว๊านพะเยา) close to Wat Si Khom Kham, around 1km northwest of Phayao town centre. The outlines of the mountains of Doi Luang National Park are visible in the far distance.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5217-8eca",
@@ -7474,8 +7612,31 @@
       "counters": [
         "葉"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4fbf-7b8b.webp",
+        "kind": "photo",
+        "author": "Mizu basyo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Shiroishi_washi_letter_paper.jpg",
+        "sourceFile": "File:Shiroishi washi letter paper.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Shiroishi_washi_letter_paper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2300,
+        "masterHeight": 2910,
+        "originalSha256": "47c6134069c32dba085312b6d03f918e81b027415ba15da8170b846f568a7694",
+        "width": 253,
+        "height": 320,
+        "sha256": "af8cec69b7e4232ce8348177604b0a87385c65ec761207bd2de91078e02618bd",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "白石和紙の便箋の実写。便箋そのものの形が分かるか確認。",
+        "sourceDescription": "\"Shiroishi washi\" letter paper. Traditional Japanese paper. Shiroishi city, Miyagi pref, Japan. Craftsman: Ms. ENDOH Mashiko",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-9280-884c",
@@ -7773,8 +7934,31 @@
       "counters": [
         "帖"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6298-308a-672c.webp",
+        "kind": "photo",
+        "author": "ウィキ太郎(Wiki Taro)",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B9%E4%BE%BF%E5%93%81%E7%AC%AC%E4%BA%8C_Big_Accordion_Book_of_Hokekyou_or_Lotus_Sutra_printed_in_Edo_Era_28cm_%E6%B3%95%E8%8F%AF%E7%B5%8C_%E6%8A%98%E3%82%8A%E6%9C%AC_%E6%B1%9F%E6%88%B8%E6%9C%9F_%E5%88%8A%E6%9C%AC_03.jpg",
+        "sourceFile": "File:方便品第二 Big Accordion Book of Hokekyou or Lotus Sutra printed in Edo Era 28cm 法華経 折り本 江戸期 刊本 03.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%E6%96%B9%E4%BE%BF%E5%93%81%E7%AC%AC%E4%BA%8C_Big_Accordion_Book_of_Hokekyou_or_Lotus_Sutra_printed_in_Edo_Era_28cm_%E6%B3%95%E8%8F%AF%E7%B5%8C_%E6%8A%98%E3%82%8A%E6%9C%AC_%E6%B1%9F%E6%88%B8%E6%9C%9F_%E5%88%8A%E6%9C%AC_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2128,
+        "masterHeight": 3280,
+        "originalSha256": "e73820fed0ecd1837fe306f0d2728896462fe5244319a3e0542d38e2001deae9",
+        "width": 208,
+        "height": 320,
+        "sha256": "3236a285b6de6867c574b0a49fffc25446cfca3f8d4c6a0f6b2ba29ced0aaf91",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "江戸期の折り本の実物写真。蛇腹状の折り方が分かるか確認。宗教的な教示ではなく書物の形の資料。",
+        "sourceDescription": "This ORIHON, or traditional accordion book in Japan, is one of my collection. Publication of year is unknown, but obviously used by buddhist priests in Edo era. The size is 28cm tall. They wrote KANA letters on either side of each KANJI character; HIRAGANA letters written along right side of KANJI shows how to read it on ONYOMI or Chinese-derived character reading, and KATAKANA letters and marks written in left side shows how to read them on KANBUN-KUNDOKU or traditional translating system for r",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5916-7bb1-5165-308a-306e-5546-54c1",
@@ -8154,8 +8338,31 @@
       "counters": [
         "把"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-91ce-83dc-306e-675f.webp",
+        "kind": "photo",
+        "author": "Jeffery Martin",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Spinach_bunches_in_a_stack.jpg",
+        "sourceFile": "File:Spinach bunches in a stack.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Spinach_bunches_in_a_stack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4608,
+        "masterHeight": 3456,
+        "originalSha256": "5f86a50a89083ba464085e64930253ae93ae05fc3f40a8cf70dd18ce71be7472",
+        "width": 320,
+        "height": 240,
+        "sha256": "f1eaa2d771ad2616b66d81183dca069f63cbe84b6d14dd4c63906d270480833d",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "店頭のホウレンソウの束。まとまり・束ね方が判別できるか確認。",
+        "sourceDescription": "Spinach bunches in a stack at a grocery store.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-85aa-306e-675f",
@@ -8163,8 +8370,31 @@
       "counters": [
         "把"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-85aa-306e-675f.webp",
+        "kind": "photo",
+        "author": "Thamizhpparithi Maari",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:A_bundle_of_fire_wood.JPG",
+        "sourceFile": "File:A bundle of fire wood.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/A_bundle_of_fire_wood.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3648,
+        "masterHeight": 2736,
+        "originalSha256": "390068edae2d6945cc8b48f6175a1af3fb01d0d878b9943dd460999a6e84a44b",
+        "width": 320,
+        "height": 240,
+        "sha256": "cdf6e428df2e8edef03a659e6a0acbe029fc25559397800a740a4385fd354ea8",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "束ねた薪の実物写真。まとまりが明瞭か確認。",
+        "sourceDescription": "This media file was uploaded as a part of the TamilWiki Media Contest .",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5c71-306e-5cf0",
