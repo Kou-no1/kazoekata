@@ -5130,8 +5130,31 @@
       "counters": [
         "群れ"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-9ce5-306e-7fa4-308c.webp",
+        "kind": "photo",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Flock_of_pigeons.JPG",
+        "sourceFile": "File:Flock of pigeons.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Flock_of_pigeons.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2528,
+        "masterHeight": 1876,
+        "originalSha256": "bd48a95fadd27b62578ee81a652560e98580e26503e964c152d77e2d1cb70e15",
+        "width": 320,
+        "height": 237,
+        "sha256": "93d9b8810f407ea27d4aab6566c20ad9c4d31c0d9dc1a302c9ae2fadee333489",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "鳩の群れの実写。小型表示で個体の形が識別できるか確認。",
+        "sourceDescription": "鳩の群れを撮影。",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Flock-of-birds-flying.jpg",
@@ -6004,8 +6027,31 @@
       "counters": [
         "缶"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7f36-5165-308a-30b8-30e5-30fc-30b9.webp",
+        "kind": "photo",
+        "author": "Toshiyuki IMAI",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Apple_juice_%282012-07-15%29.jpg",
+        "sourceFile": "File:Apple juice (2012-07-15).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Apple_juice_%282012-07-15%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3264,
+        "masterHeight": 2448,
+        "originalSha256": "4f209230ee70fb762420fbae4fe523867b1acbe9dac6a12ebb66fe5c807cafe0",
+        "width": 320,
+        "height": 240,
+        "sha256": "6e69fb26b1c13e2cfe331be157b7625ac4937ea15f8ccb0cf9e154b88aed3ae4",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "CommonsのJuice cansカテゴリ掲載のりんごジュース候補。実画像で缶入りか確認し、包装権利も確認。",
+        "sourceDescription": "Apple juice",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7f36-8a70",
@@ -6051,8 +6097,31 @@
       "counters": [
         "缶"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7f36-5165-308a-8336.webp",
+        "kind": "photo",
+        "author": "リトルデビル",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_canned_milk_tea.jpg",
+        "sourceFile": "File:Japanese canned milk tea.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Japanese_canned_milk_tea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2304,
+        "masterHeight": 1728,
+        "originalSha256": "931d17a7e9e6e5dc91e396467ac02769a1e051eddae4860f85a18e1d153718de",
+        "width": 320,
+        "height": 240,
+        "sha256": "86263f37636a81983f683bc9850e7e50fb59b4a4d88d11e40604219807808b99",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "日本の缶入りミルクティーの実例候補。缶とペットボトルが混在する可能性があるため構図を確認。",
+        "sourceDescription": "ミルクティーの缶やペットボトル",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30b8-30e3-30e0-74f6",
@@ -6128,8 +6197,31 @@
       "counters": [
         "瓶"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-74f6-5165-308a-8abf-5473-6599.webp",
+        "kind": "photo",
+        "author": "Thomas R. Schwarz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sojasauce.JPG",
+        "sourceFile": "File:Sojasauce.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sojasauce.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4608,
+        "masterHeight": 3456,
+        "originalSha256": "aa8cf453499bc105625f660f2a7615c78581d93cdb99e381d030d3ce84a411fe",
+        "width": 320,
+        "height": 240,
+        "sha256": "b4b67d3ba77fe43e4dcd00ebb8787222e7a95591602b67b603857b5cf14ad74e",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "瓶入り醤油。容器とラベルの見やすさ、包装権利を確認。",
+        "sourceDescription": "A bottle of soy sauce.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-6c34-6ef4",
@@ -6174,8 +6266,31 @@
       "counters": [
         "串"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-56e3-5b50.webp",
+        "kind": "photo",
+        "author": "Nezumisan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Brochettes_de_mitarashi_dango.jpg",
+        "sourceFile": "File:Brochettes de mitarashi dango.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Brochettes_de_mitarashi_dango.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2560,
+        "masterHeight": 1920,
+        "originalSha256": "abec94d60b76cc40b959eda18f1cefea3997eaa839ca9584e14a8872618b0f79",
+        "width": 320,
+        "height": 240,
+        "sha256": "5e4c85d6ab770f066893c5e948005dc55f2a44c79bbd9953ca460c3abaddb620",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "串に刺したみたらし団子。団子と串の形が識別できるか確認。",
+        "sourceDescription": "mitarashi dango skewers",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-713c-304d-9ce5",
@@ -6183,8 +6298,31 @@
       "counters": [
         "串"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-713c-304d-9ce5.webp",
+        "kind": "photo",
+        "author": "竹麦魚(Searobin)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cooking_yakitori.jpg",
+        "sourceFile": "File:Cooking yakitori.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Cooking_yakitori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1112,
+        "masterHeight": 1590,
+        "originalSha256": "01dd623bf6c816e94093c0173ac1fbe532580f9c5333b139a1af85ac0844369d",
+        "width": 224,
+        "height": 320,
+        "sha256": "3fac5f38865bbe11e35c218b56180c2f73798881c7434b49c8584ce0fe088e57",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "炭火で焼いている焼き鳥。串に刺さった食品の形を確認。",
+        "sourceDescription": "Yakitori being grilled.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-4e32-63da-3052",
@@ -6192,8 +6330,31 @@
       "counters": [
         "串"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4e32-63da-3052.webp",
+        "kind": "photo",
+        "author": "Ocdp",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kushiage_001.jpg",
+        "sourceFile": "File:Kushiage 001.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Kushiage_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4288,
+        "masterHeight": 2848,
+        "originalSha256": "056c849704aa16fab7e48b73289188774dba422c568c4a0a9191447cce70ba3e",
+        "width": 320,
+        "height": 213,
+        "sha256": "edfdb2a4812f96b1a4a29296d456937f4939c8685a54a393c91c501d9fc11e6d",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "CommonsのKushiageカテゴリ掲載の串揚げ写真候補。串と衣を確認。",
+        "sourceDescription": "各種串揚げ",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7c73",
@@ -6253,8 +6414,31 @@
       "counters": [
         "食"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7d66-98df.webp",
+        "kind": "photo",
+        "author": "Douglas P Perkins",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_school_lunch.jpg",
+        "sourceFile": "File:Japanese school lunch.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Japanese_school_lunch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2400,
+        "masterHeight": 1800,
+        "originalSha256": "853212b6e4ed1ba064dff2447f6f0586e4d0751fce52fb1eed407456ee026a5c",
+        "width": 320,
+        "height": 240,
+        "sha256": "780c29cef552c9bbdb8a2afc05ed9a28bcfff2a564d9f6c9e0fe55860214004e",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "日本の小学校の給食の一例。食事全体と容器の形、ラベル等を確認。",
+        "sourceDescription": "This school lunch has rice, miso soup, a carton of milk, a packet of small dried fish, and pork fried with vegetables. This was photographed at a public elementary school in Japan.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5f01-5f53",
@@ -6262,8 +6446,31 @@
       "counters": [
         "食"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5f01-5f53.webp",
+        "kind": "photo",
+        "author": "Kanko*",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Makunouchi_bento.jpg",
+        "sourceFile": "File:Makunouchi bento.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Makunouchi_bento.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 640,
+        "masterHeight": 480,
+        "originalSha256": "214e477b13703f1b06b0dc7375862c914ddfc28067d4e06c8351d5053cff377b",
+        "width": 320,
+        "height": 240,
+        "sha256": "54f7ce00346688a48baf3cdfe11ea796d7b4d36de3ee97ef6f6802a0a373995a",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "幕の内弁当。弁当箱と詰められたご飯・おかずが見えるか確認。",
+        "sourceDescription": "A makunouchi, a type of Japanese bentō (lunch box). On the right is Hinomaru style rice. It symbolizes the flag of Japan. It consists of gohan (steamed white rice) with a red umeboshi (dried ume) in the center which represents the sun.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-4fdd-5b58-98df",
@@ -6271,8 +6478,31 @@
       "counters": [
         "食"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4fdd-5b58-98df.webp",
+        "kind": "photo",
+        "author": "逃亡者",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_rescue_food_%28biscuit_bar%29.jpg",
+        "sourceFile": "File:Japanese rescue food (biscuit bar).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Japanese_rescue_food_%28biscuit_bar%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 936,
+        "masterHeight": 600,
+        "originalSha256": "b962d3ff7a799916e33d96b3f680594e4abb6e07d2df5052880a78c3d7ee469e",
+        "width": 320,
+        "height": 205,
+        "sha256": "2abbf4dd3297b786e054cb45584798a50e291e3074522ab32b5f63d215124b58",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "CommonsのEmergency rations in Japanカテゴリ掲載の非常用保存食。包装・内容物の識別性と権利を確認。",
+        "sourceDescription": "Japanese rescue food \"救命食糧\" (biscuit bar)",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-4e0a-7740",
@@ -7104,8 +7334,31 @@
       "counters": [
         "軒"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5e97.webp",
+        "kind": "photo",
+        "author": "ராஜலட்சுமி ராஜேந்திரன்",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Vegetable_shop_front.jpg",
+        "sourceFile": "File:Vegetable shop front.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Vegetable_shop_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4000,
+        "masterHeight": 3000,
+        "originalSha256": "14c51daf6a20233b3e20a25d09a1a010c084267b8033a3ea5849d4fa15babbf6",
+        "width": 320,
+        "height": 240,
+        "sha256": "11ab7a500a6b6ddf96e2572b048b36b992c7f20a44de3faca06d47fc7da9c71f",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "野菜店の店頭写真。入口と商品が見えるか確認。",
+        "sourceDescription": "Vegetable shop",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Japanese_Storefront.jpg",
@@ -9603,8 +9856,31 @@
       "counters": [
         "峰"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5c71-306e-5cf0.webp",
+        "kind": "photo",
+        "author": "G%C3%BCrkan Seng%C3%BCn",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Mountain_peak.jpg",
+        "sourceFile": "File:Mountain peak.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mountain_peak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1600,
+        "masterHeight": 1200,
+        "originalSha256": "665f91ea69b438f8d658bd57bc62ac86173447c50fc8862acbe3ecf8fac4462e",
+        "width": 320,
+        "height": 240,
+        "sha256": "8d8cb2d0fb484a583f5dd7e518236bb19a28472dd145dba0529e84149f4ef1e6",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "一つの山の頂の実写候補。峰の形が明瞭か確認。",
+        "sourceDescription": "Image title: Mountain peak Image from Public domain images website, https://www.public-domain-image.com/full-image/nature-landscapes-public-domain-images-pictures/peaks-public-domain-images-pictures/mountain-peak.jpg.html",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5cf0-3005",
