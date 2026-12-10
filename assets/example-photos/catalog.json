@@ -6029,8 +6029,31 @@
       "counters": [
         "缶"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7f36-5165-308a-30b8-30e5-30fc-30b9.webp",
+        "kind": "photo",
+        "author": "Luca Masters",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Orange_Juice.jpg",
+        "sourceFile": "File:Orange Juice.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Orange_Juice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1024,
+        "masterHeight": 768,
+        "originalSha256": "e2842dffce5f14c36c853606b797ebdbac3d3d5485afef60625891e270c6d286",
+        "width": 320,
+        "height": 240,
+        "sha256": "0ff16bf91f99703a4b00e56c177178bc4951fb66e8f3977de27ec1b896339a3e",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "Juice cansカテゴリに掲載されたオレンジジュースの缶の候補。複数の缶が写る可能性があり、小型表示で形・包装を確認する。",
+        "sourceDescription": "Somehow, the checkout lady counted this as twenty-two cans. Bloody idiots can't even count.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Apple_juice_%282012-07-15%29.jpg",
@@ -6083,8 +6106,31 @@
       "counters": [
         "缶"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7f36-5165-308a-8336.webp",
+        "kind": "photo",
+        "author": "Maksym Kozlenko",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_Green_Tea_Can.jpg",
+        "sourceFile": "File:Japanese Green Tea Can.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Japanese_Green_Tea_Can.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3120,
+        "masterHeight": 4160,
+        "originalSha256": "0894a7fd7a8d3f7ed379d7b8f6c9e408ae782efbf7b14972fdf9c3045c2b70cd",
+        "width": 240,
+        "height": 320,
+        "sha256": "f8e49d7994b20be2c17a0e099eb70a343b85d1bd5ff993e720349ff2f4b7b30f",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "緑茶の缶。ペットボトルと混同しない全体像・包装の権利を確認する。",
+        "sourceDescription": "Japanese Green Tea Can",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Japanese_canned_milk_tea.jpg",
@@ -7117,8 +7163,31 @@
       "counters": [
         "隻"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5ba2-8239.webp",
+        "kind": "photo",
+        "author": "Barbara-Ingeborg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cruise_ship_in_the_harbor.jpg",
+        "sourceFile": "File:Cruise ship in the harbor.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Cruise_ship_in_the_harbor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4592,
+        "masterHeight": 3056,
+        "originalSha256": "cf8dc161de3ddda750514b3e68e0ab1ab810cb5f37da897cc088f35e944e6445",
+        "width": 320,
+        "height": 213,
+        "sha256": "ea501394929d42d4f8e598e0a86c75cc7a831c74d8eb9cd3dbdc03fa41601eb5",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "旅客ターミナルのクルーズ客船。船体と甲板が明瞭か確認。",
+        "sourceDescription": "Cruise ship \"Viking\" at the passenger terminal of Warnemünde",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-8ca8-7269-8239",
@@ -7126,8 +7195,31 @@
       "counters": [
         "隻"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-8ca8-7269-8239.webp",
+        "kind": "photo",
+        "author": "Calistemon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:General_cargo_ship_Janet_passing_through_the_Bosphorus%2C_March_2024_02.jpg",
+        "sourceFile": "File:General cargo ship Janet passing through the Bosphorus, March 2024 02.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/General_cargo_ship_Janet_passing_through_the_Bosphorus%2C_March_2024_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4608,
+        "masterHeight": 3456,
+        "originalSha256": "e050ca680f955c64a8229464ec684749294ff8496940f74c137a5493890b80d0",
+        "width": 320,
+        "height": 240,
+        "sha256": "952846f608915a17abeba087de63e455d2762837d60d498b7313d4adf1696b62",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "航行中の一般貨物船。船体・荷役設備と標章を確認。",
+        "sourceDescription": "The general cargo ship Janet passing northbound through the Bosphorus, Istanbul, Turkey. The image was taken from a ferry passing in front of the Janet from the European to the Asian side.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5927-578b-306e-8239",
@@ -7135,8 +7227,31 @@
       "counters": [
         "隻"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5927-578b-306e-8239.webp",
+        "kind": "photo",
+        "author": "Barbara-Ingeborg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ship_before_departure.jpg",
+        "sourceFile": "File:Ship before departure.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ship_before_departure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4592,
+        "masterHeight": 3056,
+        "originalSha256": "3728a9f95abd27cc44ec1e45dcae38454fdc9ae3428e75673826dd94bb900722",
+        "width": 320,
+        "height": 213,
+        "sha256": "8f5b9bc72c4009d409293f81dbde9cf4f5555a675341255b5df08fd2e6eb1f62",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "港の大型クルーズ船。船体の全体像が分かるか確認。",
+        "sourceDescription": "Cruise ship \"Costa Favolosa\" in the port before departure",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30dc-30fc-30c8",
@@ -7334,8 +7449,31 @@
       "counters": [
         "軒"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5e97.webp",
+        "kind": "photo",
+        "author": "Hamada-msiato",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%E8%BE%B2%E5%AE%B6%E3%81%AE%E7%9B%B4%E5%A3%B2%E6%89%80.jpg",
+        "sourceFile": "File:農家の直売所.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/%E8%BE%B2%E5%AE%B6%E3%81%AE%E7%9B%B4%E5%A3%B2%E6%89%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3195,
+        "masterHeight": 1893,
+        "originalSha256": "1cd9231c51728e54af4bf8f49ed07137c1de3e3f2ac37fb08aee48292f69c1f8",
+        "width": 320,
+        "height": 190,
+        "sha256": "3283a301e30ad4134f2d2914d0c253724985a26019afffc26e87143fa2712eb5",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "農産物直売所の写真。店舗と入口の形、商品や人物の写り込みを確認。",
+        "sourceDescription": "農家の直売所",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Japanese_Storefront.jpg",
@@ -7459,8 +7597,31 @@
         "棟",
         "戸前"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5009-5eab.webp",
+        "kind": "photo",
+        "author": "DTankersley (WMF)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Warehouse_Building.jpg",
+        "sourceFile": "File:Warehouse Building.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Warehouse_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4032,
+        "masterHeight": 3024,
+        "originalSha256": "aa41563a2106cfdb37c001ea11a33882a2002ee85ab72c024a0bda39f7d748d7",
+        "width": 320,
+        "height": 240,
+        "sha256": "d56fa4bdc3d6b7b0ee70995979f949cd038e11b48ee8e6422f14f2c231c9aa82",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "倉庫建物の外観。倉庫の用途が分かるか確認。",
+        "sourceDescription": "Warehouse Building",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30d3-30eb",
@@ -7687,8 +7848,31 @@
       "counters": [
         "校"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5b66-6821.webp",
+        "kind": "photo",
+        "author": "KishujiRapid",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Osaka_City_Yata_elementary_school_and_Yata_Minami_junior_high_school.jpg",
+        "sourceFile": "File:Osaka City Yata elementary school and Yata Minami junior high school.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Osaka_City_Yata_elementary_school_and_Yata_Minami_junior_high_school.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 5103,
+        "masterHeight": 3402,
+        "originalSha256": "cbe71beb349888dee576847b732bbf8c2d2984ddb1a79b9f555af1b7d0d2203f",
+        "width": 320,
+        "height": 213,
+        "sha256": "56d8f8769b430e8ccde0de2d35bdcf8b46cdc6ca31d924438558cb3e3af440a3",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "小中学校の校舎の外観候補。校舎・校庭・人物・表示の写り込みを確認。",
+        "sourceDescription": "大阪市立矢田小学校・矢田南中学校",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5c0f-5b66-6821",
@@ -7696,8 +7880,31 @@
       "counters": [
         "校"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5c0f-5b66-6821.webp",
+        "kind": "photo",
+        "author": "Koichiro Enoki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Miyamaki_Elementary_School.jpg",
+        "sourceFile": "File:Exterior of Miyamaki Elementary School.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Exterior_of_Miyamaki_Elementary_School.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1480,
+        "masterHeight": 1109,
+        "originalSha256": "6c7eef3defb296e399dfe3038e22f809f69194944bbb9191c95caf070bb5cfc1",
+        "width": 320,
+        "height": 240,
+        "sha256": "dcda8a9868524554c31241e944e083e27b6cb16f2a5f32d419ebe21a016d2ac6",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "小学校の外観写真。建物の視認性と児童の写り込みを確認。",
+        "sourceDescription": "京田辺市立三山木小学校の外観",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-4e2d-5b66-6821",
@@ -7705,8 +7912,31 @@
       "counters": [
         "校"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4e2d-5b66-6821.webp",
+        "kind": "photo",
+        "author": "Mai Kana Chan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:School_building_at_Nenoshiroishi_Junior_High_School.jpg",
+        "sourceFile": "File:School building at Nenoshiroishi Junior High School.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/School_building_at_Nenoshiroishi_Junior_High_School.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3972,
+        "masterHeight": 2973,
+        "originalSha256": "c4ea2823ab531cb5fb95db6d8dce245abb8a70460aa0107e700f2df26cac55be",
+        "width": 320,
+        "height": 240,
+        "sha256": "9d3ad37c4fa0054e7526066fa687528ddacf7d0be058b47c641b6626ef170a7b",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "中学校校舎の外観。人物・掲示物・校名の写り込みを確認。",
+        "sourceDescription": "仙台市立根白石中学校",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-4f1a-793e",
@@ -9090,8 +9320,31 @@
       "counters": [
         "戸前"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-8535.webp",
+        "kind": "photo",
+        "author": "Tyuvc",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_warehouse_in_Kawagoe.jpg",
+        "sourceFile": "File:Old warehouse in Kawagoe.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Old_warehouse_in_Kawagoe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3264,
+        "masterHeight": 2448,
+        "originalSha256": "eeaebc7f721b5b91c520f8b15309ad6978d4ddb672bbdfadd7ffa0b9e0c5d996",
+        "width": 320,
+        "height": 240,
+        "sha256": "c22739eb5a800877990685f54f137e6f1e4e7463f2b079eb17c667dc0f8e1a94",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "旧倉庫のカテゴリに掲載された川越の蔵の候補。伝統的な貯蔵建物として形を識別できるか確認。",
+        "sourceDescription": "",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-571f-8535",
@@ -9099,8 +9352,31 @@
       "counters": [
         "戸前"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-571f-8535.webp",
+        "kind": "photo",
+        "author": "Ty19080914",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Nakazenkura%2COshu.jpg",
+        "sourceFile": "File:Nakazenkura,Oshu.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Nakazenkura%2COshu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1448,
+        "masterHeight": 1010,
+        "originalSha256": "fb032cdfa72283c2efb610cae7e5219cffdcaefbe10c6888980d304d2014f76e",
+        "width": 320,
+        "height": 223,
+        "sha256": "764cdea455820684a47a45c7f5384569673a77aff69404042d4f7706ce7577b5",
+        "reviewedAt": "2026-12-10",
+        "downloadedAt": "2026-12-10",
+        "review": "旧倉庫カテゴリの奥州の蔵の候補。土蔵の構造と対象の一致を個別確認する。",
+        "sourceDescription": "奥州市にある旧中善蔵",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5927-7832",
