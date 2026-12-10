@@ -3617,9 +3617,15 @@
         "review": "木製の食卓用椅子。背もたれ・座面・脚が明瞭か確認。",
         "sourceDescription": "A wooden chair, mainly used for sitting and eating within a Living Room or Dining Room.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "木の背もたれと座面、金属の脚を識別できる。脚の下端は一部画面外。椅子の個数を数える例とし、脚の本数を答える資料にはしない。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "家具の意匠・背景の写り込みを確認"
+        }
       },
       "rejectedSources": [
         {
@@ -3656,9 +3662,11 @@
         "review": "背もたれのない四脚の木製スツール。座面と脚が見えるか確認。",
         "sourceDescription": "This is the wooden stool. It's backless and four-leg.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "背もたれのない木製座面と脚が明瞭。"
       },
       "rejectedSources": [
         {
@@ -3695,9 +3703,15 @@
         "review": "食卓の実物写真。天板と脚を確認。",
         "sourceDescription": "A dinner table.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "食卓の天板と脚、周囲の椅子が確認できる。家具の本数の採点根拠にはしない。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "室内の絵画・家具等の付随著作物の確認"
+        }
       },
       "rejectedSources": [
         {
@@ -5116,31 +5130,15 @@
       "counters": [
         "群れ"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-9ce5-306e-7fa4-308c.webp",
-        "kind": "photo",
-        "author": "( A1000 ( talk ))",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Flock-of-birds-flying.jpg",
-        "sourceFile": "File:Flock-of-birds-flying.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Flock-of-birds-flying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 5152,
-        "masterHeight": 3864,
-        "originalSha256": "c78b2745885d13f5ca6860afe334861a133482ac24415bfd37faa6c4b8ee328c",
-        "width": 320,
-        "height": 240,
-        "sha256": "bd03973c2eeaa83b4c2609082687dd7efe9357267ba9f48f5006a152e41abe1c",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "飛翔する鳥の群れ。個体と集まりがサムネイルで識別できるか確認。",
-        "sourceDescription": "Vogelschwarm in Tannenhausen",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Flock-of-birds-flying.jpg",
+          "reason": "空の中の個体が非常に小さく、幼児向けの小型サムネイルで鳥の形が判別しづらい。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-9b5a-306e-7fa4-308c",
@@ -5169,9 +5167,11 @@
         "review": "水中の魚の群れの写真。個体の形と群れを確認。",
         "sourceDescription": "Site Dive In Tanjung Bira",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "海中の複数の魚が明瞭で集団を理解できる。"
       }
     },
     {
@@ -5201,9 +5201,11 @@
         "review": "牧草地の羊の群れ。複数の羊が識別できるか確認。",
         "sourceDescription": "ცხვრის ფარა საძოვარზე",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "牧草地の多数の羊が識別でき、群れが明瞭。"
       }
     },
     {
@@ -6032,9 +6034,15 @@
         "review": "開封した食品缶詰の写真。容器と中身が分かるか、包装の付随権利を確認。",
         "sourceDescription": "Armour Potted Meat Food Product, can opened displaying contents",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "開いた金属缶の縁と食品の中身が見える。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "商品ラベル・包装デザインの確認"
+        }
       }
     },
     {
@@ -6073,9 +6081,11 @@
         "review": "家庭で瓶詰めされたイチゴジャム。瓶と内容物が明瞭か確認。",
         "sourceDescription": "Making jams and jellies",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "ガラス瓶と赤いジャム、金属蓋が明瞭。"
       }
     },
     {
@@ -6105,9 +6115,11 @@
         "review": "ストローが挿されたガラス瓶入りの牛乳。容器と牛乳を確認。",
         "sourceDescription": "Glass bottle full of milk served with a striped red and white straw",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "ガラス瓶と白い牛乳・ストローが明瞭。底部は画面外。"
       }
     },
     {
@@ -7092,35 +7104,17 @@
       "counters": [
         "軒"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5e97.webp",
-        "kind": "photo",
-        "author": "Gohachiyasu1214",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Parnasse%EF%BC%88Cake_shop%EF%BC%89-01.jpg",
-        "sourceFile": "File:Parnasse（Cake shop）-01.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Parnasse%EF%BC%88Cake_shop%EF%BC%89-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2528,
-        "masterHeight": 3792,
-        "originalSha256": "d913477c4c23a694ed161e09a69b6ebcbf6ffa663c62590fe46011827c9356f5",
-        "width": 213,
-        "height": 320,
-        "sha256": "898c23b69f8dbdb8aa114f56783ea54d3fcce157f1315e113134d5a98df5390c",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "日本の店舗外観の候補。Commonsの日本の店頭カテゴリに掲載。店頭・入口・写り込みを確認。",
-        "sourceDescription": "Parnasse（Cake shop）-01",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      },
+      "status": "pending",
+      "photo": null,
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Japanese_Storefront.jpg",
           "reason": "店舗の形は分かるが説明は食料品店、画像は中華料理店の看板で一致しない。",
+          "reviewedAt": "2026-12-10"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Parnasse%EF%BC%88Cake_shop%EF%BC%89-01.jpg",
+          "reason": "シャッターが閉じ、店頭の商品や営業中の店舗の特徴が伝わりにくい。",
           "reviewedAt": "2026-12-10"
         }
       ]
@@ -7152,9 +7146,15 @@
         "review": "中華料理店の正面入口とショーウィンドウ。看板等の付随権利も確認。",
         "sourceDescription": "A photograph of the front entrance and display window of a Chinese restaurant called Ichiban in Katsushika-ku, Tokyo, taken on December 23, 2006, by Tom Gally.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "中華料理店の正面入口・看板・ショーウィンドウが確認できる。前候補の料理写真より適切。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "店舗の商標・看板の図柄等の追加確認"
+        }
       },
       "rejectedSources": [
         {
@@ -9633,9 +9633,11 @@
         "review": "ベルナー・ペンニネアルプスの複数の山頂を写したパノラマ。峰々の輪郭が明瞭か確認。",
         "sourceDescription": "Panoramic view of some summits in the Bernese and Pennine Alps. Picture was taken from an aircraft flying c. 3300 meters above sea level, c. 10 km west of Thun , Switzerland. Heading is 161°, horizontal angle of view c. 17°. Summits and photographer's position identified by Sitacuisses with the help of Ulrich Deutschle's panorama tool .",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "連なる複数の山の頂が夕日に照らされて確認できる。遠景のため個々の峰の数は採点に用いない。"
       },
       "rejectedSources": [
         {
