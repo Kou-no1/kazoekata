@@ -5345,7 +5345,7 @@
         "review": "皿上の1粒のブドウ。周囲の余白を減らし小型カードで見分けやすくする。再取得後目視確認。",
         "sourceDescription": "A single grape on a yellow and white saucer.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
         "cropBox": [
           0.32,
@@ -5353,7 +5353,9 @@
           0.68,
           0.62
         ],
-        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "トリミング後の320×265 WebPを目視。1粒の緑色のブドウが画面中央に大きく、輪郭と個数が明瞭。"
       },
       "rejectedSources": [
         {
