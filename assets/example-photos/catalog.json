@@ -3560,31 +3560,15 @@
       "counters": [
         "対"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-82b1-74f6-306e-5bfe.webp",
-        "kind": "scene",
-        "author": "Metropolitan Museum of Art",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Pair_of_vases_MET_DP106588.jpg",
-        "sourceFile": "File:Pair of vases MET DP106588.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Pair_of_vases_MET_DP106588.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2000,
-        "masterHeight": 1747,
-        "originalSha256": "0e2c482237911709d4e417715645e7e9102d78333998690aeecc2a7fe098e732",
-        "width": 320,
-        "height": 280,
-        "sha256": "e7c463fde33fdc96ca75a6710930ceca26367670c4ca8e4835b33c4aac3cc9ab",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "メトロポリタン美術館の対の花瓶。両方が写るか確認。",
-        "sourceDescription": "Chinese with French mounts; Vases; Metalwork-Gilt Bronze",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Pair_of_vases_MET_DP106588.jpg",
+          "reason": "資料名は一対だが配信用画像には花瓶が1個のみ。両方が写る写真に差し替える。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-5bfe-306e-7f6e-7269",
@@ -3601,31 +3585,15 @@
       "counters": [
         "対"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5de6-53f3-306e-50cf.webp",
-        "kind": "photo",
-        "author": "Tarourashima",
-        "license": "PD",
-        "licenseUrl": "",
-        "source": "https://commons.wikimedia.org/wiki/File:Komainu-pair.jpg",
-        "sourceFile": "File:Komainu-pair.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Komainu-pair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2479,
-        "masterHeight": 1545,
-        "originalSha256": "3a16dce5b6d180b2ed1d31442cb4354cb5bd1200750761186c5e0ad79a8517eb",
-        "width": 320,
-        "height": 199,
-        "sha256": "d69ac096fcd97fca752d8b41aad7e454fe973d460e426ae85aca233f69f147de",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "鎌倉の対の狛犬。左右の像が同時に判別できるか、人物の写り込みがないか確認。",
-        "sourceDescription": "Komainu pair in Kamakura",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Komainu-pair.jpg",
+          "reason": "左右に狛犬が写るが鳥居と多数の参拝者が主役に近く、人物の写り込みも目立つ。像を主役とする画像に差し替える。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-4e00-5bfe-306e-5c4f-98a8",
@@ -7594,9 +7562,15 @@
         "review": "日本の店舗入口カテゴリに掲載されたパン店の写真候補。人物が写らない外観か確認。",
         "sourceDescription": "Bakery Artigiano in Tajimi, Gifu prefecture, Japan",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "パン店の看板、ガラス戸と店内の売場を確認できる。店内に人物のシルエットがあるため原本で識別可能性を追加確認する。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "店名・ロゴ・店内人物の原本での識別可能性の確認"
+        }
       },
       "rejectedSources": [
         {
@@ -9078,31 +9052,15 @@
       "counters": [
         "折"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-7bb1-306b-8a70-3081-305f-83d3-5b50.webp",
-        "kind": "photo",
-        "author": "Prosperosity",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Eniwa_dorayaki1.jpg",
-        "sourceFile": "File:Eniwa dorayaki1.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Eniwa_dorayaki1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3841,
-        "masterHeight": 2878,
-        "originalSha256": "f6d5bb4eb9f047fb4dc261abc826caa24dd3cdd4f78f6404ee7b60c64172f381",
-        "width": 320,
-        "height": 240,
-        "sha256": "11bf733b6dd04dab5f37a77ede3d5ae9ec9ad9f532addb6319271087d68aa5e1",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "日本の段ボール箱カテゴリに掲載されたどら焼きの写真候補。箱入りの菓子か目視確認。",
-        "sourceDescription": "A box of pumpkin flavoured dorayaki, sold at the Eniwa michi no eki.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Eniwa_dorayaki1.jpg",
+          "reason": "箱が閉じられており中に詰めた菓子の実物が見えない。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-83c5-7b20",
@@ -9523,31 +9481,15 @@
       "counters": [
         "重ね"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-91cd-306d-305f-5e03-56e3.webp",
-        "kind": "photo",
-        "author": "Yuriko IKEDA",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%83%A8%E5%B1%8B_%E5%B8%83%E5%9B%A3_%286093270762%29.jpg",
-        "sourceFile": "File:大部屋 布団 (6093270762).jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E5%A4%A7%E9%83%A8%E5%B1%8B_%E5%B8%83%E5%9B%A3_%286093270762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2144,
-        "masterHeight": 1424,
-        "originalSha256": "1a3df954f44f3e772e4d84f9eabfdbb98c8e5b6ab185562a1d5355774f2149fe",
-        "width": 320,
-        "height": 213,
-        "sha256": "77c65b59a9dd35b444a1d7d60574e1c12ffa4379c3ba669012b3971f42b70128",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "布団カテゴリに掲載された大部屋の布団。折りたたんだ布団が積み重なる構図か要確認。",
-        "sourceDescription": "_DSC1072",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%83%A8%E5%B1%8B_%E5%B8%83%E5%9B%A3_%286093270762%29.jpg",
+          "reason": "布団を重ねた構図ではなく複数の人が敷いた布団で寝ている。人物のプライバシーにも配慮して除外。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-91cd-306d-305f-5668",
@@ -9824,31 +9766,15 @@
       "counters": [
         "腹"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-305f-3089-3053.webp",
-        "kind": "photo",
-        "author": "Hykw-a4 at Japanese Wikipedia",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Tarako.jpg",
-        "sourceFile": "File:Tarako.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Tarako.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 468,
-        "masterHeight": 383,
-        "originalSha256": "b49fb080646a6298701a33fe53d9eae70145605d74194b35844ceb5fa8c69fca",
-        "width": 320,
-        "height": 262,
-        "sha256": "02f85f3e8ee19cf5d21e475db50d3b1f9f035da724f6451c5753b396e54c3ae9",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "たらこの実写。卵巣のまとまりが判別できるか目視確認。",
-        "sourceDescription": "たらこ（居酒屋で。2005年5月投稿者が撮影）",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Tarako.jpg",
+          "reason": "切り分けたたらこが写る。腹で数える膜に包まれた全体像が明瞭でない。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-660e-592a-5b50",
@@ -9856,31 +9782,15 @@
       "counters": [
         "腹"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-660e-592a-5b50.webp",
-        "kind": "photo",
-        "author": "ayustety from Tokyo",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Mentaiko_by_ayustety_in_Tokyo.jpg",
-        "sourceFile": "File:Mentaiko by ayustety in Tokyo.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Mentaiko_by_ayustety_in_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2272,
-        "masterHeight": 1704,
-        "originalSha256": "262e8c06b4b6c3c307b39959b4b461d962ba60e8907e6567d0c78d534fdb5a2b",
-        "width": 320,
-        "height": 240,
-        "sha256": "790ce266832417064b01b19f0fcc8886eb864239ba0af5334f60578d45475669",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "辛子明太子の写真。食品そのものと形を目視確認。",
-        "sourceDescription": "Mentaiko",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Mentaiko_by_ayustety_in_Tokyo.jpg",
+          "reason": "切り分けた明太子が写る。腹で数えるまとまりの全体像が明瞭でない。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-9b5a-5375",
@@ -9909,9 +9819,15 @@
         "review": "魚卵（すじこ）の実写。魚卵が膜でまとまる形を確認。市場の表示等の写り込みを確認。",
         "sourceDescription": "",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-10",
+        "visualReviewNotes": "膜でまとまったすじこの実物写真。個々の卵ではなくまとまりが分かる。価格札は数量や価格の学習根拠にしない。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "価格札と商品表示の写り込みの追加確認"
+        }
       }
     },
     {
@@ -10022,31 +9938,15 @@
       "counters": [
         "梱"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-68b1-5305-3057-305f-8377-7269.webp",
-        "kind": "scene",
-        "author": "W. & J. Knox Ltd",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Box_of_thread_%28AM_1995.177.195-1%29.jpg",
-        "sourceFile": "File:Box of thread (AM 1995.177.195-1).jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Box_of_thread_%28AM_1995.177.195-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2592,
-        "masterHeight": 1944,
-        "originalSha256": "45dda35e222956ceeef3a46e02f19f2992f3b394ef66b370146cd5fce47e877a",
-        "width": 320,
-        "height": 240,
-        "sha256": "c8336429f90cbdc1e1803dc38fa33ef4a3132297e8cfc16faad3fd1df8c85e03",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "博物館収蔵の紙で包み紐で結んだ荷物。包装と結び目を目視確認。",
-        "sourceDescription": "Package containing box-es of Knox's \"L.C\" crochet linen thread, size 70, 1-4 gross; the parcel wrapped in brown paper with labels at each end; secured with string",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Box_of_thread_%28AM_1995.177.195-1%29.jpg",
+          "reason": "ひもの結び目と収蔵番号の接写で荷物の全体形状が見えない。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-8377-7269",
@@ -10054,31 +9954,15 @@
       "counters": [
         "梱"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-8377-7269.webp",
-        "kind": "photo",
-        "author": "Goldenwabbit",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Box_package.jpg",
-        "sourceFile": "File:Box package.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Box_package.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4016,
-        "masterHeight": 2252,
-        "originalSha256": "13c65eb43fb26923c1fc8f27c1145174c3da11ba3ecb882c4a299c862d2490e1",
-        "width": 320,
-        "height": 179,
-        "sha256": "51b48eddd255a85d19a572e9a05b8c28d111676bacaf6726c38f295584e7e3a9",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "配送用の箱の実例。箱の全体と宛名等の個人情報が写らないか確認。",
-        "sourceDescription": "Box package left at the edge of a gutter waiting rainstorm",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Box_package.jpg",
+          "reason": "廃棄された段ボールが多数写る。発送用の荷物の例として誤解を招く。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-639b-3051-3066-4f7f-3046-3082-306e",
@@ -10158,31 +10042,15 @@
       "counters": [
         "揃い"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5e03-56e3-306e-30bb-30c3-30c8.webp",
-        "kind": "photo",
-        "author": "Tim Herrick",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Ryokan_bedding.jpg",
-        "sourceFile": "File:Ryokan bedding.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ryokan_bedding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2816,
-        "masterHeight": 2112,
-        "originalSha256": "290a06c64eb98fda7864ffa3521736a3d70d63311a7c90c4279b6b4823082ddc",
-        "width": 320,
-        "height": 240,
-        "sha256": "8696fe71f88636c61868eb8de6b7d1d8eb9a94eff1a4ea05809734b72f779df4",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "旅館の寝具。敷布団・掛布団等の一式が明瞭か要確認。",
-        "sourceDescription": "This is what you get to sleep on in a ryokan; a mattress on the floor, a pillow stuffed with what feel like beans, and some beautiful quilting (which I didn't find until after this photo).",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null,
+      "rejectedSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Ryokan_bedding.jpg",
+          "reason": "暗い構図で敷布団と枕は見えるが、掛布団を含む一式の構成が確認しづらい。",
+          "reviewedAt": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "object-98df-5668-4e00-5f0f",
