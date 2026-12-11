@@ -3278,8 +3278,31 @@
       "counters": [
         "袋"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-888b-5165-308a-91ce-83dc.webp",
+        "kind": "photo",
+        "author": "Jonasek22",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:String_bag.jpg",
+        "sourceFile": "File:String bag.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/String_bag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 800,
+        "masterHeight": 533,
+        "originalSha256": "4a93bddfd725bf70fdb60148bb824a8715a6e1e98e140e84d917ef94978f07c2",
+        "width": 320,
+        "height": 213,
+        "sha256": "bf4711411857939709bb6375a7951e5f3797c4745f2cfde07f74f5d4f5624c5c",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "赤い網袋に入った野菜。袋の外形と野菜が同時に確認できる場合のみ採用。",
+        "sourceDescription": "Red String bag with vegetables, detail",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-82b1-675f",
@@ -4008,8 +4031,31 @@
       "counters": [
         "面"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7881-76e4.webp",
+        "kind": "photo",
+        "author": "GhostInTheMachine",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Plain-wooden-go-board.jpg",
+        "sourceFile": "File:Plain-wooden-go-board.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Plain-wooden-go-board.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3945,
+        "masterHeight": 3456,
+        "originalSha256": "144276b7084ff17438de07457433fa9601275969d7f3f03bead113c7f3ac91b4",
+        "width": 320,
+        "height": 280,
+        "sha256": "f202f74b18d35619f5e77c1061005695a8cc60f714bf46ddb409e99feecbd61b",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "木製の碁盤。盤の外形と格子が識別できることを確認。",
+        "sourceDescription": "Wooden Go board for playing Go",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7434",
@@ -4018,8 +4064,31 @@
         "面",
         "張り"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7434.webp",
+        "kind": "photo",
+        "author": "Original uploader and author was Smgregory at en.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_Koto.jpg",
+        "sourceFile": "File:Japanese Koto.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Japanese_Koto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1900,
+        "masterHeight": 1200,
+        "originalSha256": "41da5a2a12cfaf60a6015f04c6cf71b638dc93635c5746f13461dc4712dc5b5b",
+        "width": 320,
+        "height": 202,
+        "sha256": "a5a76ae571728d6679e566b9e87a76c77b945dc3c55d7448eaeb667d3eafce98",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "13弦の箏の写真。長い胴と弦・柱が見えるか確認。許諾が許容範囲内であることをAPIで検証。",
+        "sourceDescription": "A picture of the Japanese 13-stringed koto.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5c06-68cb-76e4",
@@ -4036,8 +4105,31 @@
       "counters": [
         "面"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-786f.webp",
+        "kind": "photo",
+        "author": "Ph0kin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_Calligraphy_Inkstone.jpg",
+        "sourceFile": "File:Japanese Calligraphy Inkstone.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Japanese_Calligraphy_Inkstone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4032,
+        "masterHeight": 3024,
+        "originalSha256": "8333872e0b3884191d94df34657fcbb66c12b7f53d0f314caa98a35fce42db56",
+        "width": 320,
+        "height": 240,
+        "sha256": "32919c903759eeffa31a49cc620fd896306cf27022f4b523f16ded7822f6cd7d",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "墨をする硯。水をためる部分と墨をする面が識別できるか確認。",
+        "sourceDescription": "For grinding inksticks (mixed with water) to make ink.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-592a-9f13",
@@ -4046,8 +4138,31 @@
         "面",
         "張り"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-592a-9f13.webp",
+        "kind": "photo",
+        "author": "Ka23 13",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Taiko_20220515_125008.jpg",
+        "sourceFile": "File:Taiko 20220515 125008.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Taiko_20220515_125008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3888,
+        "masterHeight": 2592,
+        "originalSha256": "693b008b417fcbf718fd307e8d0fac372304116d22f21341d528ce8e0d195a20",
+        "width": 320,
+        "height": 213,
+        "sha256": "39e6ac4614b9a5443da30a3dc7696a411e4b844b5e92978b3250980b455b9c97",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "桶胴太鼓の写真。太鼓の全体と張られた打面が見えるか確認。",
+        "sourceDescription": "Okedō-daiko, a traditional Japanese drum whose two heads are tensioned by cords stretched between them.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-8c46-8150",
@@ -4055,8 +4170,31 @@
       "counters": [
         "丁"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-8c46-8150.webp",
+        "kind": "photo",
+        "author": "사랑 Licensing Public domain Public domain false false I, the copyright holder of this work, release this work into the public domain . This applies worldwide. In some countries this may not be legally possible; if so: I grant anyone the right to use this work for any purpose , without any conditions, unless such conditions are required by law.",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:%EC%B4%88.jpg",
+        "sourceFile": "File:초.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%EC%B4%88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2592,
+        "masterHeight": 1944,
+        "originalSha256": "20ea6741480151f385599aa49c80b9988d89b2aab64c6831fba1943ca39f9093",
+        "width": 320,
+        "height": 240,
+        "sha256": "fb800b9e0dacefccf8c521af99776eb76ca51c768bb54ef468377d602c350fd4",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "市場で売られる一塊の豆腐。形と食材の識別性、印字を確認する。",
+        "sourceDescription": "a block of Tofu , marked \"초\", as sold on a market in Yudun",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5305-4e01",
@@ -5502,8 +5640,31 @@
       "counters": [
         "株"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-82d7.webp",
+        "kind": "photo",
+        "author": "MBart0525",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Young_S._lycopersicum.jpg",
+        "sourceFile": "File:Young S. lycopersicum.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Young_S._lycopersicum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "8bc72c1048305f37e9461cff8b3e4708cc0f65e758cafb15725045ed121222d1",
+        "width": 240,
+        "height": 320,
+        "sha256": "3f81411391a34a5ecedb48c38d6c08fccf6112cea4f441c9eb5566e29a423509",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "植え替えた若いトマトの苗。一株の茎・葉・株元が識別できるか確認。",
+        "sourceDescription": "A young tomato sappling (S. lycopersicum) after being transferred to a larger pot once ample size",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Seedling.jpg",
@@ -6483,8 +6644,31 @@
       "counters": [
         "斤"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-98df-30d1-30f3.webp",
+        "kind": "photo",
+        "author": "午後紅茶",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Shokupan.jpg",
+        "sourceFile": "File:Shokupan.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Shokupan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 640,
+        "masterHeight": 304,
+        "originalSha256": "0e41f4bb3b54d963cf39c68c2c4af8bc68d38b054f19c4ca1910398f3d330152",
+        "width": 320,
+        "height": 152,
+        "sha256": "2ed68dac17dacc1a6674b011e4edff5ea0a4c3477cfd15b992a6ed8a2117cf5c",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "食パンの外形を確認。出典の説明に複数斤とあるため1斤の量・重量の見本としない。",
+        "sourceDescription": "Shokupan is a pullman loaf in Japan.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7f36-5165-308a-30b8-30e5-30fc-30b9",
@@ -6917,8 +7101,31 @@
       "counters": [
         "俵"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7c73-4ff5.webp",
+        "kind": "scene",
+        "author": "Hetarllen Mumriken",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%85%AB%E8%BB%8A%E3%81%A7%E7%B1%B3%E4%BF%B5_%289730076939%29.jpg",
+        "sourceFile": "File:大八車で米俵 (9730076939).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E5%A4%A7%E5%85%AB%E8%BB%8A%E3%81%A7%E7%B1%B3%E4%BF%B5_%289730076939%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3456,
+        "masterHeight": 2304,
+        "originalSha256": "61aa4beaa2892b4786c17bffe1a76253d1ff4eed34c1f63c8a197a114570d2c1",
+        "width": 320,
+        "height": 213,
+        "sha256": "05c12191f05b6cea58711c37e85bf9f277dd506002e0ba8b60a2a49a65a6230f",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "俵カテゴリ掲載の米俵と大八車の資料候補。米俵の輪郭・わらの特徴を目視し、重量を実測した写真とは扱わない。",
+        "sourceDescription": "chiba castle samurai autumn festival japan travel",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7d66-98df",
