@@ -131,6 +131,14 @@ const server=http.createServer((req,res)=>{
     assert.equal(await page.locator(".object-page .object-photo").count(),0,name);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"event diagram overflow "+name+" "+width);
    }
+   for(const [name,expectedText] of [["掛け軸","1幅"],["仏像","1体"],["寺院","別のお寺"],["御堂","1宇"]]){
+    await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".object-page .object-photo").waitFor();
+    await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);
+    assert.ok((await page.locator(".object-hero").innerText()).includes(expectedText),name);
+    assert.ok((await page.locator(".object-hero").innerText()).includes("文化や 歴史"),name);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"cultural reference overflow "+name+" "+width);
+   }
+   for(const name of ["巻物","彫刻像","仏堂"]){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".object-page").waitFor();assert.equal(await page.locator(".object-page .object-photo").count(),0,"rejected asset must not render: "+name);}
    const texts=await page.evaluate(()=>Object.keys(window.EXAMPLE_TEXTS||{}));assert.equal(texts.length,44);
    await page.goto(url+"#entry/"+encodeURIComponent("字"));await page.locator('.example-card[data-object-name="漢字"]').click();await page.locator(".object-page .text-example-glyphs").waitFor();assert.equal(await page.locator(".text-example-glyph").count(),3);assert.equal(await page.locator(".object-page .object-photo").count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"text example overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-text-glyphs.png"),fullPage:true});

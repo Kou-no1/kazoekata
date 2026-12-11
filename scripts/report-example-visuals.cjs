@@ -28,7 +28,9 @@ for(const i of photos)assert.deepEqual(i.photo,media.photo[i.name],i.name);
 const missing=items.filter(i=>!assigned.has(i.name));
 const count=(map,key)=>map[key]=(map[key]||0)+1;
 const remainingByPlan={};for(const i of missing)count(remainingByPlan,planned.get(i.name)?.proposedMedium||"not-yet-planned");
-const summary={total:items.length,implemented:assigned.size,coveragePercent:Number((assigned.size/items.length*100).toFixed(1)),remaining:missing.length,
+const reviewedPhotos=photos.filter(i=>i.photo.visualReview==="passed"),reviewedOriginals=plan.filter(i=>assigned.has(i.name)&&["diagram","text"].includes(assigned.get(i.name))&&i.status==="browser-qa-passed");
+const reviewedCount=reviewedPhotos.length+reviewedOriginals.length;
+const summary={total:items.length,implemented:assigned.size,reviewRecorded:reviewedCount,reviewRecordedPercent:Number((reviewedCount/items.length*100).toFixed(1)),implementedAwaitingReview:assigned.size-reviewedCount,coveragePercent:Number((assigned.size/items.length*100).toFixed(1)),remaining:missing.length,
  realPhotos:photos.filter(i=>i.photo.kind==="photo").length,sceneOrReference:photos.filter(i=>i.photo.kind==="scene").length,
  photoVisualReviewed:photos.filter(i=>i.photo.visualReview==="passed").length,
  originalDiagrams:Object.keys(media.diagram).length,originalTextExamples:Object.keys(media.text).length,
@@ -39,6 +41,8 @@ const summary={total:items.length,implemented:assigned.size,coveragePercent:Numb
  remainingByPlan};
 assert.equal(summary.implemented+summary.remaining,summary.total);
 assert.equal(summary.realPhotos+summary.sceneOrReference+summary.originalDiagrams+summary.originalTextExamples,summary.implemented);
-const result={...summary,missing:missing.map(i=>({name:i.name,counters:i.counters,plannedMedium:planned.get(i.name)?.proposedMedium||null})),
- note:"Counts unique implemented photo/scene, diagram and text examples. Planning-only records are not counted. Browser QA, rights clearance, end-user review and release approval are separate. Legacy fallback illustrations are not counted."};
+assert.ok(summary.reviewRecorded<=summary.implemented);
+assert.equal(summary.reviewRecorded+summary.implementedAwaitingReview,summary.implemented);
+const result={...summary,visualReviewPending:photos.filter(i=>i.photo.visualReview!=="passed").map(i=>i.name),originalBrowserQaPending:plan.filter(i=>assigned.has(i.name)&&["diagram","text"].includes(assigned.get(i.name))&&i.status!=="browser-qa-passed").map(i=>i.name),missing:missing.map(i=>({name:i.name,counters:i.counters,plannedMedium:planned.get(i.name)?.proposedMedium||null})),
+ note:"Counts unique implemented photo/scene, diagram and text examples. Planning-only records are not counted. Review recorded means photo visual review or original-content browser QA was recorded; neither implies legal clearance or end-user approval. Browser QA, rights clearance, end-user review and release approval are separate. Legacy fallback illustrations are not counted."};
 console.log(JSON.stringify(process.argv.includes("--check")?summary:result,null,2));

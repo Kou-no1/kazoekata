@@ -5709,12 +5709,14 @@
     "kind": "scene",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bamboo_Studies_and_Four_Commentaries_by_Kitamuki_Unchiku%2C_1694_handscroll.JPG",
-    "selectionEvidence": "category listing only; individual file and API license, author, checksum, visual review required"
+    "selectionEvidence": "category listing only; individual file and API license, author, checksum, visual review required",
+    "blockedReason": "絵と文字の一部分だけが写り、巻物の軸・全体の形が識別できない。題材説明にもdetailとある。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "仏像",
@@ -5751,12 +5753,14 @@
     "kind": "scene",
     "licenseHint": "CC0",
     "authorHint": "Mokujiki Shōnin / Metropolitan Museum of Art",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:%E4%B8%8D%E5%8B%95%E6%98%8E%E7%8E%8B%E5%83%8F-Fud%C5%8D_My%C5%8D%C5%8D_MET_DP-12551-002.jpg",
-    "selectionEvidence": "individual-source-page description checked; API license, author, checksum and visual review required"
+    "selectionEvidence": "individual-source-page description checked; API license, author, checksum and visual review required",
+    "blockedReason": "背面の木地と刻字の接写で、彫刻像の全身・輪郭が識別できない。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "寺院",
@@ -5779,12 +5783,14 @@
     "kind": "scene",
     "licenseHint": "CC BY-SA 4.0",
     "authorHint": "Kakidai",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera_-_Main_Hall.JPG",
-    "selectionEvidence": "individual-source-page description checked; API license, author, checksum and visual review required"
+    "selectionEvidence": "individual-source-page description checked; API license, author, checksum and visual review required",
+    "blockedReason": "本堂の主要部・屋根が画面外に切れ、舞台上に多数の人物が写る。建物全体の識別性と人物の付随権利の点で保留。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "御堂",

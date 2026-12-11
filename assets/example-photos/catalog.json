@@ -5865,12 +5865,19 @@
         "sha256": "3f865850608fae0f861d5f3324f6e979d167d1c4570a07eb9d862310bdf8395d",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "地蔵菩薩像の文化資料。全身と台座の見え方を確認し、信仰の対象であることに配慮。",
+        "review": "むかしの 地蔵菩薩（じぞうぼさつ）の 像だよ。仏を表した像を1体と数えるよ。信仰の対象を敬って尊などと数えることもあるよ。",
         "sourceDescription": "Japan; Figure; Sculpture",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "地蔵菩薩像の全身・台座・持物が背景と分離して見える。小型WebPでも像の輪郭が明瞭。",
+        "sceneType": "cultural-object",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "所蔵品の表示条件、撮影画像の付随権利、文化資料の商用再利用条件を追加確認"
+        }
       }
     },
     {
@@ -9866,31 +9873,8 @@
       "counters": [
         "巻"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5dfb-7269.webp",
-        "kind": "scene",
-        "author": "Kitamuki Unchiku",
-        "license": "PD",
-        "licenseUrl": "",
-        "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Studies_and_Four_Commentaries_by_Kitamuki_Unchiku%2C_1694_handscroll.JPG",
-        "sourceFile": "File:Bamboo Studies and Four Commentaries by Kitamuki Unchiku, 1694 handscroll.JPG",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Bamboo_Studies_and_Four_Commentaries_by_Kitamuki_Unchiku%2C_1694_handscroll.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2300,
-        "masterHeight": 872,
-        "originalSha256": "88e23657ac90fce5e9007e15f363bfe1c78842d4e49e2db5575c62ed806de265",
-        "width": 320,
-        "height": 121,
-        "sha256": "7fc414b85f41d69234c1a061d342751a134cf19be51db657ea7ccc5cd994b52e",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "絵巻物カテゴリ掲載の巻物候補。巻物の形や軸が分かる資料か個別ページ・実画像で確認。単なる画面の切り抜きなら不採用。",
-        "sourceDescription": "Bamboo Studies and Four Commentaries by Kitamuki Unchiku (detail), Edo period, 1694, ink on silk handscroll, Richard Lane Collection, Honolulu museum of Art, accession TD 2011-23-432",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-672c-306e-7ae0",
@@ -9970,12 +9954,19 @@
         "sha256": "b1fd863a231696ef787ddb99e31bb05262cfc8a81ff3b6e11e8ef1acac5a78a0",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "岸駒の虎の掛け軸。表装の全体が見える資料か確認する。所蔵品・表示条件を追加点検。",
+        "review": "虎が えがかれた 掛け軸だよ。絵だけでなく、表装をふくめた 一つの掛け軸を1幅（いっぷく）と数えるよ。",
         "sourceDescription": "Japan; Hanging scroll; Paintings",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "掛けひも、上端、下端の軸、虎の絵と表装全体が見える。縦長でも対象を識別できる。",
+        "sceneType": "cultural-object",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "所蔵品の表示条件、撮影画像の付随権利、文化資料の商用再利用条件を追加確認"
+        }
       }
     },
     {
@@ -10002,12 +9993,19 @@
         "sha256": "2164e6547433502086e5ef40f189888aaa48381421e1e1274f19152042c46b64",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "日本の掛け物（掛け軸）の資料例。表装全体の識別性と所蔵品の付随権利を確認。",
+        "review": "床の間などに 掛けるものの れいとして、むかしの掛け軸を見ているよ。1幅（いっぷく）という数え方があるよ。",
         "sourceDescription": "Japan; Hanging scroll; Paintings",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "上端の掛けひも、下端の軸、表装と絵の全体が明瞭。細長い形を確認。",
+        "sceneType": "cultural-object",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "所蔵品の表示条件、撮影画像の付随権利、文化資料の商用再利用条件を追加確認"
+        }
       }
     },
     {
@@ -11283,31 +11281,8 @@
       "counters": [
         "躯"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5f6b-523b-50cf.webp",
-        "kind": "scene",
-        "author": "Creator:Mokujiki Shōnin 木喰上人",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%8D%E5%8B%95%E6%98%8E%E7%8E%8B%E5%83%8F-Fud%C5%8D_My%C5%8D%C5%8D_MET_DP-12551-002.jpg",
-        "sourceFile": "File:不動明王像-Fudō Myōō MET DP-12551-002.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/%E4%B8%8D%E5%8B%95%E6%98%8E%E7%8E%8B%E5%83%8F-Fud%C5%8D_My%C5%8D%C5%8D_MET_DP-12551-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2332,
-        "masterHeight": 3533,
-        "originalSha256": "b8129cb5b263b3dd768a11c4cc7dc8c93a3315a959e449cfd61d3f0016a21d34",
-        "width": 211,
-        "height": 320,
-        "sha256": "e4835150fd0180ed3f6418f0e93041d23d25f9726d9d33794a1a29fa168d7219",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "木彫の不動明王像。全体が見えること、児童向け資料として適切であること、所蔵品の条件を確認。",
-        "sourceDescription": "Japan; Sculpture; Sculpture",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-4ecf",
@@ -11333,12 +11308,19 @@
         "sha256": "99a6b5ca85c0e32122fb0b389221e5a7c4e1afb7d76cb28e93ab65d274c3fef2",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "阿弥陀如来像の文化資料。仏を表した像であり、信仰の対象そのものの写真とは扱わない。全体と付随権利を点検。",
+        "review": "阿弥陀如来（あみだにょらい）を表した像の 資料だよ。仏を敬って1尊（いっそん）と数えることがあるよ。",
         "sourceDescription": "Japan; Statue; Sculpture",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "阿弥陀如来坐像の頭部・身体・台座が明瞭。信仰の対象を表した像の資料として識別できる。",
+        "sceneType": "cultural-object",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "所蔵品の表示条件、撮影画像の付随権利、文化資料の商用再利用条件を追加確認"
+        }
       }
     },
     {
@@ -11695,12 +11677,19 @@
         "sha256": "6b1d46ccf63be37d019a1cdb60756e5340bdd8ea177dc6600e746292f8cdaed3",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "法隆寺西院伽藍の場面例。寺院のまとまりの一部を示す写真であり、建物数を寺院数と誤認させない。",
+        "review": "法隆寺（ほうりゅうじ）の 境内の一部だよ。建物がいくつかあっても、それぞれの建物を別のお寺として数えるわけではないよ。",
         "sourceDescription": "view of Saiin Garan",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "法隆寺西院伽藍の複数建物と境内が識別できる。寺院の一部の景観として使用。建物単体の個数とは区別する。",
+        "sceneType": "cultural-building",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "建築物・境内・写り込み、文化資料の商用再利用条件を追加確認"
+        }
       }
     },
     {
@@ -11728,31 +11717,8 @@
       "counters": [
         "宇"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-4ecf-5802.webp",
-        "kind": "scene",
-        "author": "Kakidai",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera_-_Main_Hall.JPG",
-        "sourceFile": "File:Kiyomizu-dera - Main Hall.JPG",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kiyomizu-dera_-_Main_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3000,
-        "masterHeight": 1959,
-        "originalSha256": "cc0da35cb67f870ce8cd2461104203ebf39283b0e768d12158dcd74b2c8c00a6",
-        "width": 320,
-        "height": 209,
-        "sha256": "d0086f3cea655c30dcd1f3913e7b62afba7edb1c6c2cdefb2b1367022285fcaf",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "京都の清水寺本堂の外観。仏堂の建物の資料例。全体・人物の写り込み・付随権利を目視確認。",
-        "sourceDescription": "清水寺 - 本堂（国宝）",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-5fa1-5802",
@@ -11778,12 +11744,19 @@
         "sha256": "ad8dfcb85079ddf94877a9f1a07536a9942093175e1d605e89098ef84578713c",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "長崎市清水寺の本堂。御堂の建物の資料例。京都の清水寺とは別の寺院であることを明示し、外観を目視確認。",
+        "review": "長崎市の清水寺の 本堂だよ。お寺のお堂には1宇（いちう）という古い数え方もあるよ。",
         "sourceDescription": "真言宗霊雲寺派清水寺の本堂（長崎県長崎市）。国指定重要文化財。",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "長崎市清水寺の本堂の屋根と柱・建物の外形がほぼ全体見える。前景の石像は主対象ではない。",
+        "sceneType": "cultural-building",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "建築物・境内・写り込み、文化資料の商用再利用条件を追加確認"
+        }
       }
     },
     {

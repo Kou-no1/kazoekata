@@ -2250,9 +2250,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48758177621,
+        48758177640
+      ]
     },
     {
       "id": "object-5149",
@@ -2262,9 +2266,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48758177621,
+        48758177640
+      ]
     },
     {
       "id": "object-82b1-706b",
@@ -2274,9 +2282,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48758177621,
+        48758177640
+      ]
     },
     {
       "id": "object-96f7",
@@ -2286,9 +2298,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48758177621,
+        48758177640
+      ]
     },
     {
       "id": "object-8336",
@@ -2298,9 +2314,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48758177621,
+        48758177640
+      ]
     },
     {
       "id": "object-98df-3079-7269-306e-3072-3068-53e3-5206",
@@ -2310,9 +2330,220 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48758177621,
+        48758177640
+      ]
+    },
+    {
+      "id": "object-5305-4e01",
+      "name": "包丁",
+      "counters": [
+        "丁",
+        "挺"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "成人による安全性と年齢適切性の確認が必要。使用・購入・取扱いを促す説明や操作手順を含めない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-65a7",
+      "name": "斧",
+      "counters": [
+        "丁",
+        "挺"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "成人による安全性と年齢適切性の確認が必要。使用・購入・取扱いを促す説明や操作手順を含めない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-795e-8f3f",
+      "name": "神輿",
+      "counters": [
+        "丁",
+        "基",
+        "挺"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-539f-5b50-7089",
+      "name": "原子炉",
+      "counters": [
+        "基"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-795e-50cf",
+      "name": "神像",
+      "counters": [
+        "体",
+        "座",
+        "躯"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-76ee-85ac",
+      "name": "目薬",
+      "counters": [
+        "滴"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "成人による安全性と年齢適切性の確認が必要。使用・購入・取扱いを促す説明や操作手順を含めない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5dfb-7269",
+      "name": "巻物",
+      "counters": [
+        "巻"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-4f4d-724c",
+      "name": "位牌",
+      "counters": [
+        "柱"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-795e-69d8",
+      "name": "神様",
+      "counters": [
+        "柱"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "信仰への配慮を保ち、神を実物の写真として扱わず、昔話などの架空の用例で数え方だけを説明する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-9a0e-99ac",
+      "name": "騎馬",
+      "counters": [
+        "騎"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-9a0e-624b-304c-4e57-3063-305f-99ac",
+      "name": "騎手が乗った馬",
+      "counters": [
+        "騎"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-83c5-7b20",
+      "name": "菅笠",
+      "counters": [
+        "蓋"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-7de8-307f-7b20",
+      "name": "編み笠",
+      "counters": [
+        "蓋"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-548c-672c",
+      "name": "和本",
+      "counters": [
+        "帙"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5e19-306b-53ce-3081-305f-66f8-7269",
+      "name": "帙に収めた書物",
+      "counters": [
+        "帙"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5f6b-523b-50cf",
+      "name": "彫刻像",
+      "counters": [
+        "躯"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-304a-5bfa",
+      "name": "お寺",
+      "counters": [
+        "寺",
+        "か寺"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-4ecf-5802",
+      "name": "仏堂",
+      "counters": [
+        "宇"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-639b-3051-3066-4f7f-3046-3082-306e",
+      "name": "掛けて使うもの",
+      "counters": [
+        "掛け"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-76ee-523a-3057",
+      "name": "目刺し",
+      "counters": [
+        "連"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
     }
   ]
 }
