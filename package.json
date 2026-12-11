@@ -3,11 +3,12 @@
   "version": "2.7.0",
   "private": true,
   "scripts": {
-    "test": "node tests/smoke.cjs && node tests/pwa.cjs && node tests/pwa-client.cjs && node tests/content.cjs && node scripts/sync-art.cjs && node tests/example-photos.cjs && node tests/example-diagrams.cjs && node tests/example-texts.cjs",
+    "test": "node tests/smoke.cjs && node tests/pwa.cjs && node tests/pwa-client.cjs && node tests/content.cjs && node scripts/sync-art.cjs && node tests/example-photos.cjs && node tests/example-diagrams.cjs && node tests/example-texts.cjs && node scripts/report-example-visuals.cjs --check",
     "test:browser": "node tests/browser.cjs",
     "assets:check": "node scripts/sync-art.cjs",
     "photos:report": "node scripts/report-example-photos.cjs",
-    "photos:release-check": "node scripts/report-example-photos.cjs --release-check"
+    "photos:release-check": "node scripts/report-example-photos.cjs --release-check",
+    "visuals:report": "node scripts/report-example-visuals.cjs"
   },
   "devDependencies": {
     "playwright": "1.51.1"

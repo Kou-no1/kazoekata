@@ -1162,6 +1162,138 @@
       "proposedMedium": "adult-reviewed-neutral-reference",
       "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
       "status": "planning-only"
+    },
+    {
+      "id": "object-5efa-7269-306e-968e",
+      "name": "建物の階",
+      "counters": [
+        "階"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-5834-6240",
+      "name": "場所",
+      "counters": [
+        "か所"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-516c-5712-306e-5834-6240",
+      "name": "公園の場所",
+      "counters": [
+        "か所"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-4fee-7406-7b87-6240",
+      "name": "修理箇所",
+      "counters": [
+        "か所"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-4ee3-91d1",
+      "name": "代金",
+      "counters": [
+        "円"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-304a-91d1",
+      "name": "お金",
+      "counters": [
+        "円"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-82b1-306e-7a2e-985e",
+      "name": "花の種類",
+      "counters": [
+        "種類"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-52d5-7269-306e-7a2e-985e",
+      "name": "動物の種類",
+      "counters": [
+        "種類"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-5546-54c1-306e-7a2e-985e",
+      "name": "商品の種類",
+      "counters": [
+        "種類"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-6599-7406-306e-7a2e-985e",
+      "name": "料理の種類",
+      "counters": [
+        "品"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-6599-7406-306e-91cf",
+      "name": "料理の量",
+      "counters": [
+        "人前"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     }
   ]
 }

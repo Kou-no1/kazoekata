@@ -96,9 +96,11 @@ const server=http.createServer((req,res)=>{
    await page.locator("#next").click();await page.locator(".choice").first().waitFor();
    assert.ok((await page.locator(".progressrow").innerText()).includes("2 / 10"));
    // Real offline rendering of original diagrams, plus all target detail routes at desktop width.
-   const diagrams=await page.evaluate(()=>Object.keys(window.EXAMPLE_DIAGRAMS||{}));assert.equal(diagrams.length,23);
+   const diagrams=await page.evaluate(()=>Object.keys(window.EXAMPLE_DIAGRAMS||{}));assert.equal(diagrams.length,34);
    await page.goto(url+"#entry/"+encodeURIComponent("畳"));await page.locator('.example-card[data-object-name="和室の広さ"]').click();await page.locator(".diagram-tatami").waitFor();assert.equal(await page.locator(".diagram-tatami .diagram-cell").count(),6);assert.equal(await page.locator(".object-page .object-photo").count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"diagram overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-tatami-diagram.png"),fullPage:true});
+   // Check representative new diagrams while offline at every viewport.
+   for(const name of ["公園の場所","代金","料理の量"]){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".diagram-visual").waitFor();assert.ok(await page.locator(".diagram-note").isVisible(),name);assert.equal(await page.locator(".object-page .object-photo").count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"offline diagram overflow "+name+" "+width);}
    const texts=await page.evaluate(()=>Object.keys(window.EXAMPLE_TEXTS||{}));assert.equal(texts.length,31);
    await page.goto(url+"#entry/"+encodeURIComponent("字"));await page.locator('.example-card[data-object-name="漢字"]').click();await page.locator(".text-example-glyphs").waitFor();assert.equal(await page.locator(".text-example-glyph").count(),3);assert.equal(await page.locator(".object-page .object-photo").count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"text example overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-text-glyphs.png"),fullPage:true});
