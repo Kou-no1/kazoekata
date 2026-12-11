@@ -3175,31 +3175,8 @@
       "counters": [
         "箱"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-7bb1-5165-308a-925b-7b46.webp",
-        "kind": "photo",
-        "author": "orphanjones",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Pencilbox.jpg",
-        "sourceFile": "File:Pencilbox.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Pencilbox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2048,
-        "masterHeight": 1536,
-        "originalSha256": "71274ff896a7cd4431f47a6d78731be2b9726b9862b139988f45875dd5369cf4",
-        "width": 320,
-        "height": 240,
-        "sha256": "fe0b1c4c788f22694e30d8fe19c29c59d5da0e3826b97f3dcaf4c0c0dd21d77d",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "箱入りの鉛筆。箱と鉛筆のまとまりが同時に見えるか確認。包装表示の権利を点検。",
-        "sourceDescription": "A pencil box",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-305f-3070-3053-306e-7bb1",
@@ -4429,9 +4406,11 @@
         "review": "ベッドに張る蚊帳。網の全体と張られた状態が明瞭で人物が写らないか確認。",
         "sourceDescription": "So, for those who's never been to the tropics, this is a mosquito net for a bed. It's a very effective means of keeping blood-sucking mosquitoes out of the bed and great for a good night's sleep. Essentially, the net is kept open duing day time. Mosquitoes tend to get active at dusk and into the night. When you're ready for bed, you go into the bed and fan vigourously a newspaper (or just use your bare hands), the commotion would drive the mosquitoes out of the bed, then you quickly close the ne",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "ベッドを囲う白い蚊帳と透けて見える寝具が識別できる。網を張った状態の例として適切。"
       }
     },
     {
@@ -4461,9 +4440,15 @@
         "review": "大阪城近くの記念碑。石碑の全体が明瞭か、碑文・意匠の権利も点検する。",
         "sourceDescription": "A memorial stone located near the Osaka Castle Keep Tower.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "縦長の石碑と刻まれた文字が明瞭で、記念碑として識別できる。碑文・意匠の付随権利確認を保留。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "碑文・石碑の意匠の付随権利確認"
+        }
       }
     },
     {
@@ -4546,31 +4531,8 @@
       "counters": [
         "基"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-89b3-89a7-8eca.webp",
-        "kind": "photo",
-        "author": "Ocdp",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Tobu_Zoo_Park_001.jpg",
-        "sourceFile": "File:Ferris wheel in Tobu Zoo Park 001.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Ferris_wheel_in_Tobu_Zoo_Park_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4288,
-        "masterHeight": 2848,
-        "originalSha256": "e926cd71aa4559ba926487bb41aa3cec11cf87e962ae67fc9f00c4067955b410",
-        "width": 320,
-        "height": 213,
-        "sha256": "cb9ab9482a0b290d2cac1630fb362414c28c200814e7296cdfcba7560c0f099f",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "東武動物公園の観覧車。車輪と支柱の全体を確認。",
-        "sourceDescription": "2012年、東武動物公園の観覧車",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-539f-5b50-7089",
@@ -6487,31 +6449,8 @@
       "counters": [
         "切れ"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30b1-30fc-30ad.webp",
-        "kind": "photo",
-        "author": "Anselm Schüler",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Cake_on_plate.jpg",
-        "sourceFile": "File:Cake on plate.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Cake_on_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4080,
-        "masterHeight": 3072,
-        "originalSha256": "e20371c8ed15eb569f13434b963190794ae4bb600b7ba40e380eaf32432fc3d0",
-        "width": 320,
-        "height": 241,
-        "sha256": "489c6f48e870f079916e1f41125c27eca6f9f24151476e3bebf1bf6e4ea84a63",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "皿に盛った一切れのケーキ。断面・外形が明瞭か目視する。",
-        "sourceDescription": "A slice of cake being served on a plate",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-523a-8eab",
@@ -6574,9 +6513,11 @@
         "review": "生のサーモンの切り身。切り分けられた輪郭が明瞭か確認。",
         "sourceDescription": "Raw salmon fillets",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "輪切りにしたサーモンの断面・皮と切り分けられた輪郭が明瞭。個数は採点に使わない。"
       }
     },
     {
@@ -6952,31 +6893,8 @@
       "counters": [
         "玉"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-3046-3069-3093-7389.webp",
-        "kind": "photo",
-        "author": "BrokenSphere",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Nongshim_udon_uncooked.JPG",
-        "sourceFile": "File:Nongshim udon uncooked.JPG",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Nongshim_udon_uncooked.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4000,
-        "masterHeight": 3000,
-        "originalSha256": "8641290724ca8211eb0359efe51f51f782b875956da05c0dc5eafd8e81cea6e6",
-        "width": 320,
-        "height": 240,
-        "sha256": "bce4ad682d195fdebaf13fb64c05521253238bcf8b81c671ae8e8a5c7268ded8",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "調理前のうどんの写真候補。一玉のまとまりが見え、包装だけでない場合に採用。",
-        "sourceDescription": "A bowl of Nongshim udon.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-4e2d-83ef-9eba",
@@ -7441,9 +7359,11 @@
         "review": "雨の後の水滴の接写。一滴の輪郭が大きく識別できるか確認。",
         "sourceDescription": "Shot with Olloclip on iPhone after rain",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "葉と茎の境目にある一滴の透明な水の輪郭が明瞭で、液体のしずくの一例に適する。"
       }
     },
     {
