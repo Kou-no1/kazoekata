@@ -4123,9 +4123,11 @@
         "review": "将棋盤の実写。盤の全体と格子が確認できるか目視。",
         "sourceDescription": "",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "木製の脚付き将棋盤の全体・9×9の格子・脚が識別できる。駒は載っていない。APIで確認したCC BY-SA 3.0を維持。"
       }
     },
     {
@@ -7136,7 +7138,7 @@
         "review": "祭りの大八車に積んだ米俵の資料。中央の俵のみを切り出し、人物の顔を含まないか目視する。重量の実測例ではない。",
         "sourceDescription": "chiba castle samurai autumn festival japan travel",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
         "cropBox": [
           0.46,
@@ -7144,7 +7146,13 @@
           0.82,
           0.64
         ],
-        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "トリミング後、わらで包んだ米俵の丸い端と縄が明瞭。人物の顔は見えない。大八車に複数載った歴史・文化の場面例で、一俵の重量の実測例ではない。背景の人物・祭り資料の付随権利は追加確認。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "トリミング後に残る背景の人物・祭りの資料の付随権利確認"
+        }
       }
     },
     {
