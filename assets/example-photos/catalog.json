@@ -3204,8 +3204,31 @@
       "counters": [
         "箱"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7bb1-5165-308a-925b-7b46.webp",
+        "kind": "scene",
+        "author": "Avron",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Time_pencils_in_a_box%2C_IWM.jpg",
+        "sourceFile": "File:Time pencils in a box, IWM.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Time_pencils_in_a_box%2C_IWM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2592,
+        "masterHeight": 1944,
+        "originalSha256": "929347b58c35dcf4ba6152f166b208cf56fd5b8843d324944ee135e316625b89",
+        "width": 320,
+        "height": 240,
+        "sha256": "5b524a1b206a7efd9ab946930bf29ad042754ee5bce9413b7ac907f69b3165bb",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "博物館の箱入り鉛筆の写真。箱と複数の鉛筆のまとまりが同時に認識できるか確認。資料・包装の付随権利も確認。",
+        "sourceDescription": "Time pencils in a box, IWM",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-305f-3070-3053-306e-7bb1",
@@ -4107,8 +4130,31 @@
       "counters": [
         "面"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30b0-30e9-30a6-30f3-30c9.webp",
+        "kind": "photo",
+        "author": "Mizuki Kusakawa",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%E7%9C%9F%E4%BA%BA%E5%B0%8F%E5%AD%A6%E6%A0%A1_%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89.jpg",
+        "sourceFile": "File:真人小学校 グラウンド.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/%E7%9C%9F%E4%BA%BA%E5%B0%8F%E5%AD%A6%E6%A0%A1_%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3975,
+        "masterHeight": 2947,
+        "originalSha256": "a5b29cbeec5aca124b4bc1bcd598de26a6de3d964988d765a850e374f388d301",
+        "width": 320,
+        "height": 237,
+        "sha256": "b97a317c6dfe08449c4af07f6eef778a715b1406264f1c93adc03f0aa682dec4",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "学校グラウンドのカテゴリ掲載候補。運動場の外形とまとまりが見え、児童・個人情報の写り込みがない場合のみ採用。",
+        "sourceDescription": "The playground of the disused Mahito Primary School",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7881-76e4",
@@ -10504,8 +10550,31 @@
       "counters": [
         "口（器物）"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-91e3-9418.webp",
+        "kind": "scene",
+        "author": "Carlquist, Sherwin John, 1930-2021",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%28Bronze_Temple_Bell_in_Japan%29_-_DPLA_-_047d218b50659a48f20c2fe4372bbb92.jpg",
+        "sourceFile": "File:(Bronze Temple Bell in Japan) - DPLA - 047d218b50659a48f20c2fe4372bbb92.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/%28Bronze_Temple_Bell_in_Japan%29_-_DPLA_-_047d218b50659a48f20c2fe4372bbb92.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1500,
+        "masterHeight": 2213,
+        "originalSha256": "f07e00e0b03656f9ae302464cbd5763b0f9a5b8e651cfb4b9f6b92fd617a2296",
+        "width": 217,
+        "height": 320,
+        "sha256": "30556af4bc7d52b4f8691de828c4d8ff50e9dfcab160eea76c1030a75d2f3131",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "1963年の日本の梵鐘の写真資料。鐘全体と吊るす部分を識別できるか確認。文化資料として中立的に扱う。",
+        "sourceDescription": "Photograph of a large, bronze temple bell in Japan. The bell is known as bonshō or tsurigane. The upper third of the bell features rows of round protrusions and a bas-relief image of a celestial being in the center. A coil of rope sits on the ground next to the bell. 1 photograph : positive, col. ; 35 mm.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-58fa",
@@ -10522,8 +10591,31 @@
       "counters": [
         "口（器物）"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-8336-91dc.webp",
+        "kind": "scene",
+        "author": "Daderot",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Tea_kettle_with_Japanese_kerria_design%2C_Ashiya_ware%2C_Shinnari_type%2C_Japan%2C_Muromachi_period%2C_1400s_AD%2C_iron_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC08890.jpg",
+        "sourceFile": "File:Tea kettle with Japanese kerria design, Ashiya ware, Shinnari type, Japan, Muromachi period, 1400s AD, iron - Tokyo National Museum - Tokyo, Japan - DSC08890.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Tea_kettle_with_Japanese_kerria_design%2C_Ashiya_ware%2C_Shinnari_type%2C_Japan%2C_Muromachi_period%2C_1400s_AD%2C_iron_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC08890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3988,
+        "masterHeight": 3332,
+        "originalSha256": "9c1ab2aa4213db32cad56f3d7ed4507e339663afca67434be2a0e501f7bb889a",
+        "width": 320,
+        "height": 267,
+        "sha256": "27450e1ccad5ce85df732b2843a63b4477a42689f65382b5e082fbc316d65c50",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "室町時代の芦屋釜の博物館資料。釜の形が明瞭か確認。写真のライセンスと付随権利を確認。",
+        "sourceDescription": "Chagama tea kettle with kerria flower design, Muromachi period, Tokyo National Museum, Japan.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-6900",
