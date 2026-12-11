@@ -315,3 +315,19 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .object-search-results .example-photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:9px;margin:0}
 .object-search-results .example-card{min-height:76px;width:100%;min-width:0}
 @media(max-width:600px){.object-search-results .example-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.object-search-results .example-card{min-height:70px}}
+
+/* Object-first dictionary navigation: touch targets and compact counter previews. */
+.book-mode-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0;max-width:650px}
+.book-mode{min-height:54px;min-width:0;padding:8px 4px;border:2px solid var(--accent-book);background:var(--white);color:var(--accent-book);border-radius:10px;font-size:1rem;font-weight:750;line-height:1.25}
+.book-mode[aria-pressed=true]{background:var(--accent-book);color:white}
+.book-mode[aria-pressed=true]::before{content:"✓ ";font-weight:800}
+.quick-object-section{margin:12px 0 20px}
+.quick-object-section h2{font-size:1.15rem;margin:0 0 10px}
+.quick-object-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:9px;margin:0}
+.quick-object-grid .example-card{min-height:76px;width:100%;min-width:0}
+.object-card-counters{display:flex;flex-wrap:wrap;gap:3px;margin-top:4px;line-height:1.25}
+.object-card-counters>span{border:1px solid #b5c2c6;background:#e6eff1;color:#234c5b;border-radius:5px;font-size:.78rem;font-weight:750;padding:2px 5px}
+.object-card-counters>.object-counter-more{border:0;background:transparent;color:var(--muted);padding-left:2px}
+.book-more,.book-browse-all{display:block;margin:12px auto 0;min-height:48px;width:min(100%,340px);text-align:center}
+.book-bottom-link{margin-top:20px}
+@media(max-width:600px){.book-mode-switch{gap:5px}.book-mode{font-size:.91rem}.quick-object-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.quick-object-grid .example-card{min-height:70px}.object-card-counters>span{font-size:.74rem;padding:2px 4px}}

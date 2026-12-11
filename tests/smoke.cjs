@@ -53,6 +53,14 @@ function runTests(make,check){
  r.go("#object/unknown");check(r.app.innerHTML.includes("みつからない"),"unknown object safe");
  r.go("#photo-credits");check(r.app.innerHTML.includes("出典・利用条件"),"credits route");
  r.go("#book");check(r.results.innerHTML.includes("148 / 148"),"book list");
+ check(r.app.innerHTML.includes('data-book-mode="objects"')&&r.results.innerHTML.includes('class="quick-object-section"'),"browse without keyboard");
+ r.click({dataset:{bookMode:"objects"}});check((r.results.innerHTML.match(/data-object-name=/g)||[]).length===24&&r.results.innerHTML.includes("475 / 475"),"first 24 unique objects");
+ r.click({id:"moreObjects",dataset:{}});check((r.results.innerHTML.match(/data-object-name=/g)||[]).length===48,"more objects");
+ r.click({dataset:{filter:"生き物・人"}});check(r.results.innerHTML.includes('data-object-name="猫"')&&!r.results.innerHTML.includes('data-object-name="鉛筆"'),"object category");
+ r.click({dataset:{filter:"すべて"}});r.input({id:"search",value:"くるま"});check(r.results.innerHTML.includes('data-object-name="自動車"')&&!r.results.innerHTML.includes('class="bookgrid"'),"object alias and mode");
+ r.input({id:"search",value:"りんご"});check(r.results.innerHTML.includes('class="object-card-counters"')&&r.results.innerHTML.includes(">個</span>"),"counter preview");
+ r.click({dataset:{bookMode:"counters"}});check(!r.results.innerHTML.includes("object-search-results")&&r.results.innerHTML.includes('class="bookgrid"'),"counter-only mode");
+ r.click({dataset:{bookMode:"all"}});r.input({id:"search",value:""});
  r.input({id:"search",value:"えんぴつ"});check(r.results.innerHTML.includes("本"),"search hiragana");
  check(r.results.innerHTML.includes('class="object-search-results"')&&r.results.innerHTML.includes('data-object-name="鉛筆"'),"direct object search");
  check(r.results.innerHTML.indexOf('data-object-name="鉛筆"')<r.results.innerHTML.indexOf('class="bookgrid"'),"object results precede counter results");
