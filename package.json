@@ -8,7 +8,8 @@
     "assets:check": "node scripts/sync-art.cjs",
     "photos:report": "node scripts/report-example-photos.cjs",
     "photos:release-check": "node scripts/report-example-photos.cjs --release-check",
-    "visuals:report": "node scripts/report-example-visuals.cjs"
+    "visuals:report": "node scripts/report-example-visuals.cjs",
+    "visuals:release-check": "node scripts/report-example-visuals.cjs --release-check"
   },
   "devDependencies": {
     "playwright": "1.51.1"

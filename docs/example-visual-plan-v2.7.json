@@ -2431,8 +2431,10 @@
         "柱"
       ],
       "proposedMedium": "original-text-example",
-      "method": "信仰への配慮を保ち、神を実物の写真として扱わず、昔話などの架空の用例で数え方だけを説明する。",
-      "status": "planning-only"
+      "method": "昔話を想定した中立的な言葉の用例。実在・信仰の正否を主張せず、敬意を表す数え方だけを説明する。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples"
     },
     {
       "id": "object-9a0e-99ac",
