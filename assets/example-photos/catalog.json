@@ -4468,12 +4468,19 @@
         "sha256": "a7836cb11d63e248f78a5f8f2d0f239f84f34de6dc889151a466634b915455f2",
         "reviewedAt": "2026-12-12",
         "downloadedAt": "2026-12-11",
-        "review": "住吉大社の神輿。屋根・担ぎ棒・全体の輪郭が小型画像で分かるか、人物の写り込み・付随権利を確認。",
+        "review": "祭りなどで かつぐ 神輿（みこし）の 資料だよ。神輿を一つのまとまりとして1基（いっき）と数えるよ。昔からの数え方には丁・挺もあるよ。",
         "sourceDescription": "Mikoshi (portable shrine)",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-12",
+        "visualReviewNotes": "神輿の屋根、飾り、胴部と左右に伸びる担ぎ棒が識別でき、単体の輪郭が明瞭。人物の写り込みは目視範囲で確認されない。",
+        "sceneType": "cultural-object",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "文化資料の撮影・祭礼・意匠・商用再利用条件の追加確認"
+        }
       }
     },
     {
@@ -6014,12 +6021,19 @@
         "sha256": "36cf277032f6dacab9fa72d925039190822d219d029180416ebfeca3dd0d7f6b",
         "reviewedAt": "2026-12-12",
         "downloadedAt": "2026-12-11",
-        "review": "12世紀の女神像の博物館資料。全身の形が識別できるか、所蔵・付随権利を確認。神そのものを撮影した写真とは扱わない。",
+        "review": "むかしの 神像（しんぞう）の 資料だよ。神様を表した像を1体（いったい）と数えるよ。文化財の記述では座・躯なども使われるよ。",
         "sourceDescription": "Japanese sculpture in the Art Institute of Chicago, Illinois, USA. This artwork is in the public domain because the artist died more than 70 years ago. Photography was permitted in the museum without restriction.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-12",
+        "visualReviewNotes": "頭部から座った身体の下端まで見える木彫像。神を表した像であり神そのものの写真ではない。",
+        "sceneType": "cultural-object",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "所蔵資料の表示条件・文化資料の再利用条件と信仰への配慮の追加確認"
+        }
       }
     },
     {
@@ -10727,12 +10741,19 @@
         "sha256": "78eb3806a6879a318fe83a5e26867efe0a76730e8e49fbfcff675c44405e76ed",
         "reviewedAt": "2026-12-12",
         "downloadedAt": "2026-12-11",
-        "review": "栗林公園の編笠。編み目・笠の輪郭・着用場面の識別性と付随権利を確認。",
+        "review": "草や 竹などを 編んで作る 笠の 資料だよ。笠には蓋（がい・かい）という古い数え方があるよ。今は枚などで数えることが多いよ。",
         "sourceDescription": "特別名勝栗林公園の編笠",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-12",
+        "visualReviewNotes": "笠の縁、編まれた表面、円形の外形が明瞭。表面の文字が写っているので付随権利を別途確認。",
+        "sceneType": "cultural-object",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "笠の表面の文字・意匠・撮影・文化資料の商用再利用条件の追加確認"
+        }
       }
     },
     {
@@ -11936,12 +11957,19 @@
         "sha256": "0f7c7a762b176dba3782a309d0f165d41c6ddf7f992044eb5ac3dfa7394c35e8",
         "reviewedAt": "2026-12-12",
         "downloadedAt": "2026-12-11",
-        "review": "観泉寺の本堂外観の資料候補。寺院の一部の景観であることを明記し、人物・建物の外形・撮影条件を確認。",
+        "review": "観泉寺（かんせんじ）の 本堂と 参道の れいだよ。お寺を1か寺（いっかじ）と数えることがあるよ。境内の建物の数とは ちがうよ。",
         "sourceDescription": "観泉寺 本堂（東京都杉並区今川2-16-1）",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-12",
+        "visualReviewNotes": "参道から正面の本堂と屋根が識別できる。植栽で両端の一部が隠れているが寺院の景観の一例として使用可能。",
+        "sceneType": "cultural-building",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "境内・建築物の撮影・文化資料の商用再利用条件の追加確認"
+        }
       }
     },
     {
@@ -12154,31 +12182,8 @@
       "counters": [
         "掛け"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-639b-3051-3066-4f7f-3046-3082-306e.webp",
-        "kind": "scene",
-        "author": "Toxophilus",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Tie_Rack_ties.jpg",
-        "sourceFile": "File:Tie Rack ties.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Tie_Rack_ties.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4032,
-        "masterHeight": 3024,
-        "originalSha256": "e6c2102a163d393c6c8f5a1afe44fa3d02d49986b1e08c82578e634dc46baae2",
-        "width": 320,
-        "height": 240,
-        "sha256": "0e5470eb53fc5db0ef6607333d500b8f5269506b9ac556e746cfb1bd76e84a2b",
-        "reviewedAt": "2026-12-12",
-        "downloadedAt": "2026-12-11",
-        "review": "掛けて並べたネクタイの例。柄・商標・人物などの付随権利と対象の識別性を確認。古い数え方の掛けは、日常の本と区別する。",
-        "sourceDescription": "Tie Rack ties",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-822a-7a7a-4fbf",

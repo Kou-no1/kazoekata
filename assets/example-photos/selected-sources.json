@@ -6037,11 +6037,14 @@
     "kind": "scene",
     "licenseHint": "CC BY-SA 4.0",
     "authorHint": "Toxophilus",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-12",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tie_Rack_ties.jpg",
-    "selectionEvidence": "individual source page subject, stated license and author checked; API checksum and visual review required"
+    "selectionEvidence": "individual source page subject, stated license and author checked; API checksum and visual review required",
+    "blockedReason": "ネクタイが床面に平置きされている写真で、掛けて使う場面・数える単位が明瞭でない。題材の学習目的を満たさないため不採用。",
+    "blockedAt": "2026-12-12",
+    "visualRejected": true
   }
 ]

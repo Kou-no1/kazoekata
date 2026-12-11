@@ -20,6 +20,13 @@ const planned=new Map();for(const i of plan){
  planned.set(i.name,i);
  if(i.implementation==="example-diagrams.js")assert.equal(assigned.get(i.name),"diagram",i.name);
  if(i.implementation==="example-texts.js")assert.equal(assigned.get(i.name),"text",i.name);
+ if(i.status==="photo-visual-review-passed"){
+  const p=byName.get(i.name).photo;
+  assert.equal(assigned.get(i.name),"photo",i.name);
+  assert.equal(p.visualReview,"passed",i.name);
+  assert.equal(p.sourceFile,i.sourceFile,i.name);
+  assert.equal(p.visualReviewedAt,i.visualReviewedAt,i.name);
+ }
 }
 for(const [name,medium] of assigned)if(medium!=="photo")assert.equal(planned.get(name)?.implementation,medium==="diagram"?"example-diagrams.js":"example-texts.js",name);
 const photos=items.filter(i=>i.status==="registered");

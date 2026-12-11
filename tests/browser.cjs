@@ -149,13 +149,13 @@ const server=http.createServer((req,res)=>{
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"cultural reference overflow "+name+" "+width);
    }
    // Verify the current catalog mapping, allowing valid replacements of previously rejected images.
-   for(const name of ["巻物","彫刻像","仏堂","神輿","原子炉","お寺","位牌","騎馬","騎手が乗った馬","菅笠","目刺し","神像"]){
+   for(const name of ["巻物","彫刻像","仏堂","神輿","原子炉","お寺","位牌","騎馬","騎手が乗った馬","菅笠","目刺し","神像","編み笠","掛けて使うもの"]){
     const expectedPhoto=await page.evaluate(n=>window.EXAMPLE_PHOTOS[n]||null,name);
     await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".object-page").waitFor();
     const img=page.locator(".object-page .object-photo");assert.equal(await img.count(),expectedPhoto?1:0,"catalog render "+name);
     if(expectedPhoto){assert.equal(await img.getAttribute("src"),"./"+expectedPhoto.path,name);await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"replacement overflow "+name);}
    }
-   for(const [name,phrase] of [["彫刻像","1躯"],["仏堂","1宇"],["騎馬","1騎"],["目刺し","1連"]]){
+   for(const [name,phrase] of [["彫刻像","1躯"],["仏堂","1宇"],["騎馬","1騎"],["目刺し","1連"],["神輿","1基"],["神像","1体"],["編み笠","蓋（がい・かい）"],["お寺","1か寺"]]){
     const p=await page.evaluate(n=>window.EXAMPLE_PHOTOS[n]||null,name);if(p?.visualReview!=="passed")continue;
     await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".object-page").waitFor();assert.ok((await page.locator(".object-hero").innerText()).includes(phrase),name);
    }

@@ -2370,7 +2370,10 @@
       ],
       "proposedMedium": "reviewed-cultural-or-object-photo",
       "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Sumiyoshi Taisha (5250100159).jpg",
+      "visualReviewedAt": "2026-12-12"
     },
     {
       "id": "object-539f-5b50-7089",
@@ -2392,7 +2395,10 @@
       ],
       "proposedMedium": "reviewed-cultural-or-object-photo",
       "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Female Shinto Deity, 12th century, Japan, wood with traces of polychromy - Art Institute of Chicago - DSC00143.JPG",
+      "visualReviewedAt": "2026-12-12"
     },
     {
       "id": "object-76ee-85ac",
@@ -2412,12 +2418,16 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "資料の実物を再現した絵ではなく、巻いた物・本を覆いでまとめた単位を示すオリジナル模式図。架空の冊数を使い、実物の意匠・仕様・長さを断定しない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "previousProposedMedium": "reviewed-cultural-or-object-photo",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
       "referencePages": [
         "https://commons.wikimedia.org/wiki/Category:Hand_scrolls"
+      ],
+      "verifiedCi": [
+        48819666483,
+        48819666451
       ]
     },
     {
@@ -2428,7 +2438,10 @@
       ],
       "proposedMedium": "reviewed-cultural-or-object-photo",
       "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:甘粕近江守・位牌.jpg",
+      "visualReviewedAt": "2026-12-11"
     },
     {
       "id": "object-795e-69d8",
@@ -2453,7 +2466,10 @@
       ],
       "proposedMedium": "reviewed-cultural-or-object-photo",
       "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Dressage, one of the numbers in equestrian.jpg",
+      "visualReviewedAt": "2026-12-11"
     },
     {
       "id": "object-9a0e-624b-304c-4e57-3063-305f-99ac",
@@ -2463,7 +2479,10 @@
       ],
       "proposedMedium": "reviewed-cultural-or-object-photo",
       "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Dressage Competition Horse Rider.JPG",
+      "visualReviewedAt": "2026-12-11"
     },
     {
       "id": "object-83c5-7b20",
@@ -2473,7 +2492,10 @@
       ],
       "proposedMedium": "reviewed-cultural-or-object-photo",
       "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Sugegasa ac (1).jpg",
+      "visualReviewedAt": "2026-12-11"
     },
     {
       "id": "object-7de8-307f-7b20",
@@ -2483,7 +2505,10 @@
       ],
       "proposedMedium": "reviewed-cultural-or-object-photo",
       "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Ritsurin garden vine hat.jpg",
+      "visualReviewedAt": "2026-12-12"
     },
     {
       "id": "object-548c-672c",
@@ -2493,13 +2518,17 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "資料の実物を再現した絵ではなく、巻いた物・本を覆いでまとめた単位を示すオリジナル模式図。架空の冊数を使い、実物の意匠・仕様・長さを断定しない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "previousProposedMedium": "reviewed-cultural-or-object-photo",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
       "referencePages": [
         "https://www.library.pref.osaka.jp/site/osaka/169-kotensekiiroharo.html",
         "https://content.swu.ac.jp/library-blog/2012/07/10/%E8%B3%87%E6%96%99%E3%81%AE%E4%BF%9D%E5%AD%98%E5%AF%BE%E7%AD%96%E3%80%80%EF%BD%9E-%E5%B8%99-%EF%BD%9E/"
+      ],
+      "verifiedCi": [
+        48819666483,
+        48819666451
       ]
     },
     {
@@ -2510,13 +2539,17 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "資料の実物を再現した絵ではなく、巻いた物・本を覆いでまとめた単位を示すオリジナル模式図。架空の冊数を使い、実物の意匠・仕様・長さを断定しない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "previousProposedMedium": "reviewed-cultural-or-object-photo",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
       "referencePages": [
         "https://www.library.pref.osaka.jp/site/osaka/169-kotensekiiroharo.html",
         "https://content.swu.ac.jp/library-blog/2012/07/10/%E8%B3%87%E6%96%99%E3%81%AE%E4%BF%9D%E5%AD%98%E5%AF%BE%E7%AD%96%E3%80%80%EF%BD%9E-%E5%B8%99-%EF%BD%9E/"
+      ],
+      "verifiedCi": [
+        48819666483,
+        48819666451
       ]
     },
     {
@@ -2527,7 +2560,10 @@
       ],
       "proposedMedium": "reviewed-cultural-or-object-photo",
       "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:不動明王像-Fudō Myōō MET DP-12551-001.jpg",
+      "visualReviewedAt": "2026-12-11"
     },
     {
       "id": "object-304a-5bfa",
@@ -2538,7 +2574,10 @@
       ],
       "proposedMedium": "reviewed-cultural-or-object-photo",
       "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Kansen-ji main hall 2024-08-26.jpg",
+      "visualReviewedAt": "2026-12-12"
     },
     {
       "id": "object-4ecf-5802",
@@ -2548,7 +2587,10 @@
       ],
       "proposedMedium": "reviewed-cultural-or-object-photo",
       "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Asuka-dera, hondou.jpg",
+      "visualReviewedAt": "2026-12-11"
     },
     {
       "id": "object-639b-3051-3066-4f7f-3046-3082-306e",
@@ -2568,7 +2610,10 @@
       ],
       "proposedMedium": "reviewed-cultural-or-object-photo",
       "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Mezashi by Kossy@FINEDAYS in Tokyo.jpg",
+      "visualReviewedAt": "2026-12-11"
     }
   ]
 }
