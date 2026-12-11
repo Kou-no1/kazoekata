@@ -1979,9 +1979,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-888b-5165-308a-83d3-5b50",
@@ -1991,9 +1994,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-5e03-56e3-30bb-30c3-30c8",
@@ -2003,9 +2009,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-3046-3069-3093-7389",
@@ -2015,9 +2024,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-4e2d-83ef-9eba",
@@ -2027,9 +2039,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-3086-3067-9eba",
@@ -2039,9 +2054,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-53cd-7269",
@@ -2051,9 +2069,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-7740-7269-7528-306e-5e03",
@@ -2063,9 +2084,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-67f1",
@@ -2075,9 +2099,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-6298-8a70-5f01-5f53",
@@ -2087,9 +2114,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-6298-7bb1",
@@ -2099,9 +2129,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-5305-307f-83d3-5b50",
@@ -2111,9 +2144,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-523a-8eab-7528-306e-9b5a-306e-304b-305f-307e-308a",
@@ -2123,9 +2159,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-30de-30b0-30ed-306e-67f5",
@@ -2135,9 +2174,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-5916-7bb1-5165-308a-306e-5546-54c1",
@@ -2147,9 +2189,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-5c71-306b-306a-3063-305f-54c1-7269",
@@ -2159,9 +2204,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-4e0a-4e0b-306e-6d0b-670d",
@@ -2171,9 +2219,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
     },
     {
       "id": "object-304a-304b-305a",
@@ -2183,6 +2234,82 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-6d99",
+      "name": "涙",
+      "counters": [
+        "滴",
+        "筋"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-5149",
+      "name": "光",
+      "counters": [
+        "筋"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-82b1-706b",
+      "name": "花火",
+      "counters": [
+        "発"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-96f7",
+      "name": "雷",
+      "counters": [
+        "発"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-8336",
+      "name": "茶",
+      "counters": [
+        "服"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-98df-3079-7269-306e-3072-3068-53e3-5206",
+      "name": "食べ物のひと口分",
+      "counters": [
+        "口"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
       "status": "implemented-awaiting-browser-qa",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram"

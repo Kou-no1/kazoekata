@@ -96,7 +96,7 @@ const server=http.createServer((req,res)=>{
    await page.locator("#next").click();await page.locator(".choice").first().waitFor();
    assert.ok((await page.locator(".progressrow").innerText()).includes("2 / 10"));
    // Real offline rendering of original diagrams, plus all target detail routes at desktop width.
-   const diagrams=await page.evaluate(()=>Object.keys(window.EXAMPLE_DIAGRAMS||{}));assert.equal(diagrams.length,91);
+   const diagrams=await page.evaluate(()=>Object.keys(window.EXAMPLE_DIAGRAMS||{}));assert.equal(diagrams.length,97);
    await page.goto(url+"#entry/"+encodeURIComponent("畳"));await page.locator('.example-card[data-object-name="和室の広さ"]').click();await page.locator(".diagram-tatami").waitFor();assert.equal(await page.locator(".diagram-tatami .diagram-cell").count(),6);assert.equal(await page.locator(".object-page .object-photo").count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"diagram overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-tatami-diagram.png"),fullPage:true});
    // Check representative new diagrams while offline at every viewport.
@@ -125,6 +125,12 @@ const server=http.createServer((req,res)=>{
    }
    await page.goto(url+"#object/"+encodeURIComponent("箱入り鉛筆"));await page.locator(".diagram-object-groups").waitFor();
    await page.screenshot({path:path.join(target,width+"x"+height+"-object-groups.png"),fullPage:true});
+   for(const [name,count] of [["涙",2],["光",2],["花火",2],["雷",2],["茶",1],["食べ物のひと口分",2]]){
+    await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".diagram-object-groups").waitFor();
+    assert.equal(await page.locator(".diagram-object").count(),count,name);
+    assert.equal(await page.locator(".object-page .object-photo").count(),0,name);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"event diagram overflow "+name+" "+width);
+   }
    const texts=await page.evaluate(()=>Object.keys(window.EXAMPLE_TEXTS||{}));assert.equal(texts.length,44);
    await page.goto(url+"#entry/"+encodeURIComponent("字"));await page.locator('.example-card[data-object-name="漢字"]').click();await page.locator(".object-page .text-example-glyphs").waitFor();assert.equal(await page.locator(".text-example-glyph").count(),3);assert.equal(await page.locator(".object-page .object-photo").count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"text example overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-text-glyphs.png"),fullPage:true});

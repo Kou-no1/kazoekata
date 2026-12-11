@@ -291,3 +291,12 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .diagram-symbol-pile{width:43px;height:30px;clip-path:polygon(50% 0,100% 100%,0 100%);background:repeating-linear-gradient(0deg,#b89c78 0 6px,#8e7254 6px 8px)}
 .diagram-symbol-shirt{width:30px;height:28px;clip-path:polygon(22% 0,38% 0,50% 14%,62% 0,78% 0,100% 30%,79% 47%,76% 34%,76% 100%,24% 100%,24% 34%,21% 47%,0 30%);background:#7fa8b9}
 .diagram-symbol-pants{width:23px;height:31px;clip-path:polygon(0 0,100% 0,95% 100%,58% 100%,50% 42%,42% 100%,5% 100%);background:#596d90}
+
+/* Abstract event and portion diagrams. Each symbol is one separate example, not a measured quantity. */
+.diagram-symbol-drop{width:19px;height:24px;border-radius:65% 45% 65% 65%;transform:rotate(45deg);background:#7cbbd9;border-color:#356f91}
+.diagram-symbol-ray{width:44px;height:28px;clip-path:polygon(0 38%,100% 0,100% 100%,0 62%);background:linear-gradient(90deg,#d9a02e,#f9dc7c);border:0}
+.diagram-symbol-burst{width:38px;height:38px;border:0;border-radius:50%;background:repeating-conic-gradient(from 0deg,#f4d575 0deg 5deg,transparent 5deg 26deg);box-shadow:inset 0 0 0 3px #263d57}
+.diagram-symbol-bolt{width:25px;height:36px;border:0;background:#b98b29;clip-path:polygon(42% 0,90% 0,60% 39%,100% 39%,15% 100%,39% 52%,0 52%)}
+.diagram-symbol-teabowl{width:40px;height:25px;border-radius:5px 5px 20px 20px;background:#b5c5a0;border-color:#52674c}
+.diagram-symbol-teabowl::before{content:"";display:block;position:absolute;left:-1px;right:-1px;top:-3px;height:10px;border:1px solid #52674c;border-radius:50%;background:#91a767}
+.diagram-symbol-bite{width:24px;height:22px;border-radius:8px 8px 6px 6px;background:#e6c58b;border-color:#8e7050}
