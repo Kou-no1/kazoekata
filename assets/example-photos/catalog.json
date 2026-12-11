@@ -4450,8 +4450,31 @@
         "基",
         "挺"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-795e-8f3f.webp",
+        "kind": "scene",
+        "author": "KimonBerlin",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sumiyoshi_Taisha_%285250100159%29.jpg",
+        "sourceFile": "File:Sumiyoshi Taisha (5250100159).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Sumiyoshi_Taisha_%285250100159%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4713,
+        "masterHeight": 3143,
+        "originalSha256": "23ed60286ac8c514e6dd3ac5a141762a2d820940ff428740cf99e9169de66802",
+        "width": 320,
+        "height": 213,
+        "sha256": "a7836cb11d63e248f78a5f8f2d0f239f84f34de6dc889151a466634b915455f2",
+        "reviewedAt": "2026-12-12",
+        "downloadedAt": "2026-12-11",
+        "review": "住吉大社の神輿。屋根・担ぎ棒・全体の輪郭が小型画像で分かるか、人物の写り込み・付随権利を確認。",
+        "sourceDescription": "Mikoshi (portable shrine)",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30c6-30f3-30c8",
@@ -5973,8 +5996,31 @@
         "座",
         "躯"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-795e-50cf.webp",
+        "kind": "scene",
+        "author": "Daderot",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Female_Shinto_Deity%2C_12th_century%2C_Japan%2C_wood_with_traces_of_polychromy_-_Art_Institute_of_Chicago_-_DSC00143.JPG",
+        "sourceFile": "File:Female Shinto Deity, 12th century, Japan, wood with traces of polychromy - Art Institute of Chicago - DSC00143.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Female_Shinto_Deity%2C_12th_century%2C_Japan%2C_wood_with_traces_of_polychromy_-_Art_Institute_of_Chicago_-_DSC00143.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2734,
+        "masterHeight": 4140,
+        "originalSha256": "9c2467eaa0e0caf25b0bd70924e9203862ae779cca0c3ce1547c2b1081c1b041",
+        "width": 211,
+        "height": 320,
+        "sha256": "36cf277032f6dacab9fa72d925039190822d219d029180416ebfeca3dd0d7f6b",
+        "reviewedAt": "2026-12-12",
+        "downloadedAt": "2026-12-11",
+        "review": "12世紀の女神像の博物館資料。全身の形が識別できるか、所蔵・付随権利を確認。神そのものを撮影した写真とは扱わない。",
+        "sourceDescription": "Japanese sculpture in the Art Institute of Chicago, Illinois, USA. This artwork is in the public domain because the artist died more than 70 years ago. Photography was permitted in the museum without restriction.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-9ce5-306e-7fa4-308c",
@@ -10663,8 +10709,31 @@
       "counters": [
         "蓋"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7de8-307f-7b20.webp",
+        "kind": "scene",
+        "author": "ブルーノ・プラス",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ritsurin_garden_vine_hat.jpg",
+        "sourceFile": "File:Ritsurin garden vine hat.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ritsurin_garden_vine_hat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3648,
+        "masterHeight": 2736,
+        "originalSha256": "97cad41b48f01579b396a14a91c7c266e5dacf2ca517c14e059d0d3677e5040e",
+        "width": 320,
+        "height": 240,
+        "sha256": "78eb3806a6879a318fe83a5e26867efe0a76730e8e49fbfcff675c44405e76ed",
+        "reviewedAt": "2026-12-12",
+        "downloadedAt": "2026-12-11",
+        "review": "栗林公園の編笠。編み目・笠の輪郭・着用場面の識別性と付随権利を確認。",
+        "sourceDescription": "特別名勝栗林公園の編笠",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30c6-30a3-30fc-30ab-30c3-30d7",
@@ -11849,8 +11918,31 @@
         "寺",
         "か寺"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-304a-5bfa.webp",
+        "kind": "scene",
+        "author": "Asanagi",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kansen-ji_main_hall_2024-08-26.jpg",
+        "sourceFile": "File:Kansen-ji main hall 2024-08-26.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Kansen-ji_main_hall_2024-08-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4032,
+        "masterHeight": 3024,
+        "originalSha256": "f7236fe26f2b87eda712a8f9c6e3a3817ea7cb239f16aef7ea86c20414d31d03",
+        "width": 320,
+        "height": 240,
+        "sha256": "0f7c7a762b176dba3782a309d0f165d41c6ddf7f992044eb5ac3dfa7394c35e8",
+        "reviewedAt": "2026-12-12",
+        "downloadedAt": "2026-12-11",
+        "review": "観泉寺の本堂外観の資料候補。寺院の一部の景観であることを明記し、人物・建物の外形・撮影条件を確認。",
+        "sourceDescription": "観泉寺 本堂（東京都杉並区今川2-16-1）",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5c71-306b-306a-3063-305f-54c1-7269",
@@ -12062,8 +12154,31 @@
       "counters": [
         "掛け"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-639b-3051-3066-4f7f-3046-3082-306e.webp",
+        "kind": "scene",
+        "author": "Toxophilus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tie_Rack_ties.jpg",
+        "sourceFile": "File:Tie Rack ties.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Tie_Rack_ties.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4032,
+        "masterHeight": 3024,
+        "originalSha256": "e6c2102a163d393c6c8f5a1afe44fa3d02d49986b1e08c82578e634dc46baae2",
+        "width": 320,
+        "height": 240,
+        "sha256": "0e5470eb53fc5db0ef6607333d500b8f5269506b9ac556e746cfb1bd76e84a2b",
+        "reviewedAt": "2026-12-12",
+        "downloadedAt": "2026-12-11",
+        "review": "掛けて並べたネクタイの例。柄・商標・人物などの付随権利と対象の識別性を確認。古い数え方の掛けは、日常の本と区別する。",
+        "sourceDescription": "Tie Rack ties",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-822a-7a7a-4fbf",
