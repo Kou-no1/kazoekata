@@ -96,7 +96,7 @@ const server=http.createServer((req,res)=>{
    await page.locator("#next").click();await page.locator(".choice").first().waitFor();
    assert.ok((await page.locator(".progressrow").innerText()).includes("2 / 10"));
    // Real offline rendering of original diagrams, plus all target detail routes at desktop width.
-   const diagrams=await page.evaluate(()=>Object.keys(window.EXAMPLE_DIAGRAMS||{}));assert.equal(diagrams.length,46);
+   const diagrams=await page.evaluate(()=>Object.keys(window.EXAMPLE_DIAGRAMS||{}));assert.equal(diagrams.length,73);
    await page.goto(url+"#entry/"+encodeURIComponent("畳"));await page.locator('.example-card[data-object-name="和室の広さ"]').click();await page.locator(".diagram-tatami").waitFor();assert.equal(await page.locator(".diagram-tatami .diagram-cell").count(),6);assert.equal(await page.locator(".object-page .object-photo").count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"diagram overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-tatami-diagram.png"),fullPage:true});
    // Check representative new diagrams while offline at every viewport.
@@ -105,12 +105,24 @@ const server=http.createServer((req,res)=>{
    assert.ok(await page.locator(".diagram-visual").evaluate(el=>el.scrollHeight<=el.clientHeight+1),"film diagram clipping "+width);
    await page.goto(url+"#object/"+encodeURIComponent("定期便"));await page.locator(".diagram-visual").waitFor();assert.equal(await page.locator(".diagram-row").count(),4);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"timetable overflow "+width);
-   const texts=await page.evaluate(()=>Object.keys(window.EXAMPLE_TEXTS||{}));assert.equal(texts.length,41);
+   // People and grouping are not interchangeable: check both counts offline.
+   for(const [name,peopleCount,groupCount] of [["親子ペア",4,2],["家庭",5,2],["参加者",4,1]]){
+    await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".diagram-people-groups").waitFor();
+    assert.equal(await page.locator(".diagram-person").count(),peopleCount,name);
+    assert.equal(await page.locator(".diagram-people-group").count(),groupCount,name);
+    assert.equal(await page.locator(".object-page .object-photo").count(),0,name);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"people diagram overflow "+name+" "+width);
+   }
+   await page.goto(url+"#object/"+encodeURIComponent("親子ペア"));await page.locator(".diagram-people-groups").waitFor();
+   await page.screenshot({path:path.join(target,width+"x"+height+"-people-groups.png"),fullPage:true});
+   const texts=await page.evaluate(()=>Object.keys(window.EXAMPLE_TEXTS||{}));assert.equal(texts.length,44);
    await page.goto(url+"#entry/"+encodeURIComponent("字"));await page.locator('.example-card[data-object-name="漢字"]').click();await page.locator(".object-page .text-example-glyphs").waitFor();assert.equal(await page.locator(".text-example-glyph").count(),3);assert.equal(await page.locator(".object-page .object-photo").count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"text example overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-text-glyphs.png"),fullPage:true});
    await page.goto(url+"#object/"+encodeURIComponent("短歌"));await page.locator(".text-example-layout-poem").waitFor();assert.deepEqual(await page.locator(".text-example-mora").allTextContents(),["5","7","5","7","7"]);assert.ok(await page.locator(".text-example-note").isVisible());
    await page.screenshot({path:path.join(target,width+"x"+height+"-text-tanka.png"),fullPage:true});
    await page.goto(url+"#object/"+encodeURIComponent("漫画の巻"));await page.locator(".text-example-layout-volumes").waitFor();assert.equal(await page.locator(".text-example-sheet").count(),2);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"volumes overflow "+width);
+   await page.goto(url+"#object/"+encodeURIComponent("名簿の人数"));await page.locator(".text-example-layout-lines").waitFor();assert.equal(await page.locator(".text-example-line").count(),3);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"fictional roster overflow "+width);
    if(width===1440){for(const name of texts){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".text-example-visual").waitFor();assert.ok(await page.locator(".text-example-note").isVisible(),name);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"text example "+name);assert.ok(await page.locator(".text-example-visual").evaluate(el=>el.scrollHeight<=el.clientHeight+1),"text example clipped "+name);}}
    if(width===1440){for(const name of diagrams){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".diagram-visual").waitFor();assert.ok(await page.locator(".diagram-note").isVisible(),name);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"diagram "+name);}}
    await page.goto(url+"#book");await page.locator(".entry").first().waitFor();assert.equal(await page.locator(".entry").count(),148);

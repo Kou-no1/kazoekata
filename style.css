@@ -250,3 +250,13 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .diagram-film-ball{position:absolute;width:12px;height:12px;top:12px;left:calc(8% + var(--position)*14%);border-radius:50%;background:#c06b42;border:1px solid #253e57}
 .text-example-layout-music .text-example-sheet>strong::before{content:"♫ ";color:#253e57}
 .text-example-layout-volumes .text-example-sheet{border-left:5px solid #536d84;min-height:64px;justify-content:center}
+
+/* Quantitative people/group diagrams: neutral symbols, no faces or personal data. */
+.diagram-people-groups{display:grid;grid-template-columns:repeat(var(--group-columns),minmax(0,1fr));gap:5px;min-width:0}
+.diagram-people-group{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:5px;min-width:0;border:2px solid #536d84;border-radius:7px;padding:7px 3px;background:#fffdf6;overflow-wrap:anywhere}
+.diagram-person-row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:3px;min-height:31px;width:100%}
+.diagram-person{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;width:16px;height:30px;gap:2px;flex:0 0 16px}
+.diagram-person::before,.diagram-person::after{content:"";display:block;background:#536d84;border:1px solid #253e57;box-sizing:border-box}
+.diagram-person::before{width:12px;height:12px;border-radius:50%}.diagram-person::after{width:16px;height:15px;border-radius:6px 6px 3px 3px}
+.diagram-person-child{height:24px}.diagram-person-child::before{width:10px;height:10px}.diagram-person-child::after{width:13px;height:11px}
+.diagram-group-count{font-weight:800;color:#253e57;font-size:1em}
