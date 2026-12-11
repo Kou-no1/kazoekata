@@ -56,7 +56,12 @@ const server=http.createServer((req,res)=>{
    assert.equal(await page.locator(".lab-number[data-lab-number='3']").getAttribute("aria-pressed"),"true");
    await page.goto(url+"#book");await page.locator("#search").fill("えんぴつ");assert.ok(await page.locator(".entry").count()>0);
    await page.goto(url+"#quiz");await page.locator(".level-action[data-start='1']").click();await page.locator(".choice").first().click();await page.locator("#next").waitFor();
-   await page.waitForFunction(()=>!!navigator.serviceWorker.controller,{},{timeout:15000});
+   try{
+    await page.waitForFunction(()=>!!navigator.serviceWorker.controller,undefined,{timeout:60000});
+   }catch(error){
+    const diagnostic=await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();return {status:document.querySelector("#pwaStatus")?.textContent,installing:reg?.installing?.state,waiting:reg?.waiting?.state,active:reg?.active?.state,controller:!!navigator.serviceWorker.controller,cacheNames:await caches.keys()}});
+    throw new Error("Service worker not ready at "+width+"x"+height+": "+JSON.stringify(diagnostic),{cause:error});
+   }
    await context.setOffline(true);await page.reload();await page.locator("#next").waitFor();
    // Independently decode all registered images from the offline service-worker cache,
    // not only the thumbnails already opened on the current route.

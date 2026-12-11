@@ -1,5 +1,5 @@
 /* Bump VERSION whenever any shell asset changes. */
-const VERSION="2.7.0-photos-r22-2daaad0";
+const VERSION="2.7.0-photos-r23-cache-batch";
 const BASE=new URL(self.registration.scope);
 const PREFIX="kazoekata-shell-"+BASE.pathname+"-";
 const CACHE=PREFIX+VERSION;
@@ -12,7 +12,14 @@ const indexURL=urls[0];
 self.addEventListener("install",event=>{
   event.waitUntil((async()=>{
     const cache=await caches.open(CACHE);
-    try{await cache.addAll(urls.map(url=>new Request(url,{cache:"reload"})))}
+    // Limit concurrent requests as the picture dictionary grows. A failed batch
+    // still discards the entire new cache, preserving the previous active version.
+    try{
+      const batchSize=24;
+      for(let start=0;start<urls.length;start+=batchSize){
+        await cache.addAll(urls.slice(start,start+batchSize).map(url=>new Request(url,{cache:"reload"})));
+      }
+    }
     catch(error){await caches.delete(CACHE);throw error}
   })());
 });
