@@ -5351,12 +5351,14 @@
     "kind": "scene",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Box%2C_pencil_(AM_2015.4.41-64).jpg",
-    "selectionEvidence": "individual-source-page description checked; license requires API verification; image not yet visually checked"
+    "selectionEvidence": "individual-source-page description checked; license requires API verification; image not yet visually checked",
+    "blockedReason": "資料の鉛筆一本と測色・寸法用の定規が中心で箱が見えない。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "テニスコート",
@@ -5393,12 +5395,14 @@
     "kind": "photo",
     "licenseHint": "CC BY-SA 2.0",
     "authorHint": "ayustety",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mezashi_by_ayustety_in_Shibuya%2C_Tokyo.jpg",
-    "selectionEvidence": "individual-source-page description checked; image not yet visually checked"
+    "selectionEvidence": "individual-source-page description checked; image not yet visually checked",
+    "blockedReason": "魚一匹が皿に載る写真で、目などを通して連ねられた魚のまとまりが確認できない。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "グラウンド",
@@ -5407,12 +5411,14 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "JIP",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Running_track_at_Otaniemi_sports_field_almost_empty_of_people_on_an_afternoon_in_April_2025.jpg",
-    "selectionEvidence": "individual-source-page description checked; license requires API verification; image not yet visually checked"
+    "selectionEvidence": "individual-source-page description checked; license requires API verification; image not yet visually checked",
+    "blockedReason": "陸上走路の一部分とカーブが主で、運動場一面のまとまりが十分に見えない。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "箱入り菓子",
@@ -5435,11 +5441,69 @@
     "kind": "photo",
     "licenseHint": "CC BY 2.0",
     "authorHint": "Jeremy Keith",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fresh_ramen_noodles._(16077978467).jpg",
-    "selectionEvidence": "individual-source-page description checked; image not yet visually checked"
+    "selectionEvidence": "individual-source-page description checked; image not yet visually checked",
+    "blockedReason": "生麺は識別できるが、大量の麺が重なっており一玉ずつのまとまりが明瞭でない。",
+    "blockedAt": "2026-12-11"
+  },
+  {
+    "name": "箱入り鉛筆",
+    "file": "File:Time pencils in a box, IWM.jpg",
+    "review": "博物館の箱入り鉛筆の写真。箱と複数の鉛筆のまとまりが同時に認識できるか確認。資料・包装の付随権利も確認。",
+    "kind": "scene",
+    "licenseHint": "CC BY-SA 4.0",
+    "authorHint": "Avron",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Time_pencils_in_a_box%2C_IWM.jpg",
+    "selectionEvidence": "individual-source-page; image not yet visually checked"
+  },
+  {
+    "name": "グラウンド",
+    "file": "File:真人小学校 グラウンド.jpg",
+    "review": "学校グラウンドのカテゴリ掲載候補。運動場の外形とまとまりが見え、児童・個人情報の写り込みがない場合のみ採用。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E7%9C%9F%E4%BA%BA%E5%B0%8F%E5%AD%A6%E6%A0%A1_%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89.jpg",
+    "selectionEvidence": "category-listed; individual-source-page not checked; license requires API verification; image not yet visually checked"
+  },
+  {
+    "name": "釣鐘",
+    "file": "File:(Bronze Temple Bell in Japan) - DPLA - 047d218b50659a48f20c2fe4372bbb92.jpg",
+    "review": "1963年の日本の梵鐘の写真資料。鐘全体と吊るす部分を識別できるか確認。文化資料として中立的に扱う。",
+    "kind": "scene",
+    "licenseHint": "CC BY 4.0",
+    "authorHint": "Carlquist, Sherwin John",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:(Bronze_Temple_Bell_in_Japan)_-_DPLA_-_047d218b50659a48f20c2fe4372bbb92.jpg",
+    "selectionEvidence": "individual-source-page; image not yet visually checked"
+  },
+  {
+    "name": "茶釜",
+    "file": "File:Tea kettle with Japanese kerria design, Ashiya ware, Shinnari type, Japan, Muromachi period, 1400s AD, iron - Tokyo National Museum - Tokyo, Japan - DSC08890.jpg",
+    "review": "室町時代の芦屋釜の博物館資料。釜の形が明瞭か確認。写真のライセンスと付随権利を確認。",
+    "kind": "scene",
+    "licenseHint": "api",
+    "authorHint": "Daderot",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tea_kettle_with_Japanese_kerria_design%2C_Ashiya_ware%2C_Shinnari_type%2C_Japan%2C_Muromachi_period%2C_1400s_AD%2C_iron_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC08890.jpg",
+    "selectionEvidence": "individual-source-page; public domain marking requires API check; license requires API verification; image not yet visually checked"
   }
 ]

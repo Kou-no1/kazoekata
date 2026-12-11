@@ -3115,9 +3115,15 @@
         "review": "チョコレートの箱。菓子と箱全体が見える場合に採用し、包装の付随権利を確認。",
         "sourceDescription": "Box of chocolates",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "ふたが開いた菓子箱と内部のチョコレートが同時に識別できる。箱の単位の例として採用。包装の表示・意匠は追加確認。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "菓子箱のロゴ・包装意匠の付随権利確認"
+        }
       }
     },
     {
@@ -3198,31 +3204,8 @@
       "counters": [
         "箱"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-7bb1-5165-308a-925b-7b46.webp",
-        "kind": "scene",
-        "author": "The Royal Sovereign Pencil Co. Ltd",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Box%2C_pencil_%28AM_2015.4.41-64%29.jpg",
-        "sourceFile": "File:Box, pencil (AM 2015.4.41-64).jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Box%2C_pencil_%28AM_2015.4.41-64%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4533,
-        "masterHeight": 2512,
-        "originalSha256": "fc4338988382597c20d5cd94fa25db72ad6c54e71421401da227d7ad047dcd3f",
-        "width": 320,
-        "height": 177,
-        "sha256": "150d33b614d8cdf79cc816982e63357563f8d664611e52dd5c5937057a9d9a7e",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "博物館資料の鉛筆11本とスライド式の箱。写真内で箱と鉛筆が同時に識別できるか確認。包装・紋章の付随権利も確認する。",
-        "sourceDescription": "Royal Sovereign Pencils , The Royal Sovereign Pencil Co. Ltd, London, England oblong yellow cardboard box with slide closure; royal coat of arms; 11 assorted pencils",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-305f-3070-3053-306e-7bb1",
@@ -4107,9 +4090,15 @@
         "review": "フランスの自治体テニスコートの空撮。ネットとライン、一面のまとまりを確認。",
         "sourceDescription": "Vue aérienne du terrain de tennis communal de Guzargues",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "高所から撮影され、コートの外周線・ネット・区画が識別できる。小さく写る人物の付随権利を追加確認。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "コート上の人物の識別性・付随権利確認"
+        }
       }
     },
     {
@@ -4118,31 +4107,8 @@
       "counters": [
         "面"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30b0-30e9-30a6-30f3-30c9.webp",
-        "kind": "photo",
-        "author": "JIP",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Running_track_at_Otaniemi_sports_field_almost_empty_of_people_on_an_afternoon_in_April_2025.jpg",
-        "sourceFile": "File:Running track at Otaniemi sports field almost empty of people on an afternoon in April 2025.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Running_track_at_Otaniemi_sports_field_almost_empty_of_people_on_an_afternoon_in_April_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4608,
-        "masterHeight": 3456,
-        "originalSha256": "2c73011ca261702a8979a9d52c9b1b67449832d89d062690eaa200f934814623",
-        "width": 320,
-        "height": 240,
-        "sha256": "83f53022fd9aa7f937c171aa92e0810f25abb86853e7db15cbd610fa2adc4e72",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "フィンランドの運動場。走路とグラウンドのまとまりが見えるか、人物の顔が識別できないか確認。",
-        "sourceDescription": "A view of the running track at the Otaniemi sports field in Otaniemi, Espoo, Finland almost empty of people on an afternoon in April 2025.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-7881-76e4",
@@ -7073,31 +7039,8 @@
       "counters": [
         "玉"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-4e2d-83ef-9eba.webp",
-        "kind": "photo",
-        "author": "Jeremy Keith from Brighton & Hove, United Kingdom",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Fresh_ramen_noodles._%2816077978467%29.jpg",
-        "sourceFile": "File:Fresh ramen noodles. (16077978467).jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Fresh_ramen_noodles._%2816077978467%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3264,
-        "masterHeight": 2448,
-        "originalSha256": "ea9a8aeee96f3d67c5470ebef03f43d61f5dc5ea2ea04f6f61f7acfb4f4e86eb",
-        "width": 320,
-        "height": 240,
-        "sha256": "1855b35e465f2c481f0bf564901f5c3f0a671a7f1ffbb145921d8ae0c0e783b6",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "生のラーメン用中華麺。麺のまとまりと形が識別できる場合のみ採用。",
-        "sourceDescription": "adactio.com/notes/8152",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-30ad-30e3-30d9-30c4",
@@ -12019,31 +11962,8 @@
       "counters": [
         "連"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-76ee-523a-3057.webp",
-        "kind": "photo",
-        "author": "ayustety from Kyoto style restaurant Mikura in Dogenzaka, Shibuya, Tokyo",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Mezashi_by_ayustety_in_Shibuya%2C_Tokyo.jpg",
-        "sourceFile": "File:Mezashi by ayustety in Shibuya, Tokyo.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Mezashi_by_ayustety_in_Shibuya%2C_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 800,
-        "masterHeight": 600,
-        "originalSha256": "65fe2d3406bb561e21ec4facd35978a3a0e0ce5c5b318762673a5affd0a4564e",
-        "width": 320,
-        "height": 240,
-        "sha256": "78fa239cdad3bdc338c4528e831759bbb827a1880f8595b94732cd24e1f50fcf",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "目刺しの料理写真。魚を連ねる串・まとまりが識別できる場合に採用。",
-        "sourceDescription": "at Mikura, Kyoto home-style cuisine, in Shibuya, Tokyo. Very traditional side food for steamed rice at breakfast, usually. mezashi (salted dried sardine)",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-771f-73e0-306e-9996-98fe-308a",
@@ -12072,9 +11992,15 @@
         "review": "留め金付きの真珠の首飾り。全体の形と珠の連なりが識別できるか確認。",
         "sourceDescription": "Pearl necklace with a white gold toggle clasp.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "一連の真珠と留め金の全体が画面内に収まり、珠のつながりを識別しやすい。作者の署名があるため、署名を維持し付随権利を追加確認。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "署名・首飾りの意匠の付随権利確認"
+        }
       }
     },
     {
