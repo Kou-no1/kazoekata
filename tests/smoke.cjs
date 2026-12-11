@@ -54,6 +54,14 @@ function runTests(make,check){
  r.go("#photo-credits");check(r.app.innerHTML.includes("出典・利用条件"),"credits route");
  r.go("#book");check(r.results.innerHTML.includes("148 / 148"),"book list");
  r.input({id:"search",value:"えんぴつ"});check(r.results.innerHTML.includes("本"),"search hiragana");
+ check(r.results.innerHTML.includes('class="object-search-results"')&&r.results.innerHTML.includes('data-object-name="鉛筆"'),"direct object search");
+ check(r.results.innerHTML.indexOf('data-object-name="鉛筆"')<r.results.innerHTML.indexOf('class="bookgrid"'),"object results precede counter results");
+ r.input({id:"search",value:"エンピツ"});check(r.results.innerHTML.includes('data-object-name="鉛筆"'),"katakana object search");
+ r.input({id:"search",value:"りんご"});check((r.results.innerHTML.match(/data-object-name="りんご"/g)||[]).length===1,"deduplicate shared object");
+ r.input({id:"search",value:"和室の広さ"});check(r.results.innerHTML.includes('data-object-name="和室の広さ"')&&r.results.innerHTML.includes("まなびの図"),"diagram search");
+ r.input({id:"search",value:"短歌"});check(r.results.innerHTML.includes('data-object-name="短歌"')&&r.results.innerHTML.includes("ことばの例"),"text example search");
+ r.input({id:"search",value:"zzzznotfound"});check(!r.results.innerHTML.includes("object-search-results")&&r.results.innerHTML.includes("見つからなかった"),"empty search result");
+ r.input({id:"search",value:""});check(!r.results.innerHTML.includes("object-search-results")&&r.results.innerHTML.includes("148 / 148"),"clear restores all counters");
  r.go("#compare");check(r.app.innerHTML.includes("魚の数え方"),"compare");
  r.go("#scene/0");check(r.app.innerHTML.includes("sceneReveal")&&!r.app.innerHTML.includes('id="sceneAnswer"'),"guess before reveal");
  r.click({id:"sceneReveal",dataset:{}});check(r.app.innerHTML.includes("いっぴき")&&t.getDiscovery().scenes===1,"reveal fish");

@@ -68,6 +68,16 @@ const server=http.createServer((req,res)=>{
    assert.equal(await page.locator(".lab-reading").textContent(),"さんぼん");
    assert.equal(await page.locator(".lab-number[data-lab-number='3']").getAttribute("aria-pressed"),"true");
    await page.goto(url+"#book");await page.locator("#search").fill("えんぴつ");assert.ok(await page.locator(".entry").count()>0);
+   const direct=page.locator('.object-search-results .example-card[data-object-name="鉛筆"]');await direct.waitFor();
+   assert.equal(await direct.count(),1);assert.ok(await direct.evaluate(el=>el.getBoundingClientRect().height>=48),"direct search tap target");
+   await direct.click();await page.locator(".object-page").waitFor();assert.ok((await page.locator(".object-page h1").innerText()).includes("鉛筆"));
+   await page.locator(".breadcrumb").click();await page.locator('.object-search-results .example-card[data-object-name="鉛筆"]').waitFor();assert.equal(await page.locator("#search").inputValue(),"えんぴつ");
+   await page.locator("#search").fill("りんご");assert.equal(await page.locator('.object-search-results .example-card[data-object-name="りんご"]').count(),1);
+   await page.locator("#search").fill("和室の広さ");await page.locator('.object-search-results .example-card[data-object-name="和室の広さ"]').waitFor();
+   await page.locator("#search").fill("短歌");await page.locator('.object-search-results .example-card[data-object-name="短歌"]').waitFor();
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"object search overflow "+width);
+   await page.locator("#search").fill("zzzznotfound");await page.locator("#bookResults .empty").waitFor();assert.equal(await page.locator(".object-search-results").count(),0);
+   await page.locator("#clearSearch").click();assert.equal(await page.locator(".object-search-results").count(),0);assert.equal(await page.locator(".bookgrid .entry").count(),148);
    await page.goto(url+"#quiz");await page.locator(".level-action[data-start='1']").click();await page.locator(".choice").first().click();await page.locator("#next").waitFor();
    try{
     await page.waitForFunction(()=>!!navigator.serviceWorker.controller,undefined,{timeout:60000});

@@ -307,3 +307,11 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .diagram-symbol-wahon::after{content:"";position:absolute;left:2px;top:5px;width:6px;height:24px;border-left:2px dotted #fff4d0}
 .diagram-symbol-scrollroll{width:23px;height:43px;border-radius:9px;background:linear-gradient(90deg,#ac9067,#e9dcb9 25% 65%,#bba17a);border-color:#816b50;box-shadow:inset 0 0 0 1px #d4bd99}
 .diagram-symbol-scrollroll::before{content:"";position:absolute;top:-3px;left:-1px;width:23px;height:9px;background:repeating-radial-gradient(ellipse,#8a7153 0 1px,#ebdfbd 2px 4px);border-radius:50%;border:1px solid #816b50}
+
+/* Direct object results reuse the existing photo/diagram/text cards. */
+.object-search-results{margin:16px 0 22px}
+.object-search-results h2,.counter-search-heading{font-size:1.15rem;margin:0 0 10px}
+.search-result-number{font-size:.78em;font-weight:650;color:var(--muted);margin-left:.35em}
+.object-search-results .example-photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:9px;margin:0}
+.object-search-results .example-card{min-height:76px;width:100%;min-width:0}
+@media(max-width:600px){.object-search-results .example-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.object-search-results .example-card{min-height:70px}}
