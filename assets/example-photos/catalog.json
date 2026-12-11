@@ -3204,31 +3204,8 @@
       "counters": [
         "箱"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-7bb1-5165-308a-925b-7b46.webp",
-        "kind": "photo",
-        "author": "Jason Eppink from New York City, USA",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Little_Pencils_box_-_open_close_up_%28386302224%29.jpg",
-        "sourceFile": "File:Little Pencils box - open close up (386302224).jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Little_Pencils_box_-_open_close_up_%28386302224%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2816,
-        "masterHeight": 2112,
-        "originalSha256": "5259bdc10903aab2722f46824cb3a94461b9acface01ecb52e77c9514c360d8a",
-        "width": 320,
-        "height": 240,
-        "sha256": "576aa978a5ae0112e9804122482d46632e34e2bcf56bf3a8cfaeafea5b4607ae",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "開いた鉛筆箱の写真。鉛筆のまとまりと箱を同時に識別できるか確認。学用品であることを実画像で確認する。",
-        "sourceDescription": "The left side contains finished pencils, the right container contains stubs that need to be shortened.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-305f-3070-3053-306e-7bb1",
@@ -10300,9 +10277,15 @@
         "review": "飲食店の外の点灯した提灯。全体の形と識別性を確認し、表示・店舗意匠を点検する。",
         "sourceDescription": "Illuminated Japanese paper lantern outside a restaurant",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "点灯した提灯の紙のひだ、丸み、上下の形が識別できる。店舗の文字と表示の追加権利確認を保留。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "店舗表示・意匠の付随権利確認"
+        }
       }
     },
     {
@@ -10596,9 +10579,15 @@
         "review": "平等院の梵鐘の資料。鐘全体の輪郭が明瞭か確認。所蔵品等の付随権利を点検する。",
         "sourceDescription": "This is the bronze bell of the Byodo-in, a temple in the city of Uji , Kyoto prefecture . I took the photo and contribute my rights in the file to the public domain; individuals and organizations retain rights to images in the file.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "鐘の胴、吊り下げ部、下端と表面の模様が明瞭。寺院の文化資料として中立的に扱い、撮影対象の権利を別途確認する。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "原出典が第三者の権利を留保しているため、文化財・撮影対象の付随権利確認"
+        }
       }
     },
     {
@@ -10628,9 +10617,11 @@
         "review": "メトロポリタン美術館の日本の土器壷。胴と口の輪郭が明瞭か確認。",
         "sourceDescription": "Japan; Jar; Ceramics",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "無地の背景に壺の口・首・胴・底の全体が明瞭。歴史的な土器の資料例。"
       }
     },
     {
@@ -11240,31 +11231,8 @@
       "counters": [
         "畳"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-548c-5ba4-306e-5e83-3055.webp",
-        "kind": "scene",
-        "author": "Douglas P. Perkins",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Empty_Tokyo_apartment_with_tatami_1.jpg",
-        "sourceFile": "File:Empty Tokyo apartment with tatami 1.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Empty_Tokyo_apartment_with_tatami_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2000,
-        "masterHeight": 1500,
-        "originalSha256": "bc70370616ea2841d3603263247a678ae873d4ad12e9f15caacc4b4bfd335a6a",
-        "width": 320,
-        "height": 240,
-        "sha256": "593741736d2159b58bc2e1679dff30184915410a4f0445c613070e6865f60800",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "空の六畳間の写真。畳の境界と部屋全体が分かる場合に採用。畳の大きさや面積の実測例とはしない。",
-        "sourceDescription": "An empty 6-tatami room in a Tokyo apartment. The building was built in 1978, later remodeled. The flooring here is new.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-6298-308a-672c",

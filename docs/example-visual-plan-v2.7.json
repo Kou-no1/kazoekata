@@ -1,0 +1,967 @@
+{
+  "appId": "kazoekata",
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "note": "Unimplemented proposals for unregistered targets; not counted as approved photos or assets. No runtime changes. Original illustration, precise data drawing and source-reviewed photography must be reported separately.",
+  "items": [
+    {
+      "id": "object-6642-9593",
+      "name": "時間",
+      "counters": [
+        "秒",
+        "分"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-8a18-9332",
+      "name": "記録",
+      "counters": [
+        "秒",
+        "分"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-65e5-4ed8",
+      "name": "日付",
+      "counters": [
+        "日"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-65e5-6570",
+      "name": "日数",
+      "counters": [
+        "日"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-6708-306e-540d-524d",
+      "name": "月の名前",
+      "counters": [
+        "月"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-8a95-751f-6708",
+      "name": "誕生月",
+      "counters": [
+        "月"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5e74-6570",
+      "name": "年数",
+      "counters": [
+        "年"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5b66-5e74",
+      "name": "学年",
+      "counters": [
+        "年"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-52c9-5f37-6642-9593",
+      "name": "勉強時間",
+      "counters": [
+        "時間"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-7761-7720-6642-9593",
+      "name": "睡眠時間",
+      "counters": [
+        "時間"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-79fb-52d5-6642-9593",
+      "name": "移動時間",
+      "counters": [
+        "時間"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-671f-9593",
+      "name": "期間",
+      "counters": [
+        "か月",
+        "週間"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-751f-5f8c-306e-6708-6570",
+      "name": "生後の月数",
+      "counters": [
+        "か月"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5e74-9f62",
+      "name": "年齢",
+      "counters": [
+        "歳"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-89d2-5ea6",
+      "name": "角度",
+      "counters": [
+        "度"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-6e29-5ea6",
+      "name": "温度",
+      "counters": [
+        "度"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-56de-6570",
+      "name": "回数",
+      "counters": [
+        "回"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-9806-756a",
+      "name": "順番",
+      "counters": [
+        "番"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-756a-53f7",
+      "name": "番号",
+      "counters": [
+        "番"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5e2d-9806",
+      "name": "席順",
+      "counters": [
+        "番"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-968e-6570",
+      "name": "階数",
+      "counters": [
+        "階"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-548c-5ba4-306e-5e83-3055",
+      "name": "和室の広さ",
+      "counters": [
+        "畳"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-901a-8a71-306e-56de-6570",
+      "name": "通話の回数",
+      "counters": [
+        "通話"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-624b-7d19",
+      "name": "手紙",
+      "counters": [
+        "通"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-30e1-30fc-30eb",
+      "name": "メール",
+      "counters": [
+        "通"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-6587-66f8",
+      "name": "文書",
+      "counters": [
+        "通"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-6587-7ae0-306e-884c",
+      "name": "文章の行",
+      "counters": [
+        "行"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-8a69-306e-884c",
+      "name": "詩の行",
+      "counters": [
+        "行"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-30ce-30fc-30c8-306e-884c",
+      "name": "ノートの行",
+      "counters": [
+        "行"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-6587-5b57",
+      "name": "文字",
+      "counters": [
+        "字"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-6f22-5b57",
+      "name": "漢字",
+      "counters": [
+        "字"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-3072-3089-304c-306a",
+      "name": "ひらがな",
+      "counters": [
+        "字"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-554f-984c",
+      "name": "問題",
+      "counters": [
+        "問",
+        "題"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-8cea-554f",
+      "name": "質問",
+      "counters": [
+        "問"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-30af-30a4-30ba",
+      "name": "クイズ",
+      "counters": [
+        "問"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-8ab2-984c",
+      "name": "課題",
+      "counters": [
+        "題"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-6f14-984c",
+      "name": "演題",
+      "counters": [
+        "題"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-7269-8a9e",
+      "name": "物語",
+      "counters": [
+        "話"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5c0f-8aac",
+      "name": "小説",
+      "counters": [
+        "作",
+        "編"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-672c-306e-7ae0",
+      "name": "本の章",
+      "counters": [
+        "章"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-6587-7ae0-306e-7ae0",
+      "name": "文章の章",
+      "counters": [
+        "章"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-77ed-6b4c",
+      "name": "短歌",
+      "counters": [
+        "首"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-548c-6b4c",
+      "name": "和歌",
+      "counters": [
+        "首"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-4ff3-53e5",
+      "name": "俳句",
+      "counters": [
+        "句"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5ddd-67f3",
+      "name": "川柳",
+      "counters": [
+        "句"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-8a69",
+      "name": "詩",
+      "counters": [
+        "編"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-6587-7ae0",
+      "name": "文章",
+      "counters": [
+        "編"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-914d-5e03-8cc7-6599",
+      "name": "配布資料",
+      "counters": [
+        "部"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-7533-8fbc-66f8",
+      "name": "申込書",
+      "counters": [
+        "部"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-4fbf-7b8b",
+      "name": "便箋",
+      "counters": [
+        "葉"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-65b0-805e",
+      "name": "新聞",
+      "counters": [
+        "部",
+        "紙"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-65b0-805e-306e-9298-67c4",
+      "name": "新聞の銘柄",
+      "counters": [
+        "紙"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-65b0-805e-793e-306e-767a-884c-7d19",
+      "name": "新聞社の発行紙",
+      "counters": [
+        "紙"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-6f2b-753b-306e-4e00-30b3-30de",
+      "name": "漫画の一コマ",
+      "counters": [
+        "こま"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-89aa-5b50-30da-30a2",
+      "name": "親子ペア",
+      "counters": [
+        "組"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-73ed",
+      "name": "班",
+      "counters": [
+        "組"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5b50-3069-3082",
+      "name": "子ども",
+      "counters": [
+        "人"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5148-751f",
+      "name": "先生",
+      "counters": [
+        "人"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5bb6-65cf",
+      "name": "家族",
+      "counters": [
+        "人"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-53cb-9054",
+      "name": "友達",
+      "counters": [
+        "人"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-53c2-52a0-8005",
+      "name": "参加者",
+      "counters": [
+        "人",
+        "名"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-304a-5ba2-69d8",
+      "name": "お客様",
+      "counters": [
+        "名"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-540d-7c3f-306e-4eba-6570",
+      "name": "名簿の人数",
+      "counters": [
+        "名"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-4e88-7d04-5ba2",
+      "name": "予約客",
+      "counters": [
+        "名"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-76f8-8ac7",
+      "name": "相談",
+      "counters": [
+        "件"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-554f-3044-5408-308f-305b",
+      "name": "問い合わせ",
+      "counters": [
+        "件"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-4e8b-4ef6",
+      "name": "事件",
+      "counters": [
+        "件"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-4e88-5b9a",
+      "name": "予定",
+      "counters": [
+        "件",
+        "週間"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-4e8b-6545",
+      "name": "事故",
+      "counters": [
+        "件"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-7df4-7fd2",
+      "name": "練習",
+      "counters": [
+        "回"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-8a66-5408",
+      "name": "試合",
+      "counters": [
+        "回"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5b9f-9a13",
+      "name": "実験",
+      "counters": [
+        "回"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-8a2a-554f",
+      "name": "訪問",
+      "counters": [
+        "度"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-6a5f-4f1a",
+      "name": "機会",
+      "counters": [
+        "度"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5bb6-5ead",
+      "name": "家庭",
+      "counters": [
+        "世帯"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-72ec-7acb-3057-3066-66ae-3089-3059-4e16-5e2f",
+      "name": "独立して暮らす世帯",
+      "counters": [
+        "世帯"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-65c5-884c",
+      "name": "旅行",
+      "counters": [
+        "泊"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5bbf-6cca",
+      "name": "宿泊",
+      "counters": [
+        "泊"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-96fb-8a71-306e-4f1a-8a71",
+      "name": "電話の会話",
+      "counters": [
+        "通話"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-6388-696d-306e-4e00-6642-9593-5206",
+      "name": "授業の一時間分",
+      "counters": [
+        "こま"
+      ],
+      "proposedMedium": "original-scene-illustration",
+      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-907a-4f53",
+      "name": "遺体",
+      "counters": [
+        "体"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-9283",
+      "name": "銃",
+      "counters": [
+        "丁",
+        "挺"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5927-7832",
+      "name": "大砲",
+      "counters": [
+        "門"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5f3e-4e38",
+      "name": "弾丸",
+      "counters": [
+        "発"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-305f-3070-3053-306e-7bb1",
+      "name": "たばこの箱",
+      "counters": [
+        "箱"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-305f-3070-3053-306e-5916-7bb1",
+      "name": "たばこの外箱",
+      "counters": [
+        "カートン"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-55ab-7159",
+      "name": "喫煙",
+      "counters": [
+        "服"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-98f2-307f-85ac",
+      "name": "飲み薬",
+      "counters": [
+        "服"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-4e00-56de-5206-306e-85ac",
+      "name": "一回分の薬",
+      "counters": [
+        "服"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-7c89-85ac",
+      "name": "粉薬",
+      "counters": [
+        "包"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5c0f-5206-3051-306e-85ac",
+      "name": "小分けの薬",
+      "counters": [
+        "包"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-8a08-91cf-3057-305f-9152",
+      "name": "計量した酒",
+      "counters": [
+        "合"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-65e5-672c-5200",
+      "name": "日本刀",
+      "counters": [
+        "振り"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-8170-306b-5dee-3059-5200",
+      "name": "腰に差す刀",
+      "counters": [
+        "腰"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-592a-5200",
+      "name": "太刀",
+      "counters": [
+        "腰"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    }
+  ]
+}
