@@ -3204,8 +3204,31 @@
       "counters": [
         "箱"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7bb1-5165-308a-925b-7b46.webp",
+        "kind": "photo",
+        "author": "Jason Eppink from New York City, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Little_Pencils_box_-_open_close_up_%28386302224%29.jpg",
+        "sourceFile": "File:Little Pencils box - open close up (386302224).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Little_Pencils_box_-_open_close_up_%28386302224%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2816,
+        "masterHeight": 2112,
+        "originalSha256": "5259bdc10903aab2722f46824cb3a94461b9acface01ecb52e77c9514c360d8a",
+        "width": 320,
+        "height": 240,
+        "sha256": "576aa978a5ae0112e9804122482d46632e34e2bcf56bf3a8cfaeafea5b4607ae",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "開いた鉛筆箱の写真。鉛筆のまとまりと箱を同時に識別できるか確認。学用品であることを実画像で確認する。",
+        "sourceDescription": "The left side contains finished pencils, the right container contains stubs that need to be shortened.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-305f-3070-3053-306e-7bb1",
@@ -10256,8 +10279,31 @@
       "counters": [
         "挺"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-63d0-706f.webp",
+        "kind": "photo",
+        "author": "Raphoxrr",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_Paper_Lantern.png",
+        "sourceFile": "File:Japanese Paper Lantern.png",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Japanese_Paper_Lantern.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1080,
+        "masterHeight": 1947,
+        "originalSha256": "cc0ed81151d6e508a7478d588a8e78b747ce3b7597d968b378d7f77aa9d4e3e6",
+        "width": 178,
+        "height": 320,
+        "sha256": "e2f4cac5fb8f763bde5f8959f85131f2e18a1f2a4b31dd0ac68a3154c58411fc",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "飲食店の外の点灯した提灯。全体の形と識別性を確認し、表示・店舗意匠を点検する。",
+        "sourceDescription": "Illuminated Japanese paper lantern outside a restaurant",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-6298-8a70-5f01-5f53",
@@ -10529,8 +10575,31 @@
       "counters": [
         "口（器物）"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-91e3-9418.webp",
+        "kind": "scene",
+        "author": "No machine-readable author provided. Fg2 assumed (based on copyright claims).",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Byodoin-Bell-M1271.jpg",
+        "sourceFile": "File:Byodoin-Bell-M1271.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Byodoin-Bell-M1271.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1084,
+        "masterHeight": 1500,
+        "originalSha256": "4cda8a8b6792a1cdfba3478a64a22897eab46a8950e5ea307df633c98d7063d1",
+        "width": 231,
+        "height": 320,
+        "sha256": "02aa50047576ca801ba0e6e11a5d57bbc91417e35ee42642dd320701808edac1",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "平等院の梵鐘の資料。鐘全体の輪郭が明瞭か確認。所蔵品等の付随権利を点検する。",
+        "sourceDescription": "This is the bronze bell of the Byodo-in, a temple in the city of Uji , Kyoto prefecture . I took the photo and contribute my rights in the file to the public domain; individuals and organizations retain rights to images in the file.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-58fa",
@@ -10538,8 +10607,31 @@
       "counters": [
         "口（器物）"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-58fa.webp",
+        "kind": "scene",
+        "author": "Metropolitan Museum of Art",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%E5%9C%9F%E5%99%A8%E5%A3%B7-Jar_MET_206724.jpg",
+        "sourceFile": "File:土器壷-Jar MET 206724.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/%E5%9C%9F%E5%99%A8%E5%A3%B7-Jar_MET_206724.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 553,
+        "masterHeight": 700,
+        "originalSha256": "d22a0a45105f7ade20f6566a476ced683dce0f210007e556aa4a6aecfed38bde",
+        "width": 253,
+        "height": 320,
+        "sha256": "cb459e30a51dabfeb75816c05f41abaf2f3262b81a699d01f4b423f2d25c5203",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "メトロポリタン美術館の日本の土器壷。胴と口の輪郭が明瞭か確認。",
+        "sourceDescription": "Japan; Jar; Ceramics",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-8336-91dc",
@@ -11148,8 +11240,31 @@
       "counters": [
         "畳"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-548c-5ba4-306e-5e83-3055.webp",
+        "kind": "scene",
+        "author": "Douglas P. Perkins",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Empty_Tokyo_apartment_with_tatami_1.jpg",
+        "sourceFile": "File:Empty Tokyo apartment with tatami 1.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Empty_Tokyo_apartment_with_tatami_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2000,
+        "masterHeight": 1500,
+        "originalSha256": "bc70370616ea2841d3603263247a678ae873d4ad12e9f15caacc4b4bfd335a6a",
+        "width": 320,
+        "height": 240,
+        "sha256": "593741736d2159b58bc2e1679dff30184915410a4f0445c613070e6865f60800",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "空の六畳間の写真。畳の境界と部屋全体が分かる場合に採用。畳の大きさや面積の実測例とはしない。",
+        "sourceDescription": "An empty 6-tatami room in a Tokyo apartment. The building was built in 1978, later remodeled. The flooring here is new.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-6298-308a-672c",
