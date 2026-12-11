@@ -2,7 +2,7 @@
   "appId": "kazoekata",
   "schemaVersion": 1,
   "date": "2026-12-11",
-  "note": "Proposals and implementation inventory. Structured diagrams are separate from photos, with source-free original examples. Implementation does not imply browser or user verification.",
+  "note": "Proposals and implementation inventory. Original diagrams and text examples are separate from photographs. Browser CI is not end-user or publication approval.",
   "items": [
     {
       "id": "object-6642-9593",
@@ -13,9 +13,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-8a18-9332",
@@ -26,9 +30,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-65e5-4ed8",
@@ -38,9 +46,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-65e5-6570",
@@ -50,9 +62,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-6708-306e-540d-524d",
@@ -62,9 +78,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-8a95-751f-6708",
@@ -74,9 +94,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-5e74-6570",
@@ -86,9 +110,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-5b66-5e74",
@@ -98,9 +126,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-52c9-5f37-6642-9593",
@@ -110,9 +142,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-7761-7720-6642-9593",
@@ -122,9 +158,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-79fb-52d5-6642-9593",
@@ -134,9 +174,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-671f-9593",
@@ -147,9 +191,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-751f-5f8c-306e-6708-6570",
@@ -159,9 +207,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-5e74-9f62",
@@ -171,9 +223,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-89d2-5ea6",
@@ -183,9 +239,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-6e29-5ea6",
@@ -195,9 +255,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-56de-6570",
@@ -207,9 +271,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-9806-756a",
@@ -219,9 +287,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-756a-53f7",
@@ -231,9 +303,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-5e2d-9806",
@@ -243,9 +319,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-968e-6570",
@@ -255,9 +335,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-548c-5ba4-306e-5e83-3055",
@@ -267,9 +351,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-901a-8a71-306e-56de-6570",
@@ -279,9 +367,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
     },
     {
       "id": "object-624b-7d19",
@@ -291,7 +383,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-30e1-30fc-30eb",
@@ -301,7 +395,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-6587-66f8",
@@ -311,7 +407,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-6587-7ae0-306e-884c",
@@ -321,7 +419,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-8a69-306e-884c",
@@ -331,7 +431,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-30ce-30fc-30c8-306e-884c",
@@ -341,7 +443,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-6587-5b57",
@@ -351,7 +455,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-6f22-5b57",
@@ -361,7 +467,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-3072-3089-304c-306a",
@@ -371,7 +479,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-554f-984c",
@@ -382,7 +492,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-8cea-554f",
@@ -392,7 +504,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-30af-30a4-30ba",
@@ -402,7 +516,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-8ab2-984c",
@@ -412,7 +528,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-6f14-984c",
@@ -422,7 +540,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-7269-8a9e",
@@ -432,7 +552,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-5c0f-8aac",
@@ -443,7 +565,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-672c-306e-7ae0",
@@ -453,7 +577,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-6587-7ae0-306e-7ae0",
@@ -463,7 +589,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-77ed-6b4c",
@@ -473,7 +601,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-548c-6b4c",
@@ -483,7 +613,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-4ff3-53e5",
@@ -493,7 +625,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-5ddd-67f3",
@@ -503,7 +637,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-8a69",
@@ -513,7 +649,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-6587-7ae0",
@@ -523,7 +661,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-914d-5e03-8cc7-6599",
@@ -533,7 +673,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-7533-8fbc-66f8",
@@ -543,7 +685,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-4fbf-7b8b",
@@ -553,7 +697,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-65b0-805e",
@@ -564,7 +710,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-65b0-805e-306e-9298-67c4",
@@ -574,7 +722,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-65b0-805e-793e-306e-767a-884c-7d19",
@@ -584,7 +734,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-6f2b-753b-306e-4e00-30b3-30de",
@@ -594,7 +746,9 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example"
     },
     {
       "id": "object-89aa-5b50-30da-30a2",
