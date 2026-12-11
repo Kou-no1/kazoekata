@@ -3124,9 +3124,15 @@
         "review": "ティッシュの箱。取り出し口と箱の全体像を確認。",
         "sourceDescription": "This is a tissue box",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "箱の全体と取り出し口から出たティッシュが明瞭。箱の印刷物・顔写真・ロゴの追加権利確認を保留。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "箱に印刷された顔写真・文章・ブランド表示の付随権利確認"
+        }
       }
     },
     {
@@ -3183,9 +3189,15 @@
         "review": "米の袋の実物写真。袋全体の形・包装の付随権利を確認。",
         "sourceDescription": "Nidera - Bag of rice",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "米袋の全体と形が明瞭。袋の外観の例とし、内容物や重量を実測したものとはしない。商標・包装の追加権利確認を保留。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "米袋の商標・包装表示の付随権利確認"
+        }
       }
     },
     {
@@ -3194,31 +3206,8 @@
       "counters": [
         "袋"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-888b-5165-308a-83d3-5b50.webp",
-        "kind": "photo",
-        "author": "kulmalukko",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Candykingpussi.jpg",
-        "sourceFile": "File:Candykingpussi.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Candykingpussi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2304,
-        "masterHeight": 3072,
-        "originalSha256": "7b9e2a51f6b82259579cffbb5820e4214960f6b841b4061076aa18d02d6a0447",
-        "width": 240,
-        "height": 320,
-        "sha256": "a05a086383d706f9e332fa20b4fa9b472e0f37fe411bbd226b129bd799271d0d",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "袋入りの菓子の候補。袋だけでなく菓子が識別できるか目視確認。",
-        "sourceDescription": "Candy bag",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-5c0f-9ea6-7c89",
@@ -3226,31 +3215,8 @@
       "counters": [
         "袋"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5c0f-9ea6-7c89.webp",
-        "kind": "photo",
-        "author": "Uthman salma",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:A_Bag_of_Wheat_Flour.jpg",
-        "sourceFile": "File:A Bag of Wheat Flour.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/A_Bag_of_Wheat_Flour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3024,
-        "masterHeight": 4032,
-        "originalSha256": "d9332c56e38d3d5ad1903870abdcce087ef88c93134d1fdc42df9c8685928908",
-        "width": 240,
-        "height": 320,
-        "sha256": "3bc05653e9dca7da131eca5c02dd8553f332e1f731109be2d3d949d96637abde",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "小麦粉の袋。袋の形状と小麦粉であることが分かるか確認。",
-        "sourceDescription": "A bad of flour that is used in baking",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-888b-5165-308a-91ce-83dc",
@@ -3258,31 +3224,8 @@
       "counters": [
         "袋"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-888b-5165-308a-91ce-83dc.webp",
-        "kind": "photo",
-        "author": "Andy Wright from Sheffield, UK",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Bag.jpg",
-        "sourceFile": "File:Vegetable Bag.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Vegetable_Bag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1600,
-        "masterHeight": 1200,
-        "originalSha256": "45144794f25ba06e06e9f3682c069928f4695139bb06fb2540494a8bdd56c9cf",
-        "width": 320,
-        "height": 240,
-        "sha256": "ca63cabe247d1c42bdea2520ef19cebb294ffe7a7e3d7b0ad5ee806b6fd8801b",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "野菜の袋の写真候補。袋と野菜が同時に写るか確認。",
-        "sourceDescription": "Our first one! Vegetable Bag",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-82b1-675f",
@@ -5505,31 +5448,8 @@
       "counters": [
         "株"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-82d7.webp",
-        "kind": "photo",
-        "author": "Picturesque64",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Seedling_in_soil.jpg",
-        "sourceFile": "File:Seedling in soil.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Seedling_in_soil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4032,
-        "masterHeight": 3024,
-        "originalSha256": "679f60a5510dc7fdf5e46b0fc2a69293d4f2bd347addecd7236e63b462b756ce",
-        "width": 320,
-        "height": 240,
-        "sha256": "16810fade2d8819018355a0623aa52802815c77f716172a9524d4c0a74a3c3be",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "土に生える1本の苗。茎と根元・葉の識別性を確認。",
-        "sourceDescription": "This picture shows one seedling in dry soil",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      },
+      "status": "pending",
+      "photo": null,
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Seedling.jpg",
@@ -5599,9 +5519,11 @@
         "review": "黒い鉢に植わったパンジー。花と株の全体が見えるか目視確認。",
         "sourceDescription": "A red pansy flower is growing in a black pot. The pot is placed in dark soil, and the background shows green grass under daylight.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "鉢植えのパンジーの花・葉・株元が明瞭。一つの株の例として使用できる。"
       },
       "rejectedSources": [
         {
@@ -5932,31 +5854,8 @@
       "counters": [
         "皿"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30b5-30e9-30c0.webp",
-        "kind": "photo",
-        "author": "KittensMittens4",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Salad_On_Plate.jpg",
-        "sourceFile": "File:Salad On Plate.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Salad_On_Plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3120,
-        "masterHeight": 4160,
-        "originalSha256": "cb0e75fb9e59b781241898eb3198ef392e5231364daa065b416a31fc7bbecc62",
-        "width": 240,
-        "height": 320,
-        "sha256": "b916b3f782cbfff5d6c0a36e7d8f7ceeef71c8cf931df1641413f51d9223883d",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "皿に盛られたサラダ。皿の輪郭を確認する。",
-        "sourceDescription": "A salad on a plate",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      },
+      "status": "pending",
+      "photo": null,
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Salad_plate.JPG",
@@ -9557,31 +9456,8 @@
       "counters": [
         "客"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30c6-30a3-30fc-30ab-30c3-30d7.webp",
-        "kind": "scene",
-        "author": "Metropolitan Museum of Art",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Teacup_and_Saucer_MET_DP262453.jpg",
-        "sourceFile": "File:Teacup and Saucer MET DP262453.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Teacup_and_Saucer_MET_DP262453.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2000,
-        "masterHeight": 1414,
-        "originalSha256": "cff3c1216496f5f3e39bf0a31ecd547e167365fd78715a31ae2908bbe06c109a",
-        "width": 320,
-        "height": 226,
-        "sha256": "efc7502599780cb1a8f6f6eadb96ea3f0106261b46e979c2c5333d467b1957fa",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "19世紀の陶製カップと受け皿の資料。取っ手・飲み口・受け皿が同時に見えるか確認。",
-        "sourceDescription": "Chinese, for American market; Teacup and saucer; Ceramics",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      },
+      "status": "pending",
+      "photo": null,
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Teacup_with_a_saucer.jpg",
@@ -9651,9 +9527,11 @@
         "review": "赤茶色の椀に入った味噌汁。椀の輪郭と用途を目視確認。",
         "sourceDescription": "A bowl of miso soup with tofu. The bowl is reddish-brown. It is sitting on a white table.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "無地の背景に汁椀の輪郭と味噌汁が明瞭。一つの器の例として識別しやすい。"
       }
     },
     {
@@ -9683,9 +9561,11 @@
         "review": "唐揚げ定食。膳として器が載った状態が分かるか確認。",
         "sourceDescription": "Japanese Fried Chicken Set Meal (Tori no Karaage Teishoku). A popular Japanese comfort food set featuring crispy, soy-sauce and ginger-marinated fried chicken.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "一つの膳に主菜・ご飯・汁物の器が揃い、食事一組のまとまりが明瞭。"
       }
     },
     {
@@ -11419,31 +11299,8 @@
       "counters": [
         "人前"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-9eba-6599-7406.webp",
-        "kind": "photo",
-        "author": "Douglas Perkins",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Bowl_of_ramen.jpg",
-        "sourceFile": "File:Bowl of ramen.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Bowl_of_ramen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3264,
-        "masterHeight": 1836,
-        "originalSha256": "1496dcb42ece4d1976a2bfb88dbb5982cfcb5911b4a1c0c85308514e26e9e3b5",
-        "width": 320,
-        "height": 180,
-        "sha256": "676ac1ee2a612386c47fd66c2dd7f1c6b1a3b21dd08ce715e0c867d706e13853",
-        "reviewedAt": "2026-12-10",
-        "downloadedAt": "2026-12-10",
-        "review": "ラーメンの一例。麺と器が識別できるか確認。",
-        "sourceDescription": "A bowl of ramen sitting on a white counter. The ramen has water chestnuts and seaweed visible on top.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-96fb-8a71-306e-4f1a-8a71",

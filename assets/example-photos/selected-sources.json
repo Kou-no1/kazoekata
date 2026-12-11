@@ -4423,12 +4423,14 @@
     "kind": "photo",
     "licenseHint": "CC BY-SA 4.0",
     "authorHint": "Picturesque64",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Seedling_in_soil.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; image not yet visually checked",
+    "blockedReason": "土に対して苗が非常に小さく、サムネイルで茎・葉・根元を識別しづらい。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "草花",
@@ -4451,12 +4453,14 @@
     "kind": "photo",
     "licenseHint": "CC0",
     "authorHint": "KittensMittens4",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Salad_On_Plate.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; image not yet visually checked",
+    "blockedReason": "料理が少量で、皿が左右で切れ他の皿も入り、一皿のまとまりが明瞭でない。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "ティーカップ",
@@ -4465,12 +4469,14 @@
     "kind": "scene",
     "licenseHint": "api",
     "authorHint": "Metropolitan Museum of Art",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Teacup_and_Saucer_MET_DP262453.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; image not yet visually checked",
+    "blockedReason": "取っ手付きカップは明瞭だが受け皿が確認できず、一客の食器のまとまりを示すには不十分。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "汁椀",
@@ -4507,12 +4513,14 @@
     "kind": "photo",
     "licenseHint": "CC BY 4.0",
     "authorHint": "Douglas Perkins",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bowl_of_ramen.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; image not yet visually checked",
+    "blockedReason": "丼と具は明瞭だが、麺がほとんどスープに隠れ、小型表示で麺料理の特徴を識別しづらい。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "米袋",
@@ -4535,12 +4543,14 @@
     "kind": "photo",
     "licenseHint": "CC0",
     "authorHint": "Uthman salma",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Bag_of_Wheat_Flour.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; image not yet visually checked",
+    "blockedReason": "複数の包装袋と文字表示が中心で、小麦粉そのものが見えない。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "袋入り菓子",
@@ -4549,12 +4559,14 @@
     "kind": "photo",
     "licenseHint": "CC BY-SA 3.0",
     "authorHint": "kulmalukko",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Candykingpussi.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; image not yet visually checked",
+    "blockedReason": "不透明な包装袋とブランド表示が中心で、中身の菓子が確認できない。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "袋入り野菜",
@@ -4563,12 +4575,14 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "Andy Wright",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-10",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vegetable_Bag.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; image not yet visually checked",
+    "blockedReason": "野菜が袋の外に並べられ、袋に入った単位が明瞭ではない。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "ティッシュ箱",
