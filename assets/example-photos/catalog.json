@@ -4450,8 +4450,31 @@
         "基",
         "挺"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-795e-8f3f.webp",
+        "kind": "scene",
+        "author": "以上",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:2_mikoshi%2C_Gosyo_Hachimangu%2C_Nakai%2C_Kanagawa%2C_Japan.jpg",
+        "sourceFile": "File:2 mikoshi, Gosyo Hachimangu, Nakai, Kanagawa, Japan.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/2_mikoshi%2C_Gosyo_Hachimangu%2C_Nakai%2C_Kanagawa%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2448,
+        "masterHeight": 2448,
+        "originalSha256": "9961aa8559a6fa26ad3f97f5b1ef1d93aa5dc1fcaf15c81adebda837f4feee92",
+        "width": 320,
+        "height": 320,
+        "sha256": "69a73372c42764ef0e33d0d7f7a038cf1cdc9da6e525b1ca32329e37c74773cb",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "五所八幡宮の祭礼で用いられる紅白2基の神輿の資料候補。各神輿の全体・担ぎ棒が識別できるか、人物の写り込みを確認。",
+        "sourceDescription": "五所八幡宮例大祭の紅白2基の神輿",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-30c6-30f3-30c8",
@@ -4677,8 +4700,31 @@
       "counters": [
         "基"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-539f-5b50-7089.webp",
+        "kind": "scene",
+        "author": "Chatchapong Kaewpichit",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Nuclear_Reactor.jpg",
+        "sourceFile": "File:Nuclear Reactor.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Nuclear_Reactor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "804530158bdfbd66382ee96e45c1d0dd375a4fdb8cc159e5bd255dd4fd9b7ddb",
+        "width": 240,
+        "height": 320,
+        "sha256": "e17c18dfde916dc9dfaf2d80861cecebcce2cd1b4678552e4ba35db93f6056b5",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "研究用原子炉の水中の外観資料候補。施設や光の写真だけで識別困難なら不採用。設備の数え方のみを扱い、設計・操作・内部構造の説明はしない。",
+        "sourceDescription": "The Nuclear reactor operating under water at Thailand Institute of Nuclear Technology.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-98db-884c-6a5f",
@@ -10388,8 +10434,31 @@
       "counters": [
         "柱"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4f4d-724c.webp",
+        "kind": "scene",
+        "author": "甘粕健",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%E7%94%98%E7%B2%95%E8%BF%91%E6%B1%9F%E5%AE%88%E3%83%BB%E4%BD%8D%E7%89%8C.jpg",
+        "sourceFile": "File:甘粕近江守・位牌.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/%E7%94%98%E7%B2%95%E8%BF%91%E6%B1%9F%E5%AE%88%E3%83%BB%E4%BD%8D%E7%89%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3024,
+        "masterHeight": 4032,
+        "originalSha256": "9c86c51792b242e4eef17e4d0e40b9cbb0ab28e94ff543305f675832d9e01000",
+        "width": 240,
+        "height": 320,
+        "sha256": "d6d4a73698cbf8129bb555999279ed9029d1a2dd54b36c4950c00c2930117f1e",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "歴史上の人物の位牌の資料候補。形の識別性、銘文、個人・信仰への配慮、撮影・所蔵の付随権利を確認。",
+        "sourceDescription": "天正寺・甘粕近江守位牌",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-795e-69d8",
@@ -10415,8 +10484,31 @@
       "counters": [
         "騎"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-9a0e-99ac.webp",
+        "kind": "scene",
+        "author": "Almarams",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dressage%2C_one_of_the_numbers_in_equestrian.jpg",
+        "sourceFile": "File:Dressage, one of the numbers in equestrian.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Dressage%2C_one_of_the_numbers_in_equestrian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3456,
+        "masterHeight": 2592,
+        "originalSha256": "432d3f7f80ed46d90446d8c3d31e04ac1488d870b50e47d30042d2999e041d18",
+        "width": 320,
+        "height": 240,
+        "sha256": "8342334548ebcdf4709370bda65578e7895a6b6c058bb234d4d9d217f37d5632",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "馬場馬術で人が馬に乗っている場面例候補。馬と騎乗者が一つのまとまりとして識別できるか、肖像権等を確認。",
+        "sourceDescription": "Dressage is one of the events of equestrian. The picture shows a horse rider in a dressage competition. It is a monochrome picture.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-9a0e-624b-304c-4e57-3063-305f-99ac",
@@ -10424,8 +10516,31 @@
       "counters": [
         "騎"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-9a0e-624b-304c-4e57-3063-305f-99ac.webp",
+        "kind": "scene",
+        "author": "Revital Salomon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dressage_Competition_Horse_Rider.JPG",
+        "sourceFile": "File:Dressage Competition Horse Rider.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Dressage_Competition_Horse_Rider.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1600,
+        "masterHeight": 1200,
+        "originalSha256": "e792f0c7cb3699245f7aa3c7974e6df59605dbcd024b131ae2918feafca4e3df",
+        "width": 320,
+        "height": 240,
+        "sha256": "30c01982704743bcfabcf014f2a239bcdcff54a2ccdecead9a35f3a7d96cfbc1",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "馬場馬術の騎乗場面候補。馬の全体と騎手の姿が分かるか、人物の付随権利を確認。",
+        "sourceDescription": "Dressage Competition Horse Rider",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-63d0-706f",
@@ -10534,8 +10649,31 @@
       "counters": [
         "蓋"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-83c5-7b20.webp",
+        "kind": "scene",
+        "author": "Asturio Cantabrio",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sugegasa_ac_%281%29.jpg",
+        "sourceFile": "File:Sugegasa ac (1).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Sugegasa_ac_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3049,
+        "masterHeight": 4049,
+        "originalSha256": "0ba5f33fb291a6f0f793479e40de5967e53a1576280ea840693afbaee5f35dd3",
+        "width": 241,
+        "height": 320,
+        "sha256": "3e4ecc9e3ab3cff345984a1cab9eda2f59d8d7728eb878cf854b3923b9d6043c",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "日本の笠のカテゴリに掲載された菅笠候補。個別ページと素材・形を確認し、展示物・人の写り込みを確認する。",
+        "sourceDescription": "大阪府大阪市東成区深江南の深江郷土資料館に展示されている菅笠。",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7de8-307f-7b20",
@@ -11281,8 +11419,31 @@
       "counters": [
         "躯"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5f6b-523b-50cf.webp",
+        "kind": "scene",
+        "author": "Creator:Mokujiki Shōnin 木喰上人",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%8D%E5%8B%95%E6%98%8E%E7%8E%8B%E5%83%8F-Fud%C5%8D_My%C5%8D%C5%8D_MET_DP-12551-001.jpg",
+        "sourceFile": "File:不動明王像-Fudō Myōō MET DP-12551-001.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E4%B8%8D%E5%8B%95%E6%98%8E%E7%8E%8B%E5%83%8F-Fud%C5%8D_My%C5%8D%C5%8D_MET_DP-12551-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 2326,
+        "masterHeight": 4000,
+        "originalSha256": "401f0ba4241246667acb733604af0b7c2368c32bd958e9da3d162f0d75b5c16d",
+        "width": 186,
+        "height": 320,
+        "sha256": "3a0ed3a23a0f99e44e01ab11c9186e23e4d39e909a5aeef98bf33030a8c15459",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "木喰上人作の不動明王像の正面写真の候補。前回の背面接写とは異なる。全身の識別性と文化資料の適切さを確認。",
+        "sourceDescription": "Japan; Sculpture; Sculpture",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-4ecf",
@@ -11699,8 +11860,31 @@
         "寺",
         "か寺"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-304a-5bfa.webp",
+        "kind": "scene",
+        "author": "Urashimataro",
+        "license": "PD",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Jomyoji_Main_Hall_Hondou.jpg",
+        "sourceFile": "File:Jomyoji Main Hall Hondou.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Jomyoji_Main_Hall_Hondou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3872,
+        "masterHeight": 2592,
+        "originalSha256": "d1f713a3ddd0f22b136edb367544030fad329af1b0441a6cbf2f45b205cd051e",
+        "width": 320,
+        "height": 214,
+        "sha256": "5ff1c0230d8d3f07c6f2941ceea01e32796ba67029fb15dc2ee9dc1d7676fe38",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "鎌倉の浄妙寺本堂の場面例候補。寺院の一部の景観であり、建物の数と寺院数を混同させない。",
+        "sourceDescription": "The Hondō at Jōmyō-ji, in Kamakura",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5c71-306b-306a-3063-305f-54c1-7269",
@@ -11717,8 +11901,31 @@
       "counters": [
         "宇"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-4ecf-5802.webp",
+        "kind": "scene",
+        "author": "Saigen Jiro",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Asuka-dera%2C_hondou.jpg",
+        "sourceFile": "File:Asuka-dera, hondou.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Asuka-dera%2C_hondou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 6016,
+        "masterHeight": 4000,
+        "originalSha256": "be0095f402248f13ba1172df8ed4897907daab3b4e752305a0b114ea9e4d941f",
+        "width": 320,
+        "height": 213,
+        "sha256": "9ac136a778b4d9b0452300011dd98ea0d2086a58427b1e04957f0e80ab569da8",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "飛鳥寺本堂の外観の資料候補。建物全体、人物の写り込み、寺院と堂の数え方の区別を確認。",
+        "sourceDescription": "Asuka temple main hall",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-5fa1-5802",
@@ -12366,8 +12573,31 @@
       "counters": [
         "連"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-76ee-523a-3057.webp",
+        "kind": "scene",
+        "author": "Kossy@FINEDAYS from Tokyo",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mezashi_by_Kossy%40FINEDAYS_in_Tokyo.jpg",
+        "sourceFile": "File:Mezashi by Kossy@FINEDAYS in Tokyo.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Mezashi_by_Kossy%40FINEDAYS_in_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3264,
+        "masterHeight": 2448,
+        "originalSha256": "12ca707880ddd21e9dc12017eed3812a40d6f88e3dd25a42cb879ac1f852cc38",
+        "width": 320,
+        "height": 240,
+        "sha256": "a974ea90f11d81bbaeda99656641342e5c6ea250f5f1a0c6d404893a99ce67c5",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "目刺しの料理写真の代替候補。複数の魚が連なったまとまりを識別できなければ採用しない。",
+        "sourceDescription": "mezashi FoodCourt",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "candidate",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-771f-73e0-306e-9996-98fe-308a",
