@@ -60,6 +60,10 @@ const server=http.createServer((req,res)=>{
    const photoCount=await page.locator(".example-card .object-photo").count();assert.equal(photoCount,33,"all hon thumbnails");await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0&&n.parentElement.classList.contains("photo-loaded")));
    await page.screenshot({path:path.join(target,width+"x"+height+"-example-cards.png"),fullPage:true});
    await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();assert.ok((await page.locator(".object-page h1").innerText()).includes("鉛筆"));await page.locator(".breadcrumb").click();await page.locator(".example-card").first().waitFor();
+   if(width===1440){
+    await page.goto(url+"#entry/"+encodeURIComponent("斤"));await page.locator('.example-card[data-object-name="食パン"]').click();await page.locator(".photo-quantity-note").waitFor();assert.ok((await page.locator(".photo-quantity-note").innerText()).includes("1斤の りょうを はかった ものでは ない"));
+    await page.goto(url+"#entry/"+encodeURIComponent("人前"));await page.locator('.example-card[data-object-name="麺料理"]').click();assert.ok((await page.locator(".photo-quantity-note").innerText()).includes("お店や 料理によって"));
+   }
    await page.goto(url+"#reading");await page.locator(".lab-number[data-lab-number='3']").click();
    assert.equal(await page.locator(".lab-reading").textContent(),"さんぼん");
    assert.equal(await page.locator(".lab-number[data-lab-number='3']").getAttribute("aria-pressed"),"true");

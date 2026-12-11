@@ -3299,9 +3299,11 @@
         "review": "赤い網袋に入った野菜。袋の外形と野菜が同時に確認できる場合のみ採用。",
         "sourceDescription": "Red String bag with vegetables, detail",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "赤い網袋の中に色の異なるピーマン類・緑色の野菜が見え、袋入りであることを理解できる。袋全体の形や個数の実測例ではない。"
       }
     },
     {
@@ -4052,9 +4054,11 @@
         "review": "木製の碁盤。盤の外形と格子が識別できることを確認。",
         "sourceDescription": "Wooden Go board for playing Go",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "木製の盤全体と格子が明瞭。碁石を置く面の実例として適切。"
       }
     },
     {
@@ -4085,9 +4089,11 @@
         "review": "13弦の箏の写真。長い胴と弦・柱が見えるか確認。許諾が許容範囲内であることをAPIで検証。",
         "sourceDescription": "A picture of the Japanese 13-stringed koto.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "長い木製の胴、弦、琴柱が小型表示でも明瞭。日本の箏の一例として適切。"
       }
     },
     {
@@ -4126,9 +4132,11 @@
         "review": "墨をする硯。水をためる部分と墨をする面が識別できるか確認。",
         "sourceDescription": "For grinding inksticks (mixed with water) to make ink.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "黒い硯の全体、墨をする面と墨をためる部分が見える。"
       }
     },
     {
@@ -4159,9 +4167,11 @@
         "review": "桶胴太鼓の写真。太鼓の全体と張られた打面が見えるか確認。",
         "sourceDescription": "Okedō-daiko, a traditional Japanese drum whose two heads are tensioned by cords stretched between them.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "桶胴太鼓の全体、打面と胴、締め縄が見え、手前の太鼓が明瞭。"
       }
     },
     {
@@ -4170,31 +4180,8 @@
       "counters": [
         "丁"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-8c46-8150.webp",
-        "kind": "photo",
-        "author": "사랑 Licensing Public domain Public domain false false I, the copyright holder of this work, release this work into the public domain . This applies worldwide. In some countries this may not be legally possible; if so: I grant anyone the right to use this work for any purpose , without any conditions, unless such conditions are required by law.",
-        "license": "PD",
-        "licenseUrl": "",
-        "source": "https://commons.wikimedia.org/wiki/File:%EC%B4%88.jpg",
-        "sourceFile": "File:초.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%EC%B4%88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2592,
-        "masterHeight": 1944,
-        "originalSha256": "20ea6741480151f385599aa49c80b9988d89b2aab64c6831fba1943ca39f9093",
-        "width": 320,
-        "height": 240,
-        "sha256": "fb800b9e0dacefccf8c521af99776eb76ca51c768bb54ef468377d602c350fd4",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "市場で売られる一塊の豆腐。形と食材の識別性、印字を確認する。",
-        "sourceDescription": "a block of Tofu , marked \"초\", as sold on a market in Yudun",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-5305-4e01",
@@ -5661,9 +5648,11 @@
         "review": "植え替えた若いトマトの苗。一株の茎・葉・株元が識別できるか確認。",
         "sourceDescription": "A young tomato sappling (S. lycopersicum) after being transferred to a larger pot once ample size",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "鉢の土、根元、茎、葉と支柱が見え、一株の苗として識別できる。"
       },
       "rejectedSources": [
         {
@@ -6665,9 +6654,11 @@
         "review": "食パンの外形を確認。出典の説明に複数斤とあるため1斤の量・重量の見本としない。",
         "sourceDescription": "Shokupan is a pullman loaf in Japan.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "山のない角形食パンの外観が明瞭。長い形の食パンの一例であり一斤の実測量ではない。"
       }
     },
     {
@@ -7101,31 +7092,8 @@
       "counters": [
         "俵"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-7c73-4ff5.webp",
-        "kind": "scene",
-        "author": "Hetarllen Mumriken",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%85%AB%E8%BB%8A%E3%81%A7%E7%B1%B3%E4%BF%B5_%289730076939%29.jpg",
-        "sourceFile": "File:大八車で米俵 (9730076939).jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E5%A4%A7%E5%85%AB%E8%BB%8A%E3%81%A7%E7%B1%B3%E4%BF%B5_%289730076939%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3456,
-        "masterHeight": 2304,
-        "originalSha256": "61aa4beaa2892b4786c17bffe1a76253d1ff4eed34c1f63c8a197a114570d2c1",
-        "width": 320,
-        "height": 213,
-        "sha256": "05c12191f05b6cea58711c37e85bf9f277dd506002e0ba8b60a2a49a65a6230f",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "俵カテゴリ掲載の米俵と大八車の資料候補。米俵の輪郭・わらの特徴を目視し、重量を実測した写真とは扱わない。",
-        "sourceDescription": "chiba castle samurai autumn festival japan travel",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-7d66-98df",

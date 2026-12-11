@@ -4729,16 +4729,23 @@
   {
     "name": "米俵",
     "file": "File:大八車で米俵 (9730076939).jpg",
-    "review": "俵カテゴリ掲載の米俵と大八車の資料候補。米俵の輪郭・わらの特徴を目視し、重量を実測した写真とは扱わない。",
+    "review": "祭りの大八車に積んだ米俵の資料。中央の俵のみを切り出し、人物の顔を含まないか目視する。重量の実測例ではない。",
     "kind": "scene",
-    "licenseHint": "api",
-    "authorHint": "",
-    "reviewStatus": "candidate",
+    "licenseHint": "CC BY-SA 2.0",
+    "authorHint": "Hetarllen Mumriken",
+    "reviewStatus": "source-reviewed",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%85%AB%E8%BB%8A%E3%81%A7%E7%B1%B3%E4%BF%B5_(9730076939).jpg",
-    "selectionEvidence": "category-listed; individual-source-page not checked; image not yet visually checked"
+    "selectionEvidence": "API source verified; full image visually rejected; cropped derivative not yet visually checked",
+    "previousVisualRejection": "米俵が見えるが人物や大八車が大きく写り、対象そのものの識別性・人物の付随権利の点から全景を不採用。中央の俵に限定したトリミングを再取得し目視する。",
+    "cropBox": [
+      0.46,
+      0.17,
+      0.82,
+      0.64
+    ]
   },
   {
     "name": "碁盤",
@@ -4759,14 +4766,14 @@
     "file": "File:Shogi ban.jpg",
     "review": "将棋盤の実写。盤の全体と格子が確認できるか目視。",
     "kind": "photo",
-    "licenseHint": "CC BY-SA 2.0",
+    "licenseHint": "CC BY-SA 3.0",
     "authorHint": "Tamago915",
     "reviewStatus": "source-reviewed",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shogi_ban.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; corrected license version using previous Wikimedia API mismatch report; image not yet visually checked"
   },
   {
     "name": "硯",
@@ -4817,11 +4824,13 @@
     "kind": "photo",
     "licenseHint": "PD",
     "authorHint": "사랑",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:%EC%B4%88.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; image not yet visually checked",
+    "blockedReason": "型押しされた文字のある四角い表面が中心で、一般的な日本の豆腐の外観・食材の特徴が児童に伝わりにくい。",
+    "blockedAt": "2026-12-11"
   }
 ]
