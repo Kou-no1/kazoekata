@@ -4205,31 +4205,8 @@
       "counters": [
         "丁"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-8c46-8150.webp",
-        "kind": "photo",
-        "author": "a.koto",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Hiyayakko_by_a.koto.jpg",
-        "sourceFile": "File:Hiyayakko by a.koto.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Hiyayakko_by_a.koto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 800,
-        "masterHeight": 533,
-        "originalSha256": "c01f4859764ccbe4ba7605c51ba0c717797d909bdd645f53f7f8e0490d9bfc22",
-        "width": 320,
-        "height": 213,
-        "sha256": "2b56c5cb3c491923cf5374861cd55990a30c0665cb623fdb1260235481758140",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "冷奴の写真。豆腐の白い直方体の輪郭が見える場合のみ採用。",
-        "sourceDescription": "tofu. Stone assignment tofu. (Though tofu is not broken, the stone lies down.) but delicious!! food",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-5305-4e01",
@@ -4325,9 +4302,11 @@
         "review": "木製まな板。全体の輪郭と他の物との区別が明瞭か確認。",
         "sourceDescription": "Wooden cutting board",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "木製まな板の外形、平らな面、持ち手が明瞭で対象を識別しやすい。"
       }
     },
     {
@@ -4368,9 +4347,11 @@
         "review": "ドーム型テント。全体の形が明瞭で人物などが写らないか確認。",
         "sourceDescription": "Modern 'dome' tent",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "ドーム型テントの全体、張り綱と出入口付近が明瞭。人物は見えない。"
       }
     },
     {
@@ -4397,31 +4378,8 @@
       "counters": [
         "基"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-4fe1-53f7-6a5f.webp",
-        "kind": "photo",
-        "author": "Kugel~commonswiki",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Traffic_signal_in_Tonaki_Island_202407.jpg",
-        "sourceFile": "File:Traffic signal in Tonaki Island 202407.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Traffic_signal_in_Tonaki_Island_202407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 6000,
-        "masterHeight": 4000,
-        "originalSha256": "dd80ea81a48c0dc003104a1677109e71078b295a18800e8abf10c50146d26020",
-        "width": 320,
-        "height": 213,
-        "sha256": "df3753ab3849102963a7e347721a3977171aede81e2e946a836199b80aa79711",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "沖縄県渡名喜島の信号機。小型表示で灯器と支柱が認識できるか確認。",
-        "sourceDescription": "A traffic signal in Tonaki Island, Okinawa Prefecture, Japan",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-98a8-529b-767a-96fb-6a5f",
@@ -4429,31 +4387,8 @@
       "counters": [
         "基"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-98a8-529b-767a-96fb-6a5f.webp",
-        "kind": "photo",
-        "author": "Rob Purvis",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Single_wind_turbine_-_geograph.org.uk_-_6021414.jpg",
-        "sourceFile": "File:Single wind turbine - geograph.org.uk - 6021414.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Single_wind_turbine_-_geograph.org.uk_-_6021414.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1024,
-        "masterHeight": 768,
-        "originalSha256": "8e0aa1429064de4bab1ebbe60a7b2eedc5e15669cd78165708dd1ae386d3efca",
-        "width": 320,
-        "height": 240,
-        "sha256": "26c55dbac18474610f9b237695008058e2a823ab6a5dc1b12dea5b423df07211",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "単独の風力発電機。塔と翼の全体が明瞭か確認。",
-        "sourceDescription": "Single wind turbine",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-89b3-89a7-8eca",
@@ -6409,9 +6344,11 @@
         "review": "サーモンの刺身の写真。切り身と皿を識別できるか確認。",
         "sourceDescription": "Café Ilang-Ilang Manila Hotel heritage dishes",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "切り分けたサーモンの刺身が明瞭。切れの対象の例として使い、写真中の個数は採点に用いない。"
       }
     },
     {
@@ -6450,9 +6387,15 @@
         "review": "一切れのスイカ。皮・赤い果肉・切断面の輪郭を確認。",
         "sourceDescription": "A slice of watermelon.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "赤い果肉と緑の皮、切断された一切れの形が明瞭。背景のカップの文字や包装を追加確認。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "背景のカップ・包装に写る表示の確認"
+        }
       }
     },
     {
@@ -6783,31 +6726,8 @@
       "counters": [
         "玉"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30ad-30e3-30d9-30c4.webp",
-        "kind": "photo",
-        "author": "SarKaLay စာကလေး",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:White_Cabbage.jpg",
-        "sourceFile": "File:White Cabbage.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/White_Cabbage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2992,
-        "masterHeight": 3160,
-        "originalSha256": "435a7789d61cace888fdf0f217aa5587d9522aaded115623f91fe62c90249bd9",
-        "width": 303,
-        "height": 320,
-        "sha256": "ab22132f236aa6c069779b05e40a9b88612340d1389d3fbd4850c0f78885e91c",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "キャベツの全体が識別できるか確認。",
-        "sourceDescription": "cabbage မုန်လာထုပ်",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-30ec-30bf-30b9",
@@ -6836,9 +6756,11 @@
         "review": "結球レタスの写真。全体の形が明瞭か確認。",
         "sourceDescription": "Kenyan fresh farm lettuce",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "結球レタスの丸い外形と葉が明瞭で、玉としてのまとまりが分かる。"
       }
     },
     {
@@ -6868,9 +6790,11 @@
         "review": "切る前のスイカ一玉。全体の輪郭・縞模様を確認。",
         "sourceDescription": "High-quality photograph by Liat Portal showing a whole watermelon viewed from above, with pale green rind and dark green striping radiating from the stem scar. This image documents a watermelon as part of the Foodie Disorder global food culture archive.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "上から撮影された丸ごとのスイカ。輪郭と縞が明瞭で、一玉の例として適切。"
       }
     },
     {
