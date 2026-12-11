@@ -3141,8 +3141,31 @@
       "counters": [
         "箱"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-6bb5-30dc-30fc-30eb.webp",
+        "kind": "photo",
+        "author": "ArnoldReinhold",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Box.agr.jpg",
+        "sourceFile": "File:Box.agr.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Box.agr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1442,
+        "masterHeight": 1140,
+        "originalSha256": "385f42408d114bad1cfc06adf773a64b1902779c9a4515da07413fbac0a13530",
+        "width": 320,
+        "height": 253,
+        "sha256": "6ba1148796ee3ac76525c7c70d770f510c1f7b6c45537465f99841d80c7f7773",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "開いた空の段ボール箱。全体と折り返し部分が明瞭か確認。",
+        "sourceDescription": "Cardboard box. One of a series of common objects I photographed in the summer of 2005 to illustrate simple:Basic English picture wordlist . -- agr 21:08, 3 August 2005 (UTC)",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7bb1-5165-308a-925b-7b46",
@@ -3215,8 +3238,31 @@
       "counters": [
         "袋"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5c0f-9ea6-7c89.webp",
+        "kind": "photo",
+        "author": "Shixart1985",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Closeup_of_the_bag_of_flour.jpg",
+        "sourceFile": "File:Closeup of the bag of flour.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Closeup_of_the_bag_of_flour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 6016,
+        "masterHeight": 4016,
+        "originalSha256": "79a23b439e8215bfa55d4d82724495a4bbc37f0ace2ee08938f9f07f40a08c5d",
+        "width": 320,
+        "height": 214,
+        "sha256": "7a3997384b5d3f180a74d9f56a799887614e56d6ce3502653e1430d180076921",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "小麦粉の袋の候補。粉そのものと袋の境界が識別できる場合のみ採用。",
+        "sourceDescription": "Closeup of the bag of flour",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-888b-5165-308a-91ce-83dc",
@@ -5448,8 +5494,31 @@
       "counters": [
         "株"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-82d7.webp",
+        "kind": "photo",
+        "author": "Mmaua1",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Okra_seedling.jpg",
+        "sourceFile": "File:Okra seedling.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Okra_seedling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4160,
+        "masterHeight": 1872,
+        "originalSha256": "31b64df0e7c55744e0bde1928273e1d394331231da863a4fb1eb35a315995cef",
+        "width": 320,
+        "height": 144,
+        "sha256": "f736182683b1095b0ccfedb815a2a9ca4b34fc361c7af7d8a787e8cac485ea24",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "鉢植えのオクラの苗。葉、茎、土と株元が小型表示で認識できるか確認。",
+        "sourceDescription": "Okra seedling in a pot",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Seedling.jpg",
@@ -5854,8 +5923,31 @@
       "counters": [
         "皿"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30b5-30e9-30c0.webp",
+        "kind": "photo",
+        "author": "EUGASTRONOMES",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:GREEK_SALAD.png",
+        "sourceFile": "File:GREEK SALAD.png",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/GREEK_SALAD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 779,
+        "masterHeight": 567,
+        "originalSha256": "a474c2fbb95aa040a1689a9495ea2294c6dfc644c1c34e03ba6c7e2703811068",
+        "width": 320,
+        "height": 233,
+        "sha256": "7bd04e2d703604885922d4ac9e12c8f58304734a1ed58b08974cfb8b4ce684bf",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "トマト・きゅうり等のサラダ。皿の全輪郭と料理の一皿分が見えるか確認。",
+        "sourceDescription": "Salad made of tomato cucumber olives and onion",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Salad_plate.JPG",
@@ -9456,8 +9548,31 @@
       "counters": [
         "客"
       ],
-      "status": "pending",
-      "photo": null,
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-30c6-30a3-30fc-30ab-30c3-30d7.webp",
+        "kind": "scene",
+        "author": "Dducks",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cup_and_saucer_Dainty_White_design_by_Rowland_Morris_1896.jpg",
+        "sourceFile": "File:Cup and saucer Dainty White design by Rowland Morris 1896.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Cup_and_saucer_Dainty_White_design_by_Rowland_Morris_1896.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 1126,
+        "masterHeight": 844,
+        "originalSha256": "7ae36bc3428b20e90a711ac6f9314bf0fc3833b6d787763aecca9f2178ca748c",
+        "width": 320,
+        "height": 240,
+        "sha256": "ec86b77294fe788e7c74cc2cb09a135609e303b3035b215ad51ca829155d8560",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "1896年デザインのカップと受け皿。両方が見える一客の資料例として確認。",
+        "sourceDescription": "Photo of cup and saucer, Dainty White design by Rowland Morris 1896",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      },
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Teacup_with_a_saucer.jpg",
@@ -11299,8 +11414,31 @@
       "counters": [
         "人前"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-9eba-6599-7406.webp",
+        "kind": "photo",
+        "author": "Rickard Törnblad",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Udon_noodles_in_a_bowl_in_a_restaurant_in_Hiroshima%2C_Japan_-_September_2015.jpg",
+        "sourceFile": "File:Udon noodles in a bowl in a restaurant in Hiroshima, Japan - September 2015.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Udon_noodles_in_a_bowl_in_a_restaurant_in_Hiroshima%2C_Japan_-_September_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 4128,
+        "masterHeight": 2322,
+        "originalSha256": "9faf9f151346d72f2706fc83c6ee4c82925ac690b756d8699b5f56b6d9de5962",
+        "width": 320,
+        "height": 180,
+        "sha256": "d5471afa5816887a02f0efaf392bf033e9bb81b24af8cc323fcc65fdfe21fdf8",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "広島で撮影されたうどん。麺そのものと一人分の器が識別できるか確認。",
+        "sourceDescription": "Udon noodles in a bowl in a restaurant in Hiroshima, Japan. September 2015.",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-96fb-8a71-306e-4f1a-8a71",
