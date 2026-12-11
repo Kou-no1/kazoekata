@@ -2410,9 +2410,15 @@
       "counters": [
         "巻"
       ],
-      "proposedMedium": "reviewed-cultural-or-object-photo",
-      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "proposedMedium": "structured-diagram",
+      "method": "資料の実物を再現した絵ではなく、巻いた物・本を覆いでまとめた単位を示すオリジナル模式図。架空の冊数を使い、実物の意匠・仕様・長さを断定しない。",
+      "status": "implemented-awaiting-browser-qa",
+      "previousProposedMedium": "reviewed-cultural-or-object-photo",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "referencePages": [
+        "https://commons.wikimedia.org/wiki/Category:Hand_scrolls"
+      ]
     },
     {
       "id": "object-4f4d-724c",
@@ -2485,9 +2491,16 @@
       "counters": [
         "帙"
       ],
-      "proposedMedium": "reviewed-cultural-or-object-photo",
-      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "proposedMedium": "structured-diagram",
+      "method": "資料の実物を再現した絵ではなく、巻いた物・本を覆いでまとめた単位を示すオリジナル模式図。架空の冊数を使い、実物の意匠・仕様・長さを断定しない。",
+      "status": "implemented-awaiting-browser-qa",
+      "previousProposedMedium": "reviewed-cultural-or-object-photo",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "referencePages": [
+        "https://www.library.pref.osaka.jp/site/osaka/169-kotensekiiroharo.html",
+        "https://content.swu.ac.jp/library-blog/2012/07/10/%E8%B3%87%E6%96%99%E3%81%AE%E4%BF%9D%E5%AD%98%E5%AF%BE%E7%AD%96%E3%80%80%EF%BD%9E-%E5%B8%99-%EF%BD%9E/"
+      ]
     },
     {
       "id": "object-5e19-306b-53ce-3081-305f-66f8-7269",
@@ -2495,9 +2508,16 @@
       "counters": [
         "帙"
       ],
-      "proposedMedium": "reviewed-cultural-or-object-photo",
-      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
-      "status": "planning-only"
+      "proposedMedium": "structured-diagram",
+      "method": "資料の実物を再現した絵ではなく、巻いた物・本を覆いでまとめた単位を示すオリジナル模式図。架空の冊数を使い、実物の意匠・仕様・長さを断定しない。",
+      "status": "implemented-awaiting-browser-qa",
+      "previousProposedMedium": "reviewed-cultural-or-object-photo",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "referencePages": [
+        "https://www.library.pref.osaka.jp/site/osaka/169-kotensekiiroharo.html",
+        "https://content.swu.ac.jp/library-blog/2012/07/10/%E8%B3%87%E6%96%99%E3%81%AE%E4%BF%9D%E5%AD%98%E5%AF%BE%E7%AD%96%E3%80%80%EF%BD%9E-%E5%B8%99-%EF%BD%9E/"
+      ]
     },
     {
       "id": "object-5f6b-523b-50cf",

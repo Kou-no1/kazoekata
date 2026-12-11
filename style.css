@@ -300,3 +300,10 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .diagram-symbol-teabowl{width:40px;height:25px;border-radius:5px 5px 20px 20px;background:#b5c5a0;border-color:#52674c}
 .diagram-symbol-teabowl::before{content:"";display:block;position:absolute;left:-1px;right:-1px;top:-3px;height:10px;border:1px solid #52674c;border-radius:50%;background:#91a767}
 .diagram-symbol-bite{width:24px;height:22px;border-radius:8px 8px 6px 6px;background:#e6c58b;border-color:#8e7050}
+
+/* Ancient books: schematic units, not replicas of historic collections. */
+.diagram-container-chitsu .diagram-object-row{padding:5px 4px;border:3px solid #6f7c83;border-left-width:7px;border-right-width:7px;border-radius:4px;background:#d5e0dd;box-shadow:inset 0 0 0 1px #667d7b}
+.diagram-symbol-wahon{width:26px;height:34px;border:1px solid #515b63;border-radius:2px;background:linear-gradient(90deg,#e4d9b9 0 14%,#778fa5 14% 100%)}
+.diagram-symbol-wahon::after{content:"";position:absolute;left:2px;top:5px;width:6px;height:24px;border-left:2px dotted #fff4d0}
+.diagram-symbol-scrollroll{width:23px;height:43px;border-radius:9px;background:linear-gradient(90deg,#ac9067,#e9dcb9 25% 65%,#bba17a);border-color:#816b50;box-shadow:inset 0 0 0 1px #d4bd99}
+.diagram-symbol-scrollroll::before{content:"";position:absolute;top:-3px;left:-1px;width:23px;height:9px;background:repeating-radial-gradient(ellipse,#8a7153 0 1px,#ebdfbd 2px 4px);border-radius:50%;border:1px solid #816b50}
