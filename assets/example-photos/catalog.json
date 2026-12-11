@@ -4226,9 +4226,11 @@
         "review": "無味付けの豆腐。白い塊の輪郭と包装の有無を目視する。",
         "sourceDescription": "Unfalvored tofu producted by SoFine.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "味付けしていない豆腐の直方体のまとまりと表面が明瞭。一丁の外形の例とし、規定の重量とはしない。"
       }
     },
     {
@@ -4422,9 +4424,11 @@
         "review": "赤に点灯する日本の背面板付き信号灯。灯器と設置の形を目視する。",
         "sourceDescription": "信号灯背面板が取り付けられている信号灯を撮影した。静岡県道381号線島田岡部線上、島田市中溝町2409にある交差点の東向き奥側の信号灯である。 静岡県道381号線の信号が赤色に点灯している状態である。 東側約100 mのところに中溝町交差点が存在し、2交差点の信号を誤認しないようにするためだと推察される。",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "赤に点灯する三灯式の灯器と支柱が識別できる。道路標識が併設されているが対象の区別が可能。"
       }
     },
     {
@@ -4454,7 +4458,7 @@
         "review": "遠景の中央の風力発電機のトリミング。塔の根元から翼端までが確認できる場合のみ採用。",
         "sourceDescription": "Single wind turbine",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
         "cropBox": [
           0.49,
@@ -4462,7 +4466,9 @@
           0.66,
           0.52
         ],
-        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "トリミング後の配信用画像で塔の根元から3枚の翼端まで見え、他の鉄塔から区別できる。"
       }
     },
     {
@@ -6389,31 +6395,8 @@
       "counters": [
         "切れ"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30b1-30fc-30ad.webp",
-        "kind": "photo",
-        "author": "Fatimah Bello",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Slice_of_cake.jpg",
-        "sourceFile": "File:Slice of cake.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Slice_of_cake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 736,
-        "masterHeight": 981,
-        "originalSha256": "3ece50401ed497192fd6727dcc1d2e482ccc6b14dd2e79bee4120e5f279fb496",
-        "width": 240,
-        "height": 320,
-        "sha256": "e0b62eb6bfb5c205f82f6f362a8c27b29595f683373a053a7423e9971147c93c",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "一切れのケーキ。切り分けた断面と全体の輪郭を目視する。",
-        "sourceDescription": "Slice of cake",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-523a-8eab",
@@ -6455,31 +6438,8 @@
       "counters": [
         "切れ"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-9b5a-306e-5207-308a-8eab.webp",
-        "kind": "photo",
-        "author": "babinbubun",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Fish_fillet.jpg",
-        "sourceFile": "File:Fish fillet.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Fish_fillet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1600,
-        "masterHeight": 1200,
-        "originalSha256": "bc713051e42e621c5959f5fdd6ee32269268a2f938b0d8d8660552bbda69b6f1",
-        "width": 320,
-        "height": 240,
-        "sha256": "f6ab6877f4f8aea6b916a657c00dd9671378d1fb79d7a481315787cc44766b44",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "調味料で下ごしらえした魚の切り身。切り分けた魚の形を識別できる場合のみ採用。",
-        "sourceDescription": "Fresh Fish fillet at Digha Seashore, mixed with turmeric powder and salt... choose any type of fish and they will prepare the fish fry into dip oil, for you.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-30b9-30a4-30ab-306e-5207-308a-8eab",
@@ -6546,9 +6506,11 @@
         "review": "薄切りのハム。切り分けられた形が明瞭であるか確認。",
         "sourceDescription": "Sliced cooked ham",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "包装内に重なった薄切りハムの形が識別できる。写真中の枚数は採点に使わない。"
       }
     },
     {
@@ -6891,9 +6853,11 @@
         "review": "丸ごとの緑色キャベツ。結球と葉の形状を確認。",
         "sourceDescription": "High-quality photograph by Liat Portal showing a whole green cabbage with tightly layered leaves, placed on a dark tabletop in natural light. This image documents fresh cabbage as part of the Foodie Disorder global food culture archive.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "結球した丸ごとの緑色キャベツで、外葉と全体の形が明瞭。一玉の例に適する。"
       }
     },
     {
@@ -7273,9 +7237,11 @@
         "review": "葉についた水滴。水滴の輪郭が小型表示で認識できるか目視。",
         "sourceDescription": "Water droplets on a leaf.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "緑の葉上に複数の透明な水滴の輪郭が見える。滴の形の例であり、個数は採点に使わない。"
       }
     },
     {
@@ -7293,31 +7259,8 @@
       "counters": [
         "滴"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-6db2-4f53-306e-3057-305a-304f.webp",
-        "kind": "photo",
-        "author": "Prakash.saivasan",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Water_drop_from_leaf.jpg",
-        "sourceFile": "File:Water drop from leaf.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Water_drop_from_leaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3264,
-        "masterHeight": 2448,
-        "originalSha256": "488049fda12fdc772eeae78fdff2c099bf47efcee7c0e490ea78b4e79ec5ec9c",
-        "width": 320,
-        "height": 240,
-        "sha256": "7b9428817ff72edf1c725b4c4a65edee822dc1a28c4efa9af19af7029a23942a",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "葉から落ちる水滴。液体のしずくの一例として、しずくが明瞭か確認。",
-        "sourceDescription": "Water drop",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-6d99",
