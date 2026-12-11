@@ -2,7 +2,7 @@
   "appId": "kazoekata",
   "schemaVersion": 1,
   "date": "2026-12-11",
-  "note": "Unimplemented proposals for unregistered targets; not counted as approved photos or assets. No runtime changes. Original illustration, precise data drawing and source-reviewed photography must be reported separately.",
+  "note": "Proposals and implementation inventory. Structured diagrams are separate from photos, with source-free original examples. Implementation does not imply browser or user verification.",
   "items": [
     {
       "id": "object-6642-9593",
@@ -13,7 +13,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-8a18-9332",
@@ -24,7 +26,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-65e5-4ed8",
@@ -34,7 +38,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-65e5-6570",
@@ -44,7 +50,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-6708-306e-540d-524d",
@@ -54,7 +62,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-8a95-751f-6708",
@@ -64,7 +74,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-5e74-6570",
@@ -74,7 +86,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-5b66-5e74",
@@ -84,7 +98,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-52c9-5f37-6642-9593",
@@ -94,7 +110,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-7761-7720-6642-9593",
@@ -104,7 +122,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-79fb-52d5-6642-9593",
@@ -114,7 +134,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-671f-9593",
@@ -125,7 +147,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-751f-5f8c-306e-6708-6570",
@@ -135,7 +159,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-5e74-9f62",
@@ -145,7 +171,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-89d2-5ea6",
@@ -155,7 +183,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-6e29-5ea6",
@@ -165,7 +195,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-56de-6570",
@@ -175,7 +207,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-9806-756a",
@@ -185,7 +219,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-756a-53f7",
@@ -195,7 +231,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-5e2d-9806",
@@ -205,7 +243,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-968e-6570",
@@ -215,7 +255,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-548c-5ba4-306e-5e83-3055",
@@ -225,7 +267,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-901a-8a71-306e-56de-6570",
@@ -235,7 +279,9 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
-      "status": "planning-only"
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
     },
     {
       "id": "object-624b-7d19",

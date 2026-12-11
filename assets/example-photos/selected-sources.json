@@ -5591,12 +5591,14 @@
     "kind": "scene",
     "licenseHint": "CC BY-SA 3.0",
     "authorHint": "Douglas P. Perkins",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Empty_Tokyo_apartment_with_tatami_2.jpg",
-    "selectionEvidence": "individual-source-page description checked; image not yet visually checked"
+    "selectionEvidence": "individual-source-page description checked; image not yet visually checked",
+    "blockedReason": "前景の襖で畳の全配置が隠れるため面積単位の理解に不向き。正確な畳配置の学習図に置き換える。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "布団セット",
@@ -5605,12 +5607,14 @@
     "kind": "photo",
     "licenseHint": "CC BY 2.0",
     "authorHint": "Christian Bauer (photographer)",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Japanese_bedroom.jpg",
-    "selectionEvidence": "individual-source-page description checked; image not yet visually checked"
+    "selectionEvidence": "individual-source-page description checked; image not yet visually checked",
+    "blockedReason": "暗い室内に複数の布団や枕が重なっており、敷布団・掛布団からなる一組のまとまりが識別しにくい。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "人形",
@@ -5661,11 +5665,13 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "NevinThompson",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gilded_mikoshi_on_display%2C_Tsuruga_Festival%2C_September_2017.jpg",
-    "selectionEvidence": "individual-source-page description checked; license requires API verification; image not yet visually checked"
+    "selectionEvidence": "individual-source-page description checked; license requires API verification; image not yet visually checked",
+    "blockedReason": "神輿の上端・担ぎ棒が画面外に切れ、背景に人物が写るため全体の識別性と付随権利の点から保留。",
+    "blockedAt": "2026-12-11"
   }
 ]

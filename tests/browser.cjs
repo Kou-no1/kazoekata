@@ -95,6 +95,11 @@ const server=http.createServer((req,res)=>{
    assert.ok(await page.locator("#offlineNotice").isVisible(),"offline notice");
    await page.locator("#next").click();await page.locator(".choice").first().waitFor();
    assert.ok((await page.locator(".progressrow").innerText()).includes("2 / 10"));
+   // Real offline rendering of original diagrams, plus all target detail routes at desktop width.
+   const diagrams=await page.evaluate(()=>Object.keys(window.EXAMPLE_DIAGRAMS||{}));assert.equal(diagrams.length,23);
+   await page.goto(url+"#entry/"+encodeURIComponent("畳"));await page.locator('.example-card[data-object-name="和室の広さ"]').click();await page.locator(".diagram-tatami").waitFor();assert.equal(await page.locator(".diagram-tatami .diagram-cell").count(),6);assert.equal(await page.locator(".object-page .object-photo").count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"diagram overflow "+width);
+   await page.screenshot({path:path.join(target,width+"x"+height+"-tatami-diagram.png"),fullPage:true});
+   if(width===1440){for(const name of diagrams){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".diagram-visual").waitFor();assert.ok(await page.locator(".diagram-note").isVisible(),name);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"diagram "+name);}}
    await page.goto(url+"#book");await page.locator(".entry").first().waitFor();assert.equal(await page.locator(".entry").count(),148);
    await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();assert.equal(await page.locator(".example-card").count(),33);assert.equal(await page.locator(".example-card .object-photo").count(),33);await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0));
    await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();if(await page.locator(".object-page .object-photo").count())await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);

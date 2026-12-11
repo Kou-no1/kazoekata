@@ -1,11 +1,11 @@
 /* Node-only regression checks with a DOM stub; not browser UI tests. */
 const fs=require("node:fs"),path=require("node:path");
-const source=Object.fromEntries(["data.js","illustrations.js","questions.js","example-photos.js","app.js"].map(p=>[p,fs.readFileSync(path.join(__dirname,"..",p),"utf8")]));
+const source=Object.fromEntries(["data.js","illustrations.js","questions.js","example-photos.js","example-diagrams.js","app.js"].map(p=>[p,fs.readFileSync(path.join(__dirname,"..",p),"utf8")]));
 function makeRuntime(source,store){
  const app={innerHTML:""},results={innerHTML:""},button={setAttribute(){},textContent:"",focus(){}},events={};
  const doc={querySelector(s){if(s==="#app")return app;if(s==="#bookResults")return results;return button},querySelectorAll(){return []},addEventListener(n,fn){events[n]=fn}};
  const location={hash:"#home"},w={addEventListener(){},scrollTo(){}},localStorage={getItem(k){return store.get(k)??null},setItem(k,v){store.set(k,v)}};
- for(const p of ["data.js","illustrations.js","questions.js","example-photos.js","app.js"])new Function("window","document","location","localStorage","confirm","alert",source[p])(w,doc,location,localStorage,()=>true,()=>{});
+ for(const p of ["data.js","illustrations.js","questions.js","example-photos.js","example-diagrams.js","app.js"])new Function("window","document","location","localStorage","confirm","alert",source[p])(w,doc,location,localStorage,()=>true,()=>{});
  return {w,app,results,go(hash){location.hash=hash;w.KAZOEKATA_TEST.render()},click(el){events.click({target:{closest:()=>el}})},input(target){events.input({target})}};
 }
 function runTests(make,check){
@@ -48,6 +48,7 @@ function runTests(make,check){
  check(t.objects.size===475,"unique object inventory");
  for(const d of t.data){r.go("#entry/"+encodeURIComponent(d.label));check(r.app.innerHTML.includes("readinggrid"),"entry "+d.label);check((r.app.innerHTML.match(/class="example-card"/g)||[]).length===d.examples.length,"all example cards "+d.label)}
  for(const [name,labels] of t.objects){r.go("#object/"+encodeURIComponent(name)+"/"+encodeURIComponent(labels[0]));check(r.app.innerHTML.includes('class="object-page"')&&r.app.innerHTML.includes('href="#entry/'+encodeURIComponent(labels[0])+'"'),"object route "+name)}
+ for(const [name,d] of Object.entries(r.w.EXAMPLE_DIAGRAMS)){const labels=t.objects.get(name);check(!!labels,"diagram target "+name);r.go("#entry/"+encodeURIComponent(labels[0]));check(r.app.innerHTML.includes("まなびの図"),"diagram card "+name);r.go("#object/"+encodeURIComponent(name)+"/"+encodeURIComponent(labels[0]));check(r.app.innerHTML.includes("diagram-visual")&&r.app.innerHTML.includes("diagram-note")&&!r.app.innerHTML.includes('class="object-photo"'),"diagram detail "+name)}
  r.go("#object/unknown");check(r.app.innerHTML.includes("みつからない"),"unknown object safe");
  r.go("#photo-credits");check(r.app.innerHTML.includes("出典・利用条件"),"credits route");
  r.go("#book");check(r.results.innerHTML.includes("148 / 148"),"book list");

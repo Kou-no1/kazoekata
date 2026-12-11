@@ -3652,31 +3652,8 @@
       "counters": [
         "組"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-5e03-56e3-30bb-30c3-30c8.webp",
-        "kind": "photo",
-        "author": "Christian Bauer (photographer)",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Japanese_bedroom.jpg",
-        "sourceFile": "File:Japanese bedroom.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Japanese_bedroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 900,
-        "masterHeight": 600,
-        "originalSha256": "446746e77b4620115ea3c6b2eb490284493303607cc8dd0a7c0f0732bacdf05a",
-        "width": 320,
-        "height": 213,
-        "sha256": "92ecc5c7e53a32ea3c7edfc2769ee1b6add138f30f9330ac731ccbec9f868bab",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "畳の上の布団が敷かれた寝室。掛け布団・敷き布団などの一組のまとまりが識別できるか確認。",
-        "sourceDescription": "Traditional Japanese bedroom with futons on the floor and paper windows.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-73ed",
@@ -4473,31 +4450,8 @@
         "基",
         "挺"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-795e-8f3f.webp",
-        "kind": "photo",
-        "author": "NevinThompson",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Gilded_mikoshi_on_display%2C_Tsuruga_Festival%2C_September_2017.jpg",
-        "sourceFile": "File:Gilded mikoshi on display, Tsuruga Festival, September 2017.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Gilded_mikoshi_on_display%2C_Tsuruga_Festival%2C_September_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4032,
-        "masterHeight": 3024,
-        "originalSha256": "8ef7d6e4653e2b6d244b3129e1ddbd5bee13d192d6d9663ef3b7bebe1eec7a8d",
-        "width": 320,
-        "height": 240,
-        "sha256": "23a830b0cb67b93eeab1564b2588a2e692a14305f7e5c5fc14cede475bb8365e",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "敦賀まつりで展示された神輿。全体と担ぐ構造が認識できるか、人物や付随権利を確認。",
-        "sourceDescription": "Gilded mikoshi (portable shrine) on display during the Tsuruga Festival (Tsuruga Matsuri), Tsuruga, Fukui Prefecture, Japan.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-30c6-30f3-30c8",
@@ -5873,9 +5827,15 @@
         "review": "日本の人形。全身の形が識別でき、実在の人と混同しないか確認。",
         "sourceDescription": "A Japanese doll.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "日本の丸い形の人形の頭部・髪・衣装・全体が識別でき、実在の人物と区別できる。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "人形の意匠・装飾の付随権利確認"
+        }
       }
     },
     {
@@ -5917,9 +5877,15 @@
         "review": "学習用のプラスチック製人体模型。実物の人体ではないこと、児童向けに適切な構図を確認。",
         "sourceDescription": "A plastic human torso model for anatomical studies with its thoracic and abdominal cavities exposed and most non-endocrine organs removed.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "台上の解剖学習用のプラスチック人体模型。頭部・胸腹部が識別できる。実物の人体ではないことを児童向けに明示する。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "模型の意匠・製造元の付随権利と児童向け教材としての確認"
+        }
       }
     },
     {
@@ -5949,9 +5915,15 @@
         "review": "フィールド博物館に展示されたティラノサウルスの骨格標本。骨格全体の識別性を確認し、展示物の付随権利を点検。",
         "sourceDescription": "The second version of Sue the Tyrannosaurus' skeleton mount at the Field Museum on August 6, 2018.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "博物館のティラノサウルス骨格標本の頭骨・背骨・四肢・尾が識別できる。展示された標本の資料例。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "展示・骨格マウント・館内撮影等の付随権利確認"
+        }
       }
     },
     {
@@ -11346,31 +11318,8 @@
       "counters": [
         "畳"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-548c-5ba4-306e-5e83-3055.webp",
-        "kind": "scene",
-        "author": "Douglas P. Perkins",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Empty_Tokyo_apartment_with_tatami_2.jpg",
-        "sourceFile": "File:Empty Tokyo apartment with tatami 2.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Empty_Tokyo_apartment_with_tatami_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2000,
-        "masterHeight": 1500,
-        "originalSha256": "f01e78d9f0695615914e048df2e6dc2a1781dc87e4ed369ac1117b6654b6ee9a",
-        "width": 320,
-        "height": 240,
-        "sha256": "9aadfb9597008251b682490ea80667b0489063e80cc65c8ac08e574f739d776e",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "空の四畳半の和室。畳の区画と部屋全体が見える場合に採用。面積を実測した写真ではない。",
-        "sourceDescription": "An empty 4.5-tatami room in a Tokyo apartment. The building was built in 1978, later remodeled. The flooring here is new",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-6298-308a-672c",

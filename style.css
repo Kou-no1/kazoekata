@@ -184,3 +184,29 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .photo-credit{display:block;font-size:.78rem;line-height:1.5;margin:8px 0;color:var(--muted);overflow-wrap:anywhere}.photo-credit a{text-decoration:underline}.photo-credit-row{padding:10px 0;border-bottom:1px solid var(--rule)}
 @media(max-width:600px){.example-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.example-card{min-width:0;width:100%;padding:6px;gap:7px}.object-thumb{width:46px;height:46px;flex-basis:46px}.example-name{font-size:1rem}.object-hero{grid-template-columns:1fr;gap:8px}.object-thumb-large{height:170px;width:100%;flex:auto}.object-counter-card{min-height:96px}}
 @media(max-width:350px){.example-card{gap:6px;min-height:66px}.object-thumb{width:42px;height:42px;flex-basis:42px}.object-thumb-large{height:160px;width:100%;flex:auto}.example-name{font-size:.98rem}}
+
+/* Original quantitative examples, clearly separated from photographs. */
+.object-thumb-diagram{background:#e5edf4;color:#253e57}
+.diagram-mini{font-size:clamp(10px,2.8vw,13px);font-weight:800;line-height:1.15;white-space:nowrap;text-align:center;padding:1px}
+.diagram-visual{display:flex;flex-direction:column;gap:5px;justify-content:center;width:100%;max-width:260px;padding:8px;min-width:0;text-align:center;font-size:clamp(11px,2.7vw,14px);line-height:1.2}
+.diagram-title{font-size:clamp(12px,3vw,15px);line-height:1.2}
+.diagram-row,.diagram-duration-times{display:flex;justify-content:space-between;gap:4px;align-items:center}
+.diagram-row>.diagram-cell{flex:1}
+.diagram-grid{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:3px;align-items:stretch}
+.diagram-cell{display:grid;place-items:center;padding:4px 2px;min-height:22px;border:1px solid #9faeb9;border-radius:4px;background:#fffdf6;color:#253e57;font-size:inherit;overflow-wrap:anywhere}
+.diagram-mark{border:2px solid #253e57;background:#edbd68;font-weight:800}
+.diagram-calendar{gap:3px;padding:5px;max-width:260px}
+.diagram-calendar .diagram-grid{gap:1px}
+.diagram-calendar .diagram-cell{min-height:0;padding:2px 0;border-radius:2px;font-size:10px;line-height:1}
+.diagram-calendar .diagram-cell:nth-child(-n+7){background:transparent;border-color:transparent;font-weight:700}
+.diagram-duration-bar{display:grid;grid-template-columns:repeat(var(--segments),minmax(0,1fr));gap:2px;height:32px}
+.diagram-duration-bar>span{background:#edbd68;border:1px solid #253e57;border-radius:3px}
+.diagram-value{font-size:1.15rem}
+.diagram-angle{position:relative;width:62px;height:62px;margin:0 auto;border-left:4px solid #253e57;border-bottom:4px solid #253e57}
+.diagram-angle>span{position:absolute;bottom:0;left:0;width:20px;height:20px;border-top:2px solid #253e57;border-right:2px solid #253e57;background:#edbd68}
+.diagram-scale-line{height:7px;background:linear-gradient(to right,#253e57 0%,#253e57 100%);border-radius:5px}
+.diagram-floors .diagram-grid{width:75%;margin:auto}
+.diagram-tatami .diagram-grid{gap:3px;max-width:170px;margin:auto;width:100%;background:#253e57;padding:4px;border-radius:4px}
+.diagram-tatami .diagram-cell{aspect-ratio:2 / 1;background:#dbe6b5;border:1px solid #6e8053;color:#253e57;padding:0}
+.diagram-note{overflow-wrap:anywhere}
+@media(max-width:350px){.diagram-visual{padding:5px;gap:3px}.diagram-calendar .diagram-cell{font-size:9px;padding:2px 0}}

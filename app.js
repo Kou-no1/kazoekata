@@ -78,16 +78,19 @@ const objectCounters=new Map();
 for(const d of D)for(const name of d.examples){if(!objectCounters.has(name))objectCounters.set(name,[]);objectCounters.get(name).push(d.label)}
 const photoMap=window.EXAMPLE_PHOTOS||{};
 const photoOf=name=>Object.hasOwn(photoMap,name)?photoMap[name]:null;
+const diagramMap=window.EXAMPLE_DIAGRAMS||{};
+const diagramOf=name=>Object.hasOwn(diagramMap,name)?diagramMap[name]:null;
 const objectLink=(name,from="")=>"#object/"+encodeURIComponent(name)+(from?"/"+encodeURIComponent(from):"");
 function exampleThumb(name,large=false){
  const p=photoOf(name),fallback=name==="鉛筆"?"pencil":name==="りんご"?"apple":null;
  if(p)return '<span class="object-thumb'+(large?' object-thumb-large':'')+'"><span class="object-photo-empty" aria-hidden="true">画像なし</span><img class="object-photo" src="./'+esc(p.path)+'" alt="" width="56" height="56" loading="'+(large?'eager':'lazy')+'" decoding="async"></span>';
+ if(diagramOf(name)&&window.exampleDiagram)return '<span class="object-thumb object-thumb-diagram'+(large?' object-thumb-large':'')+'">'+window.exampleDiagram(name,large)+'</span>';
  if(fallback)return '<span class="object-thumb object-thumb-illustration'+(large?' object-thumb-large':'')+'"><span class="object-art">'+art(fallback,name)+'</span><small>イラスト</small></span>';
  return '<span class="object-thumb'+(large?' object-thumb-large':'')+'"><span class="object-photo-empty" aria-hidden="true">写真<br>準備中</span></span>';
 }
 function exampleCard(name,from){
  const p=photoOf(name),fallback=name==="鉛筆"||name==="りんご";
- return '<a class="example-card" href="'+objectLink(name,from)+'" data-object-name="'+esc(name)+'" aria-label="'+esc(name+'の数え方を見る')+'">'+exampleThumb(name)+'<span class="example-name">'+exRub(name)+(p?.kind==="scene"?'<small class="example-kind">'+((name==="はがき"||p.sceneType==="document"||p.sceneType==="scan")?"資料例":"場面例")+'</small>':!p&&fallback?'<span class="example-kind">イラスト</span>':'')+'</span></a>';
+ return '<a class="example-card" href="'+objectLink(name,from)+'" data-object-name="'+esc(name)+'" aria-label="'+esc(name+'の数え方を見る')+'">'+exampleThumb(name)+'<span class="example-name">'+exRub(name)+(p?.kind==="scene"?'<small class="example-kind">'+((name==="はがき"||p.sceneType==="document"||p.sceneType==="scan")?"資料例":"場面例")+'</small>':!p&&diagramOf(name)?'<span class="example-kind">まなびの図</span>':!p&&fallback?'<span class="example-kind">イラスト</span>':'')+'</span></a>';
 }
 function photoCredit(p){
  const license=p.licenseUrl?'<a href="'+esc(p.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(p.license)+'</a>':esc(p.license);
@@ -98,14 +101,16 @@ function objectPage(hash){
  const labels=objectCounters.get(name);if(!labels)return '<h1>ものが みつからないよ</h1><a class="primary" href="#book">ずかんへ</a>';
  const p=photoOf(name);
  const back=labels.includes(from)?jump(from):"#book";
+ const diagram=!p?diagramOf(name):null;
+ const diagramNote=diagram?'<p class="small muted diagram-note">'+esc(diagram.note)+'</p>':"";
  const quantityExamples=new Map([["食パン","しゃしんは 食パンの れいだよ。1斤の りょうを はかった ものでは ないよ。"],["小麦粉","しゃしんは ふくろと 小麦粉の れいだよ。おもさを はかった ものでは ないよ。"],["米袋","しゃしんは 米ぶくろの れいだよ。中身の りょうや おもさは、しゃしんだけでは わからないよ。"],["米俵","しゃしんは 米俵の れいだよ。1俵の おもさを はかった ものでは ないよ。"],["麺料理","しゃしんは 麺料理の れいだよ。1人前の りょうは、お店や 料理によって かわるよ。"]]);
  const quantityNote=p&&quantityExamples.has(name)?'<p class="small muted photo-quantity-note">'+esc(quantityExamples.get(name))+'</p>':"";
  const safety=name==="紙巻きたばこ"?'<p class="small muted">たばこは健康を害するものだよ。数え方を知るための資料で、使うことをすすめるものではないよ。</p>':name==="錠剤"?'<p class="small muted">薬は、おうちの人や先生などの大人に確認してから使おうね。これは数え方の資料だよ。</p>':name==="刀剣"?'<p class="small muted">博物館などの展示で見られる歴史資料の例だよ。危ないので実物にさわらないでね。</p>':"";
- return '<a class="breadcrumb" href="'+back+'">← もとの ずかんへ</a><article class="object-page"><div class="object-hero">'+exampleThumb(name,true)+'<div><h1>'+exRub(name)+'</h1><p>'+(p?(p.kind==="scene"?(name==="はがき"?"むかしの はがきの 資料だよ。":p.sceneType==="scan"?"ほんものを スキャンした 資料だよ。":p.sceneType==="document"?"むかしの ものの 資料だよ。":"この画像は 場面の れいだよ。"):"ほんものの 写真だよ。"):(name==="鉛筆"||name==="りんご"?"これは 生成イラストだよ。写真は 準備中。":"写真は 準備中だよ。"))+'</p>'+(p?.kind==="scene"?'<p class="small muted">'+esc(p.review)+'</p>':'')+safety+quantityNote+speechButton(exampleKana[name]||name)+'</div></div><h2>どんな かぞえかたが あるかな？</h2><div class="object-counters">'+labels.map(label=>'<a class="object-counter-card" href="'+jump(label)+'"><strong>'+counter(label)+'</strong><span>'+esc(by[label].readings[0].split("/")[0])+'</span><small>くわしく みる →</small></a>').join("")+'</div><p class="small muted">かたちや ばめんによって、数え方が かわることも あるよ。</p>'+(p?photoCredit(p):"")+'</article>';
+ return '<a class="breadcrumb" href="'+back+'">← もとの ずかんへ</a><article class="object-page"><div class="object-hero">'+exampleThumb(name,true)+'<div><h1>'+exRub(name)+'</h1><p>'+(p?(p.kind==="scene"?(name==="はがき"?"むかしの はがきの 資料だよ。":p.sceneType==="scan"?"ほんものを スキャンした 資料だよ。":p.sceneType==="document"?"むかしの ものの 資料だよ。":"この画像は 場面の れいだよ。"):"ほんものの 写真だよ。"):(diagram?"これは まなびの図（れい）だよ。写真では ないよ。":name==="鉛筆"||name==="りんご"?"これは 生成イラストだよ。写真は 準備中。":"写真は 準備中だよ。"))+'</p>'+(p?.kind==="scene"?'<p class="small muted">'+esc(p.review)+'</p>':'')+safety+quantityNote+diagramNote+(name==="人体模型"&&p?'<p class="small muted">これは からだの つくりを 学ぶための 模型だよ。ほんものの 人の からだでは ないよ。</p>':"")+speechButton(exampleKana[name]||name)+'</div></div><h2>どんな かぞえかたが あるかな？</h2><div class="object-counters">'+labels.map(label=>'<a class="object-counter-card" href="'+jump(label)+'"><strong>'+counter(label)+'</strong><span>'+esc(by[label].readings[0].split("/")[0])+'</span><small>くわしく みる →</small></a>').join("")+'</div><p class="small muted">かたちや ばめんによって、数え方が かわることも あるよ。</p>'+(p?photoCredit(p):"")+'</article>';
 }
 function photoCredits(){
  const photos=Object.entries(photoMap);
- return '<article class="about"><h1>写真の 出典・利用条件</h1><p>写真は出典と利用条件を記録したローカル素材を使用しています。生成イラストは写真と区別します。画像の個数は問題の採点根拠にしません。</p><p>登録済み写真・場面例：'+photos.length+' / '+objectCounters.size+' 種類</p>'+photos.map(([name,p])=>'<section class="photo-credit-row"><strong>'+esc(name)+'</strong>'+photoCredit(p)+'</section>').join("")+'<a class="minor" href="#about">このアプリについて</a></article>';
+ return '<article class="about"><h1>写真の 出典・利用条件</h1><p>写真は出典と利用条件を記録したローカル素材を使用しています。生成イラストは写真と区別します。画像の個数は問題の採点根拠にしません。</p><p>登録済み写真・場面例：'+photos.length+' / '+objectCounters.size+' 種類</p><p>オリジナルのまなびの図：'+Object.keys(diagramMap).filter(name=>!photoOf(name)).length+' 種類（写真とは別集計）</p>'+photos.map(([name,p])=>'<section class="photo-credit-row"><strong>'+esc(name)+'</strong>'+photoCredit(p)+'</section>').join("")+'<a class="minor" href="#about">このアプリについて</a></article>';
 }
 
 function shuffle(arr){const out=[...arr];for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]]}return out}
