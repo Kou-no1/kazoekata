@@ -4102,8 +4102,31 @@
       "counters": [
         "面"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-5c06-68cb-76e4.webp",
+        "kind": "photo",
+        "author": "Tamago915",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Shogi_ban.jpg",
+        "sourceFile": "File:Shogi ban.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Shogi_ban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 640,
+        "masterHeight": 480,
+        "originalSha256": "45fc64b96135e8b53742936e9ecc187974604e23e78f53122cee0d923408bf78",
+        "width": 320,
+        "height": 240,
+        "sha256": "575f99155a568ca120fa775e06e052efd7e7d46ef271f80a3f2a7947b44a2dc9",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "将棋盤の実写。盤の全体と格子が確認できるか目視。",
+        "sourceDescription": "",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-786f",
@@ -7092,8 +7115,37 @@
       "counters": [
         "俵"
       ],
-      "status": "pending",
-      "photo": null
+      "status": "registered",
+      "photo": {
+        "path": "assets/example-photos/object-7c73-4ff5.webp",
+        "kind": "scene",
+        "author": "Hetarllen Mumriken",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%85%AB%E8%BB%8A%E3%81%A7%E7%B1%B3%E4%BF%B5_%289730076939%29.jpg",
+        "sourceFile": "File:大八車で米俵 (9730076939).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E5%A4%A7%E5%85%AB%E8%BB%8A%E3%81%A7%E7%B1%B3%E4%BF%B5_%289730076939%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "masterWidth": 3456,
+        "masterHeight": 2304,
+        "originalSha256": "61aa4beaa2892b4786c17bffe1a76253d1ff4eed34c1f63c8a197a114570d2c1",
+        "width": 320,
+        "height": 279,
+        "sha256": "ff127076228bf89d13760f235292092bcf21d3a7eda63f484bc967bd8f1fac45",
+        "reviewedAt": "2026-12-11",
+        "downloadedAt": "2026-12-11",
+        "review": "祭りの大八車に積んだ米俵の資料。中央の俵のみを切り出し、人物の顔を含まないか目視する。重量の実測例ではない。",
+        "sourceDescription": "chiba castle samurai autumn festival japan travel",
+        "verification": "commons-api-and-reviewed-source",
+        "visualReview": "pending",
+        "selectionStatus": "source-reviewed",
+        "cropBox": [
+          0.46,
+          0.17,
+          0.82,
+          0.64
+        ],
+        "changes": "EXIF orientation, reviewed crop, proportional resize, WebP conversion; attribution and original license retained"
+      }
     },
     {
       "id": "object-7d66-98df",
