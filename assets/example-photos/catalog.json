@@ -3204,31 +3204,8 @@
       "counters": [
         "箱"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-7bb1-5165-308a-925b-7b46.webp",
-        "kind": "scene",
-        "author": "Avron",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Time_pencils_in_a_box%2C_IWM.jpg",
-        "sourceFile": "File:Time pencils in a box, IWM.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Time_pencils_in_a_box%2C_IWM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2592,
-        "masterHeight": 1944,
-        "originalSha256": "929347b58c35dcf4ba6152f166b208cf56fd5b8843d324944ee135e316625b89",
-        "width": 320,
-        "height": 240,
-        "sha256": "5b524a1b206a7efd9ab946930bf29ad042754ee5bce9413b7ac907f69b3165bb",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "博物館の箱入り鉛筆の写真。箱と複数の鉛筆のまとまりが同時に認識できるか確認。資料・包装の付随権利も確認。",
-        "sourceDescription": "Time pencils in a box, IWM",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-305f-3070-3053-306e-7bb1",
@@ -4151,9 +4128,11 @@
         "review": "学校グラウンドのカテゴリ掲載候補。運動場の外形とまとまりが見え、児童・個人情報の写り込みがない場合のみ採用。",
         "sourceDescription": "The playground of the disused Mahito Primary School",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "広い学校運動場の地面と周辺の境界、左側の設備が見え、無人の運動場の実例として識別できる。面積の実測例ではない。"
       }
     },
     {
@@ -10550,31 +10529,8 @@
       "counters": [
         "口（器物）"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-91e3-9418.webp",
-        "kind": "scene",
-        "author": "Carlquist, Sherwin John, 1930-2021",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:%28Bronze_Temple_Bell_in_Japan%29_-_DPLA_-_047d218b50659a48f20c2fe4372bbb92.jpg",
-        "sourceFile": "File:(Bronze Temple Bell in Japan) - DPLA - 047d218b50659a48f20c2fe4372bbb92.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/%28Bronze_Temple_Bell_in_Japan%29_-_DPLA_-_047d218b50659a48f20c2fe4372bbb92.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1500,
-        "masterHeight": 2213,
-        "originalSha256": "f07e00e0b03656f9ae302464cbd5763b0f9a5b8e651cfb4b9f6b92fd617a2296",
-        "width": 217,
-        "height": 320,
-        "sha256": "30556af4bc7d52b4f8691de828c4d8ff50e9dfcab160eea76c1030a75d2f3131",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "1963年の日本の梵鐘の写真資料。鐘全体と吊るす部分を識別できるか確認。文化資料として中立的に扱う。",
-        "sourceDescription": "Photograph of a large, bronze temple bell in Japan. The bell is known as bonshō or tsurigane. The upper third of the bell features rows of round protrusions and a bas-relief image of a celestial being in the center. A coil of rope sits on the ground next to the bell. 1 photograph : positive, col. ; 35 mm.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-58fa",
@@ -10612,9 +10568,15 @@
         "review": "室町時代の芦屋釜の博物館資料。釜の形が明瞭か確認。写真のライセンスと付随権利を確認。",
         "sourceDescription": "Chagama tea kettle with kerria flower design, Muromachi period, Tokyo National Museum, Japan.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "蓋とつまみ、鉄製の丸い胴、底部が明瞭。室町時代の茶釜の文化資料として適切。展示資料の付随権利は確認を継続する。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "博物館展示資料・所蔵品の付随権利確認"
+        }
       }
     },
     {

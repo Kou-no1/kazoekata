@@ -5457,12 +5457,14 @@
     "kind": "scene",
     "licenseHint": "CC BY-SA 4.0",
     "authorHint": "Avron",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Time_pencils_in_a_box%2C_IWM.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; image not yet visually checked",
+    "blockedReason": "学用品の鉛筆ではない別用途の歴史資料。題材不一致のため不採用とし配信対象から除外する。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "グラウンド",
@@ -5485,12 +5487,14 @@
     "kind": "scene",
     "licenseHint": "CC BY 4.0",
     "authorHint": "Carlquist, Sherwin John",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:(Bronze_Temple_Bell_in_Japan)_-_DPLA_-_047d218b50659a48f20c2fe4372bbb92.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; image not yet visually checked",
+    "blockedReason": "鐘の輪郭と模様はあるが全体が暗く、背景との区別や吊り下げ部分が小型表示で不明瞭。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "茶釜",
@@ -5505,5 +5509,75 @@
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tea_kettle_with_Japanese_kerria_design%2C_Ashiya_ware%2C_Shinnari_type%2C_Japan%2C_Muromachi_period%2C_1400s_AD%2C_iron_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC08890.jpg",
     "selectionEvidence": "individual-source-page; public domain marking requires API check; license requires API verification; image not yet visually checked"
+  },
+  {
+    "name": "釣鐘",
+    "file": "File:Byodoin-Bell-M1271.jpg",
+    "review": "平等院の梵鐘の資料。鐘全体の輪郭が明瞭か確認。所蔵品等の付随権利を点検する。",
+    "kind": "scene",
+    "licenseHint": "PD",
+    "authorHint": "Fg2",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Byodoin-Bell-M1271.jpg",
+    "selectionEvidence": "individual-source-page description checked; image not yet visually checked"
+  },
+  {
+    "name": "壺",
+    "file": "File:土器壷-Jar MET 206724.jpg",
+    "review": "メトロポリタン美術館の日本の土器壷。胴と口の輪郭が明瞭か確認。",
+    "kind": "scene",
+    "licenseHint": "api",
+    "authorHint": "Metropolitan Museum of Art",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E5%9C%9F%E5%99%A8%E5%A3%B7-Jar_MET_206724.jpg",
+    "selectionEvidence": "individual-source-page description checked; license requires API verification; image not yet visually checked"
+  },
+  {
+    "name": "和室の広さ",
+    "file": "File:Empty Tokyo apartment with tatami 1.jpg",
+    "review": "空の六畳間の写真。畳の境界と部屋全体が分かる場合に採用。畳の大きさや面積の実測例とはしない。",
+    "kind": "scene",
+    "licenseHint": "CC BY-SA 3.0",
+    "authorHint": "Douglas P. Perkins",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Empty_Tokyo_apartment_with_tatami_1.jpg",
+    "selectionEvidence": "individual-source-page description checked; image not yet visually checked"
+  },
+  {
+    "name": "提灯",
+    "file": "File:Japanese Paper Lantern.png",
+    "review": "飲食店の外の点灯した提灯。全体の形と識別性を確認し、表示・店舗意匠を点検する。",
+    "kind": "photo",
+    "licenseHint": "CC0",
+    "authorHint": "Raphoxrr",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Japanese_Paper_Lantern.png",
+    "selectionEvidence": "individual-source-page description checked; image not yet visually checked"
+  },
+  {
+    "name": "箱入り鉛筆",
+    "file": "File:Little Pencils box - open close up (386302224).jpg",
+    "review": "開いた鉛筆箱の写真。鉛筆のまとまりと箱を同時に識別できるか確認。学用品であることを実画像で確認する。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Little_Pencils_box_-_open_close_up_(386302224).jpg",
+    "selectionEvidence": "individual-source-page description checked; license requires API verification; image not yet visually checked"
   }
 ]
