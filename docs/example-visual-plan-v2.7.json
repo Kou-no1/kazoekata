@@ -851,10 +851,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-73ed",
@@ -864,10 +867,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-5b50-3069-3082",
@@ -877,10 +883,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-5148-751f",
@@ -890,10 +899,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-5bb6-65cf",
@@ -903,10 +915,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-53cb-9054",
@@ -916,10 +931,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-53c2-52a0-8005",
@@ -930,10 +948,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-304a-5ba2-69d8",
@@ -943,10 +964,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-540d-7c3f-306e-4eba-6570",
@@ -956,10 +980,13 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "架空の記録を短い文字例で示す。個人情報・事故等の具体的な被害内容は含まない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-texts.js",
       "medium": "original fictional text examples",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-4e88-7d04-5ba2",
@@ -969,10 +996,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-76f8-8ac7",
@@ -982,10 +1012,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-554f-3044-5408-308f-305b",
@@ -995,10 +1028,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-4e8b-4ef6",
@@ -1008,10 +1044,13 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "架空の記録を短い文字例で示す。個人情報・事故等の具体的な被害内容は含まない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-texts.js",
       "medium": "original fictional text examples",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-4e88-5b9a",
@@ -1022,10 +1061,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-4e8b-6545",
@@ -1035,10 +1077,13 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "架空の記録を短い文字例で示す。個人情報・事故等の具体的な被害内容は含まない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-texts.js",
       "medium": "original fictional text examples",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-7df4-7fd2",
@@ -1048,10 +1093,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-8a66-5408",
@@ -1061,10 +1109,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-5b9f-9a13",
@@ -1074,10 +1125,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-8a2a-554f",
@@ -1087,10 +1141,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-6a5f-4f1a",
@@ -1100,10 +1157,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-5bb6-5ead",
@@ -1113,10 +1173,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-72ec-7acb-3057-3066-66ae-3089-3059-4e16-5e2f",
@@ -1126,10 +1189,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-65c5-884c",
@@ -1171,10 +1237,13 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram",
-      "previousProposedMedium": "original-scene-illustration"
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-6388-696d-306e-4e00-6642-9593-5206",
@@ -1805,9 +1874,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-7533-8fbc-307f-306e-53e3-6570",
@@ -1817,9 +1889,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-9280-884c-53e3-5ea7",
@@ -1829,9 +1904,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-5287-56e3",
@@ -1841,9 +1919,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-5e97-8217",
@@ -1853,9 +1934,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-5546-5e97",
@@ -1865,9 +1949,12 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-diagrams.js",
-      "medium": "original deterministic HTML/CSS diagram"
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
     },
     {
       "id": "object-98f2-98df-5e97",
@@ -1877,6 +1964,225 @@
       ],
       "proposedMedium": "structured-diagram",
       "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-7bb1-5165-308a-925b-7b46",
+      "name": "箱入り鉛筆",
+      "counters": [
+        "箱"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-888b-5165-308a-83d3-5b50",
+      "name": "袋入り菓子",
+      "counters": [
+        "袋"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-5e03-56e3-30bb-30c3-30c8",
+      "name": "布団セット",
+      "counters": [
+        "組"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-3046-3069-3093-7389",
+      "name": "うどん玉",
+      "counters": [
+        "玉"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-4e2d-83ef-9eba",
+      "name": "中華麺",
+      "counters": [
+        "玉"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-3086-3067-9eba",
+      "name": "ゆで麺",
+      "counters": [
+        "玉"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-53cd-7269",
+      "name": "反物",
+      "counters": [
+        "反"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-7740-7269-7528-306e-5e03",
+      "name": "着物用の布",
+      "counters": [
+        "反"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-67f1",
+      "name": "柱",
+      "counters": [
+        "柱"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-6298-8a70-5f01-5f53",
+      "name": "折詰弁当",
+      "counters": [
+        "折"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-6298-7bb1",
+      "name": "折箱",
+      "counters": [
+        "折"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-5305-307f-83d3-5b50",
+      "name": "包み菓子",
+      "counters": [
+        "包"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-523a-8eab-7528-306e-9b5a-306e-304b-305f-307e-308a",
+      "name": "刺身用の魚のかたまり",
+      "counters": [
+        "さく"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-30de-30b0-30ed-306e-67f5",
+      "name": "マグロの柵",
+      "counters": [
+        "さく"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-5916-7bb1-5165-308a-306e-5546-54c1",
+      "name": "外箱入りの商品",
+      "counters": [
+        "カートン"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-5c71-306b-306a-3063-305f-54c1-7269",
+      "name": "山になった品物",
+      "counters": [
+        "山"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-4e0a-4e0b-306e-6d0b-670d",
+      "name": "上下の洋服",
+      "counters": [
+        "揃い"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-304a-304b-305a",
+      "name": "おかず",
+      "counters": [
+        "品"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
       "status": "implemented-awaiting-browser-qa",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram"

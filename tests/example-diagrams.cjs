@@ -2,7 +2,7 @@
 const fs=require("node:fs"),path=require("node:path"),assert=require("node:assert/strict"),root=path.join(__dirname,".."),w={};
 new Function("window",fs.readFileSync(path.join(root,"example-diagrams.js"),"utf8"))(w);
 const d=w.EXAMPLE_DIAGRAMS,p=JSON.parse(fs.readFileSync(path.join(root,"docs/example-visual-plan-v2.7.json"),"utf8")),catalog=JSON.parse(fs.readFileSync(path.join(root,"assets/example-photos/catalog.json"),"utf8"));
-assert.equal(Object.keys(d).length,73);assert.deepEqual(Object.keys(d).sort(),p.items.filter(i=>i.proposedMedium==="structured-diagram").map(i=>i.name).sort());
+assert.equal(Object.keys(d).length,91);assert.deepEqual(Object.keys(d).sort(),p.items.filter(i=>i.proposedMedium==="structured-diagram").map(i=>i.name).sort());
 for(const [n,v] of Object.entries(d)){assert.ok(catalog.items.some(i=>i.name===n));assert.ok(v.note&&v.short);assert.ok(w.exampleDiagram(n,true).includes('role="img"'));assert.ok(w.exampleDiagram(n,false).includes("diagram-mini"));if(v.cells){assert.ok(v.columns);assert.ok(v.marks.every(i=>Number.isInteger(i)&&i>=0&&i<v.cells.length));}}
 assert.equal(d["日付"].cells[24],"15");assert.equal(d["日付"].cells.indexOf("1"),10);assert.equal(d["日付"].cells.length,42);assert.equal(d["和室の広さ"].cells.length,6);assert.equal(d["睡眠時間"].segments,8);assert.equal(d["勉強時間"].segments,2);assert.equal(d["温度"].cells[d["温度"].marks[0]],"20");assert.equal(d["月の名前"].cells.length,12);assert.equal(w.exampleDiagram("unknown",true),"");assert.equal(d["建物の階"].cells[d["建物の階"].marks[0]],"2階");
 for(const [n,count] of [["場所",3],["公園の場所",2],["修理箇所",2],["料理の種類",3],["料理の量",2]])assert.equal(d[n].marks.length,count,n);
@@ -27,4 +27,14 @@ assert.deepEqual(d["親子ペア"].groups.map(g=>g.members),[["adult","child"],[
 assert.deepEqual(d["家庭"].groups.map(g=>g.members.length),[3,2]);
 for(const n of ["相談","問い合わせ","練習","試合","実験","訪問","機会","電話の会話","申込みの口数","銀行口座","店舗","商店","飲食店"])assert.equal(d[n].marks.length,parseInt(d[n].short),n);
 assert.equal(d["予定"].rows.length-1,parseInt(d["予定"].short));assert.equal(d["寄付"].rows.length-1,parseInt(d["寄付"].short));
-console.log("73 original diagrams and people/group counting validated");
+const objects=Object.entries(d).filter(([,v])=>v.layout==="objects");assert.equal(objects.length,18);
+for(const [name,v] of objects){const count=v.groups.reduce((sum,g)=>sum+g.items.length,0),html=w.exampleDiagram(name,true);
+ assert.equal(v.countUnit==="groups"?v.groups.length:count,parseInt(v.short),name);
+ assert.ok(v.groups.every(g=>g.label&&["box","plain","bag","wrapper","carton","roof"].includes(g.kind)&&g.items.length&&g.items.every(k=>["pencil","sweet","mattress","quilt","udon","ramen","cloth","pillar","rice","fish","veg","empty","fishblock","smallbox","pile","shirt","pants","egg"].includes(k))),name);
+ assert.equal((html.match(/class="diagram-object diagram-symbol-/g)||[]).length,count,name);
+ assert.equal((html.match(/class="diagram-object-group diagram-container-/g)||[]).length,v.groups.length,name);
+}
+assert.equal(d["箱入り鉛筆"].groups.flatMap(g=>g.items).length,6);
+assert.equal(d["外箱入りの商品"].groups.flatMap(g=>g.items).length,8);
+assert.ok(d["反物"].note.includes("異なる"));assert.ok(d["うどん玉"].note.includes("重さ"));
+console.log("91 original diagrams including 18 object grouping examples validated");
