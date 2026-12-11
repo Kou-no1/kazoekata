@@ -50,7 +50,14 @@ const server=http.createServer((req,res)=>{
     assert.ok(boxes.length&&boxes.every(b=>b.w>=47.5&&b.h>=47.5),"touch area "+width+" "+route);
     await page.screenshot({path:path.join(target,width+"x"+height+"-"+route.replaceAll("/","-")+".png"),fullPage:route!=="book"&&route!=="compare"});
    }
-   await page.goto(url+"#scene/0");await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();assert.ok((await page.locator(".scene-reading").innerText()).includes("いっぴき"));
+   await page.goto(url+"#object/"+encodeURIComponent("魚")+"/"+encodeURIComponent("匹"));
+   const related=page.locator('.object-scene-link').first();await related.waitFor();assert.ok(await related.evaluate(el=>el.getBoundingClientRect().height>=48),"scene link target "+width);
+   await related.click();await page.locator(".scene-lab").waitFor();assert.ok(page.url().includes("/from/"));
+   await page.locator('.scene-choice[data-scene-index="0"]').click();await page.locator('.scene-focus-art .scene-ref-img').waitFor({state:"attached"});
+   await page.waitForFunction(()=>document.querySelector(".scene-focus-art .scene-ref-img")?.parentElement.classList.contains("scene-ref-loaded"));
+   assert.ok((await page.locator(".scene-reference-note").innerText()).includes("数や 量"));await page.locator(".breadcrumb").click();
+   assert.ok(page.url().endsWith("#object/"+encodeURIComponent("魚")+"/"+encodeURIComponent("匹")));await page.locator(".object-page").waitFor();
+   await page.goto(url+"#scene/0");await page.locator('.scene-choice[data-scene-index="0"]').click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();assert.ok((await page.locator(".scene-reading").innerText()).includes("いっぴき"));
    await page.locator(".scene-choice[data-scene-index='2']").click();assert.equal(await page.locator("#sceneAnswer").count(),0);await page.locator("#sceneReveal").click();assert.ok((await page.locator(".scene-reading").innerText()).includes("ひときれ"));
    await page.goto(url+"#mission/pencil");await page.locator(".mission-hero .generated-art").waitFor({state:"attached"});await page.waitForFunction(()=>document.querySelector(".mission-hero .generated-art")?.parentElement.classList.contains("art-loaded"));await page.locator("#missionReveal").click();assert.ok((await page.locator(".mission-reading").innerText()).includes("いっぽん"));await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("1 / 12"));
    await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();
@@ -196,6 +203,12 @@ const server=http.createServer((req,res)=>{
    await page.goto(url+"#object/"+encodeURIComponent("神様"));await page.locator(".text-example-layout-story").waitFor();assert.ok((await page.locator(".text-example-visual").innerText()).includes("二柱（ふたはしら）"));assert.equal(await page.locator(".object-page .object-photo").count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"fictional language example overflow "+width);
    if(width===1440){for(const name of texts){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".text-example-visual").waitFor();assert.ok(await page.locator(".text-example-note").isVisible(),name);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"text example "+name);assert.ok(await page.locator(".text-example-visual").evaluate(el=>el.scrollHeight<=el.clientHeight+1),"text example clipped "+name);}}
    if(width===1440){for(const name of diagrams){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".diagram-visual").waitFor();assert.ok(await page.locator(".diagram-note").isVisible(),name);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"diagram "+name);}}
+   await page.goto(url+"#scene/1");await page.locator('.scene-choice[data-scene-index="0"]').click();
+   await page.waitForFunction(()=>document.querySelector(".scene-focus-art .scene-ref-img")?.parentElement.classList.contains("scene-ref-loaded"));
+   await page.locator('.scene-choice[data-scene-index="1"]').click();await page.waitForFunction(()=>document.querySelector(".scene-focus-art .scene-ref-img")?.parentElement.classList.contains("scene-ref-loaded"));
+   assert.equal(await page.locator(".scene-focus-art .scene-reference").getAttribute("data-scene-ref"),"ブドウ");
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"offline scene photo overflow "+width);
+   await page.screenshot({path:path.join(target,width+"x"+height+"-scene-photo.png"),fullPage:true});
    await page.goto(url+"#book");await page.locator(".entry").first().waitFor();assert.equal(await page.locator(".entry").count(),148);
    await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();assert.equal(await page.locator(".example-card").count(),33);assert.equal(await page.locator(".example-card .object-photo").count(),33);await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0));
    await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();if(await page.locator(".object-page .object-photo").count())await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);

@@ -71,6 +71,11 @@ function runTests(make,check){
  r.input({id:"search",value:"zzzznotfound"});check(!r.results.innerHTML.includes("object-search-results")&&r.results.innerHTML.includes("見つからなかった"),"empty search result");
  r.input({id:"search",value:""});check(!r.results.innerHTML.includes("object-search-results")&&r.results.innerHTML.includes("148 / 148"),"clear restores all counters");
  r.go("#compare");check(r.app.innerHTML.includes("魚の数え方"),"compare");
+ let reviewedSceneCount=0;for(const [theme,list] of Object.entries(t.scenePhotoRefs)){check(list.length===t.comparisons[theme].scenes.length,"scene ref shape "+theme);for(const name of list.filter(Boolean)){check(t.photos[name]?.visualReview==="passed"&&t.objects.has(name),"approved scene ref "+name);reviewedSceneCount++;}}
+ check(reviewedSceneCount===18,"reviewed scene count");
+ r.go("#object/"+encodeURIComponent("魚")+"/"+encodeURIComponent("匹"));check(r.app.innerHTML.includes('class="object-related-scenes"')&&r.app.innerHTML.includes('#scene/0/from/'+encodeURIComponent("魚")+'/'+encodeURIComponent("匹")),"object scene entry");
+ r.go("#scene/0/from/"+encodeURIComponent("魚")+"/"+encodeURIComponent("匹"));check(r.app.innerHTML.includes('href="#object/'+encodeURIComponent("魚")+'/'+encodeURIComponent("匹")+'"')&&r.app.innerHTML.includes('data-scene-ref="魚"'),"related scene return and reference");
+ r.go("#scene/0/from/"+encodeURIComponent("猫")+"/");check(r.app.innerHTML.includes("みつからない"),"invalid related scene origin");
  r.go("#scene/0");check(r.app.innerHTML.includes("sceneReveal")&&!r.app.innerHTML.includes('id="sceneAnswer"'),"guess before reveal");
  r.click({id:"sceneReveal",dataset:{}});check(r.app.innerHTML.includes("いっぴき")&&t.getDiscovery().scenes===1,"reveal fish");
  r.click({id:"sceneReveal",dataset:{}});check(t.getDiscovery().scenes===1,"no duplicate discovery");
