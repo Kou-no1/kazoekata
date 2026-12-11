@@ -5259,12 +5259,14 @@
     "kind": "scene",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pencils%2C_colouring_(AM_1999.212.12-2).jpg",
-    "selectionEvidence": "individual-source-page; license requires API verification; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; license requires API verification; image not yet visually checked",
+    "blockedReason": "箱の裏面と印刷表示しか写っておらず、実物の鉛筆と箱のまとまりが見えない。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "うどん玉",
@@ -5273,12 +5275,14 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nongshim_Udon_Noodle_20210107_002.jpg",
-    "selectionEvidence": "category-listed; individual-source-page not checked; license requires API verification; image not yet visually checked"
+    "selectionEvidence": "category-listed; individual-source-page not checked; license requires API verification; image not yet visually checked",
+    "blockedReason": "調理済みの汁入りうどんで、麺一玉のまとまりが確認できない。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "数珠",
@@ -5301,12 +5305,14 @@
     "kind": "photo",
     "licenseHint": "api",
     "authorHint": "Bonoahx",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Court_14_at_Wimbledon.jpg",
-    "selectionEvidence": "individual-source-page; license requires API verification; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; license requires API verification; image not yet visually checked",
+    "blockedReason": "芝生と建物の遠景が中心でネットと一面の境界が判別しにくい。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "真珠の首飾り",
@@ -5315,12 +5321,14 @@
     "kind": "photo",
     "licenseHint": "CC BY 2.0",
     "authorHint": "tanakawho",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:White_pearl_necklace.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; image not yet visually checked",
+    "blockedReason": "真珠の珠は明瞭だが首飾りが画面外に切れて重なり、連なった一つの首飾り全体が分かりにくい。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "椀",
@@ -5335,5 +5343,103 @@
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sakhalin_Ainu_wood_Bowl.jpg",
     "selectionEvidence": "individual-source-page; image not yet visually checked"
+  },
+  {
+    "name": "箱入り鉛筆",
+    "file": "File:Box, pencil (AM 2015.4.41-64).jpg",
+    "review": "博物館資料の鉛筆11本とスライド式の箱。写真内で箱と鉛筆が同時に識別できるか確認。包装・紋章の付随権利も確認する。",
+    "kind": "scene",
+    "licenseHint": "api",
+    "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Box%2C_pencil_(AM_2015.4.41-64).jpg",
+    "selectionEvidence": "individual-source-page description checked; license requires API verification; image not yet visually checked"
+  },
+  {
+    "name": "テニスコート",
+    "file": "File:TennisCourtGuzargues.jpg",
+    "review": "フランスの自治体テニスコートの空撮。ネットとライン、一面のまとまりを確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:TennisCourtGuzargues.jpg",
+    "selectionEvidence": "individual-source-page description checked; license requires API verification; image not yet visually checked"
+  },
+  {
+    "name": "真珠の首飾り",
+    "file": "File:Pearl necklace.jpg",
+    "review": "留め金付きの真珠の首飾り。全体の形と珠の連なりが識別できるか確認。",
+    "kind": "photo",
+    "licenseHint": "CC BY-SA 4.0",
+    "authorHint": "Mauro Cateb",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Pearl_necklace.jpg",
+    "selectionEvidence": "individual-source-page description checked; image not yet visually checked"
+  },
+  {
+    "name": "目刺し",
+    "file": "File:Mezashi by ayustety in Shibuya, Tokyo.jpg",
+    "review": "目刺しの料理写真。魚を連ねる串・まとまりが識別できる場合に採用。",
+    "kind": "photo",
+    "licenseHint": "CC BY-SA 2.0",
+    "authorHint": "ayustety",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Mezashi_by_ayustety_in_Shibuya%2C_Tokyo.jpg",
+    "selectionEvidence": "individual-source-page description checked; image not yet visually checked"
+  },
+  {
+    "name": "グラウンド",
+    "file": "File:Running track at Otaniemi sports field almost empty of people on an afternoon in April 2025.jpg",
+    "review": "フィンランドの運動場。走路とグラウンドのまとまりが見えるか、人物の顔が識別できないか確認。",
+    "kind": "photo",
+    "licenseHint": "api",
+    "authorHint": "JIP",
+    "reviewStatus": "candidate",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Running_track_at_Otaniemi_sports_field_almost_empty_of_people_on_an_afternoon_in_April_2025.jpg",
+    "selectionEvidence": "individual-source-page description checked; license requires API verification; image not yet visually checked"
+  },
+  {
+    "name": "箱入り菓子",
+    "file": "File:ChocolateBox.JPG",
+    "review": "チョコレートの箱。菓子と箱全体が見える場合に採用し、包装の付随権利を確認。",
+    "kind": "photo",
+    "licenseHint": "PD",
+    "authorHint": "Vicki Nunn",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ChocolateBox.JPG",
+    "selectionEvidence": "individual-source-page description checked; image not yet visually checked"
+  },
+  {
+    "name": "中華麺",
+    "file": "File:Fresh ramen noodles. (16077978467).jpg",
+    "review": "生のラーメン用中華麺。麺のまとまりと形が識別できる場合のみ採用。",
+    "kind": "photo",
+    "licenseHint": "CC BY 2.0",
+    "authorHint": "Jeremy Keith",
+    "reviewStatus": "source-reviewed",
+    "reviewedAt": "2026-12-11",
+    "visualReview": "pending",
+    "strictMetadata": true,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Fresh_ramen_noodles._(16077978467).jpg",
+    "selectionEvidence": "individual-source-page description checked; image not yet visually checked"
   }
 ]

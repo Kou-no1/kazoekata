@@ -3175,31 +3175,8 @@
       "counters": [
         "箱"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-7bb1-5165-308a-925b-7b46.webp",
-        "kind": "scene",
-        "author": "Faber-Castell",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Pencils%2C_colouring_%28AM_1999.212.12-2%29.jpg",
-        "sourceFile": "File:Pencils, colouring (AM 1999.212.12-2).jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Pencils%2C_colouring_%28AM_1999.212.12-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1519,
-        "masterHeight": 2020,
-        "originalSha256": "6556b5bff5b7504ba861b04bdeb05ee4089b8ca27ea9597e63d0c2df47068c69",
-        "width": 241,
-        "height": 320,
-        "sha256": "e4e922d2c4b9a488310be11d0f5134cf71ed969d75690b74c84495425837635d",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "博物館収蔵の色鉛筆の箱と鉛筆。箱・鉛筆が一緒に見えるか確認。包装意匠も確認する。",
-        "sourceDescription": "Packet of colouring pencils Made from wood and cardboard, a small rectangular cardboard box with the image of a robin bird on the front and 2 pencils. Inside is 6 small coloured pencils in green, brown, yellow, orange, blue, and red",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-305f-3070-3053-306e-7bb1",
@@ -3726,9 +3703,11 @@
         "review": "臨済宗の数珠。連なった珠と房、全体が識別できるか確認。宗教文化の資料として中立的に扱う。",
         "sourceDescription": "臨済宗で用いられる本連数珠",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "暗い背景に連なった珠と房の全体が明瞭。宗教文化の実物の例として中立的に扱う。"
       }
     },
     {
@@ -4061,31 +4040,8 @@
       "counters": [
         "面"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-30c6-30cb-30b9-30b3-30fc-30c8.webp",
-        "kind": "photo",
-        "author": "Bonoahx",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Court_14_at_Wimbledon.jpg",
-        "sourceFile": "File:Court 14 at Wimbledon.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Court_14_at_Wimbledon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4032,
-        "masterHeight": 3024,
-        "originalSha256": "55f23aacb9449d8ba11dc304b3dee2f2fcf61e3dfada7ddb616cdb382577dce3",
-        "width": 320,
-        "height": 240,
-        "sha256": "9b3c3dc55fdcff76d80f1a051c45d36b40b118331331def7e2179235987b4774",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "無人のテニスコート。ネット、コートの線と一面のまとまりを確認。",
-        "sourceDescription": "An empty Court Number 14 at The Championships, Wimbledon. This photo was taken after the conclusion of The Championships. Note the ball marks and mud remaining after the professional play and continuing casual play on the court.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-30b0-30e9-30a6-30f3-30c9",
@@ -4621,9 +4577,15 @@
         "review": "恵那峡ワンダーランドの観覧車。車輪と支柱全体が識別できるか確認。",
         "sourceDescription": "Ferris wheel in Enakyo Wonderland, Hirukawa, Nakatsugawa, Gifu Prefecture, Japan.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "大きな円形の車輪、ゴンドラ、支柱が識別できる。施設の表示について付随権利を確認する。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "施設ロゴ・意匠の付随権利確認"
+        }
       }
     },
     {
@@ -6562,9 +6524,11 @@
         "review": "皿に盛った一切れのイチゴケーキ。果実と切断面、全体の輪郭が明瞭か確認。",
         "sourceDescription": "A slice of strawberry cake.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "一切れのイチゴケーキの断面・輪郭・層が明瞭。切り分けたものの例として適切。"
       }
     },
     {
@@ -7008,31 +6972,8 @@
       "counters": [
         "玉"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-3046-3069-3093-7389.webp",
-        "kind": "photo",
-        "author": "Mobius6",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Nongshim_Udon_Noodle_20210107_002.jpg",
-        "sourceFile": "File:Nongshim Udon Noodle 20210107 002.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Nongshim_Udon_Noodle_20210107_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 1638,
-        "masterHeight": 1636,
-        "originalSha256": "af1931a04a082f107fc3a63bd422fef5fa762009d7d5116238eb42dac4760944",
-        "width": 320,
-        "height": 320,
-        "sha256": "05b9f41020986886e5ea344a8453af5c422c43553e3f41368a620bf9b21b8b04",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "うどんのカテゴリ掲載候補。調理前の麺が包装に隠れずまとまって見える場合に限り採用。",
-        "sourceDescription": "Nongshim Instant noodles <Udon Noodle>",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-4e2d-83ef-9eba",
@@ -10553,9 +10494,15 @@
         "review": "博物館展示の木製の椀。形状と用途が見える資料例として確認。展示物・意匠の付随権利確認を行う。",
         "sourceDescription": "The hokkaido Ainu ate in lacquerware bowls obtained through trade with the Japanese. The Sakhalin Ainu ate in homemade wooden bowls. Ainu Taken in 2023 upopoi",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "博物館の木製の椀と柄付きの器。手前の椀の輪郭が明瞭。歴史・文化の資料例として扱う。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "博物館資料・展示物の意匠等の付随権利確認"
+        }
       }
     },
     {
@@ -11966,31 +11913,8 @@
       "counters": [
         "連"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-771f-73e0-306e-9996-98fe-308a.webp",
-        "kind": "photo",
-        "author": "Flickr.com user \"tanakawho\"",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:White_pearl_necklace.jpg",
-        "sourceFile": "File:White pearl necklace.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/White_pearl_necklace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 768,
-        "masterHeight": 1024,
-        "originalSha256": "3615e26d25f2539b6fcf97fc30b13611d70ced8b5343f6c616a554395af148e3",
-        "width": 240,
-        "height": 320,
-        "sha256": "831d8ee6aab4ffd5201f4cf18caab3c11f6fe9d005699e26cecb98b2db59e4e5",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "白い真珠の首飾り。珠の連なりと全体が識別できるか確認。",
-        "sourceDescription": "A white pearl necklace.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-91ce-83dc-306e-675f",
