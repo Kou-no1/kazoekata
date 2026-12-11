@@ -2432,9 +2432,12 @@
       ],
       "proposedMedium": "original-text-example",
       "method": "昔話を想定した中立的な言葉の用例。実在・信仰の正否を主張せず、敬意を表す数え方だけを説明する。",
-      "status": "implemented-awaiting-browser-qa",
+      "status": "browser-qa-passed",
       "implementation": "example-texts.js",
-      "medium": "original fictional text examples"
+      "medium": "original fictional text examples",
+      "verifiedCi": [
+        48779551701
+      ]
     },
     {
       "id": "object-9a0e-99ac",

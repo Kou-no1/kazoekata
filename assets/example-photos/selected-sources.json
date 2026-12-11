@@ -5716,7 +5716,8 @@
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bamboo_Studies_and_Four_Commentaries_by_Kitamuki_Unchiku%2C_1694_handscroll.JPG",
     "selectionEvidence": "category listing only; individual file and API license, author, checksum, visual review required",
     "blockedReason": "絵と文字の一部分だけが写り、巻物の軸・全体の形が識別できない。題材説明にもdetailとある。",
-    "blockedAt": "2026-12-11"
+    "blockedAt": "2026-12-11",
+    "visualRejected": true
   },
   {
     "name": "仏像",
@@ -5760,7 +5761,8 @@
     "sourcePage": "https://commons.wikimedia.org/wiki/File:%E4%B8%8D%E5%8B%95%E6%98%8E%E7%8E%8B%E5%83%8F-Fud%C5%8D_My%C5%8D%C5%8D_MET_DP-12551-002.jpg",
     "selectionEvidence": "individual-source-page description checked; API license, author, checksum and visual review required",
     "blockedReason": "背面の木地と刻字の接写で、彫刻像の全身・輪郭が識別できない。",
-    "blockedAt": "2026-12-11"
+    "blockedAt": "2026-12-11",
+    "visualRejected": true
   },
   {
     "name": "寺院",
@@ -5790,7 +5792,8 @@
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera_-_Main_Hall.JPG",
     "selectionEvidence": "individual-source-page description checked; API license, author, checksum and visual review required",
     "blockedReason": "本堂の主要部・屋根が画面外に切れ、舞台上に多数の人物が写る。建物全体の識別性と人物の付随権利の点で保留。",
-    "blockedAt": "2026-12-11"
+    "blockedAt": "2026-12-11",
+    "visualRejected": true
   },
   {
     "name": "御堂",
@@ -5813,12 +5816,15 @@
     "kind": "scene",
     "licenseHint": "CC BY 4.0",
     "authorHint": "以上",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:2_mikoshi%2C_Gosyo_Hachimangu%2C_Nakai%2C_Kanagawa%2C_Japan.jpg",
-    "selectionEvidence": "individual source page subject checked; API license, author, checksum and visual review required"
+    "selectionEvidence": "individual source page subject checked; API license, author, checksum and visual review required",
+    "blockedReason": "手前の柱や縄が重なり、担ぎ棒の全体と紅白2基の区別が小型画像では難しい。",
+    "blockedAt": "2026-12-11",
+    "visualRejected": true
   },
   {
     "name": "神像",
@@ -5827,12 +5833,14 @@
     "kind": "scene",
     "licenseHint": "api",
     "authorHint": "",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:%E7%94%B7%E7%A5%9E%E5%9D%90%E5%83%8F-Shinto_Deity_as_a_Seated_Courtier_MET_DP702343.jpg",
-    "selectionEvidence": "individual source page subject checked; API license, author, checksum and visual review required"
+    "selectionEvidence": "individual source page subject checked; API license, author, checksum and visual review required",
+    "blockedReason": "API照合で作者情報不足（Author missing）。裏付けが得られるまで再取得しない。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "位牌",
@@ -5883,12 +5891,15 @@
     "kind": "scene",
     "licenseHint": "PD",
     "authorHint": "Urashimataro",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jomyoji_Main_Hall_Hondou.jpg",
-    "selectionEvidence": "individual source page subject checked; API license, author, checksum and visual review required"
+    "selectionEvidence": "individual source page subject checked; API license, author, checksum and visual review required",
+    "blockedReason": "本堂の側面の一部だけが写り、屋根と建物全体を識別しづらい。",
+    "blockedAt": "2026-12-11",
+    "visualRejected": true
   },
   {
     "name": "目刺し",
@@ -5953,11 +5964,14 @@
     "kind": "scene",
     "licenseHint": "api",
     "authorHint": "Chatchapong Kaewpichit",
-    "reviewStatus": "candidate",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nuclear_Reactor.jpg",
-    "selectionEvidence": "individual source page subject checked; API license, author, checksum and visual review required"
+    "selectionEvidence": "individual source page subject checked; API license, author, checksum and visual review required",
+    "blockedReason": "青く光る水中の部分だけで設備全体の輪郭を識別できず、外観を誤認させる可能性がある。",
+    "blockedAt": "2026-12-11",
+    "visualRejected": true
   }
 ]

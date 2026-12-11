@@ -4450,31 +4450,8 @@
         "基",
         "挺"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-795e-8f3f.webp",
-        "kind": "scene",
-        "author": "以上",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:2_mikoshi%2C_Gosyo_Hachimangu%2C_Nakai%2C_Kanagawa%2C_Japan.jpg",
-        "sourceFile": "File:2 mikoshi, Gosyo Hachimangu, Nakai, Kanagawa, Japan.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/2_mikoshi%2C_Gosyo_Hachimangu%2C_Nakai%2C_Kanagawa%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 2448,
-        "masterHeight": 2448,
-        "originalSha256": "9961aa8559a6fa26ad3f97f5b1ef1d93aa5dc1fcaf15c81adebda837f4feee92",
-        "width": 320,
-        "height": 320,
-        "sha256": "69a73372c42764ef0e33d0d7f7a038cf1cdc9da6e525b1ca32329e37c74773cb",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "五所八幡宮の祭礼で用いられる紅白2基の神輿の資料候補。各神輿の全体・担ぎ棒が識別できるか、人物の写り込みを確認。",
-        "sourceDescription": "五所八幡宮例大祭の紅白2基の神輿",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-30c6-30f3-30c8",
@@ -4700,31 +4677,8 @@
       "counters": [
         "基"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-539f-5b50-7089.webp",
-        "kind": "scene",
-        "author": "Chatchapong Kaewpichit",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Nuclear_Reactor.jpg",
-        "sourceFile": "File:Nuclear Reactor.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Nuclear_Reactor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3024,
-        "masterHeight": 4032,
-        "originalSha256": "804530158bdfbd66382ee96e45c1d0dd375a4fdb8cc159e5bd255dd4fd9b7ddb",
-        "width": 240,
-        "height": 320,
-        "sha256": "e17c18dfde916dc9dfaf2d80861cecebcce2cd1b4678552e4ba35db93f6056b5",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "研究用原子炉の水中の外観資料候補。施設や光の写真だけで識別困難なら不採用。設備の数え方のみを扱い、設計・操作・内部構造の説明はしない。",
-        "sourceDescription": "The Nuclear reactor operating under water at Thailand Institute of Nuclear Technology.",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-98db-884c-6a5f",
@@ -10452,12 +10406,19 @@
         "sha256": "d6d4a73698cbf8129bb555999279ed9029d1a2dd54b36c4950c00c2930117f1e",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "歴史上の人物の位牌の資料候補。形の識別性、銘文、個人・信仰への配慮、撮影・所蔵の付随権利を確認。",
+        "review": "むかしの人を しのぶ 位牌（いはい）の 資料だよ。位牌を敬って一柱（ひとはしら）と数えることがあるよ。",
         "sourceDescription": "天正寺・甘粕近江守位牌",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "中央の位牌は上端から台座まで明瞭。後ろに別の位牌、前に別の品物があるため画像内の個数は採点根拠にしない。",
+        "sceneType": "cultural-object",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "銘文・信仰への配慮、撮影・所蔵・商用再利用条件の追加確認"
+        }
       }
     },
     {
@@ -10502,12 +10463,19 @@
         "sha256": "8342334548ebcdf4709370bda65578e7895a6b6c058bb234d4d9d217f37d5632",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "馬場馬術で人が馬に乗っている場面例候補。馬と騎乗者が一つのまとまりとして識別できるか、肖像権等を確認。",
+        "review": "人が 馬に のっている 場面だよ。馬と乗っている人を一つのまとまりとして1騎（いっき）と数えるよ。馬だけなら頭などを使うよ。",
         "sourceDescription": "Dressage is one of the events of equestrian. The picture shows a horse rider in a dressage competition. It is a monochrome picture.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "馬の全身と騎乗者が横から見え、騎乗場面を識別できる。",
+        "sceneType": "riding",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "騎乗者の肖像・競技会の撮影と再利用条件の追加確認"
+        }
       }
     },
     {
@@ -10534,12 +10502,19 @@
         "sha256": "30c01982704743bcfabcf014f2a239bcdcff54a2ccdecead9a35f3a7d96cfbc1",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "馬場馬術の騎乗場面候補。馬の全体と騎手の姿が分かるか、人物の付随権利を確認。",
+        "review": "馬と騎手を ひとまとまりにすると1騎（いっき）だよ。馬の頭数、人の人数とは 数えるものがちがうよ。",
         "sourceDescription": "Dressage Competition Horse Rider",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "馬の全身と騎手が明瞭。",
+        "sceneType": "riding",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "騎手の肖像・競技会の撮影と再利用条件の追加確認"
+        }
       }
     },
     {
@@ -10667,12 +10642,19 @@
         "sha256": "3e4ecc9e3ab3cff345984a1cab9eda2f59d8d7728eb878cf854b3923b9d6043c",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "日本の笠のカテゴリに掲載された菅笠候補。個別ページと素材・形を確認し、展示物・人の写り込みを確認する。",
+        "review": "すげなどで 作る 菅笠（すげがさ）の 展示資料だよ。笠には蓋（がい・かい）という古い数え方もあるよ。今は枚などを使うことが多いよ。",
         "sourceDescription": "大阪府大阪市東成区深江南の深江郷土資料館に展示されている菅笠。",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "展示された笠の表裏、縁と骨組みが識別可能。棒は展示用支持具。",
+        "sceneType": "cultural-object",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "展示・撮影・文化資料の商用再利用条件の追加確認"
+        }
       }
     },
     {
@@ -11437,12 +11419,19 @@
         "sha256": "3a0ed3a23a0f99e44e01ab11c9186e23e4d39e909a5aeef98bf33030a8c15459",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "木喰上人作の不動明王像の正面写真の候補。前回の背面接写とは異なる。全身の識別性と文化資料の適切さを確認。",
+        "review": "木喰上人（もくじきしょうにん）の 木彫の像だよ。人の姿を表した像を、文化財の用語では1躯（いっく）と数えることがあるよ。",
         "sourceDescription": "Japan; Sculpture; Sculpture",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "不動明王の木彫像の正面、全身の輪郭が明瞭。旧素材の背面接写とは異なる。",
+        "sceneType": "cultural-object",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "所蔵品の表示・文化資料の商用再利用条件の追加確認"
+        }
       }
     },
     {
@@ -11860,31 +11849,8 @@
         "寺",
         "か寺"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-304a-5bfa.webp",
-        "kind": "scene",
-        "author": "Urashimataro",
-        "license": "PD",
-        "licenseUrl": "",
-        "source": "https://commons.wikimedia.org/wiki/File:Jomyoji_Main_Hall_Hondou.jpg",
-        "sourceFile": "File:Jomyoji Main Hall Hondou.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Jomyoji_Main_Hall_Hondou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 3872,
-        "masterHeight": 2592,
-        "originalSha256": "d1f713a3ddd0f22b136edb367544030fad329af1b0441a6cbf2f45b205cd051e",
-        "width": 320,
-        "height": 214,
-        "sha256": "5ff1c0230d8d3f07c6f2941ceea01e32796ba67029fb15dc2ee9dc1d7676fe38",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "鎌倉の浄妙寺本堂の場面例候補。寺院の一部の景観であり、建物の数と寺院数を混同させない。",
-        "sourceDescription": "The Hondō at Jōmyō-ji, in Kamakura",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      }
+      "status": "pending",
+      "photo": null
     },
     {
       "id": "object-5c71-306b-306a-3063-305f-54c1-7269",
@@ -11919,12 +11885,19 @@
         "sha256": "9ac136a778b4d9b0452300011dd98ea0d2086a58427b1e04957f0e80ab569da8",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "飛鳥寺本堂の外観の資料候補。建物全体、人物の写り込み、寺院と堂の数え方の区別を確認。",
+        "review": "飛鳥寺（あすかでら）の 本堂だよ。お寺の お堂を1宇（いちう）と数える古い言い方があるよ。お寺そのものの数とは区別しよう。",
         "sourceDescription": "Asuka temple main hall",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "飛鳥寺本堂の正面と屋根の全体が明瞭。目立つ人物の写り込みなし。",
+        "sceneType": "cultural-building",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "建築物の撮影・境内・文化資料の商用再利用条件の追加確認"
+        }
       }
     },
     {
@@ -12591,12 +12564,19 @@
         "sha256": "a974ea90f11d81bbaeda99656641342e5c6ea250f5f1a0c6d404893a99ce67c5",
         "reviewedAt": "2026-12-11",
         "downloadedAt": "2026-12-11",
-        "review": "目刺しの料理写真の代替候補。複数の魚が連なったまとまりを識別できなければ採用しない。",
+        "review": "魚を くしなどで つないだ 目刺しの 料理例だよ。つながったまとまりを1連（いちれん）と数えることがあるよ。魚1匹ずつを数える言い方とはちがうよ。",
         "sourceDescription": "mezashi FoodCourt",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "candidate",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "複数の魚の頭部を通る串が左側に見え、連なったまとまりを識別できる。",
+        "sceneType": "food",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "料理写真の撮影と商用再利用条件の追加確認"
+        }
       }
     },
     {

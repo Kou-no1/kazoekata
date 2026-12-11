@@ -8,3 +8,10 @@ assert.equal(i.status,"registered");const p=i.photo;assert.deepEqual(map[i.name]
 assert.deepEqual(Object.keys(map),catalog.items.filter(i=>i.status==="registered").map(i=>i.name));
 assert.deepEqual(JSON.parse(read("sw.js").match(/const PHOTO_SHELL=(\[[^\n]*\]);/)[1]),paths);
 const hon=catalog.items.filter(i=>i.counters.includes("本"));assert.equal(hon.length,33);assert.ok(hon.every(i=>i.status==="registered"),"本の全33項目の画像を維持");for(const label of ["匹","羽","房","台","足","杯","枚","個","冊","膳","束","両","頭","着","棹","尾","粒","輪","双","把","帖","艘","橋","間","領","編成","部屋","流れ","つ","戸","室","条","旒","床","機","岳","脚","瓶","群れ","峰","串","食","校","缶","隻","戸前","棟","社","対","重ね","腹","梱","客","皿","錠","軒","株","斤","俵","張り","切れ","面","口（器物）"]){const group=catalog.items.filter(i=>i.counters.includes(label));assert.ok(group.length&&group.every(i=>i.status==="registered"),"Completed group maintained: "+label)}console.log("33 hon example images and 475 object mappings validated; "+paths.length+" actual local photo/scene assets registered; "+(475-paths.length)+" pending");
+
+// Visual rejection is specific to the exact source/crop pair. A prior API/rate-limit failure is not a visual rejection.
+const selected=JSON.parse(read("assets/example-photos/selected-sources.json"));
+for(const i of catalog.items.filter(i=>i.status==="registered")){
+ const rejected=selected.filter(s=>s.name===i.name&&s.visualRejected===true);
+ assert.ok(!rejected.some(s=>s.file===i.photo.sourceFile&&JSON.stringify(s.cropBox??null)===JSON.stringify(i.photo.cropBox??null)),"Visually rejected source/crop pair in active map: "+i.name);
+}
