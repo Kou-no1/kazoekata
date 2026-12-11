@@ -220,13 +220,32 @@ const server=http.createServer((req,res)=>{
    for(let i=1;i<10;i++){await page.locator(".choice").first().click();await page.locator("#next").click()}
    await page.locator(".result-score").waitFor();
    await page.goto(url+"#record");await page.locator(".recordrow").first().waitFor();assert.ok(await page.locator(".recordrow").count()>=1);
+   // Deterministic photo question, separate from the preceding normal ten-question run.
+   await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});
+   await page.locator('.quiz-photo-visual[data-quiz-ref="鉛筆"]').waitFor();
+   await page.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.parentElement.classList.contains("quiz-ref-loaded"));
+   assert.ok(await page.locator(".quiz-label-photo").isVisible());assert.ok((await page.locator(".quiz-photo-caption").innerText()).includes("数や 量"));
+   assert.equal(await page.locator(".quiz-object-link").count(),0);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"photo quiz overflow "+width);
+   await page.screenshot({path:path.join(target,width+"x"+height+"-photo-quiz.png"),fullPage:true});
+   const correctIndex=await page.evaluate(()=>{const s=window.KAZOEKATA_TEST.getSession(),q=s.questions[0];return q.choices.indexOf(q.correct)});
+   await page.locator('.choice[data-answer="'+correctIndex+'"]').click();await page.locator(".quiz-object-link").click();
+   await page.locator(".object-page").waitFor();await page.locator(".object-quiz-return").click();await page.locator("#next").waitFor();
+   assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.getSession().score),1);await page.reload();await page.locator("#next").waitFor();
+   await page.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.parentElement.classList.contains("quiz-ref-loaded"));
+   await page.locator("#next").click();await page.locator(".result-score").waitFor();
+   await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(2,[t.pools[2].find(q=>q.id==="r0")]);});
+   await page.locator(".question").waitFor();assert.equal(await page.locator(".quiz-ref-img").count(),0);
    await page.goto(url+"#sample");await page.locator(".sample-sheet").first().waitFor();assert.equal(await page.locator(".sample-sheet").count(),3);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"sample overflow "+width);
    if(width===1440){await page.emulateMedia({media:"print"});assert.equal(await page.locator(".sample-toolbar").isVisible(),false);const pdf=await page.pdf({path:path.join(target,"learning-pack-sample.pdf"),preferCSSPageSize:true,printBackground:true});assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,3,"A4 sample page count");await page.emulateMedia({media:"screen"})}
    await context.close();console.log("PASS "+width+"x"+height+" offline and layout");
   }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
-  await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallbackContext.close();
+  await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
+  await fallback.waitForFunction(()=>{const i=document.querySelector(".quiz-ref-img");return i?.complete&&i.naturalWidth===0});
+  assert.ok(await fallback.locator(".quiz-photo-fallback").isVisible());assert.ok(await fallback.locator(".quiz-label-fallback").isVisible());assert.equal(await fallback.locator(".quiz-ref-loaded").count(),0);await fallback.locator(".choice").first().click();await fallback.locator("#next").waitFor();
+  await fallbackContext.close();
   assert.deepEqual(errors,[],"browser exceptions");
  }finally{if(browser)await browser.close();server.close()}
 })().catch(error=>{console.error(error);process.exitCode=1});

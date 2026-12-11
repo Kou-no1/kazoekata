@@ -92,6 +92,16 @@ function runTests(make,check){
  r.go("#record");check(r.app.innerHTML.includes("87 / 87"),"discovery record");
  r.click({id:"resetRecord",dataset:{}});check(t.getDiscovery().scenes===0,"reset discoveries");
  check(make(store).w.KAZOEKATA_TEST.getDiscovery().scenes===0,"reset persisted");
+ const allQuizQuestions=t.pools.flat();check(Object.keys(t.quizPhotoRefs).length===62,"quiz photo map count");
+ for(const [id,name] of Object.entries(t.quizPhotoRefs)){
+  const q=allQuizQuestions.find(q=>q.id===id);check(q?.view==="counter"&&t.objects.get(name).includes(q.correct)&&t.quizPhoto(q)?.p.visualReview==="passed","validated quiz photo "+id);
+ }
+ for(const q of t.pools[2])check(!t.quizPhoto(q),"no misleading quantities on reading quiz "+q.id);
+ const photoRuntime=make(new Map()),pt=photoRuntime.w.KAZOEKATA_TEST,pq=pt.pools[1].find(q=>q.id==="b0");
+ pt.start(1,[pq]);photoRuntime.go("#play");check(photoRuntime.app.innerHTML.includes('data-quiz-ref="鉛筆"')&&photoRuntime.app.innerHTML.includes("画像の 出典")&&!photoRuntime.app.innerHTML.includes('class="minor quiz-object-link"'),"photo shown with credit before answer");
+ pt.choose(pt.getSession().questions[0].choices.indexOf(pq.correct));check(photoRuntime.app.innerHTML.includes('class="minor quiz-object-link"')&&pt.getSession().score===1,"photo feedback link");
+ photoRuntime.go("#object/"+encodeURIComponent("鉛筆")+"/"+encodeURIComponent("本"));check(photoRuntime.app.innerHTML.includes('class="minor object-quiz-return"'),"return from object to quiz");
+ photoRuntime.go("#play");check(pt.getSession().chosen===pq.correct&&photoRuntime.app.innerHTML.includes('id="next"'),"preserve answered state");
  r.go("#quiz");check(r.app.innerHTML.includes("level-action"),"level cards");
  t.start(1);r.go("#play");
  let q=t.getSession().questions[0];t.choose(q.choices.findIndex(a=>a!==q.correct));check(t.getSession().wrong.length===1,"wrong answer");
