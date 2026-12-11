@@ -21,6 +21,15 @@ const server=http.createServer((req,res)=>{
    const context=await browser.newContext({viewport:{width,height},reducedMotion:"reduce",hasTouch:width<=768});
    const page=await context.newPage();page.on("pageerror",e=>errors.push(e.message));
    await page.goto(url+"#home");await page.locator(".action-card").first().waitFor();
+   // Finish initial control before navigating among hash routes or starting a quiz.
+   // Exercise the same explicit recovery offered to the user if claim was missed.
+   await page.waitForFunction(async()=>{const reg=await navigator.serviceWorker.getRegistration();return !!navigator.serviceWorker.controller||reg?.active?.state==="activated";},undefined,{timeout:60000});
+   await page.waitForFunction(()=>!!navigator.serviceWorker.controller||(!document.querySelector("#pwaUpdate").hidden&&document.querySelector("#pwaUpdate").textContent==="ページを開き直す"));
+   if(await page.evaluate(()=>!navigator.serviceWorker.controller)){
+    await page.evaluate(()=>{document.querySelector(".pwa-panel").open=true;if(!navigator.serviceWorker.controller)document.querySelector("#pwaUpdate").click();});
+   }
+   await page.waitForFunction(()=>!!navigator.serviceWorker.controller,undefined,{timeout:60000});
+   await page.locator(".action-card").first().waitFor();
    await page.locator(".generated-art").first().waitFor({state:"attached"});
    await page.waitForFunction(()=>Array.from(document.querySelectorAll(".generated-art")).every(i=>i.complete&&i.naturalWidth===480&&i.parentElement.classList.contains("art-loaded")));
    await page.locator(".grade-button[data-grade='3']").click();

@@ -3162,9 +3162,11 @@
         "review": "開いた空の段ボール箱。全体と折り返し部分が明瞭か確認。",
         "sourceDescription": "Cardboard box. One of a series of common objects I photographed in the summer of 2005 to illustrate simple:Basic English picture wordlist . -- agr 21:08, 3 August 2005 (UTC)",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "開いた空の段ボール箱の全体、側面、折り返し部分が明瞭。一箱の形を理解しやすい。"
       }
     },
     {
@@ -3259,9 +3261,15 @@
         "review": "小麦粉の袋の候補。粉そのものと袋の境界が識別できる場合のみ採用。",
         "sourceDescription": "Closeup of the bag of flour",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "袋と作業台に広がる白い粉が同時に見える。袋の中身の例として使用し、重量や袋数を実測したものとはしない。包装表示・背景の手の写り込みを追加確認。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "袋の包装表示・商標と背景人物の写り込みの確認"
+        }
       }
     },
     {
@@ -5494,31 +5502,8 @@
       "counters": [
         "株"
       ],
-      "status": "registered",
-      "photo": {
-        "path": "assets/example-photos/object-82d7.webp",
-        "kind": "photo",
-        "author": "Mmaua1",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Okra_seedling.jpg",
-        "sourceFile": "File:Okra seedling.jpg",
-        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Okra_seedling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "masterWidth": 4160,
-        "masterHeight": 1872,
-        "originalSha256": "31b64df0e7c55744e0bde1928273e1d394331231da863a4fb1eb35a315995cef",
-        "width": 320,
-        "height": 144,
-        "sha256": "f736182683b1095b0ccfedb815a2a9ca4b34fc361c7af7d8a787e8cac485ea24",
-        "reviewedAt": "2026-12-11",
-        "downloadedAt": "2026-12-11",
-        "review": "鉢植えのオクラの苗。葉、茎、土と株元が小型表示で認識できるか確認。",
-        "sourceDescription": "Okra seedling in a pot",
-        "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
-        "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
-      },
+      "status": "pending",
+      "photo": null,
       "rejectedSources": [
         {
           "source": "https://commons.wikimedia.org/wiki/File:Seedling.jpg",
@@ -5944,9 +5929,11 @@
         "review": "トマト・きゅうり等のサラダ。皿の全輪郭と料理の一皿分が見えるか確認。",
         "sourceDescription": "Salad made of tomato cucumber olives and onion",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "一皿分のサラダと器の全周が明瞭。皿・器に盛った料理の一皿の例とする。"
       },
       "rejectedSources": [
         {
@@ -9569,9 +9556,15 @@
         "review": "1896年デザインのカップと受け皿。両方が見える一客の資料例として確認。",
         "sourceDescription": "Photo of cup and saucer, Dainty White design by Rowland Morris 1896",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "白いカップの取っ手、飲み口、受け皿の全体が明瞭で一客のまとまりを理解しやすい。歴史的デザインの資料例。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "陶磁器の意匠および資料画像の付随権利確認"
+        }
       },
       "rejectedSources": [
         {
@@ -11435,9 +11428,15 @@
         "review": "広島で撮影されたうどん。麺そのものと一人分の器が識別できるか確認。",
         "sourceDescription": "Udon noodles in a bowl in a restaurant in Hiroshima, Japan. September 2015.",
         "verification": "commons-api-and-reviewed-source",
-        "visualReview": "pending",
+        "visualReview": "passed",
         "selectionStatus": "source-reviewed",
-        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained"
+        "changes": "EXIF orientation, proportional resize, WebP conversion; attribution and original license retained",
+        "visualReviewedAt": "2026-12-11",
+        "visualReviewNotes": "うどんの麺と丼の外周が識別できる。一人前の提供例であり、量の基準ではない。背景の調味料の表示を追加確認。",
+        "additionalRightsReview": {
+          "status": "pending",
+          "reason": "背景に写る調味料容器・包装表示の付随権利確認"
+        }
       }
     },
     {

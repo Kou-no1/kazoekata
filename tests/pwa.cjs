@@ -35,7 +35,8 @@ async function runPwaTests(manifest,worker,exists,check,URLImpl){
  }
  check(fetches===0,"offline hits bypass network");
  for(const req of [{method:"POST",url:scope+"app.js"},{method:"GET",url:"https://elsewhere.test/app.js"},{method:"GET",url:"https://example.test/other/app.js"},{method:"GET",url:scope+"unknown"}])check(await dispatch("fetch",{request:req})===undefined,"unrelated request bypass");
- await dispatch("message",{data:{type:"other"}});check(skipped===0,"unknown message ignored");
+ await dispatch("message",{data:{type:"other"}});check(skipped===0&&claimed===1,"unknown message ignored");
+ await dispatch("message",{data:{type:"KAZOEKATA_CLAIM_CLIENTS"}});check(claimed===2&&skipped===0,"active worker can reclaim clients without forcing an update");
  await dispatch("message",{data:{type:"KAZOEKATA_ACTIVATE_UPDATE"}});check(skipped===1,"explicit update");
  names.get(active).delete(scope+"index.html");
  const fallback=await dispatch("fetch",{request:{method:"GET",url:scope,mode:"navigate"}});check(fallback.status===503,"evicted cache and offline fallback");

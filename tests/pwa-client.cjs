@@ -1,0 +1,32 @@
+/* Deterministic client-state tests; independent of browser scheduling. */
+const fs=require("node:fs"),path=require("node:path"),assert=require("node:assert/strict");
+const source=fs.readFileSync(path.join(__dirname,"..","pwa.js"),"utf8");
+async function exercise(initialController){
+ const eventTarget=()=>{const handlers={};return {addEventListener:(n,f)=>{(handlers[n]??=[]).push(f)},emit:(n,v)=>{for(const f of handlers[n]||[])f(v)}}};
+ const nodes=Object.fromEntries(["pwaStatus","offlineNotice","pwaInstall","pwaUpdate"].map(id=>[id,{hidden:true,textContent:"",...eventTarget()}]));
+ const document={querySelector:s=>nodes[s.slice(1)]},win={isSecureContext:true,...eventTarget()};
+ let reloads=0;const location={protocol:"https:",reload:()=>reloads++};
+ const messages=[],active={state:"activated",postMessage:m=>messages.push(m.type),...eventTarget()};
+ const waiting={state:"installed",postMessage:m=>messages.push(m.type),...eventTarget()};
+ const reg={active,waiting:initialController?waiting:null,installing:null,...eventTarget()};
+ const sw={controller:initialController?active:null,register:async()=>reg,ready:Promise.resolve(reg),...eventTarget()};
+ const navigator={onLine:true,serviceWorker:sw};
+ new Function("document","window","location","navigator",source)(document,win,location,navigator);
+ await Promise.resolve();await Promise.resolve();await Promise.resolve();
+ return {nodes,sw,reg,active,win,navigator,messages,reloads:()=>reloads};
+}
+async function run(){
+ let count=0;const check=(value,label)=>{assert.ok(value,label);count++};
+ const a=await exercise(false),button=a.nodes.pwaUpdate;
+ check(a.messages.join()==="KAZOEKATA_CLAIM_CLIENTS","request re-claim once");
+ check(button.hidden===false&&button.textContent==="ページを開き直す","manual recovery available");
+ check(a.reloads()===0,"no unsolicited reload");
+ a.navigator.onLine=false;a.win.emit("offline");check(button.hidden,"no recovery reload offline");button.emit("click");check(a.reloads()===0,"offline click ignored");
+ a.navigator.onLine=true;a.win.emit("online");check(a.messages.length===1&&!button.hidden,"no duplicate claim");
+ button.emit("click");check(a.reloads()===1,"explicit recovery reload");
+ a.sw.controller=a.active;a.sw.emit("controllerchange");check(button.hidden&&a.nodes.pwaStatus.textContent.includes("準備ができました"),"ready only after actual controller");
+ check(a.reloads()===1,"claim does not reload");
+ const b=await exercise(true);check(b.nodes.pwaUpdate.textContent==="新しい版に更新"&&!b.nodes.pwaUpdate.hidden,"existing update available");b.nodes.pwaUpdate.emit("click");check(b.messages.join()==="KAZOEKATA_ACTIVATE_UPDATE"&&b.reloads()===0,"explicit update request");b.sw.emit("controllerchange");check(b.reloads()===1,"explicit update reloads after controllerchange");
+ console.log(count+" PWA client checks passed");
+}
+run().catch(error=>{console.error(error);process.exitCode=1});

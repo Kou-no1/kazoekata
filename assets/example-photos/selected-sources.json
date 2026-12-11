@@ -4605,12 +4605,14 @@
     "kind": "photo",
     "licenseHint": "CC BY 4.0",
     "authorHint": "Mmaua1",
-    "reviewStatus": "source-reviewed",
+    "reviewStatus": "blocked",
     "reviewedAt": "2026-12-11",
     "visualReview": "pending",
     "strictMetadata": true,
     "sourcePage": "https://commons.wikimedia.org/wiki/File:Okra_seedling.jpg",
-    "selectionEvidence": "individual-source-page; image not yet visually checked"
+    "selectionEvidence": "individual-source-page; image not yet visually checked",
+    "blockedReason": "土と葉・茎は見えるが、複数の苗が画面に入り株元が重なり、一株として数える対象が明瞭でない。",
+    "blockedAt": "2026-12-11"
   },
   {
     "name": "麺料理",
