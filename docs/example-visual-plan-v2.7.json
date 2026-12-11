@@ -978,9 +978,12 @@
       "counters": [
         "泊"
       ],
-      "proposedMedium": "original-scene-illustration",
-      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
-      "status": "planning-only"
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration"
     },
     {
       "id": "object-5bbf-6cca",
@@ -988,9 +991,12 @@
       "counters": [
         "泊"
       ],
-      "proposedMedium": "original-scene-illustration",
-      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
-      "status": "planning-only"
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration"
     },
     {
       "id": "object-96fb-8a71-306e-4f1a-8a71",
@@ -1008,9 +1014,12 @@
       "counters": [
         "こま"
       ],
-      "proposedMedium": "original-scene-illustration",
-      "method": "架空の人物と生活場面のオリジナルイラストを作り、実在児童や個人情報は使用しない。人数が正答に関わる場合は検証済みの要素を個別配置する。",
-      "status": "planning-only"
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration"
     },
     {
       "id": "object-907a-4f53",
@@ -1294,6 +1303,238 @@
       "status": "implemented-awaiting-browser-qa",
       "implementation": "example-diagrams.js",
       "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-5c55-793a-54c1",
+      "name": "展示品",
+      "counters": [
+        "点"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-5546-54c1",
+      "name": "商品",
+      "counters": [
+        "点",
+        "品"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-56f2-7881-306e-5bfe-5c40",
+      "name": "囲碁の対局",
+      "counters": [
+        "番",
+        "局"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-5c06-68cb-306e-5bfe-5c40",
+      "name": "将棋の対局",
+      "counters": [
+        "局"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-76f8-64b2-306e-53d6-7d44",
+      "name": "相撲の取組",
+      "counters": [
+        "番"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-822a-7a7a-4fbf",
+      "name": "航空便",
+      "counters": [
+        "便"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-5b9a-671f-4fbf",
+      "name": "定期便",
+      "counters": [
+        "便"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-30d0-30b9-306e-4fbf",
+      "name": "バスの便",
+      "counters": [
+        "便"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-30d5-30a3-30eb-30e0-306e-753b-9762",
+      "name": "フィルムの画面",
+      "counters": [
+        "こま"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram"
+    },
+    {
+      "id": "object-6b4c",
+      "name": "歌",
+      "counters": [
+        "曲"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples"
+    },
+    {
+      "id": "object-97f3-697d",
+      "name": "音楽",
+      "counters": [
+        "曲"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples"
+    },
+    {
+      "id": "object-697d-66f2",
+      "name": "楽曲",
+      "counters": [
+        "曲"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples"
+    },
+    {
+      "id": "object-30a2-30cb-30e1-306e-30a8-30d4-30bd-30fc-30c9",
+      "name": "アニメのエピソード",
+      "counters": [
+        "話"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples"
+    },
+    {
+      "id": "object-4f5c-54c1",
+      "name": "作品",
+      "counters": [
+        "作",
+        "点"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples"
+    },
+    {
+      "id": "object-66f8-7269",
+      "name": "書物",
+      "counters": [
+        "部",
+        "巻"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples"
+    },
+    {
+      "id": "object-6f2b-753b-306e-5dfb",
+      "name": "漫画の巻",
+      "counters": [
+        "巻"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples"
+    },
+    {
+      "id": "object-5168-96c6",
+      "name": "全集",
+      "counters": [
+        "巻"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples"
+    },
+    {
+      "id": "object-9280-884c",
+      "name": "銀行",
+      "counters": [
+        "行（銀行）"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples"
+    },
+    {
+      "id": "object-5730-65b9-9280-884c",
+      "name": "地方銀行",
+      "counters": [
+        "行（銀行）"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "implemented-awaiting-browser-qa",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples"
     }
   ]
 }

@@ -465,7 +465,8 @@ const T={
     "layout": "comic",
     "title": "漫画の 1コマ",
     "note": "漫画の枠一つ分を1コマと数えるよ。このオリジナルのコマは、たねが芽を出した場面だよ。"
-  }
+  },
+ "歌":{"short":"2曲","layout":"music","title":"歌を 2曲","cards":[{"heading":"朝のうた","lines":["1曲目"]},{"heading":"雨のうた","lines":["2曲目"]}],"note":"歌の題名を並べた架空の例だよ。違う歌を2曲と数えるよ。歌詞や音源ではないよ。"}, "音楽":{"short":"2曲","layout":"music","title":"音楽の リスト","cards":[{"heading":"風のメロディー","lines":["1曲目"]},{"heading":"森のリズム","lines":["2曲目"]}],"note":"架空の曲名が2つあるよ。音楽作品を1曲、2曲と数える例だよ。"}, "楽曲":{"short":"2曲","layout":"music","title":"楽曲の れい","cards":[{"heading":"星のひかり","lines":["作品A"]},{"heading":"小さな川","lines":["作品B"]}],"note":"別々の楽曲を2曲と数えるよ。架空の題名で音源はないよ。"}, "アニメのエピソード":{"short":"2話","layout":"story","title":"お話の つづき","cards":[{"heading":"第1話","lines":["たねを まく"]},{"heading":"第2話","lines":["芽が 出る"]}],"note":"架空のアニメのエピソードが2つある例。物語の区切りを2話と数えるよ。"}, "作品":{"short":"2作","layout":"story","title":"別々の 作品","cards":[{"heading":"森の物語","lines":["作品A"]},{"heading":"海の物語","lines":["作品B"]}],"note":"架空の物語作品が2つある例。2作と数えるよ。展示された作品を数えるときは2点ともいうよ。"}, "書物":{"short":"2部","layout":"copies","title":"同じ 書物を 2部","cards":[{"heading":"まちの観察記録","lines":["同じ内容の書物"]},{"heading":"まちの観察記録","lines":["同じ内容の書物"]}],"note":"同じ書物の一そろいが2部ある例だよ。巻に分かれた書物では巻数を数えることもあるよ。"}, "漫画の巻":{"short":"2巻","layout":"volumes","title":"漫画の シリーズ","cards":[{"heading":"第1巻","lines":["はじまり"]},{"heading":"第2巻","lines":["ぼうけん"]}],"note":"架空の漫画シリーズの第1巻と第2巻だよ。合わせて2巻。中の話数とは別だよ。"}, "全集":{"short":"2巻","layout":"volumes","title":"全集の 巻数","cards":[{"heading":"第1巻","lines":["春と夏の作品"]},{"heading":"第2巻","lines":["秋と冬の作品"]}],"note":"作品をまとめた架空の全集が全2巻ある例だよ。収録作品の数とは別だよ。"}, "銀行":{"short":"2行","layout":"copies","title":"銀行の 組織","cards":[{"heading":"A銀行","lines":["組織A"]},{"heading":"B銀行","lines":["組織B"]}],"note":"架空の別々の銀行組織が2つある例。業務上は2行（にこう）というよ。支店の数とは別だよ。"}, "地方銀行":{"short":"2行","layout":"copies","title":"地方銀行の れい","cards":[{"heading":"A地方銀行","lines":["組織A"]},{"heading":"B地方銀行","lines":["組織B"]}],"note":"別々の架空の地方銀行を2行（にこう）と数える例。文の2行（にぎょう）とは読み方がちがうよ。"}
 };
 
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -478,7 +479,7 @@ function render(name,large=false){
  else if(d.layout==="lines"||d.layout==="questions"||d.layout==="poem")body='<span class="text-example-lines">'+d.lines.map((x,i)=>'<span class="text-example-line">'+((d.layout==="lines"||d.layout==="questions")?'<span class="text-example-index">'+(i+1)+'</span>':'')+'<span class="text-example-line-content">'+esc(x)+'</span>'+(d.mora?'<span class="text-example-mora">'+d.mora[i]+'</span>':'')+'</span>').join("")+'</span>';
  else if(d.layout==="comic")body='<span class="text-example-comic-frame"><span class="text-example-comic-speech">めが 出た！</span><span class="text-example-comic-plant" aria-hidden="true"><span></span><i></i><b></b></span></span>';
  else body='<span class="text-example-sheets">'+d.cards.map((c,i)=>'<span class="text-example-sheet"><strong>'+esc(c.heading)+'</strong>'+c.lines.map(x=>'<span>'+esc(x)+'</span>').join("")+'</span>').join("")+'</span>';
- return '<span class="text-example-visual text-example-'+d.layout+'"><strong class="text-example-title">'+esc(d.title)+'</strong>'+body+'<span class="text-example-value">'+esc(d.short)+'</span></span>';
+ return '<span class="text-example-visual text-example-layout-'+d.layout+'"><strong class="text-example-title">'+esc(d.title)+'</strong>'+body+'<span class="text-example-value">'+esc(d.short)+'</span></span>';
 }
 window.EXAMPLE_TEXTS=T;window.exampleText=render;
 })();

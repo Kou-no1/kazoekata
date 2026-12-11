@@ -230,7 +230,7 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .text-example-index,.text-example-mora{flex:0 0 auto;font-size:.75em;font-weight:750;color:#394b5a}
 .text-example-glyphs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
 .text-example-glyph{display:grid;place-items:center;aspect-ratio:1;border:1px solid #a89b86;background:#fffdf6;border-radius:4px;font-size:clamp(22px,7vw,32px);font-weight:700}
-.text-example-poem .text-example-line{border:0;padding:1px 0}
+.text-example-layout-poem .text-example-line{border:0;padding:1px 0}
 .text-example-comic-frame{position:relative;display:block;height:100px;overflow:hidden;border:2px solid #253e57;background:#e5edf4;border-radius:3px}
 .text-example-comic-frame::after{content:"";position:absolute;inset:auto 0 0;height:18px;background:#bea681}
 .text-example-comic-speech{position:absolute;top:8px;right:7px;background:#fffdf6;border:1px solid #253e57;border-radius:12px;padding:3px 6px;font-size:12px;font-weight:700}
@@ -240,3 +240,13 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .text-example-comic-plant>i{top:20px;right:2px;width:23px;height:13px;transform:scaleX(-1) rotate(-12deg)}
 .text-example-comic-plant>b{top:-2px;left:-5px;width:13px;height:13px}
 .text-example-note{overflow-wrap:anywhere}
+
+/* Distinct media-layout variants and unclipped quantitative diagrams. */
+.object-thumb-diagram.object-thumb-large{height:auto;min-height:190px;overflow:visible;padding:4px;align-self:stretch}
+.diagram-cell{white-space:pre-line}
+.diagram-film-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;padding:5px 4px;background:#253e57;border-block:5px dotted #dce5ec;border-radius:4px}
+.diagram-film-frame{position:relative;display:block;height:55px;background:#fffdf6;border-radius:2px;overflow:hidden}
+.diagram-film-frame small{position:absolute;bottom:0;left:0;right:0;font-weight:700;text-align:center}
+.diagram-film-ball{position:absolute;width:12px;height:12px;top:12px;left:calc(8% + var(--position)*14%);border-radius:50%;background:#c06b42;border:1px solid #253e57}
+.text-example-layout-music .text-example-sheet>strong::before{content:"♫ ";color:#253e57}
+.text-example-layout-volumes .text-example-sheet{border-left:5px solid #536d84;min-height:64px;justify-content:center}
