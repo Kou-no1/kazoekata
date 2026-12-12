@@ -154,6 +154,9 @@ async function controlWorker(page){
    const cAnswer=await page.evaluate(()=>window.KAZOEKATA_TEST.getClassify().questions[0].group);await page.locator('[data-classify-answer="'+cAnswer+'"]').click();await page.locator(".classify-feedback").waitFor();await fit(page,width+" offline classification");
    await page.goto(url+"#reading-practice/"+encodeURIComponent("本")+"/3/listen");await page.locator("#practiceShowText").click();await page.locator(".practice-reading").waitFor();await page.locator("#practiceHint").click();assert.equal(await page.locator(".practice-eliminated:disabled").count(),1);await fit(page,width+" offline listening fallback and hint");
    assert.deepEqual(await savedLearning(page),scaffoldRecords,"offline new activities leave records untouched");
+   const mediaRecords=await savedLearning(page);await page.goto(url+"#object/"+encodeURIComponent("ブドウの実"));await page.locator('[data-object-medium="art"]').click();await page.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/grapeSingle.webp"]')?.naturalWidth===480);await fit(page,width+" offline illustration alternative");
+   await page.goto(url+"#access");await page.locator('[data-access-option="contrast"]').click();await page.reload();await page.locator('[data-access-option="contrast"][aria-pressed="true"]').waitFor();await fit(page,width+" offline display settings");await page.locator("#resetAccess").click();
+   assert.deepEqual(await savedLearning(page),mediaRecords,"offline media and display settings preserve records");
    // Deterministic single-question attempts isolate persistence and do not depend on random quiz selection.
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")])});
    await page.locator(".choice").first().waitFor();await touch(page,".choice",width+" quiz");

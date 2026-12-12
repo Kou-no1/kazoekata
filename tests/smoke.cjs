@@ -845,5 +845,40 @@ function runPhases78to80(make,check){
  r.go("#reading-practice/本/3/listen/extra");check(!t.getLabPractice(),"79 rejects extra route");
  check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"78-80 all activities read-only and active quiz preserved");
 }
+
+function runPhase81to82(make,check){
+ const store=new Map([["kazoekata-record-v1",JSON.stringify([{level:1,total:3,score:2,date:"2026-12-12T02:00:00.000Z",retry:false}])],["kazoekata-review-v1",JSON.stringify({version:1,pending:{1:["b0"],2:["r1"],3:[]},latest:null})],["unrelated","keep"]]);
+ const r=make(store),t=r.w.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]]);r.go("#play");
+ const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
+ check(Object.keys(t.objectIllustrationInfo).length===14,"81 fourteen exact-object alternatives");
+ for(const [name,info] of Object.entries(t.objectIllustrationInfo)){
+  check(t.objects.has(name)&&r.w.counterArt(info.id,name).includes("assets/illustrations/"+info.id+".webp"),"81 existing object and registered art "+name);
+  r.go("#object/"+encodeURIComponent(name));
+  check(t.getObjectMedia()==="photo"&&r.app.innerHTML.includes(info.id+".webp")&&r.app.innerHTML.includes("イラストの 内容"),"81 exact generated illustration alternative "+name);
+  if(t.photos[name]){
+   check(r.app.innerHTML.includes('class="object-photo"')&&r.app.innerHTML.includes("object-photo-alternate"),"81 photos preferred with alternate "+name);
+   r.click({dataset:{objectMedium:"art"}});
+   check(t.getObjectMedia()==="art"&&!r.app.innerHTML.includes('class="object-photo"')&&r.app.innerHTML.includes("生成イラストの れい"),"81 explicit art choice "+name);
+   r.click({dataset:{objectMedium:"photo"}});
+   check(t.getObjectMedia()==="photo"&&r.app.innerHTML.includes('class="object-photo"'),"81 restore source image "+name);
+  }
+  r.go("#book");check(t.getObjectMedia()==="photo","81 route departure resets display "+name);
+ }
+ r.go("#object/"+encodeURIComponent("図鑑"));check(!r.app.innerHTML.includes("object-media-switch")&&!r.app.innerHTML.includes("books.webp"),"81 do not reuse generic book for encyclopedia");
+ r.go("#object/"+encodeURIComponent("バナナ"));check(r.app.innerHTML.includes("房から分けたバナナ1本の例"),"81 context-specific banana example");
+ check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"81 media browsing is read-only");
+ r.go("#home");check(r.app.innerHTML.includes('href="#access"'),"82 settings reachable");
+ r.go("#access");check(Object.values(t.getAccess()).every(v=>!v)&&(r.app.innerHTML.match(/class="access-option"/g)||[]).length===3,"82 default independent settings");
+ const key="kazoekata-access-v1";
+ for(const field of ["large","contrast","motion"]){r.click({dataset:{accessOption:field}});check(t.getAccess()[field]&&JSON.parse(store.get(key))[field],"82 explicit setting "+field)}
+ const retained=make(store);check(Object.values(retained.w.KAZOEKATA_TEST.getAccess()).every(Boolean),"82 settings restored");
+ r.click({dataset:{accessOption:"bad"}});check(Object.keys(t.getAccess()).length===3,"82 invalid option ignored");
+ r.go("#play");r.click({dataset:{accessOption:"large"}});check(t.getAccess().large,"82 stale settings control ignored");
+ r.go("#reading/counter/"+encodeURIComponent("本")+"/3");check(r.app.innerHTML.includes('data-stop-speech="true"'),"82 reading stop button");
+ r.go("#reading-practice/"+encodeURIComponent("本")+"/3/listen");check(r.app.innerHTML.includes('data-stop-speech="true"'),"82 listening stop button");r.click({dataset:{stopSpeech:"true"}});
+ check(JSON.stringify(t.getSession())===active&&JSON.parse(before).every(([k,v])=>store.get(k)===v),"82 settings and speech controls preserve old records");
+ r.go("#access");r.click({id:"resetAccess",dataset:{}});check(Object.values(t.getAccess()).every(v=>!v)&&JSON.parse(before).every(([k,v])=>store.get(k)===v),"82 reset display only");
+ const malformed=make(new Map([[key,'{"large":"true","contrast":1,"motion":true}']]));check(JSON.stringify(malformed.w.KAZOEKATA_TEST.getAccess())==='{"large":false,"contrast":false,"motion":true}',"82 strict preference parsing");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);console.log(count+" regression checks passed");

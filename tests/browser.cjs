@@ -714,6 +714,38 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS Phase 78–80 classification, listening and hints "+width);
    }finally{await context.close()}
   }
+  // Phase 81–82: media and independent display preferences.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#object/"+encodeURIComponent("バナナ"));await p.locator(".object-media-switch").waitFor();
+    await p.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.parentElement.classList.contains("photo-loaded"));
+    const baseline=await learningSnapshot(p);
+    await p.locator('[data-object-medium="art"]').click();await p.locator(".object-thumb-illustration").waitFor();
+    assert.equal(await p.locator(".object-page .object-photo").count(),0);await p.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/banana.webp"]')?.naturalWidth===480);
+    await p.locator('[data-object-medium="photo"]').click();await p.locator(".object-page .object-photo").waitFor();
+    assert.deepEqual(await learningSnapshot(p),baseline,"media switch is read-only");
+    await p.route("**/assets/example-photos/*.webp",route=>route.abort());
+    await p.goto(url+"#object/"+encodeURIComponent("魚"));await p.locator(".object-photo-alternate").waitFor();
+    await p.waitForFunction(()=>document.querySelector('.object-page .object-photo-alternate .generated-art')?.naturalWidth===480);
+    assert.ok(await p.locator(".object-photo-alternate").isVisible());
+    await p.goto(url+"#access");await p.locator('[data-access-option="large"]').click();
+    await p.locator('[data-access-option="contrast"]').click();await p.locator('[data-access-option="motion"]').click();
+    assert.equal(await p.evaluate(()=>getComputedStyle(document.documentElement).fontSize),"18px");
+    assert.equal(await p.evaluate(()=>document.documentElement.getAttribute("data-access-contrast")),"true");
+    await p.reload();await p.locator('[data-access-option="large"][aria-pressed="true"]').waitFor();
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"settings overflow "+width);
+    await p.goto(url+"#reading-practice/"+encodeURIComponent("本")+"/3/listen");await p.locator(".speech-stop").waitFor();await p.locator(".speech-stop").click();
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"large text listening overflow "+width);
+    await p.goto(url+"#home");await p.locator(".access-link").first().waitFor();await p.locator("#skipToContent").focus();await p.keyboard.press("Enter");
+    assert.equal(await p.evaluate(()=>document.activeElement.id),"app","keyboard skip focuses content");
+    await p.goto(url+"#access");await p.locator("#resetAccess").click();
+    assert.equal(await p.evaluate(()=>getComputedStyle(document.documentElement).fontSize),"16px");
+    const after=await learningSnapshot(p);delete after.storage["kazoekata-access-v1"];assert.deepEqual(after,baseline,"settings change only display preference");
+    console.log("PASS Phase 81–82 media and accessibility "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
