@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "3.0.0-rc.3",
+  "release": "3.0.0-rc.4",
   "checkedAt": "2026-12-12",
   "candidateTests": "CI must be checked against exact head commit; no automatic official approval",
   "manualChecks": [

@@ -5,9 +5,9 @@ permalink: /production-manifest.json
 {% raw %}{
   "schemaVersion": 1,
   "releaseKind": "reviewed-media-subset",
-  "version": "3.0.0-rc3-prod1-f4f2ecf1b017",
-  "sourceVersion": "3.0.0-rc.3",
-  "sourceSha": "f4f2ecf1b01783045416566184840988f35365f24d56b11fa4c9356d7d5c990e",
+  "version": "3.0.0-rc4-prod1-9952604936a6",
+  "sourceVersion": "3.0.0-rc.4",
+  "sourceSha": "9952604936a64cc1dd84717cfaf290f2ba5f8d170ba88a994facd23f50d3086b",
   "counts": {
     "counters": 148,
     "usages": 591,
@@ -748,8 +748,8 @@ permalink: /production-manifest.json
   "files": [
     {
       "path": "app.js",
-      "bytes": 154752,
-      "sha256": "8d26beaf2c8f70adbcd62b5695b874795e7b6ae485ad5b07816c0f0facf7de39"
+      "bytes": 160925,
+      "sha256": "c047595653b4f1fb3d673f21b3f28e5a40102fe098ac9ea46bc1d7872a3f6d09"
     },
     {
       "path": "assets/example-photos/object-3042-3081.webp",
@@ -1923,8 +1923,8 @@ permalink: /production-manifest.json
     },
     {
       "path": "index.html",
-      "bytes": 2984,
-      "sha256": "1cf8833239d179601068d3fbf06788b0d37c5d9b27684334bd9f89e9bc03a48f"
+      "bytes": 3161,
+      "sha256": "876a680a8b8ef80ff7ae4e2e331a07d9cd4f1c6b421a1be07b8acad7323f582a"
     },
     {
       "path": "manifest.webmanifest",
@@ -1943,13 +1943,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "style.css",
-      "bytes": 87350,
-      "sha256": "6e0194d82df309ef6762ca5801bdc92073c255634b87c36cb691c54614b7e478"
+      "bytes": 90713,
+      "sha256": "ad60af5cf8edeac4667ed1794ecf2e4e52a2343eb56cb49641697903edc08bce"
     },
     {
       "path": "sw.js",
       "bytes": 13621,
-      "sha256": "873103bfe8702b157c45e2f4881067c96ba74073c42acdddf056be835a2593f0"
+      "sha256": "96717e162b759b1b7847307e06d6ba2d512f06405c36367154c43b70135357fe"
     }
   ],
   "note": "This artifact includes only the existing reviewed-media subset. The full catalog, pending reviews and full-coverage release gate remain unchanged in the source repository."
