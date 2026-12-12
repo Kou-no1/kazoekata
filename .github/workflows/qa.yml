@@ -4,6 +4,7 @@ on:
     branches:
       - main
       - rebuild/master-v2.3-kazoekata
+      - rebuild/example-photo-cards
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,9 +21,21 @@ jobs:
         with:
           node-version: '22'
       - run: npm test
+      - run: npm run test:production
+      - run: npm run pages:check
+      - name: Build the exact branch-based GitHub Pages output
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - run: npm run pages:output-check
       - run: npm install --ignore-scripts --no-audit --no-fund --package-lock=false
       - run: npx playwright install --with-deps chromium
       - run: npm run test:browser
+      - name: Verify the published package in Chromium
+        run: npm run test:production-browser
+        env:
+          TEST_SITE_ROOT: _site
       - uses: actions/upload-artifact@v4
         if: always()
         with:

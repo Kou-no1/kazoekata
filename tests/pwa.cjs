@@ -5,10 +5,10 @@ const manifest=JSON.parse(read("manifest.webmanifest")),worker=read("sw.js"),exi
 async function runPwaTests(manifest,worker,exists,check,URLImpl){
  const scope="https://example.test/kazoekata/",old="kazoekata-shell-/kazoekata/-2.3.0",unrelated="kazoekata-shell-/other-app/-1";
  const names=new Map([[old,new Map()],[unrelated,new Map()]]);
- let failInstall=false,networkFail=false,claimed=0,skipped=0,fetches=0;
+ let failInstall=false,networkFail=false,claimed=0,skipped=0,fetches=0,failAt=0,batches=[];
  const handlers={};
  const self={registration:{scope},clients:{claim:async()=>{claimed++}},skipWaiting:async()=>{skipped++},addEventListener:(type,fn)=>{handlers[type]=fn}};
- const caches={open:async name=>{if(!names.has(name))names.set(name,new Map());const cache=names.get(name);return{addAll:async reqs=>{if(failInstall)throw Error("unavailable");for(const req of reqs)cache.set(req.url,{url:req.url,from:"cache"})},match:async key=>cache.get(key)}},keys:async()=>[...names.keys()],delete:async key=>names.delete(key)};
+ const caches={open:async name=>{if(!names.has(name))names.set(name,new Map());const cache=names.get(name);return{addAll:async reqs=>{batches.push(reqs.length);if(failInstall||failAt===batches.length)throw Error("unavailable");for(const req of reqs)cache.set(req.url,{url:req.url,from:"cache"})},match:async key=>cache.get(key)}},keys:async()=>[...names.keys()],delete:async key=>names.delete(key)};
  const request=function(url,opts){this.url=url;Object.assign(this,opts)};
  const response=function(body,opts){this.body=body;Object.assign(this,opts)};
  const network=async req=>{fetches++;if(networkFail)throw Error("offline");return{url:req.url,from:"network"}};
@@ -17,11 +17,14 @@ async function runPwaTests(manifest,worker,exists,check,URLImpl){
  check(manifest.scope==="./"&&manifest.start_url==="./#home","relative manifest scope");
  check(manifest.display==="standalone","standalone");
  for(const icon of manifest.icons)check(exists(icon.src),"icon "+icon.src);
- const required=["index.html","style.css","data.js","questions.js","illustrations.js","app.js","pwa.js","manifest.webmanifest","favicon.svg","icons/icon-192.png","icons/icon-512.png",...JSON.parse(worker.match(/const GENERATED_SHELL=(\[[^\n]*\]);/)?.[1]||"[]")];
+ const required=["index.html","style.css","data.js","questions.js","illustrations.js","example-photos.js","example-diagrams.js","example-texts.js","app.js","pwa.js","manifest.webmanifest","favicon.svg","icons/icon-192.png","icons/icon-512.png",...JSON.parse(worker.match(/const GENERATED_SHELL=(\[[^\n]*\]);/)?.[1]||"[]"),...JSON.parse(worker.match(/const PHOTO_SHELL=(\[[^\n]*\]);/)?.[1]||"[]")];
  for(const p of required)check(exists(p),"asset "+p);
  failInstall=true;let rejected=false;try{await dispatch("install")}catch{rejected=true}
  check(rejected&&names.has(old)&&names.has(unrelated)&&names.size===2,"failed installation preserves existing caches");
- failInstall=false;await dispatch("install");
+ failInstall=false;batches=[];failAt=2;rejected=false;try{await dispatch("install")}catch{rejected=true}
+ check(rejected&&batches.length===2&&names.has(old)&&names.has(unrelated)&&names.size===2,"partial installation preserves previous cache");
+ failAt=0;batches=[];await dispatch("install");
+ check(batches.length>1&&batches.every(n=>n>0&&n<=24)&&batches.reduce((a,b)=>a+b,0)===required.length,"bounded cache batches include every asset");
  const active=[...names.keys()].find(k=>k!==old&&k!==unrelated);
  check(!!active&&names.get(active).size===required.length,"all assets cached");
  check(skipped===0,"no automatic update");await dispatch("activate");
@@ -32,7 +35,8 @@ async function runPwaTests(manifest,worker,exists,check,URLImpl){
  }
  check(fetches===0,"offline hits bypass network");
  for(const req of [{method:"POST",url:scope+"app.js"},{method:"GET",url:"https://elsewhere.test/app.js"},{method:"GET",url:"https://example.test/other/app.js"},{method:"GET",url:scope+"unknown"}])check(await dispatch("fetch",{request:req})===undefined,"unrelated request bypass");
- await dispatch("message",{data:{type:"other"}});check(skipped===0,"unknown message ignored");
+ await dispatch("message",{data:{type:"other"}});check(skipped===0&&claimed===1,"unknown message ignored");
+ await dispatch("message",{data:{type:"KAZOEKATA_CLAIM_CLIENTS"}});check(claimed===2&&skipped===0,"active worker can reclaim clients without forcing an update");
  await dispatch("message",{data:{type:"KAZOEKATA_ACTIVATE_UPDATE"}});check(skipped===1,"explicit update");
  names.get(active).delete(scope+"index.html");
  const fallback=await dispatch("fetch",{request:{method:"GET",url:scope,mode:"navigate"}});check(fallback.status===503,"evicted cache and offline fallback");

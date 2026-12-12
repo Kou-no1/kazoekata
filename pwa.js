@@ -2,7 +2,8 @@
 (()=>{
 "use strict";
 const status=document.querySelector("#pwaStatus"),offline=document.querySelector("#offlineNotice"),install=document.querySelector("#pwaInstall"),update=document.querySelector("#pwaUpdate");
-let registration=null,installPrompt=null,requestedUpdate=false;
+let registration=null,installPrompt=null,requestedUpdate=false,lastClaimWorker=null;
+const tracked=new WeakSet();
 const setStatus=text=>{status.textContent=text};
 const network=()=>{offline.hidden=navigator.onLine!==false};
 network();
@@ -19,22 +20,46 @@ if(!("serviceWorker" in navigator)||!window.isSecureContext||!["http:","https:"]
 }
 const sw=navigator.serviceWorker;
 function refresh(){
-  update.hidden=!(registration?.waiting&&sw.controller);
-  if(!update.hidden)setStatus("新しい版があります。学習の区切りで更新できます。");
-  else if(sw.controller)setStatus("オフライン利用の準備ができました。音声は端末の機能に依存します。");
-  else setStatus("オフライン利用の準備中です。初回は通信が必要です。");
+  if(requestedUpdate)return;
+  update.hidden=true;update.disabled=false;update.textContent="新しい版に更新";
+  if(registration?.waiting&&sw.controller){
+    update.hidden=false;setStatus("新しい版があります。学習の区切りで更新できます。");return;
+  }
+  if(sw.controller){setStatus("オフライン利用の準備ができました。音声は端末の機能に依存します。");return;}
+  const active=registration?.active;
+  if(active?.state==="activated"){
+    // Activation may finish while the first page is navigating. Ask the active
+    // worker to claim again, without skipping a waiting version or reloading.
+    if(lastClaimWorker!==active){
+      lastClaimWorker=active;
+      try{active.postMessage({type:"KAZOEKATA_CLAIM_CLIENTS"})}catch(error){/* manual recovery remains available */}
+    }
+    update.textContent="ページを開き直す";
+    update.hidden=navigator.onLine===false;
+    setStatus("教材の保存が完了しました。学習の区切りでオンラインのままページを開き直すと、オフライン利用の準備を完了できます。");
+    return;
+  }
+  setStatus("オフライン利用の準備中です。初回は通信が必要です。");
 }
 function track(worker){
-  if(worker)worker.addEventListener("statechange",()=>{if(worker.state==="redundant"&&!sw.controller)setStatus("オフライン保存できませんでした。オンラインで再度開いてください。");else refresh()});
+  if(!worker||tracked.has(worker))return;
+  tracked.add(worker);
+  worker.addEventListener("statechange",()=>{
+    if(worker.state==="redundant"&&!sw.controller&&!registration?.active){update.hidden=true;setStatus("オフライン保存できませんでした。オンラインで再度開いてください。");}
+    else refresh();
+  });
 }
 sw.addEventListener("controllerchange",()=>{if(requestedUpdate){location.reload();return}refresh()});
+window.addEventListener("online",refresh);window.addEventListener("offline",refresh);
 update.addEventListener("click",()=>{
-  if(!registration?.waiting)return;
-  requestedUpdate=true;update.disabled=true;setStatus("更新しています…");
-  registration.waiting.postMessage({type:"KAZOEKATA_ACTIVATE_UPDATE"});
+  if(registration?.waiting&&sw.controller){
+    requestedUpdate=true;update.disabled=true;setStatus("更新しています…");
+    registration.waiting.postMessage({type:"KAZOEKATA_ACTIVATE_UPDATE"});return;
+  }
+  if(!sw.controller&&registration?.active?.state==="activated"&&navigator.onLine!==false)location.reload();
 });
 sw.register("./sw.js",{scope:"./",updateViaCache:"none"}).then(reg=>{
-  registration=reg;track(reg.installing);reg.addEventListener("updatefound",()=>track(reg.installing));
-  refresh();sw.ready.then(()=>refresh());
+  registration=reg;track(reg.installing);track(reg.active);reg.addEventListener("updatefound",()=>{track(reg.installing);refresh()});
+  refresh();sw.ready.then(readyReg=>{registration=readyReg;track(readyReg.active);refresh()});
 }).catch(()=>setStatus("オフライン保存できませんでした。オンラインではそのまま学習できます。"));
 })();

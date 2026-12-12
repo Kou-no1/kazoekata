@@ -1,0 +1,2619 @@
+{
+  "appId": "kazoekata",
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "note": "Proposals and implementation inventory. Original diagrams and text examples are separate from photographs. Browser CI is not end-user or publication approval.",
+  "items": [
+    {
+      "id": "object-6642-9593",
+      "name": "時間",
+      "counters": [
+        "秒",
+        "分"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-8a18-9332",
+      "name": "記録",
+      "counters": [
+        "秒",
+        "分"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-65e5-4ed8",
+      "name": "日付",
+      "counters": [
+        "日"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-65e5-6570",
+      "name": "日数",
+      "counters": [
+        "日"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-6708-306e-540d-524d",
+      "name": "月の名前",
+      "counters": [
+        "月"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-8a95-751f-6708",
+      "name": "誕生月",
+      "counters": [
+        "月"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-5e74-6570",
+      "name": "年数",
+      "counters": [
+        "年"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-5b66-5e74",
+      "name": "学年",
+      "counters": [
+        "年"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-52c9-5f37-6642-9593",
+      "name": "勉強時間",
+      "counters": [
+        "時間"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-7761-7720-6642-9593",
+      "name": "睡眠時間",
+      "counters": [
+        "時間"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-79fb-52d5-6642-9593",
+      "name": "移動時間",
+      "counters": [
+        "時間"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-671f-9593",
+      "name": "期間",
+      "counters": [
+        "か月",
+        "週間"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-751f-5f8c-306e-6708-6570",
+      "name": "生後の月数",
+      "counters": [
+        "か月"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-5e74-9f62",
+      "name": "年齢",
+      "counters": [
+        "歳"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-89d2-5ea6",
+      "name": "角度",
+      "counters": [
+        "度"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-6e29-5ea6",
+      "name": "温度",
+      "counters": [
+        "度"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-56de-6570",
+      "name": "回数",
+      "counters": [
+        "回"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-9806-756a",
+      "name": "順番",
+      "counters": [
+        "番"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-756a-53f7",
+      "name": "番号",
+      "counters": [
+        "番"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-5e2d-9806",
+      "name": "席順",
+      "counters": [
+        "番"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-968e-6570",
+      "name": "階数",
+      "counters": [
+        "階"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-548c-5ba4-306e-5e83-3055",
+      "name": "和室の広さ",
+      "counters": [
+        "畳"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-901a-8a71-306e-56de-6570",
+      "name": "通話の回数",
+      "counters": [
+        "通話"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "時計・カレンダー・目盛り・数図・間取りをHTML/コードの正確な値で描画する。既存データと説明を照合し、仮の値を実測値と誤認させない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48730640943,
+        48730641047
+      ]
+    },
+    {
+      "id": "object-624b-7d19",
+      "name": "手紙",
+      "counters": [
+        "通"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-30e1-30fc-30eb",
+      "name": "メール",
+      "counters": [
+        "通"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-6587-66f8",
+      "name": "文書",
+      "counters": [
+        "通"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-6587-7ae0-306e-884c",
+      "name": "文章の行",
+      "counters": [
+        "行"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-8a69-306e-884c",
+      "name": "詩の行",
+      "counters": [
+        "行"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-30ce-30fc-30c8-306e-884c",
+      "name": "ノートの行",
+      "counters": [
+        "行"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-6587-5b57",
+      "name": "文字",
+      "counters": [
+        "字"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-6f22-5b57",
+      "name": "漢字",
+      "counters": [
+        "字"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-3072-3089-304c-306a",
+      "name": "ひらがな",
+      "counters": [
+        "字"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-554f-984c",
+      "name": "問題",
+      "counters": [
+        "問",
+        "題"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-8cea-554f",
+      "name": "質問",
+      "counters": [
+        "問"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-30af-30a4-30ba",
+      "name": "クイズ",
+      "counters": [
+        "問"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-8ab2-984c",
+      "name": "課題",
+      "counters": [
+        "題"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-6f14-984c",
+      "name": "演題",
+      "counters": [
+        "題"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-7269-8a9e",
+      "name": "物語",
+      "counters": [
+        "話"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-5c0f-8aac",
+      "name": "小説",
+      "counters": [
+        "作",
+        "編"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-672c-306e-7ae0",
+      "name": "本の章",
+      "counters": [
+        "章"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-6587-7ae0-306e-7ae0",
+      "name": "文章の章",
+      "counters": [
+        "章"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-77ed-6b4c",
+      "name": "短歌",
+      "counters": [
+        "首"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-548c-6b4c",
+      "name": "和歌",
+      "counters": [
+        "首"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-4ff3-53e5",
+      "name": "俳句",
+      "counters": [
+        "句"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-5ddd-67f3",
+      "name": "川柳",
+      "counters": [
+        "句"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-8a69",
+      "name": "詩",
+      "counters": [
+        "編"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-6587-7ae0",
+      "name": "文章",
+      "counters": [
+        "編"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-914d-5e03-8cc7-6599",
+      "name": "配布資料",
+      "counters": [
+        "部"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-7533-8fbc-66f8",
+      "name": "申込書",
+      "counters": [
+        "部"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-4fbf-7b8b",
+      "name": "便箋",
+      "counters": [
+        "葉"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-65b0-805e",
+      "name": "新聞",
+      "counters": [
+        "部",
+        "紙"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-65b0-805e-306e-9298-67c4",
+      "name": "新聞の銘柄",
+      "counters": [
+        "紙"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-65b0-805e-793e-306e-767a-884c-7d19",
+      "name": "新聞社の発行紙",
+      "counters": [
+        "紙"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-6f2b-753b-306e-4e00-30b3-30de",
+      "name": "漫画の一コマ",
+      "counters": [
+        "こま"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "独自に作成した短文・文字・枠線・架空の紙面を使う。日本語・ルビ・文字数をコード/編集可能な文字として管理し、既存著作物を転載しない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original HTML/CSS text example",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-89aa-5b50-30da-30a2",
+      "name": "親子ペア",
+      "counters": [
+        "組"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-73ed",
+      "name": "班",
+      "counters": [
+        "組"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-5b50-3069-3082",
+      "name": "子ども",
+      "counters": [
+        "人"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-5148-751f",
+      "name": "先生",
+      "counters": [
+        "人"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-5bb6-65cf",
+      "name": "家族",
+      "counters": [
+        "人"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-53cb-9054",
+      "name": "友達",
+      "counters": [
+        "人"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-53c2-52a0-8005",
+      "name": "参加者",
+      "counters": [
+        "人",
+        "名"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-304a-5ba2-69d8",
+      "name": "お客様",
+      "counters": [
+        "名"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-540d-7c3f-306e-4eba-6570",
+      "name": "名簿の人数",
+      "counters": [
+        "名"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の記録を短い文字例で示す。個人情報・事故等の具体的な被害内容は含まない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-4e88-7d04-5ba2",
+      "name": "予約客",
+      "counters": [
+        "名"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-76f8-8ac7",
+      "name": "相談",
+      "counters": [
+        "件"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-554f-3044-5408-308f-305b",
+      "name": "問い合わせ",
+      "counters": [
+        "件"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-4e8b-4ef6",
+      "name": "事件",
+      "counters": [
+        "件"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の記録を短い文字例で示す。個人情報・事故等の具体的な被害内容は含まない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-4e88-5b9a",
+      "name": "予定",
+      "counters": [
+        "件",
+        "週間"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-4e8b-6545",
+      "name": "事故",
+      "counters": [
+        "件"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の記録を短い文字例で示す。個人情報・事故等の具体的な被害内容は含まない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-7df4-7fd2",
+      "name": "練習",
+      "counters": [
+        "回"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-8a66-5408",
+      "name": "試合",
+      "counters": [
+        "回"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-5b9f-9a13",
+      "name": "実験",
+      "counters": [
+        "回"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-8a2a-554f",
+      "name": "訪問",
+      "counters": [
+        "度"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-6a5f-4f1a",
+      "name": "機会",
+      "counters": [
+        "度"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-5bb6-5ead",
+      "name": "家庭",
+      "counters": [
+        "世帯"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-72ec-7acb-3057-3066-66ae-3089-3059-4e16-5e2f",
+      "name": "独立して暮らす世帯",
+      "counters": [
+        "世帯"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-65c5-884c",
+      "name": "旅行",
+      "counters": [
+        "泊"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-5bbf-6cca",
+      "name": "宿泊",
+      "counters": [
+        "泊"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-96fb-8a71-306e-4f1a-8a71",
+      "name": "電話の会話",
+      "counters": [
+        "通話"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-6388-696d-306e-4e00-6642-9593-5206",
+      "name": "授業の一時間分",
+      "counters": [
+        "こま"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "previousProposedMedium": "original-scene-illustration",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-907a-4f53",
+      "name": "遺体",
+      "counters": [
+        "体"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-9283",
+      "name": "銃",
+      "counters": [
+        "丁",
+        "挺"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5927-7832",
+      "name": "大砲",
+      "counters": [
+        "門"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5f3e-4e38",
+      "name": "弾丸",
+      "counters": [
+        "発"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-305f-3070-3053-306e-7bb1",
+      "name": "たばこの箱",
+      "counters": [
+        "箱"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-305f-3070-3053-306e-5916-7bb1",
+      "name": "たばこの外箱",
+      "counters": [
+        "カートン"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-55ab-7159",
+      "name": "喫煙",
+      "counters": [
+        "服"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-98f2-307f-85ac",
+      "name": "飲み薬",
+      "counters": [
+        "服"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-4e00-56de-5206-306e-85ac",
+      "name": "一回分の薬",
+      "counters": [
+        "服"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-7c89-85ac",
+      "name": "粉薬",
+      "counters": [
+        "包"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5c0f-5206-3051-306e-85ac",
+      "name": "小分けの薬",
+      "counters": [
+        "包"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-8a08-91cf-3057-305f-9152",
+      "name": "計量した酒",
+      "counters": [
+        "合"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-65e5-672c-5200",
+      "name": "日本刀",
+      "counters": [
+        "振り"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-8170-306b-5dee-3059-5200",
+      "name": "腰に差す刀",
+      "counters": [
+        "腰"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-592a-5200",
+      "name": "太刀",
+      "counters": [
+        "腰"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "児童向けにふさわしい中立的な語義説明を優先。刺激的な画像・使用や購入を促す表現を避け、実物写真を無理に割り当てない。公開前の教育・安全確認を必須にする。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5efa-7269-306e-968e",
+      "name": "建物の階",
+      "counters": [
+        "階"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-5834-6240",
+      "name": "場所",
+      "counters": [
+        "か所"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-516c-5712-306e-5834-6240",
+      "name": "公園の場所",
+      "counters": [
+        "か所"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-4fee-7406-7b87-6240",
+      "name": "修理箇所",
+      "counters": [
+        "か所"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-4ee3-91d1",
+      "name": "代金",
+      "counters": [
+        "円"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-304a-91d1",
+      "name": "お金",
+      "counters": [
+        "円"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-82b1-306e-7a2e-985e",
+      "name": "花の種類",
+      "counters": [
+        "種類"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-52d5-7269-306e-7a2e-985e",
+      "name": "動物の種類",
+      "counters": [
+        "種類"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-5546-54c1-306e-7a2e-985e",
+      "name": "商品の種類",
+      "counters": [
+        "種類"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-6599-7406-306e-7a2e-985e",
+      "name": "料理の種類",
+      "counters": [
+        "品"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-6599-7406-306e-91cf",
+      "name": "料理の量",
+      "counters": [
+        "人前"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の数値・場面をHTML/CSSの数図・表で表示し、単位と実測値を区別する。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-5c55-793a-54c1",
+      "name": "展示品",
+      "counters": [
+        "点"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-5546-54c1",
+      "name": "商品",
+      "counters": [
+        "点",
+        "品"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-56f2-7881-306e-5bfe-5c40",
+      "name": "囲碁の対局",
+      "counters": [
+        "番",
+        "局"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-5c06-68cb-306e-5bfe-5c40",
+      "name": "将棋の対局",
+      "counters": [
+        "局"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-76f8-64b2-306e-53d6-7d44",
+      "name": "相撲の取組",
+      "counters": [
+        "番"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-822a-7a7a-4fbf",
+      "name": "航空便",
+      "counters": [
+        "便"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-5b9a-671f-4fbf",
+      "name": "定期便",
+      "counters": [
+        "便"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-30d0-30b9-306e-4fbf",
+      "name": "バスの便",
+      "counters": [
+        "便"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-30d5-30a3-30eb-30e0-306e-753b-9762",
+      "name": "フィルムの画面",
+      "counters": [
+        "こま"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "数えるまとまりを架空の時刻表・図・表で正確に示す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-6b4c",
+      "name": "歌",
+      "counters": [
+        "曲"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-97f3-697d",
+      "name": "音楽",
+      "counters": [
+        "曲"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-697d-66f2",
+      "name": "楽曲",
+      "counters": [
+        "曲"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-30a2-30cb-30e1-306e-30a8-30d4-30bd-30fc-30c9",
+      "name": "アニメのエピソード",
+      "counters": [
+        "話"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-4f5c-54c1",
+      "name": "作品",
+      "counters": [
+        "作",
+        "点"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-66f8-7269",
+      "name": "書物",
+      "counters": [
+        "部",
+        "巻"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-6f2b-753b-306e-5dfb",
+      "name": "漫画の巻",
+      "counters": [
+        "巻"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-5168-96c6",
+      "name": "全集",
+      "counters": [
+        "巻"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-9280-884c",
+      "name": "銀行",
+      "counters": [
+        "行（銀行）"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-5730-65b9-9280-884c",
+      "name": "地方銀行",
+      "counters": [
+        "行（銀行）"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "架空の作品名・巻・組織等を独自カードで表す。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "verifiedCi": [
+        48741681476
+      ]
+    },
+    {
+      "id": "object-5bc4-4ed8",
+      "name": "寄付",
+      "counters": [
+        "口"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-7533-8fbc-307f-306e-53e3-6570",
+      "name": "申込みの口数",
+      "counters": [
+        "口"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-9280-884c-53e3-5ea7",
+      "name": "銀行口座",
+      "counters": [
+        "口"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-5287-56e3",
+      "name": "劇団",
+      "counters": [
+        "座"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-5e97-8217",
+      "name": "店舗",
+      "counters": [
+        "店"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-5546-5e97",
+      "name": "商店",
+      "counters": [
+        "店"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-98f2-98df-5e97",
+      "name": "飲食店",
+      "counters": [
+        "店"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "架空の人数・組・世帯・記録をHTML/CSSの図と数値で示す。実在の人物や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48754851452
+      ]
+    },
+    {
+      "id": "object-7bb1-5165-308a-925b-7b46",
+      "name": "箱入り鉛筆",
+      "counters": [
+        "箱"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-888b-5165-308a-83d3-5b50",
+      "name": "袋入り菓子",
+      "counters": [
+        "袋"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-5e03-56e3-30bb-30c3-30c8",
+      "name": "布団セット",
+      "counters": [
+        "組"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-3046-3069-3093-7389",
+      "name": "うどん玉",
+      "counters": [
+        "玉"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-4e2d-83ef-9eba",
+      "name": "中華麺",
+      "counters": [
+        "玉"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-3086-3067-9eba",
+      "name": "ゆで麺",
+      "counters": [
+        "玉"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-53cd-7269",
+      "name": "反物",
+      "counters": [
+        "反"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-7740-7269-7528-306e-5e03",
+      "name": "着物用の布",
+      "counters": [
+        "反"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-67f1",
+      "name": "柱",
+      "counters": [
+        "柱"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-6298-8a70-5f01-5f53",
+      "name": "折詰弁当",
+      "counters": [
+        "折"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-6298-7bb1",
+      "name": "折箱",
+      "counters": [
+        "折"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-5305-307f-83d3-5b50",
+      "name": "包み菓子",
+      "counters": [
+        "包"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-523a-8eab-7528-306e-9b5a-306e-304b-305f-307e-308a",
+      "name": "刺身用の魚のかたまり",
+      "counters": [
+        "さく"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-30de-30b0-30ed-306e-67f5",
+      "name": "マグロの柵",
+      "counters": [
+        "さく"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-5916-7bb1-5165-308a-306e-5546-54c1",
+      "name": "外箱入りの商品",
+      "counters": [
+        "カートン"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-5c71-306b-306a-3063-305f-54c1-7269",
+      "name": "山になった品物",
+      "counters": [
+        "山"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-4e0a-4e0b-306e-6d0b-670d",
+      "name": "上下の洋服",
+      "counters": [
+        "揃い"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-304a-304b-305a",
+      "name": "おかず",
+      "counters": [
+        "品"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "外箱・小箱・セットなどのまとまりを数えるための概念図。実物写真や実測値ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48756419720
+      ]
+    },
+    {
+      "id": "object-6d99",
+      "name": "涙",
+      "counters": [
+        "滴",
+        "筋"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48758177621,
+        48758177640
+      ]
+    },
+    {
+      "id": "object-5149",
+      "name": "光",
+      "counters": [
+        "筋"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48758177621,
+        48758177640
+      ]
+    },
+    {
+      "id": "object-82b1-706b",
+      "name": "花火",
+      "counters": [
+        "発"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48758177621,
+        48758177640
+      ]
+    },
+    {
+      "id": "object-96f7",
+      "name": "雷",
+      "counters": [
+        "発"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48758177621,
+        48758177640
+      ]
+    },
+    {
+      "id": "object-8336",
+      "name": "茶",
+      "counters": [
+        "服"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48758177621,
+        48758177640
+      ]
+    },
+    {
+      "id": "object-98df-3079-7269-306e-3072-3068-53e3-5206",
+      "name": "食べ物のひと口分",
+      "counters": [
+        "口"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "出来事・しずく・光の帯・一回分を正確な個数とラベルで示すオリジナル模式図。実測や操作手順ではない。",
+      "status": "browser-qa-passed",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "verifiedCi": [
+        48758177621,
+        48758177640
+      ]
+    },
+    {
+      "id": "object-5305-4e01",
+      "name": "包丁",
+      "counters": [
+        "丁",
+        "挺"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "成人による安全性と年齢適切性の確認が必要。使用・購入・取扱いを促す説明や操作手順を含めない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-65a7",
+      "name": "斧",
+      "counters": [
+        "丁",
+        "挺"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "成人による安全性と年齢適切性の確認が必要。使用・購入・取扱いを促す説明や操作手順を含めない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-795e-8f3f",
+      "name": "神輿",
+      "counters": [
+        "丁",
+        "基",
+        "挺"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Sumiyoshi Taisha (5250100159).jpg",
+      "visualReviewedAt": "2026-12-12"
+    },
+    {
+      "id": "object-539f-5b50-7089",
+      "name": "原子炉",
+      "counters": [
+        "基"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-795e-50cf",
+      "name": "神像",
+      "counters": [
+        "体",
+        "座",
+        "躯"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Female Shinto Deity, 12th century, Japan, wood with traces of polychromy - Art Institute of Chicago - DSC00143.JPG",
+      "visualReviewedAt": "2026-12-12"
+    },
+    {
+      "id": "object-76ee-85ac",
+      "name": "目薬",
+      "counters": [
+        "滴"
+      ],
+      "proposedMedium": "adult-reviewed-neutral-reference",
+      "method": "成人による安全性と年齢適切性の確認が必要。使用・購入・取扱いを促す説明や操作手順を含めない。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-5dfb-7269",
+      "name": "巻物",
+      "counters": [
+        "巻"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "資料の実物を再現した絵ではなく、巻いた物・本を覆いでまとめた単位を示すオリジナル模式図。架空の冊数を使い、実物の意匠・仕様・長さを断定しない。",
+      "status": "browser-qa-passed",
+      "previousProposedMedium": "reviewed-cultural-or-object-photo",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "referencePages": [
+        "https://commons.wikimedia.org/wiki/Category:Hand_scrolls"
+      ],
+      "verifiedCi": [
+        48819666483,
+        48819666451
+      ]
+    },
+    {
+      "id": "object-4f4d-724c",
+      "name": "位牌",
+      "counters": [
+        "柱"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:甘粕近江守・位牌.jpg",
+      "visualReviewedAt": "2026-12-11"
+    },
+    {
+      "id": "object-795e-69d8",
+      "name": "神様",
+      "counters": [
+        "柱"
+      ],
+      "proposedMedium": "original-text-example",
+      "method": "昔話を想定した中立的な言葉の用例。実在・信仰の正否を主張せず、敬意を表す数え方だけを説明する。",
+      "status": "browser-qa-passed",
+      "implementation": "example-texts.js",
+      "medium": "original fictional text examples",
+      "verifiedCi": [
+        48779551701
+      ]
+    },
+    {
+      "id": "object-9a0e-99ac",
+      "name": "騎馬",
+      "counters": [
+        "騎"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Dressage, one of the numbers in equestrian.jpg",
+      "visualReviewedAt": "2026-12-11"
+    },
+    {
+      "id": "object-9a0e-624b-304c-4e57-3063-305f-99ac",
+      "name": "騎手が乗った馬",
+      "counters": [
+        "騎"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Dressage Competition Horse Rider.JPG",
+      "visualReviewedAt": "2026-12-11"
+    },
+    {
+      "id": "object-83c5-7b20",
+      "name": "菅笠",
+      "counters": [
+        "蓋"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Sugegasa ac (1).jpg",
+      "visualReviewedAt": "2026-12-11"
+    },
+    {
+      "id": "object-7de8-307f-7b20",
+      "name": "編み笠",
+      "counters": [
+        "蓋"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Ritsurin garden vine hat.jpg",
+      "visualReviewedAt": "2026-12-12"
+    },
+    {
+      "id": "object-548c-672c",
+      "name": "和本",
+      "counters": [
+        "帙"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "資料の実物を再現した絵ではなく、巻いた物・本を覆いでまとめた単位を示すオリジナル模式図。架空の冊数を使い、実物の意匠・仕様・長さを断定しない。",
+      "status": "browser-qa-passed",
+      "previousProposedMedium": "reviewed-cultural-or-object-photo",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "referencePages": [
+        "https://www.library.pref.osaka.jp/site/osaka/169-kotensekiiroharo.html",
+        "https://content.swu.ac.jp/library-blog/2012/07/10/%E8%B3%87%E6%96%99%E3%81%AE%E4%BF%9D%E5%AD%98%E5%AF%BE%E7%AD%96%E3%80%80%EF%BD%9E-%E5%B8%99-%EF%BD%9E/"
+      ],
+      "verifiedCi": [
+        48819666483,
+        48819666451
+      ]
+    },
+    {
+      "id": "object-5e19-306b-53ce-3081-305f-66f8-7269",
+      "name": "帙に収めた書物",
+      "counters": [
+        "帙"
+      ],
+      "proposedMedium": "structured-diagram",
+      "method": "資料の実物を再現した絵ではなく、巻いた物・本を覆いでまとめた単位を示すオリジナル模式図。架空の冊数を使い、実物の意匠・仕様・長さを断定しない。",
+      "status": "browser-qa-passed",
+      "previousProposedMedium": "reviewed-cultural-or-object-photo",
+      "implementation": "example-diagrams.js",
+      "medium": "original deterministic HTML/CSS diagram",
+      "referencePages": [
+        "https://www.library.pref.osaka.jp/site/osaka/169-kotensekiiroharo.html",
+        "https://content.swu.ac.jp/library-blog/2012/07/10/%E8%B3%87%E6%96%99%E3%81%AE%E4%BF%9D%E5%AD%98%E5%AF%BE%E7%AD%96%E3%80%80%EF%BD%9E-%E5%B8%99-%EF%BD%9E/"
+      ],
+      "verifiedCi": [
+        48819666483,
+        48819666451
+      ]
+    },
+    {
+      "id": "object-5f6b-523b-50cf",
+      "name": "彫刻像",
+      "counters": [
+        "躯"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:不動明王像-Fudō Myōō MET DP-12551-001.jpg",
+      "visualReviewedAt": "2026-12-11"
+    },
+    {
+      "id": "object-304a-5bfa",
+      "name": "お寺",
+      "counters": [
+        "寺",
+        "か寺"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Kansen-ji main hall 2024-08-26.jpg",
+      "visualReviewedAt": "2026-12-12"
+    },
+    {
+      "id": "object-4ecf-5802",
+      "name": "仏堂",
+      "counters": [
+        "宇"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Asuka-dera, hondou.jpg",
+      "visualReviewedAt": "2026-12-11"
+    },
+    {
+      "id": "object-639b-3051-3066-4f7f-3046-3082-306e",
+      "name": "掛けて使うもの",
+      "counters": [
+        "掛け"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "planning-only"
+    },
+    {
+      "id": "object-76ee-523a-3057",
+      "name": "目刺し",
+      "counters": [
+        "連"
+      ],
+      "proposedMedium": "reviewed-cultural-or-object-photo",
+      "method": "形の識別性を優先する。個別出典・API許諾・作者・原本ハッシュ・配信画像の目視・付随権利を確認してから採用。",
+      "status": "photo-visual-review-passed",
+      "implementation": "example-photos.js",
+      "sourceFile": "File:Mezashi by Kossy@FINEDAYS in Tokyo.jpg",
+      "visualReviewedAt": "2026-12-11"
+    }
+  ]
+}

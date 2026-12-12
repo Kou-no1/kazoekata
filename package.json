@@ -1,11 +1,22 @@
 {
   "name": "kazoekata",
-  "version": "2.6.1",
+  "version": "2.7.0",
   "private": true,
   "scripts": {
-    "test": "node tests/smoke.cjs && node tests/pwa.cjs && node tests/content.cjs && node scripts/sync-art.cjs",
+    "test": "node tests/smoke.cjs && node tests/pwa.cjs && node tests/pwa-client.cjs && node tests/content.cjs && node scripts/sync-art.cjs && node tests/example-photos.cjs && node tests/example-diagrams.cjs && node tests/example-texts.cjs && node scripts/report-example-visuals.cjs --check",
     "test:browser": "node tests/browser.cjs",
-    "assets:check": "node scripts/sync-art.cjs"
+    "assets:check": "node scripts/sync-art.cjs",
+    "photos:report": "node scripts/report-example-photos.cjs",
+    "photos:release-check": "node scripts/report-example-photos.cjs --release-check",
+    "visuals:report": "node scripts/report-example-visuals.cjs",
+    "visuals:release-check": "node scripts/report-example-visuals.cjs --release-check",
+    "production:build": "node scripts/build-production.cjs",
+    "production:check": "node scripts/build-production.cjs --check",
+    "test:production": "node tests/production.cjs",
+    "test:production-browser": "node tests/production-browser.cjs",
+    "pages:prepare": "npm run production:build && node scripts/prepare-pages.cjs",
+    "pages:check": "node scripts/prepare-pages.cjs --check",
+    "pages:output-check": "node scripts/check-pages-output.cjs"
   },
   "devDependencies": {
     "playwright": "1.51.1"

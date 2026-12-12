@@ -1,0 +1,48 @@
+name: Import reviewed example photos (development)
+on:
+  push:
+    branches: [rebuild/example-photo-cards]
+    paths:
+      - scripts/import-example-photos.py
+      - assets/example-photos/selected-sources.json
+      - .github/workflows/import-example-photos.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: example-photo-import
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.ref == 'refs/heads/rebuild/example-photo-cards'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python tests/test_photo_import.py
+      - run: python scripts/import-example-photos.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/example-photos/catalog.json assets/example-photos/*.webp example-photos.js sw.js 2>/dev/null || git add assets/example-photos/catalog.json example-photos.js sw.js
+          if git diff --cached --quiet; then echo "No verified photos imported"; else git commit -m "Register source-reviewed local photographs"; git push origin HEAD:rebuild/example-photo-cards; fi
+      - run: npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: example-photo-import-and-qa
+          path: |
+            photo-import-report.json
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 7
