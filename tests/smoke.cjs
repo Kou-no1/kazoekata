@@ -906,5 +906,38 @@ function runPhase83(make,check){
  check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"83 courses preserve previous and interrupted records");
 }
 
+
+function runPhase84(make,check){
+ const store=new Map([["kazoekata-record-v1",JSON.stringify([{level:1,total:3,score:2,date:"2026-12-12T02:00:00.000Z",retry:false}])],["unrelated","keep"]]);
+ const r=make(store),t=r.w.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]]);r.go("#play");
+ const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
+ r.go("#compare");check(r.app.innerHTML.includes('href="#compare-drill"'),"84 compare entry");
+ r.go("#compare-game");check(r.app.innerHTML.includes('href="#compare-drill"'),"84 game entry");
+ r.go("#compare-drill");check(t.drillThemes.length===8&&(r.app.innerHTML.match(/class="drill-theme"/g)||[]).length===8,"84 all eight themes");
+ for(let j=0;j<10;j++){const qs=t.drillQuestions();check(qs.length===6&&new Set(qs.map(q=>q.theme)).size===6,"84 six distinct themes");for(const q of qs)check(q.options.includes(t.comparisons[q.theme].scenes[q.index].label)&&new Set(q.options).size===q.options.length&&q.options.some(x=>!t.gameAccepted(q.theme,q.index).includes(x)),"84 valid options")}
+ for(const theme of t.drillThemes)for(let index=0;index<t.comparisons[theme].scenes.length;index++){
+  const q=t.drillQuestions([{theme,index}])[0];check(q.theme===theme&&q.index===index&&q.options.includes(t.comparisons[theme].scenes[index].label),"84 every source scene");
+ }
+ r.go("#compare-drill/play");r.click({id:"drillNext",dataset:{}});check(t.getDrill().index===0,"84 no skip");
+ r.click({dataset:{drillChoice:"999"}});check(t.getDrill().chosen===null,"84 invalid choice");
+ const wrongs=[];
+ for(let i=0;i<6;i++){const g=t.getDrill(),q=g.questions[i],accepted=t.gameAccepted(q.theme,q.index);
+  const wrong=i===1||i===4,choice=q.options.findIndex(x=>wrong?!accepted.includes(x):accepted.includes(x));
+  if(wrong)wrongs.push({theme:q.theme,index:q.index});
+  r.click({dataset:{drillChoice:String(choice)}});check(t.getDrill().chosen===q.options[choice]&&r.app.innerHTML.includes("drill-feedback"),"84 chosen feedback "+i);
+  check((r.app.innerHTML.match(/class="drill-context/g)||[]).length===t.comparisons[q.theme].scenes.length,"84 side-by-side examples "+i);
+  const score=t.getDrill().score;r.click({dataset:{drillChoice:String(q.options.findIndex(x=>accepted.includes(x)))}});check(t.getDrill().score===score,"84 no duplicate answer");
+  r.click({id:"drillNext",dataset:{}});
+ }
+ check(t.getDrill().score===4&&JSON.stringify(t.getDrill().misses)===JSON.stringify(wrongs)&&r.app.innerHTML.includes('id="drillRetry"'),"84 missed-only retry");
+ r.click({id:"drillRetry",dataset:{}});check(t.getDrill().retry&&t.getDrill().questions.length===2&&t.getDrill().questions.every(q=>wrongs.some(x=>x.theme===q.theme&&x.index===q.index)),"84 exact mistakes");
+ for(let i=0;i<2;i++){const q=t.getDrill().questions[i];r.click({dataset:{drillChoice:String(q.options.findIndex(x=>t.gameAccepted(q.theme,q.index).includes(x)))}});r.click({id:"drillNext",dataset:{}})}
+ check(t.getDrill().score===2&&!r.app.innerHTML.includes('id="drillRetry"'),"84 retry success");
+ r.click({id:"drillNew",dataset:{}});check(!t.getDrill().retry&&t.getDrill().questions.length===6,"84 new round");
+ r.go("#compare-drill/extra");check(!t.getDrill()&&r.app.innerHTML.includes("みつからない"),"84 invalid route");
+ r.go("#compare-drill/play");r.go("#home");check(!t.getDrill(),"84 ephemeral state");
+ check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"84 drill preserves learning and interrupted quiz");
+}
+
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);runPhase83(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);runPhase83(make,check);runPhase84(make,check);console.log(count+" regression checks passed");

@@ -766,6 +766,20 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS Phase 83 guided course "+width);
    }finally{await context.close()}
   }
+
+  // Phase 84: mixed scene comparison, corrective panel and exact missed-only retry.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#home");await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]])});await p.locator(".choice").first().waitFor();
+    await p.goto(url+"#compare");const before=await learningSnapshot(p);await p.locator(".drill-entry").click();await p.locator(".drill-start").click();
+    for(let i=0;i<6;i++){const choice=await p.evaluate(i=>{const t=window.KAZOEKATA_TEST,g=t.getDrill(),q=g.questions[g.index],a=t.gameAccepted(q.theme,q.index);return q.options.findIndex(x=>i===1?!a.includes(x):a.includes(x))},i);await p.locator('[data-drill-choice="'+choice+'"]').click();await p.locator(".drill-feedback").waitFor();assert.ok(await p.locator(".drill-context").count()>=2);assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"drill overflow "+width);await p.locator("#drillNext").click()}
+    assert.ok((await p.locator(".drill-score").innerText()).includes("5 / 6"));await p.locator("#drillRetry").click();
+    const choice=await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,q=t.getDrill().questions[0];return q.options.findIndex(x=>t.gameAccepted(q.theme,q.index).includes(x))});await p.locator('[data-drill-choice="'+choice+'"]').click();await p.locator("#drillNext").click();assert.ok((await p.locator(".drill-score").innerText()).includes("1 / 1"));assert.deepEqual(await learningSnapshot(p),before,"comparison drill preserves records");
+    console.log("PASS Phase 84 mixed comparison and retry "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});

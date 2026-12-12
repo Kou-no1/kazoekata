@@ -5,9 +5,9 @@ permalink: /production-manifest.json
 {% raw %}{
   "schemaVersion": 1,
   "releaseKind": "reviewed-media-subset",
-  "version": "3.0.0-rc5-prod1-df29e4f21abc",
-  "sourceVersion": "3.0.0-rc.5",
-  "sourceSha": "df29e4f21abc414f8a69e96987d9dfea4a1796b059d539dda366de33f4e7dca4",
+  "version": "3.0.0-rc6-prod1-1aa27c6ac6c9",
+  "sourceVersion": "3.0.0-rc.6",
+  "sourceSha": "1aa27c6ac6c9984b78e2838c6a7eed412f70c12c9dd5c5ba687d31f619b1ac99",
   "counts": {
     "counters": 148,
     "usages": 591,
@@ -748,8 +748,8 @@ permalink: /production-manifest.json
   "files": [
     {
       "path": "app.js",
-      "bytes": 164986,
-      "sha256": "256783a889e448f83d743f6c2e0cfa962e87742aff51f355acce9d04d893f492"
+      "bytes": 171821,
+      "sha256": "4c32554716e2e870a672d6aec021571fe81149445508d06b610b829c34b28d8d"
     },
     {
       "path": "assets/example-photos/object-3042-3081.webp",
@@ -1943,13 +1943,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "style.css",
-      "bytes": 92551,
-      "sha256": "b0dee76e44e8de7a0351ee680a6d14be868ed99bdcac28327512415580518e25"
+      "bytes": 94434,
+      "sha256": "0a12576864a83c8bc23dfe989a8301fc30116a0c0506ab117b663c6a7c0a5dbd"
     },
     {
       "path": "sw.js",
       "bytes": 13621,
-      "sha256": "fcb7fdea94473c5377bf9efd5a0e5f732f157abcac1542a3e573bb38ae96a914"
+      "sha256": "e18e9879de4296f13fb1becb3bf8622a9f6a713f2152d7d0a04c38c7f740545c"
     }
   ],
   "note": "This artifact includes only the existing reviewed-media subset. The full catalog, pending reviews and full-coverage release gate remain unchanged in the source repository."

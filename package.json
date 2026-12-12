@@ -1,6 +1,6 @@
 {
   "name": "kazoekata",
-  "version": "3.0.0-rc.5",
+  "version": "3.0.0-rc.6",
   "private": true,
   "scripts": {
     "test": "node tests/smoke.cjs && node tests/pwa.cjs && node tests/pwa-client.cjs && node tests/content.cjs && node scripts/sync-art.cjs && node tests/example-photos.cjs && node tests/example-diagrams.cjs && node tests/example-texts.cjs && node scripts/report-example-visuals.cjs --check && node tests/review-media-queue.cjs && node tests/v3-release-status.cjs",

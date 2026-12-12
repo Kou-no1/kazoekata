@@ -492,3 +492,16 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .course-reading{min-width:0;padding:6px}.course-reading span{overflow-wrap:anywhere}
 html[data-access-contrast=true] .course-card,html[data-access-contrast=true] .course-step,html[data-access-contrast=true] .course-group{border:2px solid currentColor}
 @media(max-width:600px){.course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.course-examples{grid-template-columns:repeat(2,minmax(0,1fr))}.course-practices{grid-template-columns:1fr}}
+
+/* Phase 84: short mixed comparisons with side-by-side corrective feedback. */
+.compare-drill{max-width:800px;margin:auto;overflow-wrap:anywhere}
+.drill-entry{display:inline-flex;min-height:48px;white-space:normal;margin:8px 0 8px 6px}
+.drill-start,.drill-next{min-height:52px;display:flex;width:100%;justify-content:center;white-space:normal}
+.drill-themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.drill-theme{display:grid;gap:4px;padding:12px;min-width:0;background:var(--white);border:1px solid var(--rule);border-radius:10px}
+.drill-theme span{font-size:1.1rem}.drill-contrast{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;margin:12px 0}
+.drill-context{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;background:var(--white);padding:9px;min-width:0;border:1px solid var(--rule);border-radius:10px}
+.drill-context.drill-current{border:2px solid var(--ink)}.drill-context .art,.drill-context .scene-reference-frame{width:100%;height:90px}.drill-context img{max-height:100%;object-fit:contain}.drill-context b{font-size:1.25rem}.drill-context button{min-height:48px;white-space:normal}.drill-context small{font-weight:bold}
+.drill-finish{padding:16px;border:1px solid var(--rule);border-radius:12px;background:var(--white)}.drill-finish li{margin:10px 0}.drill-finish li a{display:block;text-decoration:underline}.drill-actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.drill-actions>*{min-height:48px;white-space:normal}
+html[data-access-contrast=true] .drill-theme,html[data-access-contrast=true] .drill-context{border:2px solid currentColor}
+@media(max-width:480px){.drill-themes{grid-template-columns:1fr 1fr;gap:6px}.drill-theme{padding:8px}.drill-contrast{grid-template-columns:repeat(2,minmax(0,1fr))}.drill-entry{margin-left:0}.drill-actions>*{width:100%}}
