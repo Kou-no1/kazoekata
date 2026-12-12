@@ -1,0 +1,139 @@
+/* Browser QA for the actual public artifact, separate from full development-media QA.
+ * TEST_SITE_ROOT=_site node tests/production-browser.cjs
+ * No source, learning data, or production server is modified by this runner.
+ */
+const {chromium}=require("playwright");
+const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),http=require("node:http");
+const repo=path.join(__dirname,".."),site=path.resolve(repo,process.env.TEST_SITE_ROOT||"dist");
+const screenshots=path.join(repo,"test-results","production");
+assert.ok(fs.existsSync(path.join(site,"index.html")),"Build the public artifact before running production browser QA: "+site);
+fs.mkdirSync(screenshots,{recursive:true});
+const catalog=JSON.parse(fs.readFileSync(path.join(repo,"assets/example-photos/catalog.json"),"utf8")).items;
+const registered=catalog.filter(i=>i.status==="registered");
+const allowed=registered.filter(i=>i.photo.visualReview==="passed"&&i.photo.verification==="commons-api-and-reviewed-source"&&(!i.photo.additionalRightsReview||i.photo.additionalRightsReview.status==="passed"));
+const withheld=registered.filter(i=>!allowed.includes(i));
+const fixture={};new Function("window",fs.readFileSync(path.join(repo,"questions.js"),"utf8"))(fixture);
+const pencil=fixture.QUESTION_POOLS[1].find(q=>q.id==="b0");
+assert.ok(pencil,"The compatibility fixture must use an existing question");
+const mime={".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".css":"text/css; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".webp":"image/webp",".json":"application/json",".webmanifest":"application/manifest+json"};
+const scope="/kazoekata/";
+const server=http.createServer((req,res)=>{
+ let pathname;try{pathname=decodeURIComponent(new URL(req.url,"http://127.0.0.1").pathname)}catch{res.writeHead(400).end();return}
+ if(!pathname.startsWith(scope)){res.writeHead(404).end();return}
+ const file=path.resolve(site,pathname.slice(scope.length)||"index.html");
+ if(!file.startsWith(site+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404).end();return}
+ res.setHeader("Content-Type",mime[path.extname(file)]||"application/octet-stream");
+ res.setHeader("Cache-Control","no-store");fs.createReadStream(file).pipe(res);
+});
+const savedLearning=page=>page.evaluate(()=>Object.fromEntries(["kazoekata-record-v1","kazoekata-session-v2","kazoekata-review-v1"].map(k=>[k,localStorage.getItem(k)])));
+const fit=async(page,label)=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"horizontal overflow: "+label);
+const touch=async(page,selector,label)=>{
+ const boxes=await page.locator(selector).evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
+ assert.ok(boxes.length&&boxes.every(b=>b.w>=47.5&&b.h>=47.5),"touch targets: "+label);
+};
+async function controlWorker(page){
+ await page.waitForFunction(async()=>{const reg=await navigator.serviceWorker.getRegistration();return !!navigator.serviceWorker.controller||reg?.active?.state==="activated"},undefined,{timeout:60000});
+ await page.waitForFunction(()=>!!navigator.serviceWorker.controller||(!document.querySelector("#pwaUpdate").hidden&&document.querySelector("#pwaUpdate").textContent==="ページを開き直す"));
+ if(!await page.evaluate(()=>!!navigator.serviceWorker.controller)){
+  await page.evaluate(()=>{document.querySelector(".pwa-panel").open=true;if(!navigator.serviceWorker.controller)document.querySelector("#pwaUpdate").click()});
+ }
+ await page.waitForFunction(()=>!!navigator.serviceWorker.controller,undefined,{timeout:60000});
+}
+(async()=>{
+ let browser;
+ try{
+  await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
+  const origin="http://127.0.0.1:"+server.address().port,url=origin+scope;
+  // The server serves only the published tree: hidden UI alone cannot satisfy this check.
+  for(let start=0;start<withheld.length;start+=12){
+   const results=await Promise.all(withheld.slice(start,start+12).map(async item=>({name:item.name,status:(await fetch(url+item.photo.path)).status})));
+   for(const result of results)assert.equal(result.status,404,"withheld image remains publicly retrievable: "+result.name);
+  }
+  console.log("PASS "+withheld.length+" withheld image paths return HTTP 404");
+  browser=await chromium.launch({headless:true,...(process.env.PLAYWRIGHT_EXECUTABLE_PATH?{executablePath:process.env.PLAYWRIGHT_EXECUTABLE_PATH}:{})});
+  const errors=[];
+  // v2.6.1-compatible fixtures test actual browser storage, without claiming physical-device or old-worker QA.
+  const legacy={
+   "kazoekata-record-v1":JSON.stringify([{level:1,score:7,total:10,date:"2026-12-08T00:00:00.000Z",retry:false}],null,2),
+   "kazoekata-seen-v1":'[ "本", "枚" ]',
+   "kazoekata-session-v2":JSON.stringify({level:1,questions:[{id:pencil.id,choices:pencil.choices}],index:0,chosen:null,answers:[],retry:false}),
+   "kazoekata-kana-v1":"false","kazoekata-discovery-v1":"[]",
+   "kazoekata-guide-v1":'{"grade":"3","last":{"3":"grapes"}}',
+   "kazoekata-missions-v1":'["pencil"]',"unrelated-data":"preserve this unrelated value"
+  };
+  const legacyContext=await browser.newContext({viewport:{width:390,height:844},storageState:{cookies:[],origins:[{origin,localStorage:Object.entries(legacy).map(([name,value])=>({name,value}))}]}});
+  const legacyPage=await legacyContext.newPage();legacyPage.on("pageerror",e=>errors.push(e.message));
+  for(const [route,selector] of [["home",".action-card"],["quiz",".resume-strip"],["review",".review-menu"],["record",".recordrow"]]){
+   await legacyPage.goto(url+"#"+route);await legacyPage.locator(selector).first().waitFor();
+  }
+  assert.ok((await legacyPage.locator(".recordrow").innerText()).includes("7 / 10"),"legacy score is visible");
+  assert.equal(await legacyPage.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions[0].id),"b0","legacy interrupted quiz restores");
+  assert.equal(await legacyPage.evaluate(()=>localStorage.getItem("kazoekata-review-v1")),null,"old scores must not invent mistake details");
+  assert.deepEqual(await legacyPage.evaluate(keys=>Object.fromEntries(keys.map(k=>[k,localStorage.getItem(k)])),Object.keys(legacy)),legacy,"opening the public release must preserve every legacy storage value byte for byte");
+  await controlWorker(legacyPage);await legacyContext.setOffline(true);await legacyPage.reload();await legacyPage.locator(".recordrow").waitFor();
+  assert.deepEqual(await legacyPage.evaluate(keys=>Object.fromEntries(keys.map(k=>[k,localStorage.getItem(k)])),Object.keys(legacy)),legacy,"offline reload preserves existing records and interrupted quiz");
+  await legacyContext.close();console.log("PASS legacy score, interrupted quiz, preferences and unrelated storage retained");
+  for(const [width,height] of [[320,568],[375,667],[390,844],[768,1024],[1024,768],[1440,900],[844,390]]){
+   const context=await browser.newContext({viewport:{width,height},reducedMotion:"reduce",hasTouch:width<=768});
+   const page=await context.newPage();page.on("pageerror",e=>errors.push(width+": "+e.message));
+   await page.goto(url+"#home");await page.locator(".action-card").first().waitFor();await controlWorker(page);
+   await fit(page,width+" home");await touch(page,".action-card",width+" home");
+   assert.deepEqual(await page.evaluate(()=>Object.keys(window.EXAMPLE_PHOTOS)),allowed.map(i=>i.name),"runtime media must match the independently filtered source catalog");
+   assert.equal(await page.evaluate(()=>window.COUNTERS.length),148);
+   assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.objects.size),475);
+   await page.goto(url+"#book");await page.locator("#search").fill("えんぴつ");
+   const direct=page.locator('.object-search-results .example-card[data-object-name="鉛筆"]');await direct.waitFor();assert.equal(await direct.count(),1);
+   await touch(page,'.object-search-results .example-card',width+" search");await fit(page,width+" search");
+   await direct.click();await page.locator(".object-page").waitFor();
+   await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);
+   await page.locator(".breadcrumb").click();assert.equal(await page.locator("#search").inputValue(),"えんぴつ");
+   // Both an additional-rights hold and an incomplete original-source check remain navigable without their images.
+   for(const name of ["本","映画"]){
+    assert.ok(withheld.some(i=>i.name===name),"fallback fixture must be a withheld photo: "+name);
+    await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".object-page").waitFor();
+    assert.equal(await page.locator(".object-page .object-photo").count(),0,"withheld photo rendered: "+name);
+    assert.ok(await page.locator(".object-photo-empty").isVisible(),"fallback remains visible: "+name);
+    assert.ok(await page.locator(".object-counter-card").count()>0,"counter learning remains available: "+name);
+    await fit(page,width+" fallback "+name);
+   }
+   await context.setOffline(true);await page.reload();await page.locator(".object-page").waitFor();
+   for(const [name,selector] of [["和室の広さ",".diagram-tatami"],["短歌",".text-example-layout-poem"]]){
+    await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(selector).waitFor();await fit(page,width+" offline "+name);
+   }
+   if(width===1440){
+    const decoded=await page.evaluate(async assets=>Promise.all(assets.map(asset=>new Promise(resolve=>{
+     const image=new Image(),timer=setTimeout(()=>resolve({name:asset.name,ok:false,reason:"timeout"}),10000);
+     image.onload=()=>{clearTimeout(timer);resolve({name:asset.name,ok:image.naturalWidth===asset.width&&image.naturalHeight===asset.height})};
+     image.onerror=()=>{clearTimeout(timer);resolve({name:asset.name,ok:false,reason:"decode failed"})};image.src=new URL(asset.path,location.href).href;
+    }))),allowed.map(i=>({name:i.name,...i.photo})));
+    assert.equal(decoded.length,allowed.length);assert.deepEqual(decoded.filter(x=>!x.ok),[],"all public photos must decode from the offline worker cache");
+    console.log("PASS "+decoded.length+" public images decode offline");
+   }
+   // Deterministic single-question attempts isolate persistence and do not depend on random quiz selection.
+   await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")])});
+   await page.locator(".choice").first().waitFor();await touch(page,".choice",width+" quiz");
+   const wrong=await page.evaluate(()=>{const q=window.KAZOEKATA_TEST.getSession().questions[0];return q.choices.findIndex(a=>a!==q.correct)});
+   await page.locator('.choice[data-answer="'+wrong+'"]').click();await page.locator("#next").click();await page.locator(".mistake-photo-card").waitFor();
+   assert.deepEqual(await page.evaluate(()=>window.KAZOEKATA_TEST.getReview().pending[1]),["b0"]);
+   const afterAttempt=await savedLearning(page);await page.reload();await page.locator(".mistake-photo-card").waitFor();
+   assert.deepEqual(await savedLearning(page),afterAttempt,"restoring results must not duplicate an attempt");
+   await page.goto(url+"#review/1/b0");await page.locator(".review-study-card").waitFor();
+   assert.ok((await page.locator(".review-study-answer").innerText()).includes("いっぽん"));
+   await touch(page,".review-study-object,.review-study-counter,.review-study-lab",width+" study");await fit(page,width+" study");
+   await page.locator(".review-study-lab").click();await page.locator(".reading-lab").waitFor();
+   assert.deepEqual(await page.evaluate(()=>window.KAZOEKATA_TEST.getLab()),{label:"本",number:1});
+   await page.reload();await page.locator('.review-study-return[href="#review/1/b0"]').click();await page.locator(".review-study-card").waitFor();
+   assert.deepEqual(await savedLearning(page),afterAttempt,"read-only study and related pages preserve learning data");
+   await page.screenshot({path:path.join(screenshots,width+"x"+height+"-review.png"),fullPage:true});
+   await page.goto(url+"#review");await page.locator('[data-review-start="1"]').click();await page.locator(".choice").first().waitFor();
+   const correct=await page.evaluate(()=>{const q=window.KAZOEKATA_TEST.getSession().questions[0];return q.choices.indexOf(q.correct)});
+   await page.locator('.choice[data-answer="'+correct+'"]').click();await page.locator("#next").click();await page.locator(".result-score").waitFor();
+   await page.reload();await page.locator(".result-score").waitFor();
+   assert.deepEqual(await page.evaluate(()=>window.KAZOEKATA_TEST.getReview().pending[1]),[],"successful completed review clears the saved miss");
+   await fit(page,width+" completed review");await context.close();console.log("PASS public artifact "+width+"x"+height);
+  }
+  assert.deepEqual(errors,[],"public artifact JavaScript errors");
+  console.log("PASS production browser QA: 7 viewports, storage compatibility, fallback, review and offline media");
+ }catch(error){console.error(error);process.exitCode=1}
+ finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve))}
+})();

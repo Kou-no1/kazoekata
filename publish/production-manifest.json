@@ -1,0 +1,1872 @@
+---
+layout: null
+permalink: /production-manifest.json
+---
+{% raw %}{
+  "schemaVersion": 1,
+  "releaseKind": "reviewed-media-subset",
+  "version": "2.7.0-prod1-7a915a30f3e5",
+  "sourceVersion": "2.7.0-r52-review-study",
+  "sourceSha": "7a915a30f3e507afd9bcf563faf6622e996199907f6311847572440c282d0766",
+  "counts": {
+    "counters": 148,
+    "usages": 591,
+    "objectNames": 475,
+    "sourceRegisteredPhotos": 310,
+    "publishedPhotos": 207,
+    "withheldPhotos": 103,
+    "realPhotos": 192,
+    "sceneOrReference": 15,
+    "originalDiagrams": 100,
+    "originalTextExamples": 45,
+    "visualExamples": 352,
+    "namesWithoutNewVisual": 123
+  },
+  "withheldPhotos": [
+    {
+      "name": "おもちゃ",
+      "path": "assets/example-photos/object-304a-3082-3061-3083.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "箱",
+      "path": "assets/example-photos/object-7bb1.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "映画",
+      "path": "assets/example-photos/object-6620-753b.webp",
+      "reasons": [
+        "source-verification"
+      ]
+    },
+    {
+      "name": "スカート",
+      "path": "assets/example-photos/object-30b9-30ab-30fc-30c8.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "通話",
+      "path": "assets/example-photos/object-901a-8a71.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "ネクタイ",
+      "path": "assets/example-photos/object-30cd-30af-30bf-30a4.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "写真",
+      "path": "assets/example-photos/object-5199-771f.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "本",
+      "path": "assets/example-photos/object-672c.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "教科書",
+      "path": "assets/example-photos/object-6559-79d1-66f8.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "図鑑",
+      "path": "assets/example-photos/object-56f3-9451.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "雑誌",
+      "path": "assets/example-photos/object-96d1-8a8c.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "絵本",
+      "path": "assets/example-photos/object-7d75-672c.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "パソコン",
+      "path": "assets/example-photos/object-30d1-30bd-30b3-30f3.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "コンピューター",
+      "path": "assets/example-photos/object-30b3-30f3-30d4-30e5-30fc-30bf-30fc.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "箱入り菓子",
+      "path": "assets/example-photos/object-7bb1-5165-308a-83d3-5b50.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "ティッシュ箱",
+      "path": "assets/example-photos/object-30c6-30a3-30c3-30b7-30e5-7bb1.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "米袋",
+      "path": "assets/example-photos/object-7c73-888b.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "小麦粉",
+      "path": "assets/example-photos/object-5c0f-9ea6-7c89.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "花束",
+      "path": "assets/example-photos/object-82b1-675f.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "新聞紙",
+      "path": "assets/example-photos/object-65b0-805e-7d19.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "食器セット",
+      "path": "assets/example-photos/object-98df-5668-30bb-30c3-30c8.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "重箱",
+      "path": "assets/example-photos/object-91cd-7bb1.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "花瓶の対",
+      "path": "assets/example-photos/object-82b1-74f6-306e-5bfe.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "一対の屏風",
+      "path": "assets/example-photos/object-4e00-5bfe-306e-5c4f-98a8.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "椅子",
+      "path": "assets/example-photos/object-6905-5b50.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "テーブル",
+      "path": "assets/example-photos/object-30c6-30fc-30d6-30eb.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "テニスコート",
+      "path": "assets/example-photos/object-30c6-30cb-30b9-30b3-30fc-30c8.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "神輿",
+      "path": "assets/example-photos/object-795e-8f3f.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "記念碑",
+      "path": "assets/example-photos/object-8a18-5ff5-7891.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "観覧車",
+      "path": "assets/example-photos/object-89b3-89a7-8eca.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "人形",
+      "path": "assets/example-photos/object-4eba-5f62.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "仏像",
+      "path": "assets/example-photos/object-4ecf-50cf.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "人体模型",
+      "path": "assets/example-photos/object-4eba-4f53-6a21-578b.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "恐竜の骨格標本",
+      "path": "assets/example-photos/object-6050-7adc-306e-9aa8-683c-6a19-672c.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "神像",
+      "path": "assets/example-photos/object-795e-50cf.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "パスタ",
+      "path": "assets/example-photos/object-30d1-30b9-30bf.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "スイカの切り身",
+      "path": "assets/example-photos/object-30b9-30a4-30ab-306e-5207-308a-8eab.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "缶入りジュース",
+      "path": "assets/example-photos/object-7f36-5165-308a-30b8-30e5-30fc-30b9.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "缶詰",
+      "path": "assets/example-photos/object-7f36-8a70.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "缶入り茶",
+      "path": "assets/example-photos/object-7f36-5165-308a-8336.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "瓶入り調味料",
+      "path": "assets/example-photos/object-74f6-5165-308a-8abf-5473-6599.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "焼き鳥",
+      "path": "assets/example-photos/object-713c-304d-9ce5.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "米俵",
+      "path": "assets/example-photos/object-7c73-4ff5.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "給食",
+      "path": "assets/example-photos/object-7d66-98df.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "保存食",
+      "path": "assets/example-photos/object-4fdd-5b58-98df.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "コート",
+      "path": "assets/example-photos/object-30b3-30fc-30c8.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "ワンピース",
+      "path": "assets/example-photos/object-30ef-30f3-30d4-30fc-30b9.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "制服",
+      "path": "assets/example-photos/object-5236-670d.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "着物",
+      "path": "assets/example-photos/object-7740-7269.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "よろい",
+      "path": "assets/example-photos/object-3088-308d-3044.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "ヘリコプター",
+      "path": "assets/example-photos/object-30d8-30ea-30b3-30d7-30bf-30fc.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "ドローン",
+      "path": "assets/example-photos/object-30c9-30ed-30fc-30f3.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "客船",
+      "path": "assets/example-photos/object-5ba2-8239.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "貨物船",
+      "path": "assets/example-photos/object-8ca8-7269-8239.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "大型の船",
+      "path": "assets/example-photos/object-5927-578b-306e-8239.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "列車",
+      "path": "assets/example-photos/object-5217-8eca.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "連結した電車",
+      "path": "assets/example-photos/object-9023-7d50-3057-305f-96fb-8eca.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "家",
+      "path": "assets/example-photos/object-5bb6.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "店",
+      "path": "assets/example-photos/object-5e97.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "レストラン",
+      "path": "assets/example-photos/object-30ec-30b9-30c8-30e9-30f3.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "校舎",
+      "path": "assets/example-photos/object-6821-820e.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "マンション",
+      "path": "assets/example-photos/object-30de-30f3-30b7-30e7-30f3.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "ビル",
+      "path": "assets/example-photos/object-30d3-30eb.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "教室",
+      "path": "assets/example-photos/object-6559-5ba4.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "客室",
+      "path": "assets/example-photos/object-5ba2-5ba4.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "部屋",
+      "path": "assets/example-photos/object-90e8-5c4b.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "学校",
+      "path": "assets/example-photos/object-5b66-6821.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "小学校",
+      "path": "assets/example-photos/object-5c0f-5b66-6821.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "中学校",
+      "path": "assets/example-photos/object-4e2d-5b66-6821.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "会社",
+      "path": "assets/example-photos/object-4f1a-793e.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "掛け軸",
+      "path": "assets/example-photos/object-639b-3051-8ef8.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "掛け物",
+      "path": "assets/example-photos/object-639b-3051-7269.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "位牌",
+      "path": "assets/example-photos/object-4f4d-724c.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "騎馬",
+      "path": "assets/example-photos/object-9a0e-99ac.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "騎手が乗った馬",
+      "path": "assets/example-photos/object-9a0e-624b-304c-4e57-3063-305f-99ac.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "提灯",
+      "path": "assets/example-photos/object-63d0-706f.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "箱に詰めた菓子",
+      "path": "assets/example-photos/object-7bb1-306b-8a70-3081-305f-83d3-5b50.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "菅笠",
+      "path": "assets/example-photos/object-83c5-7b20.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "編み笠",
+      "path": "assets/example-photos/object-7de8-307f-7b20.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "ティーカップ",
+      "path": "assets/example-photos/object-30c6-30a3-30fc-30ab-30c3-30d7.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "釣鐘",
+      "path": "assets/example-photos/object-91e3-9418.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "茶釜",
+      "path": "assets/example-photos/object-8336-91dc.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "椀",
+      "path": "assets/example-photos/object-6900.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "彫刻像",
+      "path": "assets/example-photos/object-5f6b-523b-50cf.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "仏",
+      "path": "assets/example-photos/object-4ecf.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "折り本",
+      "path": "assets/example-photos/object-6298-308a-672c.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "魚卵",
+      "path": "assets/example-photos/object-9b5a-5375.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "寺院",
+      "path": "assets/example-photos/object-5bfa-9662.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "お寺",
+      "path": "assets/example-photos/object-304a-5bfa.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "仏堂",
+      "path": "assets/example-photos/object-4ecf-5802.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "御堂",
+      "path": "assets/example-photos/object-5fa1-5802.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "梱包した荷物",
+      "path": "assets/example-photos/object-68b1-5305-3057-305f-8377-7269.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "荷物",
+      "path": "assets/example-photos/object-8377-7269.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "布団のセット",
+      "path": "assets/example-photos/object-5e03-56e3-306e-30bb-30c3-30c8.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "食器一式",
+      "path": "assets/example-photos/object-98df-5668-4e00-5f0f.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "のぼり",
+      "path": "assets/example-photos/object-306e-307c-308a.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "幟",
+      "path": "assets/example-photos/object-5e5f.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "病院のベッド",
+      "path": "assets/example-photos/object-75c5-9662-306e-30d9-30c3-30c9.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "寝室",
+      "path": "assets/example-photos/object-5bdd-5ba4.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "目刺し",
+      "path": "assets/example-photos/object-76ee-523a-3057.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "真珠の首飾り",
+      "path": "assets/example-photos/object-771f-73e0-306e-9996-98fe-308a.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "野菜の束",
+      "path": "assets/example-photos/object-91ce-83dc-306e-675f.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    },
+    {
+      "name": "麺料理",
+      "path": "assets/example-photos/object-9eba-6599-7406.webp",
+      "reasons": [
+        "additional-rights-review"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "app.js",
+      "bytes": 93871,
+      "sha256": "462a1b6de57863b4d91f4cccacd193c95abf12d0899c863ffb2a9aefd236bced"
+    },
+    {
+      "path": "assets/example-photos/object-3042-3081.webp",
+      "bytes": 5932,
+      "sha256": "32d01d597a5a6df073d65dd323f7cb190af85e5d68143bcef3ae3f8f62dae9da"
+    },
+    {
+      "path": "assets/example-photos/object-304a-8336.webp",
+      "bytes": 3054,
+      "sha256": "4bbeb25f3aa2ebd54f988be3e6459710c5a960889703ca181c4f13ab2f6b18ba"
+    },
+    {
+      "path": "assets/example-photos/object-304d-3085-3046-308a.webp",
+      "bytes": 10574,
+      "sha256": "1a1ae1cea9518b65ffb67ac1002964c793102295bfb7c5d5edf688d94655e9a3"
+    },
+    {
+      "path": "assets/example-photos/object-3054-98ef.webp",
+      "bytes": 5966,
+      "sha256": "beaec2fdd471f4d8cb6ffecfcfb195c1d3485d607335e0e5abca308f80e42405"
+    },
+    {
+      "path": "assets/example-photos/object-3055-3044-3053-308d.webp",
+      "bytes": 1530,
+      "sha256": "10128fcddc7f1115011d5cecbbf8aedfe77d4723621138408668fa54ff59a600"
+    },
+    {
+      "path": "assets/example-photos/object-3056-308b-305d-3070.webp",
+      "bytes": 13496,
+      "sha256": "3a3ba0e350f75624e6d8656bb6373cfa8bd31ac6ef3de4eef7fc665419a97d2c"
+    },
+    {
+      "path": "assets/example-photos/object-3059-3060-308c.webp",
+      "bytes": 5218,
+      "sha256": "a4ee75c878b77cae481e380163d597ce3a018d7807cce9d9b529bebb339d55ca"
+    },
+    {
+      "path": "assets/example-photos/object-305d-308d-3070-3093.webp",
+      "bytes": 6880,
+      "sha256": "21c2c77face12904cd3d9874b63e20faccb591ee865fb5fac6eb72bff37532b7"
+    },
+    {
+      "path": "assets/example-photos/object-305f-3089-3053.webp",
+      "bytes": 11092,
+      "sha256": "0e390ce31037b7392dc0b9896bb2b5064eef9d7ba784fd19644de6fdcf6dac5a"
+    },
+    {
+      "path": "assets/example-photos/object-305f-3093-3059.webp",
+      "bytes": 9774,
+      "sha256": "c49199179560ba248da83d8efa299730c2005b9864fca5f30fa9485d9ae4c7c8"
+    },
+    {
+      "path": "assets/example-photos/object-3061-3087-3046-3061-3093.webp",
+      "bytes": 15864,
+      "sha256": "e2f4cac5fb8f763bde5f8959f85131f2e18a1f2a4b31dd0ac68a3154c58411fc"
+    },
+    {
+      "path": "assets/example-photos/object-306f-304c-304d.webp",
+      "bytes": 2638,
+      "sha256": "647c9bd8ae4871e0f0347d607455df091aaaf3d91efb5cc07a653b19fa694085"
+    },
+    {
+      "path": "assets/example-photos/object-306f-3055-307f.webp",
+      "bytes": 5714,
+      "sha256": "f1c313d4b84c50ccfe4d6ca5d856b58b8d9200b081b75fdd8c918810de8a8d9c"
+    },
+    {
+      "path": "assets/example-photos/object-3072-3082.webp",
+      "bytes": 20234,
+      "sha256": "58d2efd7b3f137ba28aa36c783eed054e881c6456cdf0a39a7ab0894969bcac0"
+    },
+    {
+      "path": "assets/example-photos/object-307b-3046-308c-3093-8349.webp",
+      "bytes": 16452,
+      "sha256": "9b8e2ce11ea65d75c56cdb7c9af933e67d0938549540ed3c68161b7473e7aae6"
+    },
+    {
+      "path": "assets/example-photos/object-307e-306a-677f.webp",
+      "bytes": 3994,
+      "sha256": "c853c1e9237153d31914b398c5352f017617b4f143c231181474df0d34e8cbc9"
+    },
+    {
+      "path": "assets/example-photos/object-307f-304b-3093.webp",
+      "bytes": 4278,
+      "sha256": "6b8566b3b6edcd053dce99b2263609490868acd19eea42352295b2e8af196439"
+    },
+    {
+      "path": "assets/example-photos/object-3088-3046-304b-3093.webp",
+      "bytes": 5710,
+      "sha256": "f3b9a821201d72818428ccb65d12602ee0d867f3b2945dfe91bc5d49b685bf4b"
+    },
+    {
+      "path": "assets/example-photos/object-308a-3093-3054.webp",
+      "bytes": 6102,
+      "sha256": "e970e60817b7f8fe3c2ac6974c4b97c1c0ea3c80099c8b3dcf77a95f4c8efc87"
+    },
+    {
+      "path": "assets/example-photos/object-30a2-30ea.webp",
+      "bytes": 12026,
+      "sha256": "4bf73f842684fb8fc27c90860bf6746af8c5d09492fdba8d62402252b32e3434"
+    },
+    {
+      "path": "assets/example-photos/object-30a4-30ab.webp",
+      "bytes": 8054,
+      "sha256": "df078dd2f5fe5f88a3827b432ce23b0713304121cc535283394af8e277400207"
+    },
+    {
+      "path": "assets/example-photos/object-30a4-30eb-30ab.webp",
+      "bytes": 6838,
+      "sha256": "a78b081c5378bc043679b5dd810037b3c25716e5e96c7be2105acadf457c2326"
+    },
+    {
+      "path": "assets/example-photos/object-30a6-30b5-30ae.webp",
+      "bytes": 8690,
+      "sha256": "1f6297b4ac89883885ead300480b47e962ad0f4e68f04f02ae56b38d54213953"
+    },
+    {
+      "path": "assets/example-photos/object-30a8-30d3.webp",
+      "bytes": 5510,
+      "sha256": "a4016ecfdd4160e1bc10f29878e88fd3e9b2b5e78eab5834ef7d5a2ee6e89701"
+    },
+    {
+      "path": "assets/example-photos/object-30a8-30ec-30d9-30fc-30bf-30fc.webp",
+      "bytes": 8000,
+      "sha256": "c38a1c708e8c8dd7355bb0ef7caa01ed3917a6fc9efefce21deae5aa52bbace7"
+    },
+    {
+      "path": "assets/example-photos/object-30ab-30a8-30eb.webp",
+      "bytes": 16184,
+      "sha256": "2345080868b2f7a3289d6ecce8b4997e305efa34ede44772bb1b8df12d3dcdbe"
+    },
+    {
+      "path": "assets/example-photos/object-30ab-30bb-30c3-30c8-30c6-30fc-30d7.webp",
+      "bytes": 6808,
+      "sha256": "bf7e4e79c81d47d69a9d7ffa57910de072c2bd97ed5f861893f7190564eebdfc"
+    },
+    {
+      "path": "assets/example-photos/object-30ab-30cb.webp",
+      "bytes": 6470,
+      "sha256": "755fa05f197e3d811a813e383d1c6b99977d7c6203d2385a8df7c94c197b8cc7"
+    },
+    {
+      "path": "assets/example-photos/object-30ab-30d6-30c8-30e0-30b7.webp",
+      "bytes": 7406,
+      "sha256": "f157508f3c61cb97849a4b52d5e91ef0c5119bfcc1b2f6610300b480944986a5"
+    },
+    {
+      "path": "assets/example-photos/object-30ab-30e1-30e9.webp",
+      "bytes": 6336,
+      "sha256": "21d6265aa8ac987b74f8bbbcecd114e60c4f74b166b9c4f7fd9f4c4331a4a0dd"
+    },
+    {
+      "path": "assets/example-photos/object-30ab-30ec-30fc.webp",
+      "bytes": 7522,
+      "sha256": "e068621e76e6ef5a9260d77492df268c0c70a407f989f97be398720bf0a59785"
+    },
+    {
+      "path": "assets/example-photos/object-30ab-30fc-30c6-30f3.webp",
+      "bytes": 3656,
+      "sha256": "5634c8f1f0cde001a419143a92901edd7c5821f52ccef2e1db8c520c8b78608a"
+    },
+    {
+      "path": "assets/example-photos/object-30ad-30e3-30d9-30c4.webp",
+      "bytes": 4960,
+      "sha256": "1d61c09066cfdaf19fface061eb1f8cd842620bc6557839ff4195c3c42639c84"
+    },
+    {
+      "path": "assets/example-photos/object-30ad-30ea-30f3.webp",
+      "bytes": 11088,
+      "sha256": "04e27aaa91f8f348a5a94f33573339ce6aa836a761a4ab44c02984e881b285fc"
+    },
+    {
+      "path": "assets/example-photos/object-30ae-30bf-30fc.webp",
+      "bytes": 6058,
+      "sha256": "abf703dfe0054a4b8466e5bf7aa8ab01109ca70a5761fbb9b342b35f7dbcbd32"
+    },
+    {
+      "path": "assets/example-photos/object-30af-30b8-30e9.webp",
+      "bytes": 7432,
+      "sha256": "c1664f5792a689897fc5498c4a9a3b53b9225ae87f8e42485feba1893a319d2b"
+    },
+    {
+      "path": "assets/example-photos/object-30b0-30e9-30a6-30f3-30c9.webp",
+      "bytes": 8708,
+      "sha256": "b97a317c6dfe08449c4af07f6eef778a715b1406264f1c93adc03f0aa682dec4"
+    },
+    {
+      "path": "assets/example-photos/object-30b1-30fc-30ad.webp",
+      "bytes": 6012,
+      "sha256": "0b538bfe63d2e9ad171844e570870ce8a80a2bad673fbadbb375c8cb76d91d46"
+    },
+    {
+      "path": "assets/example-photos/object-30b5-30e9-30c0.webp",
+      "bytes": 11750,
+      "sha256": "7bd04e2d703604885922d4ac9e12c8f58304734a1ed58b08974cfb8b4ce684bf"
+    },
+    {
+      "path": "assets/example-photos/object-30b7-30e3-30c4.webp",
+      "bytes": 10294,
+      "sha256": "c7caaa76ad2c5b00429f775ef495d88bfca0ced269a56cc75d6de6a14e465fee"
+    },
+    {
+      "path": "assets/example-photos/object-30b8-30e3-30e0-74f6.webp",
+      "bytes": 15728,
+      "sha256": "3c4de747d55eb99048bc83574707177354e817646a38225dd2b80bb3fcf272c7"
+    },
+    {
+      "path": "assets/example-photos/object-30b8-30e5-30fc-30b9.webp",
+      "bytes": 9768,
+      "sha256": "1661161f60c1b1ab50b657a19b2140d8067b829848260235f599dc9b6b81f3a8"
+    },
+    {
+      "path": "assets/example-photos/object-30b9-30a4-30ab.webp",
+      "bytes": 8446,
+      "sha256": "ebe51aee54b97f08ea66f3e4948bb265a5de496fd237e5621395ca5d9106950f"
+    },
+    {
+      "path": "assets/example-photos/object-30b9-30ba-30e1.webp",
+      "bytes": 9960,
+      "sha256": "bc78744c9035a7036a8e2b3e5d1456efc755bf285d31d3f8da7f3b3ad15f6383"
+    },
+    {
+      "path": "assets/example-photos/object-30b9-30c4-30fc-30eb.webp",
+      "bytes": 11448,
+      "sha256": "4734c8be22f365bdaa4cbc45d9f9bc7d49a03afdea77d00b858190147421007d"
+    },
+    {
+      "path": "assets/example-photos/object-30b9-30c8-30ed-30fc.webp",
+      "bytes": 5810,
+      "sha256": "3f1b5776228c84c54ef9b1b404d8cfbc6866c6f362f35f3179736d931c764444"
+    },
+    {
+      "path": "assets/example-photos/object-30b9-30ea-30c3-30d1.webp",
+      "bytes": 10234,
+      "sha256": "82d62ceb8fdd511e8a675a96ef9ee9238ba45a39a7d974c67bf90075bbf50912"
+    },
+    {
+      "path": "assets/example-photos/object-30ba-30dc-30f3.webp",
+      "bytes": 17104,
+      "sha256": "8a889f3ebe1504160be98f55f320f99bb299f3720f463e683b0005f6e1618647"
+    },
+    {
+      "path": "assets/example-photos/object-30be-30a6.webp",
+      "bytes": 20518,
+      "sha256": "1d9b7e99884ca7a1f360b02800cd3c79a6656b0fac625bd5522d6608e5fdd78e"
+    },
+    {
+      "path": "assets/example-photos/object-30bf-30aa-30eb.webp",
+      "bytes": 10248,
+      "sha256": "a7eeff0b840e88c2a4a68f4e1b36d35eab7c160e9e6a4c95b5af34fe3e325daf"
+    },
+    {
+      "path": "assets/example-photos/object-30bf-30b3.webp",
+      "bytes": 10548,
+      "sha256": "c4e909055cac057737f671e4ccef68addcc46f6b4bb51bacf3b67046562900f5"
+    },
+    {
+      "path": "assets/example-photos/object-30c6-30ec-30d3.webp",
+      "bytes": 6110,
+      "sha256": "09606bdf45876c706818353a16963d176b9638dfdfc1333ebefeb5e4870a37c6"
+    },
+    {
+      "path": "assets/example-photos/object-30c6-30f3-30c8.webp",
+      "bytes": 15660,
+      "sha256": "370727e976de2ba8b3bcee3f876f4e89f57cd94e8fef898abb13273efca8c969"
+    },
+    {
+      "path": "assets/example-photos/object-30c8-30f3-30cd-30eb.webp",
+      "bytes": 18700,
+      "sha256": "558ae1f53f7fbe9a94075aa2ed8ba0c28c548a50d00e98f51231cc127b02a734"
+    },
+    {
+      "path": "assets/example-photos/object-30cb-30ef-30c8-30ea.webp",
+      "bytes": 12042,
+      "sha256": "63219959d131885746ac14cb43e9edcf865e0f2aa3b199c95b348132c41899ff"
+    },
+    {
+      "path": "assets/example-photos/object-30ce-30fc-30c8.webp",
+      "bytes": 5534,
+      "sha256": "707c3b3f1fbd516db7b070f9498bc11a85590ebc1ad834ae609a689ed9ffd47a"
+    },
+    {
+      "path": "assets/example-photos/object-30cf-30c8.webp",
+      "bytes": 15156,
+      "sha256": "55e78f0bf310cabdac7d2c686232921163aa4a3e2f029269f0e2aa390977d564"
+    },
+    {
+      "path": "assets/example-photos/object-30cf-30e0.webp",
+      "bytes": 6400,
+      "sha256": "2a05e893fb89031da5adc86668eb86f64ab94527cceb4a6e98228cb4f35b31be"
+    },
+    {
+      "path": "assets/example-photos/object-30cf-30f3-30ab-30c1.webp",
+      "bytes": 8442,
+      "sha256": "7fb971d413ac9cae17b730a0d21987ccb4196566db6f07e3d838454988af28da"
+    },
+    {
+      "path": "assets/example-photos/object-30d0-30a4-30aa-30ea-30f3.webp",
+      "bytes": 6208,
+      "sha256": "50a3d64b6415c24e19500c4062a0a761d4b8660bb8735895b47afbad6fb42e75"
+    },
+    {
+      "path": "assets/example-photos/object-30d0-30ca-30ca.webp",
+      "bytes": 2366,
+      "sha256": "3dd873547d1a6cb032da2dab82f6aec028f48670f59b8d1f6113c79d337f716f"
+    },
+    {
+      "path": "assets/example-photos/object-30d4-30a2-30ce.webp",
+      "bytes": 4774,
+      "sha256": "e4aee15909e5eddcb54041f3f8d768de93dabac8fd162d0789a1a2610fa90914"
+    },
+    {
+      "path": "assets/example-photos/object-30d5-30a3-30eb-30e0.webp",
+      "bytes": 8790,
+      "sha256": "0a6c81c19e52504155b25317721491b859428e9e05066dcd4b1ab3168b336eb8"
+    },
+    {
+      "path": "assets/example-photos/object-30d5-30af-30ed-30a6.webp",
+      "bytes": 4816,
+      "sha256": "94e8ff11ba88c3144f51702033097a46b9de534f9d4c6196c98aa6f9f3bb9fd8"
+    },
+    {
+      "path": "assets/example-photos/object-30d6-30c9-30a6-306e-5b9f.webp",
+      "bytes": 2306,
+      "sha256": "b9b4cb99875392f934d8539e5d158c025e5fd4591fc3ea420c79c9f79e2a82dd"
+    },
+    {
+      "path": "assets/example-photos/object-30d6-30c9-30a6.webp",
+      "bytes": 3542,
+      "sha256": "b321549da69fb43685b5accbc81389a26dfdae9804efc6e6c42eb6c910fda277"
+    },
+    {
+      "path": "assets/example-photos/object-30d8-30d3.webp",
+      "bytes": 12666,
+      "sha256": "480532e44179a16b02a95b50bdb00e7731fb66d96027b742d326d9db7eaa8176"
+    },
+    {
+      "path": "assets/example-photos/object-30d9-30c3-30c9.webp",
+      "bytes": 6724,
+      "sha256": "a033a144f98fbfa5b0868b5b7c270c77cdf3ba487478ea9b2d651a54225861de"
+    },
+    {
+      "path": "assets/example-photos/object-30da-30f3-30ae-30f3.webp",
+      "bytes": 9014,
+      "sha256": "21de1af28ce693a5d25b81939a5d81bb11234c28e24508be5a021ef897b08952"
+    },
+    {
+      "path": "assets/example-photos/object-30da-30f3.webp",
+      "bytes": 1704,
+      "sha256": "e1d54d6a31b4c504672ff5db410fecb41fbb33bbb3c567131b3c09f058eefd05"
+    },
+    {
+      "path": "assets/example-photos/object-30dc-30fc-30c8.webp",
+      "bytes": 18608,
+      "sha256": "a83c8688ef07718fa0f9b7783e7b862c6fe8c402a5f5cd688992019d1568489c"
+    },
+    {
+      "path": "assets/example-photos/object-30dc-30fc-30eb.webp",
+      "bytes": 5474,
+      "sha256": "5b2516e5cefab5f48d245f92a05ae47d6d44418a7f2ccfc654bb193901e50f2f"
+    },
+    {
+      "path": "assets/example-photos/object-30e1-30c0-30ab.webp",
+      "bytes": 20364,
+      "sha256": "5bdcb8ef43b95ca8110380c4aabd94e38e85af9391519941042afb3d7659a87b"
+    },
+    {
+      "path": "assets/example-photos/object-30e9-30a4-30aa-30f3.webp",
+      "bytes": 16264,
+      "sha256": "a3c508f4515d679a042038eb2ccb6d01ceb04c4dee5c449df5c9503bb9a5bdea"
+    },
+    {
+      "path": "assets/example-photos/object-30e9-30fc-30e1-30f3.webp",
+      "bytes": 8056,
+      "sha256": "676ac1ee2a612386c47fd66c2dd7f1c6b1a3b21dd08ce715e0c867d706e13853"
+    },
+    {
+      "path": "assets/example-photos/object-30ec-30bf-30b9.webp",
+      "bytes": 5100,
+      "sha256": "1862a11f2b1d3df89cab5af944196f62d5f512e5b047356a61da28280268e6cc"
+    },
+    {
+      "path": "assets/example-photos/object-4e00-4eba-5206-306e-98df-4e8b.webp",
+      "bytes": 8800,
+      "sha256": "3a9b5b2f2cb776770d4c31f41df5e6d9a800bad851b88d4936b2f1077de6151b"
+    },
+    {
+      "path": "assets/example-photos/object-4e09-5473-7dda.webp",
+      "bytes": 2898,
+      "sha256": "575b048f853bdf42e22a2b6352892fbde03f76fab3b85438f14009ad724dca68"
+    },
+    {
+      "path": "assets/example-photos/object-4e0a-7740.webp",
+      "bytes": 16196,
+      "sha256": "fc6bb1a8eebaa2f29041b00586527a82c0f0949759693b379d511aa68e42d91d"
+    },
+    {
+      "path": "assets/example-photos/object-4e32-63da-3052.webp",
+      "bytes": 11450,
+      "sha256": "edfdb2a4812f96b1a4a29296d456937f4939c8685a54a393c91c501d9fc11e6d"
+    },
+    {
+      "path": "assets/example-photos/object-4e7e-9eba.webp",
+      "bytes": 2742,
+      "sha256": "c754473beff3ea93ecd7a441fffab4898e677ad994e831f50c7638f3b76efee9"
+    },
+    {
+      "path": "assets/example-photos/object-4f1a-8b70-5ba4.webp",
+      "bytes": 7182,
+      "sha256": "f05d4c7503fd4dc13bbbdab8dcf69b885929bc047aa8d664e2fb318a6856a403"
+    },
+    {
+      "path": "assets/example-photos/object-4f4f-5b85.webp",
+      "bytes": 14378,
+      "sha256": "a24dd7cc4a6dbb606502bc222c2f515fef7c29fd07032e56535bf5cd62e795ae"
+    },
+    {
+      "path": "assets/example-photos/object-4fe1-53f7-6a5f.webp",
+      "bytes": 5572,
+      "sha256": "eab8eee73bd1c4319eeb77963f9dbc228120fa999395176ce96544ee4d0a202d"
+    },
+    {
+      "path": "assets/example-photos/object-5009-5eab.webp",
+      "bytes": 11224,
+      "sha256": "d56fa4bdc3d6b7b0ee70995979f949cd038e11b48ee8e6422f14f2c231c9aa82"
+    },
+    {
+      "path": "assets/example-photos/object-5098.webp",
+      "bytes": 14888,
+      "sha256": "506d96cb89edb752532267e27d577040b9ea23aeffbf2bfa975bb8a7e2bc3ba0"
+    },
+    {
+      "path": "assets/example-photos/object-5149-306e-7b4b.webp",
+      "bytes": 7194,
+      "sha256": "14406719e96b76b32bdb6f485a8652507cb31647f9a9ca4e3b78e4f5ce7d05af"
+    },
+    {
+      "path": "assets/example-photos/object-51b7-8535-5eab.webp",
+      "bytes": 7442,
+      "sha256": "a5800213630e6bf36d97ce90735d94d104f59162475d03c4bdb7ea483f41050f"
+    },
+    {
+      "path": "assets/example-photos/object-5200-5263.webp",
+      "bytes": 2984,
+      "sha256": "6bd8ad5a0b9d16ea39bd000f418393871f97fd8d6a15e9df6f42b7f653a91b5c"
+    },
+    {
+      "path": "assets/example-photos/object-5207-3063-305f-98df-30d1-30f3.webp",
+      "bytes": 7632,
+      "sha256": "ff9681dc05cfca04f9490541313fd462752f401873103a056371b43157e70884"
+    },
+    {
+      "path": "assets/example-photos/object-5207-624b.webp",
+      "bytes": 19090,
+      "sha256": "822d3f7f7da8ba4bfd67b9f5582f88a184604addf3a4e55cb37c454a42aa04a8"
+    },
+    {
+      "path": "assets/example-photos/object-523a-8eab.webp",
+      "bytes": 8988,
+      "sha256": "0f241e668df94523b30fb9a1157c1aaccffede9285be9e00b91839ca0182a288"
+    },
+    {
+      "path": "assets/example-photos/object-5375.webp",
+      "bytes": 794,
+      "sha256": "0adea392b684dd8fd786199c724aa34c4553a0d3239f518343bd17b49cab1c3e"
+    },
+    {
+      "path": "assets/example-photos/object-548c-5ba4.webp",
+      "bytes": 3972,
+      "sha256": "b8fc2e06b1374ce009322f419b029bb6c9242c67bad7117e0a5d6db69af7a195"
+    },
+    {
+      "path": "assets/example-photos/object-56e3-5b50.webp",
+      "bytes": 7962,
+      "sha256": "5e4c85d6ab770f066893c5e948005dc55f2a44c79bbd9953ca460c3abaddb620"
+    },
+    {
+      "path": "assets/example-photos/object-571f-8535.webp",
+      "bytes": 10072,
+      "sha256": "c936eb2cf932395d38456e60a071be35c72d992edc106e143a588a8bd1ff89fc"
+    },
+    {
+      "path": "assets/example-photos/object-58fa.webp",
+      "bytes": 7092,
+      "sha256": "cb459e30a51dabfeb75816c05f41abaf2f3262b81a699d01f4b423f2d25c5203"
+    },
+    {
+      "path": "assets/example-photos/object-592a-9f13.webp",
+      "bytes": 12346,
+      "sha256": "39e6ac4614b9a5443da30a3dc7696a411e4b844b5e92978b3250980b455b9c97"
+    },
+    {
+      "path": "assets/example-photos/object-5ba2-8eca.webp",
+      "bytes": 11150,
+      "sha256": "3abba04bc9a9c2b29d2d9e2bbe6551d4588a7a26ff2db373d7ce8247b1182bce"
+    },
+    {
+      "path": "assets/example-photos/object-5bfe-306e-7f6e-7269.webp",
+      "bytes": 13626,
+      "sha256": "547d115699474eaa935fab6fac7b726afd756357aa892e1fb867a4570e2ce141"
+    },
+    {
+      "path": "assets/example-photos/object-5c06-68cb-76e4.webp",
+      "bytes": 5454,
+      "sha256": "575f99155a568ca120fa775e06e052efd7e7d46ef271f80a3f2a7947b44a2dc9"
+    },
+    {
+      "path": "assets/example-photos/object-5c0f-821f.webp",
+      "bytes": 14654,
+      "sha256": "b4c5d95a70c6bbae6724069a1bbfe502273081a2a41ee930a65db0b7139cbaec"
+    },
+    {
+      "path": "assets/example-photos/object-5c65-7269.webp",
+      "bytes": 10810,
+      "sha256": "269a8448a7fcd6951959f388797cee0dc6cf42ef57079b8fc4c761d3485c7bec"
+    },
+    {
+      "path": "assets/example-photos/object-5c71-306e-5cf0.webp",
+      "bytes": 12238,
+      "sha256": "8d8cb2d0fb484a583f5dd7e518236bb19a28472dd145dba0529e84149f4ef1e6"
+    },
+    {
+      "path": "assets/example-photos/object-5c71-5cb3.webp",
+      "bytes": 4282,
+      "sha256": "d522186ad68e04bd6b5a0b6bf070e6f395ddf746c6020202309e476f45dfda73"
+    },
+    {
+      "path": "assets/example-photos/object-5c71.webp",
+      "bytes": 19584,
+      "sha256": "505f981ae97849f7ff429582418185e84690f0393e8e3412874127c7fb1447da"
+    },
+    {
+      "path": "assets/example-photos/object-5cf0-3005.webp",
+      "bytes": 1698,
+      "sha256": "1abd000403ed5bf5edc6b1b96cf5cd60e76fe1f83d32f8e3617b7dd12ab50ef4"
+    },
+    {
+      "path": "assets/example-photos/object-5ddd-306e-6d41-308c.webp",
+      "bytes": 18810,
+      "sha256": "0f3615c142c87ed52b8f7d1f8fceb8f41bf71650a156222074a03be7c04cf33c"
+    },
+    {
+      "path": "assets/example-photos/object-5de6-53f3-306e-50cf.webp",
+      "bytes": 11706,
+      "sha256": "0b5e45b3cb6fecf7465753a7a1f2fff59d3323b13dccdb16edf7e58ff7335a7a"
+    },
+    {
+      "path": "assets/example-photos/object-5e03-56e3.webp",
+      "bytes": 10688,
+      "sha256": "b1ed20a54975ae8459e1899b5c7180fba32d1eb2681b2156f0044788a540653f"
+    },
+    {
+      "path": "assets/example-photos/object-5e55.webp",
+      "bytes": 4792,
+      "sha256": "4ede1ddfcdacae9f2e17054ae53b25e921bafccd0e4206f423d3635e1c68ff26"
+    },
+    {
+      "path": "assets/example-photos/object-5e72-7269.webp",
+      "bytes": 16770,
+      "sha256": "dd1286e56a0dd652842738730856af63673e5597cd62730b11b786570845e148"
+    },
+    {
+      "path": "assets/example-photos/object-5f01-5f53.webp",
+      "bytes": 14984,
+      "sha256": "54f7ce00346688a48baf3cdfe11ea796d7b4d36de3ee97ef6f6802a0a373995a"
+    },
+    {
+      "path": "assets/example-photos/object-624b-3053-304e-821f.webp",
+      "bytes": 10354,
+      "sha256": "e60ee23ca063a718725bdcc735eb45d26fe2e4dfd711aab7755b897202661e31"
+    },
+    {
+      "path": "assets/example-photos/object-624b-888b.webp",
+      "bytes": 26922,
+      "sha256": "fba61c7ab6f1f23f22b7a520d9128fa2675914587fc8d33640346f73067bf85c"
+    },
+    {
+      "path": "assets/example-photos/object-6298-308a-7d19.webp",
+      "bytes": 25214,
+      "sha256": "64f3c7b872f4c7f9fc0efaffae4fb929c1974127582e54a5f26ef4c5b856b578"
+    },
+    {
+      "path": "assets/example-photos/object-6570-73e0.webp",
+      "bytes": 5436,
+      "sha256": "fa4b3b7af6e5dfa3c5e0487f856ceaf4dedf9288eea1c4bc1793a3be91e554ed"
+    },
+    {
+      "path": "assets/example-photos/object-65d7.webp",
+      "bytes": 7736,
+      "sha256": "6696b4cc2f8d2746e7f1f968a5e7fc1311639a04df225e795b6a4008d456bea8"
+    },
+    {
+      "path": "assets/example-photos/object-660e-592a-5b50.webp",
+      "bytes": 11856,
+      "sha256": "a0f883706e065415f8e61f628cc3d90fed5323905878cd15078e3941b3e13bac"
+    },
+    {
+      "path": "assets/example-photos/object-66f8-985e.webp",
+      "bytes": 7106,
+      "sha256": "8b02cb233939bb938821cdeae2070f8e5e582c47ee0b6dd72c3979bca22e82e4"
+    },
+    {
+      "path": "assets/example-photos/object-6728.webp",
+      "bytes": 3736,
+      "sha256": "17721a39f2e88ff29dc05d82eaed8f75ee38cf128a3d53865beafaf9d42caf1e"
+    },
+    {
+      "path": "assets/example-photos/object-673a.webp",
+      "bytes": 7178,
+      "sha256": "1764a632ae3bd0b01ced021e65f149cc9e3014a05ed43ee3c0087e3b50ed24dc"
+    },
+    {
+      "path": "assets/example-photos/object-690d-6728.webp",
+      "bytes": 24442,
+      "sha256": "40e83a41444bdbcb6b42f2e3f5cee8c2abd04153264bc5c3ab3eb26057ec8138"
+    },
+    {
+      "path": "assets/example-photos/object-6a4b.webp",
+      "bytes": 17264,
+      "sha256": "c6ee9623f0310a2daa5aeea16317f2d05d28a3a50a88306c29ab97e27bcfbeda"
+    },
+    {
+      "path": "assets/example-photos/object-6bb5-30dc-30fc-30eb.webp",
+      "bytes": 5436,
+      "sha256": "6ba1148796ee3ac76525c7c70d770f510c1f7b6c45537465f99841d80c7f7773"
+    },
+    {
+      "path": "assets/example-photos/object-6c34-6ef4.webp",
+      "bytes": 8986,
+      "sha256": "0bfe074f109312274808eaea747cd32adc1ddf5e52e99858ca8c98bf475399ff"
+    },
+    {
+      "path": "assets/example-photos/object-6c34.webp",
+      "bytes": 3624,
+      "sha256": "113608cb61389ddd3dddddd3d603e2f56bb0ce845dd695854b3c4e100c875d7c"
+    },
+    {
+      "path": "assets/example-photos/object-6c41-6900.webp",
+      "bytes": 6392,
+      "sha256": "15493981a074d9bae0302d7e96a2b1518cdfd892570a4937b2b00ef51248f56e"
+    },
+    {
+      "path": "assets/example-photos/object-6d0b-670d.webp",
+      "bytes": 19564,
+      "sha256": "aca8976e0247a80c401344603244ec52b7f9eaa95f3e0abe2ec5d9fe5014ae0e"
+    },
+    {
+      "path": "assets/example-photos/object-6d77-82d4.webp",
+      "bytes": 15166,
+      "sha256": "7fcbdca1803074ff8f0905766e52e51c1679a21784bf1fd98b542b540e2924c8"
+    },
+    {
+      "path": "assets/example-photos/object-6d88-3057-30b4-30e0.webp",
+      "bytes": 4396,
+      "sha256": "0389d51569824459b9c063542bb0828ec9235d6c44f4f382c910cbc01e345ddf"
+    },
+    {
+      "path": "assets/example-photos/object-6db2-4f53-306e-3057-305a-304f.webp",
+      "bytes": 9492,
+      "sha256": "979918a837ec97cdb20978854e01ecf3efe25b98856602160933701ac08a33da"
+    },
+    {
+      "path": "assets/example-photos/object-6edd.webp",
+      "bytes": 19574,
+      "sha256": "7dce1f890bdbed6ed6911e2ecceda97b25ee8cec7e1f126d3254121871b4a3b2"
+    },
+    {
+      "path": "assets/example-photos/object-7159.webp",
+      "bytes": 3776,
+      "sha256": "f1fd0e11686444734320ccde847afe15729312a1b6ace04eac6ebcc201ea8a37"
+    },
+    {
+      "path": "assets/example-photos/object-725b-4e73.webp",
+      "bytes": 6496,
+      "sha256": "3b3e824acb241c715adf061b40c6d10b4741dfd331bbc41be22e9a346a03be4e"
+    },
+    {
+      "path": "assets/example-photos/object-725b.webp",
+      "bytes": 13190,
+      "sha256": "b170dd5918a43f5ae5f23be96713d2aa44749fef296dab685a7b2e26900c1677"
+    },
+    {
+      "path": "assets/example-photos/object-72ac.webp",
+      "bytes": 16906,
+      "sha256": "65de2b549906e91182f47e0374ed36b57c7d5ab09b16d9c937ccf3826b0bada0"
+    },
+    {
+      "path": "assets/example-photos/object-732b.webp",
+      "bytes": 20840,
+      "sha256": "4c75206c33dd4d5cce975a724b751b3fe2d173c7027d661a040b41cf44b300b3"
+    },
+    {
+      "path": "assets/example-photos/object-7434.webp",
+      "bytes": 5926,
+      "sha256": "a5a76ae571728d6679e566b9e87a76c77b945dc3c55d7448eaeb667d3eafce98"
+    },
+    {
+      "path": "assets/example-photos/object-74f6-5165-308a-725b-4e73.webp",
+      "bytes": 2656,
+      "sha256": "b47afc9aff2517861f55ff56b08a07be8da6189fc6e3c7461a81927346ab8a7a"
+    },
+    {
+      "path": "assets/example-photos/object-74f6-5165-308a-98f2-6599.webp",
+      "bytes": 4322,
+      "sha256": "e875502f80e8ec037fb5c66bb7b969674f36e0190569c0e497f5302dbf24491c"
+    },
+    {
+      "path": "assets/example-photos/object-7530-3093-307c.webp",
+      "bytes": 5388,
+      "sha256": "9515b96f86eb86f94071f0c1d261072f3268aa10accd8780d0edede837de5a37"
+    },
+    {
+      "path": "assets/example-photos/object-7573.webp",
+      "bytes": 4062,
+      "sha256": "fa4a954279fc032dbebfc20b9c0f42739f1e4e43f569afb3fc375abbb2754784"
+    },
+    {
+      "path": "assets/example-photos/object-75c5-5e8a.webp",
+      "bytes": 9506,
+      "sha256": "3d5c709b8eed940b7f56650eac414448ce17703bb6933d3c7d7bc14ea91031d2"
+    },
+    {
+      "path": "assets/example-photos/object-76bf.webp",
+      "bytes": 7108,
+      "sha256": "6060a7cb954d2e3031779a3ed37fe163b2fbebde1484d5dcb575ed21f3e67a98"
+    },
+    {
+      "path": "assets/example-photos/object-76db-308a-3064-3051-305f-6599-7406.webp",
+      "bytes": 10480,
+      "sha256": "7025981ec3f3ca4e696403f5455634afb69a6abc4e4b4e03c4be3be32c6a97dc"
+    },
+    {
+      "path": "assets/example-photos/object-77ed-518a.webp",
+      "bytes": 12016,
+      "sha256": "2c57fa6e3c2259fdfa5634de95676061ee9141f129f76162d3ae24eae9d9c573"
+    },
+    {
+      "path": "assets/example-photos/object-77f3-3051-3093.webp",
+      "bytes": 2398,
+      "sha256": "5976223db3da932f79dca212a820d0a432d0e5db162600ccc002fb4c8f995f88"
+    },
+    {
+      "path": "assets/example-photos/object-77f3.webp",
+      "bytes": 3616,
+      "sha256": "fde64ce4b416be232c9b2708ac0c4b38a57e45abbd050c549989b50aa0880ffe"
+    },
+    {
+      "path": "assets/example-photos/object-7802-7cd6-306e-7c92.webp",
+      "bytes": 3934,
+      "sha256": "6e9df8d9b19d42e4fb65e271a1bc08ee78227d73391479317b34670ca04e4cfb"
+    },
+    {
+      "path": "assets/example-photos/object-786f.webp",
+      "bytes": 7052,
+      "sha256": "32919c903759eeffa31a49cc620fd896306cf27022f4b523f16ded7822f6cd7d"
+    },
+    {
+      "path": "assets/example-photos/object-7881-76e4.webp",
+      "bytes": 12360,
+      "sha256": "f202f74b18d35619f5e77c1061005695a8cc60f714bf46ddb409e99feecbd61b"
+    },
+    {
+      "path": "assets/example-photos/object-795e-793e.webp",
+      "bytes": 13742,
+      "sha256": "316a2d60e43f233d6765f443d8bd005d08434aba3cf91a61ea3875f424907265"
+    },
+    {
+      "path": "assets/example-photos/object-7a2e.webp",
+      "bytes": 14364,
+      "sha256": "e0561f675297ea16fa2565f6dfba9490ecd93b52b68a096279a351f883d2756c"
+    },
+    {
+      "path": "assets/example-photos/object-7a4d-307f-6728.webp",
+      "bytes": 1880,
+      "sha256": "8b5b8e68638b2b3152b52c555405ce29ef75f428ec79411144e93b58a61d54a1"
+    },
+    {
+      "path": "assets/example-photos/object-7b20.webp",
+      "bytes": 13120,
+      "sha256": "b32aad2b0922259319d140c96854763a7d02b85f16ce821e62da24369d1fffcd"
+    },
+    {
+      "path": "assets/example-photos/object-7bb8.webp",
+      "bytes": 4814,
+      "sha256": "2d29aa7ee7f564852206d30096dd58b04398704d3f1e605074bb9a71be5ea9fe"
+    },
+    {
+      "path": "assets/example-photos/object-7c73-7c92.webp",
+      "bytes": 7206,
+      "sha256": "88dfccabfac2c0ad68df5ac1da070a44d4f7c2bc95e195602c4218929dcc466a"
+    },
+    {
+      "path": "assets/example-photos/object-7c73.webp",
+      "bytes": 16482,
+      "sha256": "a33d7bc0b598294d86410afe81594b20d53b453c16d54c29453ea4dc916b7e53"
+    },
+    {
+      "path": "assets/example-photos/object-7d19-5dfb-304d-305f-3070-3053.webp",
+      "bytes": 916,
+      "sha256": "981cf49e46e1d117c6bce6e4fd608146122e329e648d18fa4f35846986652071"
+    },
+    {
+      "path": "assets/example-photos/object-7d19.webp",
+      "bytes": 2044,
+      "sha256": "95c304d0525365b6d5e637093cc1ae16f15d36ca9dbb3307deff3b1545279e71"
+    },
+    {
+      "path": "assets/example-photos/object-7d75-753b.webp",
+      "bytes": 9858,
+      "sha256": "a3f835d07360dff70e0a25c2ecff3543b3dc1382ef35690338239070f4231e33"
+    },
+    {
+      "path": "assets/example-photos/object-7dda-9999.webp",
+      "bytes": 13404,
+      "sha256": "d8564618f025a0815098858940b76f45de87c709c08481ebe317265d037ca41a"
+    },
+    {
+      "path": "assets/example-photos/object-7f8a-306e-7fa4-308c.webp",
+      "bytes": 20150,
+      "sha256": "4777a19e061dbb6f2ad06ecd3963a0acf326435c0efa0592a8e1cd0d9e72d9c0"
+    },
+    {
+      "path": "assets/example-photos/object-81ea-52d5-8eca.webp",
+      "bytes": 5198,
+      "sha256": "7b67bb14a0a2f82a9f0c5e9acfae326c52e3e81f04cab58fa3ee05650ff5f0f0"
+    },
+    {
+      "path": "assets/example-photos/object-81ea-8ee2-8eca.webp",
+      "bytes": 12586,
+      "sha256": "bc493f64803adc37b0793758f65a755a67c365f65011d9be1e31197f1fee5bb7"
+    },
+    {
+      "path": "assets/example-photos/object-82b1-8f2a.webp",
+      "bytes": 12586,
+      "sha256": "9dcf01cbd9a5fd58b0482ab20e41479d0f066e2a40f2c3737e29f1cbee84cae6"
+    },
+    {
+      "path": "assets/example-photos/object-82b1.webp",
+      "bytes": 7276,
+      "sha256": "e420f475f097ebfd890839a74abb58d5c95ba491c9d3ab256fd334acfdcf74da"
+    },
+    {
+      "path": "assets/example-photos/object-82d7.webp",
+      "bytes": 20174,
+      "sha256": "3f81411391a34a5ecedb48c38d6c08fccf6112cea4f441c9eb5566e29a423509"
+    },
+    {
+      "path": "assets/example-photos/object-8336-308f-3093.webp",
+      "bytes": 3594,
+      "sha256": "ace9937cf23aa136d490e8288c7421105d55e2235474ee2132eed5b935a5b086"
+    },
+    {
+      "path": "assets/example-photos/object-8349-5c65.webp",
+      "bytes": 9130,
+      "sha256": "c61533b635c73b642c90c4b982083fc9f7923eb6c7ae30dfbe334020fecaad1c"
+    },
+    {
+      "path": "assets/example-photos/object-8349-82b1.webp",
+      "bytes": 7648,
+      "sha256": "1928cfb1a10c93f9c165719e4b800eb4de62999682fd7606635e53e2af711fb3"
+    },
+    {
+      "path": "assets/example-photos/object-8449.webp",
+      "bytes": 1826,
+      "sha256": "48022a29b42ce82e1d8810a334eaf49f5780e1779823a4c2340bbd440c966dec"
+    },
+    {
+      "path": "assets/example-photos/object-8535.webp",
+      "bytes": 12140,
+      "sha256": "271c8c1e4e4d19dc28fe132e934961035b6dafce4fea7b987a2a84171511b95a"
+    },
+    {
+      "path": "assets/example-photos/object-85aa-306e-675f.webp",
+      "bytes": 18780,
+      "sha256": "cdf6e428df2e8edef03a659e6a0acbe029fc25559397800a740a4385fd354ea8"
+    },
+    {
+      "path": "assets/example-photos/object-85aa.webp",
+      "bytes": 20976,
+      "sha256": "cf940515d5dc2d5d9f5a70bf735a72c3b4fa9e0691bd6b2631f5afac8db06630"
+    },
+    {
+      "path": "assets/example-photos/object-868a-5e33.webp",
+      "bytes": 5642,
+      "sha256": "5618609ca6b423025d37eaaa00bcebeef8c47b626e92c6da117c7a2f71e03e96"
+    },
+    {
+      "path": "assets/example-photos/object-888b-5165-308a-91ce-83dc.webp",
+      "bytes": 15626,
+      "sha256": "bf4711411857939709bb6375a7951e5f3797c4745f2cfde07f74f5d4f5624c5c"
+    },
+    {
+      "path": "assets/example-photos/object-8c46-8150.webp",
+      "bytes": 5198,
+      "sha256": "f40d05c890b3fb5d1d0b0b2b67a756a4395f52c78fb892f00cfdf17981c967bc"
+    },
+    {
+      "path": "assets/example-photos/object-8c46.webp",
+      "bytes": 35002,
+      "sha256": "c536aa32633fefba154ea84864d52fa4e81d04c14339caf77e4f6aaace8c9fa1"
+    },
+    {
+      "path": "assets/example-photos/object-8ca8-8eca.webp",
+      "bytes": 12810,
+      "sha256": "a5eea21388147ec933f29cb0af2ae0bf4900530e21d2d10850752150974dda2a"
+    },
+    {
+      "path": "assets/example-photos/object-8eca-8f2a.webp",
+      "bytes": 9832,
+      "sha256": "100f0d4f2cca214e6d8c535dbc48dd3e021fae4c25879355d1bca10aa7f8a02e"
+    },
+    {
+      "path": "assets/example-photos/object-914d-81b3-3055-308c-305f-98df-4e8b.webp",
+      "bytes": 9728,
+      "sha256": "77a24f3cbb65ddb4ce14fc58c37351173441f24c398ee9b6ce2cb598bc9b2137"
+    },
+    {
+      "path": "assets/example-photos/object-91cd-306d-305f-5668.webp",
+      "bytes": 9904,
+      "sha256": "74f6a8872246e3be66282b262b65bc4b73736c34cf0d567f9a942cde209d8b69"
+    },
+    {
+      "path": "assets/example-photos/object-91cd-306d-305f-5e03-56e3.webp",
+      "bytes": 6624,
+      "sha256": "3a0b232bd8af448af2a874a4686e683b9b259d06713fffe3d8e70cfeb1dfe31e"
+    },
+    {
+      "path": "assets/example-photos/object-91ce-83dc-306e-82d7.webp",
+      "bytes": 9858,
+      "sha256": "f736182683b1095b0ccfedb815a2a9ca4b34fc361c7af7d8a787e8cac485ea24"
+    },
+    {
+      "path": "assets/example-photos/object-91d1-9b5a.webp",
+      "bytes": 3966,
+      "sha256": "7fa0d07a786639f9a0b7d5f991ba0a9a91265dfe49f42f73f348717c0ce702cc"
+    },
+    {
+      "path": "assets/example-photos/object-9244-6a4b.webp",
+      "bytes": 5076,
+      "sha256": "73d422062d1f635e61185d6d832bfb42f826dd6b7bfba268994d50ad97024ae0"
+    },
+    {
+      "path": "assets/example-photos/object-925b-7b46.webp",
+      "bytes": 1328,
+      "sha256": "c9de5e3175da8e8897c5c01e445c943cd88936013e15e2c8002289bb1c727375"
+    },
+    {
+      "path": "assets/example-photos/object-9320-5264.webp",
+      "bytes": 5070,
+      "sha256": "a2f640e1fe857f3eb93c5ceb5ef7b6ced3dd78bbd685eda3cf702c1823f1b259"
+    },
+    {
+      "path": "assets/example-photos/object-93e1.webp",
+      "bytes": 5772,
+      "sha256": "b53a39f137923f0c2de434b9d8cd5101fad490280f283fc81ca5737cabc50a2c"
+    },
+    {
+      "path": "assets/example-photos/object-9678-6a4b.webp",
+      "bytes": 11712,
+      "sha256": "90046494c670ef6daf54b5d7eab1ac66e40fe3fd8c555eb13e2a3bdec1dee755"
+    },
+    {
+      "path": "assets/example-photos/object-96c6-5408-4f4f-5b85-306e-4f4f-6238.webp",
+      "bytes": 3416,
+      "sha256": "1c310b38e9bce0e2105b4f9f3c8bef538fcd3e825ebe0a3656a29cc395734c11"
+    },
+    {
+      "path": "assets/example-photos/object-96fb-8a71-56de-7dda.webp",
+      "bytes": 4626,
+      "sha256": "33ed74d9be9da755e187c681006b3cdb746e4ba47a4d1c4b19a96e24d8797c32"
+    },
+    {
+      "path": "assets/example-photos/object-96fb-8a71-6a5f.webp",
+      "bytes": 8646,
+      "sha256": "7e8fa7ac181a50e8ba0c39fe3a62f791027a240f6f33b3b4119c2e45e3d4e551"
+    },
+    {
+      "path": "assets/example-photos/object-96fb-8eca-306e-8eca-4e21.webp",
+      "bytes": 14570,
+      "sha256": "3e48d21260294f263c54aaca1caec90eee40cd89f4106678d2891a4f6c2e9809"
+    },
+    {
+      "path": "assets/example-photos/object-9774-4e0b.webp",
+      "bytes": 10436,
+      "sha256": "27ce68325bea70f7ce45571cf83b80e10681fa3919490f0882fe5695c5b8b843"
+    },
+    {
+      "path": "assets/example-photos/object-9774.webp",
+      "bytes": 3972,
+      "sha256": "73024e9bd8ae0f4963784134b0c423c16fe6b69b9578f0a4d465cd61ca77c8b5"
+    },
+    {
+      "path": "assets/example-photos/object-98a8-529b-767a-96fb-6a5f.webp",
+      "bytes": 2374,
+      "sha256": "808d21cb5ac5ffbecf85abbc0d4b58ea1440b0afaabc746c2ad3f491aec5c372"
+    },
+    {
+      "path": "assets/example-photos/object-98db-884c-6a5f.webp",
+      "bytes": 3040,
+      "sha256": "82c59217a0b3ff78f4dbf6e62ed0046361af8a7ccb67b845de48d8d84463e7e1"
+    },
+    {
+      "path": "assets/example-photos/object-98df-30d1-30f3.webp",
+      "bytes": 3274,
+      "sha256": "2ed68dac17dacc1a6674b011e4edff5ea0a4c3477cfd15b992a6ed8a2117cf5c"
+    },
+    {
+      "path": "assets/example-photos/object-98df-4e8b-7528-306e-81b3.webp",
+      "bytes": 5918,
+      "sha256": "fd86a4cc930df99308f83fe5814cf6d9a6bac230929389923c09632dbb3f80bc"
+    },
+    {
+      "path": "assets/example-photos/object-99ac.webp",
+      "bytes": 12134,
+      "sha256": "f2f6944441f7e16613f8e8c312e006f36b38434b19bc0920a1f73b26a9e60c3e"
+    },
+    {
+      "path": "assets/example-photos/object-9b5a-306e-5207-308a-8eab.webp",
+      "bytes": 17782,
+      "sha256": "8698ff7ff1e39f5898f6958c9992480fdc7bf3a7638c2a8a4de4cdf677d2d5bd"
+    },
+    {
+      "path": "assets/example-photos/object-9b5a-306e-7fa4-308c.webp",
+      "bytes": 14264,
+      "sha256": "f8ae657162cdc8d33b7d8bfc174bd910e40dc6fdc4630caa8fd656edd5ad5c18"
+    },
+    {
+      "path": "assets/example-photos/object-9b5a.webp",
+      "bytes": 4564,
+      "sha256": "431b47e9f588326b9113611f95ee1beecc2d842082f6c9b4d366c345e85648e9"
+    },
+    {
+      "path": "assets/example-photos/object-9ce5-306e-7fa4-308c.webp",
+      "bytes": 15128,
+      "sha256": "93d9b8810f407ea27d4aab6566c20ad9c4d31c0d9dc1a302c9ae2fadee333489"
+    },
+    {
+      "path": "assets/illustrations/apple.webp",
+      "bytes": 6854,
+      "sha256": "49f12cf9705a839628235ec8db491acdb78bd3b4682d9a8c58b8e2aac99ef1a1"
+    },
+    {
+      "path": "assets/illustrations/pencil.webp",
+      "bytes": 4378,
+      "sha256": "04ad005a70dc3a8483830e9a1383a861eeae3b037030aba26fb5b858e88ca3e0"
+    },
+    {
+      "path": "data.js",
+      "bytes": 86621,
+      "sha256": "7f7b1bc8ab16015a2e728d911d876f52a54cdd330bb742d68e5f5ee598cfbdf8"
+    },
+    {
+      "path": "example-diagrams.js",
+      "bytes": 32904,
+      "sha256": "b27171cb3ca0c185725b7e10ea8554012ce109c068c04a5a987d39da00562a43"
+    },
+    {
+      "path": "example-photos.js",
+      "bytes": 266235,
+      "sha256": "dd88e7840d3fe614c01e71e7ffe687e00f7c0effd80557b1a411ec62aebc6d4f"
+    },
+    {
+      "path": "example-texts.js",
+      "bytes": 17630,
+      "sha256": "ff5b260c11d499ae841a09077fc2e7f6b4162b3174085ad6fae4f769ccf10fe8"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 532,
+      "sha256": "248451abbae43fd397c21ece4efb8d87989172d034adb4bfa466ce54ac0af821"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "bytes": 1336,
+      "sha256": "e3b990dd492734239693e599d29b027eb6d9d9132862e563cb7c48eb95fb6ad0"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "bytes": 3673,
+      "sha256": "ffea2acbcc59c45a6d84799f82d590639cb0dda02af73babdbfde4775bb30ea9"
+    },
+    {
+      "path": "illustrations.js",
+      "bytes": 25634,
+      "sha256": "d7f39c3a250d1ecfff9c765f8f58bfffebb65ca1ebeeb24ec88f11aa1c1abe66"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2984,
+      "sha256": "1cf8833239d179601068d3fbf06788b0d37c5d9b27684334bd9f89e9bc03a48f"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 598,
+      "sha256": "318cb40aea9e7454b94257100bc08f309197ddcadac3d49132189f6be9abfd74"
+    },
+    {
+      "path": "pwa.js",
+      "bytes": 4018,
+      "sha256": "91ef7e8bd715cbab3c6ef1fc8e85e26febedbd542c97031f5842e7af2dc44de8"
+    },
+    {
+      "path": "questions.js",
+      "bytes": 73593,
+      "sha256": "92853ce8783ebafa4e9f89a8bc6b068b8120c7ccd4ac01e52958f71464714990"
+    },
+    {
+      "path": "style.css",
+      "bytes": 65441,
+      "sha256": "7f9d158ee63e3d7c0cf7c21b75cb9ed47dd997e7fa1afc55930ec91e447ae888"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 13011,
+      "sha256": "31cdbf7fcc13f68c424a2ff23a65e9a94af490977587f161cea74af992db68fa"
+    }
+  ],
+  "note": "This artifact includes only the existing reviewed-media subset. The full catalog, pending reviews and full-coverage release gate remain unchanged in the source repository."
+}
+{% endraw %}
