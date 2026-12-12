@@ -646,6 +646,23 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS Phase 69–70 collection, simple mode and session retention "+width);
    }finally{await context.close()}
   }
+  // 71–75: free adult guide, both responsive and printable; no storage changes.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#about");await p.locator('a[href="#teacher-guide"]').click();
+    await p.locator(".teacher-sheet").first().waitFor();
+    const before=await learningSnapshot(p);
+    assert.equal(await p.locator(".teacher-sheet").count(),2);assert.equal(await p.locator(".teacher-step").count(),6);
+    assert.equal(await p.locator(".teacher-week a").count(),7);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"adult guide overflow "+width);
+    if(width===1440){await p.emulateMedia({media:"print"});assert.equal(await p.locator(".teacher-toolbar").isVisible(),false);const pdf=await p.pdf({path:path.join(target,"teacher-guide-preview.pdf"),preferCSSPageSize:true,printBackground:true});assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,2,"adult guide print page count");await p.emulateMedia({media:"screen"})}
+    assert.deepEqual(await learningSnapshot(p),before,"guide preview is read-only");
+    await p.locator('.teacher-actions a[href="#sample"]').click();await p.locator(".sample-sheet").first().waitFor();assert.equal(await p.locator(".sample-sheet").count(),3);
+    console.log("PASS Phase 72 adult guide and print "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});

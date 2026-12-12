@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "release": "3.0.0-rc.1",
+  "checkedAt": "2026-12-12",
+  "candidateTests": "CI must be checked against exact head commit; no automatic official approval",
+  "manualChecks": [
+    {
+      "id": "ipad",
+      "label": "iPad Safari実機・音声",
+      "status": "pending"
+    },
+    {
+      "id": "android",
+      "label": "Android Chrome実機・音声",
+      "status": "pending"
+    },
+    {
+      "id": "school",
+      "label": "学校端末の更新・オフライン",
+      "status": "pending"
+    },
+    {
+      "id": "child",
+      "label": "児童の初見試用",
+      "status": "pending"
+    },
+    {
+      "id": "education",
+      "label": "独立した教材・別解レビュー",
+      "status": "pending"
+    },
+    {
+      "id": "release",
+      "label": "正式公開の判断",
+      "status": "pending"
+    }
+  ],
+  "productChecks": [
+    {
+      "id": "rights",
+      "label": "販売対象の利用条件・権利レビュー",
+      "status": "pending"
+    },
+    {
+      "id": "paper",
+      "label": "実際のA4カラー・白黒印刷",
+      "status": "pending"
+    },
+    {
+      "id": "masters",
+      "label": "高解像度個別原画・保管",
+      "status": "pending"
+    },
+    {
+      "id": "price",
+      "label": "価格・利用条件・販売承認",
+      "status": "pending"
+    }
+  ]
+}

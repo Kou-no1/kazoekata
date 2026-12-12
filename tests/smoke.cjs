@@ -747,5 +747,22 @@ function runPhases69to70(make,check){
  const malformed=new Map([[keys.simple,'"true"']]),m=make(malformed);
  check(!m.w.KAZOEKATA_TEST.getSimpleMode()&&malformed.get(keys.simple)==='"true"',"70 malformed preference falls back without rewriting");
 }
+
+function runPhase71to75(make,check){
+ const store=new Map([["kazoekata-seen-v1",'["本"]'],["kazoekata-missions-v1",'["pencil"]'],["kazoekata-simple-v1","true"],["unrelated","keep"]]);
+ const r=make(store),t=r.w.KAZOEKATA_TEST;
+ const before=JSON.stringify([...store]);
+ r.go("#teacher-guide");
+ check(r.app.innerHTML.includes('id="printTeacherGuide"')&&(r.app.innerHTML.match(/class="sample-sheet teacher-sheet"/g)||[]).length===2,"72 two guide print sheets");
+ check((r.app.innerHTML.match(/class="teacher-step"/g)||[]).length===6,"72 six lesson steps");
+ check(r.app.innerHTML.includes("45分の授業案")&&r.app.innerHTML.includes("シンプル表示")&&r.app.innerHTML.includes("3問練習"),"72 guide reflects recent learning modes");
+ for(const route of ["#sample","#worksheet","#book","#reading/counter/"+encodeURIComponent("本")+"/1","#compare-game","#mission","#record","#quiz","#review","#collection"])check(r.app.innerHTML.includes('href="'+route+'"'),"72 guide valid link "+route);
+ check(!r.app.innerHTML.includes("note.com")&&!r.app.innerHTML.includes("購入する"),"73 no purchase routes in public guide");
+ check(JSON.stringify([...store])===before&&t.getSimpleMode(),"72 guide read-only in simple mode");
+ r.go("#about");check(r.app.innerHTML.includes('href="#teacher-guide"'),"72 adult entry");
+ r.go("#sample");check((r.app.innerHTML.match(/class="sample-sheet"/g)||[]).length===3&&r.app.innerHTML.includes('href="#teacher-guide"'),"71 existing sample retained and guide linked");
+ r.go("#worksheet");check((r.app.innerHTML.match(/class="sample-sheet worksheet-sheet"/g)||[]).length===2,"71 existing worksheet preserved");
+ check(JSON.stringify([...store])===before,"74 print and guide navigation never changes existing storage");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);console.log(count+" regression checks passed");

@@ -1,0 +1,12 @@
+"use strict";
+const assert=require("node:assert/strict"),{summarize,current}=require("../scripts/v3-release-status.cjs");
+const base={release:"3.0.0-rc.1",manualChecks:[{id:"ipad",label:"device",status:"pending"}],productChecks:[{id:"paper",label:"paper",status:"passed"}]};
+const art={assets:[{assetId:"x",priority:1,status:"pending"},{assetId:"y",priority:1,status:"approved"}]},catalog={items:[{status:"registered",photo:{blocked:true}},{status:"registered",photo:{}},{status:"pending"}]};
+const r=summarize(base,art,catalog,p=>p.blocked?["review"]:[]);
+assert.equal(r.officialManualEvidenceReady,false);assert.equal(r.productEvidenceReady,false,"passed without evidence cannot approve product");
+assert.deepEqual(r.generated,{approved:1,total:2,priorityPending:["x"]});assert.deepEqual(r.photos,{registered:2,withheld:1});
+const pass={...base,manualChecks:[{...base.manualChecks[0],status:"passed",evidence:"verified fixture"}],productChecks:[{...base.productChecks[0],evidence:"verified fixture"}]};
+assert.equal(summarize(pass,art,catalog,()=>[]).officialManualEvidenceReady,true);
+assert.throws(()=>summarize({...base,manualChecks:[]},art,catalog,()=>[]),/Invalid evidence/);
+const actual=current();assert.equal(actual.release,"3.0.0-rc.1");assert.ok(actual.manualBlockers.length&&actual.productBlockers.length,"candidate must not claim manual or commercial approval");assert.equal(actual.photos.withheld,103);assert.equal(actual.generated.approved,19);
+console.log("PASS v3 release readiness: evidence required, current holds retained, no false approval");

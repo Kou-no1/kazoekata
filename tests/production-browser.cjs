@@ -143,6 +143,9 @@ async function controlWorker(page){
    await page.goto(url+"#home");await page.locator("#simpleToggle").click();await page.locator(".simple-home").waitFor();await fit(page,width+" offline simple home");
    await page.reload();await page.locator(".simple-home").waitFor();await page.locator("#simpleToggle").click();await page.locator(".daily-learning").waitFor();
    assert.deepEqual(await savedLearning(page),collectionBefore,"offline mode switch preserves learning records");
+   const guideRecords=await savedLearning(page);await page.goto(url+"#teacher-guide");await page.locator(".teacher-sheet").first().waitFor();
+   assert.equal(await page.locator(".teacher-sheet").count(),2);await fit(page,width+" offline teacher guide");
+   assert.deepEqual(await savedLearning(page),guideRecords,"offline adult guide leaves records untouched");
    // Deterministic single-question attempts isolate persistence and do not depend on random quiz selection.
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")])});
    await page.locator(".choice").first().waitFor();await touch(page,".choice",width+" quiz");
