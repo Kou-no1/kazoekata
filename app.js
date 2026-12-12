@@ -116,9 +116,51 @@ function reviewLink(){
  const total=reviewCount();
  return total||summary?'<a class="review-link" href="#review"><span><strong>ふくしゅう</strong><small>'+(total?'もういちど れんしゅうする もんだい '+total+'もん':'さいきんの けっかを みなおす')+'</small></span><b aria-hidden="true">→</b></a>':"";
 }
+// Focus review uses actual unresolved questions, never inferred ability or score history.
+const FOCUS_OTHER="other-reading";
+function focusLabel(q){
+ if(q.view==="counter"&&Object.hasOwn(by,q.correct))return q.correct;
+ if(q.view!=="reading")return FOCUS_OTHER;
+ const ref=reviewReadingTarget(q);
+ if(ref)return ref.label;
+ const match=q.prompt.match(/^「(10|[1-9])([^」]+)」の読み方はどれ？$/);
+ if(match&&Object.hasOwn(by,match[2])&&by[match[2]].readings[Number(match[1])-1]?.split("/").includes(q.correct))return match[2];
+ return FOCUS_OTHER;
+}
+function focusGroups(){
+ const groups=[];
+ for(const level of [1,2,3]){
+  const bank=new Map(pools[level].map(q=>[q.id,q])), map=new Map();
+  for(const id of review.pending[level]){
+   const q=bank.get(id);if(!q)continue;
+   const label=focusLabel(q);
+   if(!map.has(label))map.set(label,{level,label,questions:[]});
+   map.get(label).questions.push(q);
+  }
+  groups.push(...map.values());
+ }
+ return groups.sort((x,y)=>y.questions.length-x.questions.length||x.level-y.level);
+}
+function startFocusReview(level,label){
+ if(![1,2,3].includes(level)||typeof label!=="string")return;
+ const group=focusGroups().find(g=>g.level===level&&g.label===label);
+ if(!group)return;
+ if(session){goto("#play");return}
+ start(level,group.questions.slice(0,5));
+}
+function focusReviewSection(){
+ const groups=focusGroups();
+ if(!groups.length)return "";
+ function card(g){
+  const d=g.label===FOCUS_OTHER?null:by[g.label];
+  return '<article class="focus-card" data-focus-card="'+g.level+'-'+esc(g.label)+'"><div class="focus-card-head">'+(d?art(d.art,d.label):'<div class="focus-reading-symbol" aria-hidden="true">あ</div>')+'<div><h3>'+(d?counter(d.label):'そのほかの よみかた')+'</h3><p class="small">'+rub(levels[g.level].name,levels[g.level].kana)+'</p><p class="focus-count">のこり <b>'+g.questions.length+'</b> もん</p></div></div><a class="minor focus-study-link" href="'+studyLink(g.level,g.questions[0].id)+'">こたえを みなおす →</a><button type="button" class="primary focus-start" data-focus-level="'+g.level+'" data-focus-label="'+esc(g.label)+'" '+(session?'disabled':'')+'>'+Math.min(5,g.questions.length)+'もん れんしゅう</button></article>';
+ }
+ const rest=groups.slice(6);
+ return '<section class="focus-review" aria-label="かぞえかたごとの ふくしゅう"><h2>かぞえかたで れんしゅう</h2><p class="pageintro">まだ みなおす もんだいを、かぞえかたごとに えらべるよ。</p><div class="focus-grid">'+groups.slice(0,6).map(card).join("")+'</div>'+(rest.length?'<details class="focus-more"><summary>ほかの かぞえかた（'+rest.length+' グループ）</summary><div class="focus-grid">'+rest.map(card).join("")+'</div></details>':'')+'<p class="small muted">のこりは いまの ふくしゅうリストの 数だよ。できる・できないを 決めるものでは ないよ。さいごまで れんしゅうすると、正解した もんだいが リストから はずれるよ。</p></section>';
+}
 function reviewMenu(){
  const total=reviewCount();
- return '<section class="review-menu"><div class="eyebrow">もういちど ためそう</div><h1>ふくしゅう</h1><p class="pageintro">まちがえた もんだいを、レベルごとに 10もんまで れんしゅうできるよ。</p>'+resumeLink()+(session?'<p class="review-pause-note">とちゅうの クイズが あるよ。「つづきから」で さいごまで やってみよう。</p>':'')+'<p class="review-total">れんしゅうする もんだい <strong>'+total+'</strong> もん</p>'+(total?'':'<div class="empty review-empty">いま ふくしゅうする もんだいは ないよ。<br>クイズで まちがえた もんだいが、ここに あつまるよ。</div>')+'<div class="review-levels">'+[1,2,3].map(level=>{const count=review.pending[level].length;return '<article class="review-level-card"><h2>'+rub(levels[level].name,levels[level].kana)+'</h2><p>'+esc(levels[level].title)+'</p><p class="review-level-count"><strong>'+count+'</strong> もん</p><button class="primary" data-review-start="'+level+'" '+(!count||session?'disabled':'')+'>'+(!count?'いまは もんだいなし':Math.min(10,count)+'もん れんしゅうする')+'</button>'+(count?'<a class="minor review-notebook-link" href="'+studyLink(level)+'">もんだいを みなおす →</a>':'')+'</article>'}).join("")+'</div><p class="small muted">さいごまで 解き終えると、正解した もんだいが リストから はずれるよ。まちがえた もんだいは、また れんしゅうできるよ。</p>'+(summary?'<a class="minor review-latest" href="#result">さいきんの けっか・ふくしゅうノートを みる →</a>':'')+'<p class="small muted review-storage-note">ふくしゅうの記録は、このブラウザに保存されます。次に開いたときも続けられます。</p><a class="minor" href="#quiz">クイズを えらぶ →</a></section>';
+ return '<section class="review-menu"><div class="eyebrow">もういちど ためそう</div><h1>ふくしゅう</h1><p class="pageintro">まちがえた もんだいを、レベルごとに 10もんまで れんしゅうできるよ。</p>'+resumeLink()+(session?'<p class="review-pause-note">とちゅうの クイズが あるよ。「つづきから」で さいごまで やってみよう。</p>':'')+'<p class="review-total">れんしゅうする もんだい <strong>'+total+'</strong> もん</p>'+focusReviewSection()+(total?'':'<div class="empty review-empty">いま ふくしゅうする もんだいは ないよ。<br>クイズで まちがえた もんだいが、ここに あつまるよ。</div>')+'<div class="review-levels">'+[1,2,3].map(level=>{const count=review.pending[level].length;return '<article class="review-level-card"><h2>'+rub(levels[level].name,levels[level].kana)+'</h2><p>'+esc(levels[level].title)+'</p><p class="review-level-count"><strong>'+count+'</strong> もん</p><button class="primary" data-review-start="'+level+'" '+(!count||session?'disabled':'')+'>'+(!count?'いまは もんだいなし':Math.min(10,count)+'もん れんしゅうする')+'</button>'+(count?'<a class="minor review-notebook-link" href="'+studyLink(level)+'">もんだいを みなおす →</a>':'')+'</article>'}).join("")+'</div><p class="small muted">さいごまで 解き終えると、正解した もんだいが リストから はずれるよ。まちがえた もんだいは、また れんしゅうできるよ。</p>'+(summary?'<a class="minor review-latest" href="#result">さいきんの けっか・ふくしゅうノートを みる →</a>':'')+'<p class="small muted review-storage-note">ふくしゅうの記録は、このブラウザに保存されます。次に開いたときも続けられます。</p><a class="minor" href="#quiz">クイズを えらぶ →</a></section>';
 }
 // Study cards are read-only views of the saved question IDs, independent of the latest result.
 function studyLink(level,id=""){return "#review/"+level+(id?"/"+encodeURIComponent(id):"")}
@@ -467,6 +509,7 @@ else if(el.id==="missionDone"){recordMission();render(false);document.querySelec
 else if(el.id==="printSample"){window.print()}
 else if(ds.say){if(!speech(ds.say)){alert("この端末では読み上げが使えません。")}}
 else if(ds.start){const level=Number(ds.start),count=ds.count===undefined?10:Number(ds.count);if([1,2,3].includes(level)&&PRACTICE_COUNTS.includes(count)&&(!session||confirm("途中のクイズをやめて、新しく始めますか？"))){if(ds.guideUnit)rememberGuideUnit(ds.guideUnit);start(level,null,count)}}
+else if(ds.focusLevel!==undefined){if(/^[123]$/.test(ds.focusLevel))startFocusReview(Number(ds.focusLevel),ds.focusLabel)}
 else if(ds.reviewStart!==undefined){startReview(+ds.reviewStart)}
 else if(ds.answer!==undefined){choose(+ds.answer)}
 else if(el.id==="next"){next()}
@@ -483,6 +526,6 @@ document.addEventListener("load",e=>{if(e.target?.classList?.contains("quiz-ref-
 document.addEventListener("error",e=>{if(e.target?.classList?.contains("quiz-ref-img"))e.target.parentElement?.classList.remove("quiz-ref-loaded")},true);
 document.addEventListener("input",e=>{if(e.target.id==="search"){search=e.target.value;objectLimit=24;bookResults()}});
 window.addEventListener("hashchange",()=>render());
-window.KAZOEKATA_TEST={data:D,comparisons,pools,by,match:matches,shuffle,render,start,choose,next,getSession:()=>session,getSummary:()=>summary,getReview:()=>({pending:Object.fromEntries([1,2,3].map(level=>[level,[...review.pending[level]]])),total:reviewCount()}),startReview,reviewReadingTarget,restoreSession,labLabels,getLab:()=>({label:labLabel,number:labNumber}),getDiscovery:()=>({scenes:discovered.size,themes:themeCount(),theme:currentTheme,index:currentScene,revealed:sceneRevealed}),getGuide:()=>({grade,units:unitsFor(grade).map(u=>u.id),last:{...lastUnitByGrade}}),missions:MISSIONS,getMissions:()=>({done:[...missionDone],active:activeMission,revealed:missionRevealed}),objects:objectCounters,photos:photoMap,scenePhotoRefs,objectThemes,quizPhotoRefs,quizPhoto,beginnerTopics};
+window.KAZOEKATA_TEST={data:D,comparisons,pools,by,match:matches,shuffle,render,start,choose,next,getSession:()=>session,getSummary:()=>summary,getReview:()=>({pending:Object.fromEntries([1,2,3].map(level=>[level,[...review.pending[level]]])),total:reviewCount()}),startReview,startFocusReview,focusGroups,focusLabel,reviewReadingTarget,restoreSession,labLabels,getLab:()=>({label:labLabel,number:labNumber}),getDiscovery:()=>({scenes:discovered.size,themes:themeCount(),theme:currentTheme,index:currentScene,revealed:sceneRevealed}),getGuide:()=>({grade,units:unitsFor(grade).map(u=>u.id),last:{...lastUnitByGrade}}),missions:MISSIONS,getMissions:()=>({done:[...missionDone],active:activeMission,revealed:missionRevealed}),objects:objectCounters,photos:photoMap,scenePhotoRefs,objectThemes,quizPhotoRefs,quizPhoto,beginnerTopics};
 render();
 })();

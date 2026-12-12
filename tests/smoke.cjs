@@ -455,5 +455,49 @@ function runShortPracticeTests(make,check){
  r.click({dataset:{start:"3"}});check(t.getSession()?.questions.length===10,"default ten unchanged");
  r=make(store);t=r.w.KAZOEKATA_TEST;check(t.getSession()?.questions.length===10,"legacy ten session restores");
 }
+
+function runFocusReviewTests(make,check){
+ const key="kazoekata-review-v1",store=new Map([[key,JSON.stringify({version:1,pending:{1:["b17","b1","b0","b4","b24"],2:["r0","r2","r14","r15","r23"],3:["a36","a8","a27"]},latest:null})],["unrelated","keep"]]);
+ let r=make(store),t=r.w.KAZOEKATA_TEST;
+ const snapshot=()=>JSON.stringify([...store]);
+ const before=snapshot();r.go("#review");
+ check(snapshot()===before,"focus menu is read-only");
+ const groups=t.focusGroups(),get=(level,label)=>groups.find(g=>g.level===level&&g.label===label);
+ check(groups.flatMap(g=>g.questions).length===13,"all pending questions in exactly one focus group");
+ check(new Set(groups.flatMap(g=>g.questions.map(q=>g.level+":"+q.id))).size===13,"no duplicate focus membership");
+ check(get(1,"本").questions.map(q=>q.id).join(",")==="b17,b0","pending order retained for same counter");
+ check(get(1,"枚").questions.map(q=>q.id).join(",")==="b1","different counter separated");
+ check(get(2,"本").questions.map(q=>q.id).join(",")==="r0,r2","reading variant grouped independently by level");
+ check(get(2,"着").questions.map(q=>q.id).join(",")==="r14,r15","literal validated reading outside lab");
+ check(get(2,"つ").questions[0].id==="r23","special ten reading");
+ check(get(3,"other-reading").questions[0].id==="a36","non-counter reading is not mislabeled");
+ check(get(3,"本").questions[0].id==="a8","advanced level stays separate");
+ check(groups[0].questions.length===2,"larger pending groups first");
+ check((r.app.innerHTML.match(/class="focus-card"/g)||[]).length===groups.length,"all focus groups reachable");
+ check(r.app.innerHTML.includes('href="#review/1/b17"'),"link to pending study card");
+ check(r.app.innerHTML.includes("focus-more"),"extra groups are available in expandable section");
+ for(const [l,label] of [[0,"本"],[4,"本"],["1","本"],[1,"constructor"],[1,"存在しない"],[3,null]]){t.startFocusReview(l,label);check(t.getSession()===null,"invalid focus start ignored")}
+ check(snapshot()===before,"invalid focus starts do not mutate storage");
+ r.click({dataset:{focusLevel:"1",focusLabel:"本"}});
+ check(t.getSession()?.retry===true&&t.getSession().questions.map(q=>q.id).join(",")==="b17,b0","targeted retry uses only matching pending IDs");
+ check(store.get(key)===JSON.parse(before).find(x=>x[0]===key)[1],"starting focus does not clear pending IDs");
+ const active=t.getSession(),raw=store.get("kazoekata-session-v2");
+ r.go("#review");check(/data-focus-level="1" data-focus-label="本" disabled/.test(r.app.innerHTML),"active quiz disables focus starts");
+ r.click({dataset:{focusLevel:"2",focusLabel:"本"}});
+ check(t.getSession()===active&&store.get("kazoekata-session-v2")===raw,"focus cannot replace active quiz");
+ let q=t.getSession().questions[0];t.choose(q.choices.indexOf(q.correct));t.next();
+ r=make(store);t=r.w.KAZOEKATA_TEST;check(t.getSession()?.retry&&t.getSession().index===1&&t.getSession().questions[1].id==="b0","focus session restores through existing storage");
+ check(t.getReview().pending[1].includes("b17"),"partial correct answer does not clear pending until completion");
+ q=t.getSession().questions[1];t.choose(q.choices.findIndex(x=>x!==q.correct));t.next();
+ check(t.getSummary().score===1&&t.getSummary().total===2&&t.getSummary().retry,"focus result uses actual denominator");
+ check(t.getReview().pending[1].join(",")==="b1,b4,b24,b0","only attempted correct removed; wrong moved by existing review logic");
+ check(t.getReview().pending[2].join(",")==="r0,r2,r14,r15,r23"&&t.getReview().pending[3].join(",")==="a36,a8,a27","other levels untouched");
+ r.go("#review");check(t.focusGroups().find(g=>g.level===1&&g.label==="本").questions.length===1,"focus count updates after completion");
+ t.startFocusReview(1,"本");q=t.getSession().questions[0];t.choose(q.choices.indexOf(q.correct));t.next();
+ check(!t.focusGroups().some(g=>g.level===1&&g.label==="本"),"resolved focus group disappears");
+ check(store.get("unrelated")==="keep","unrelated storage untouched");
+ const restored=make(store);check(!restored.w.KAZOEKATA_TEST.focusGroups().some(g=>g.level===1&&g.label==="本"),"resolved group stays removed after reload");
+ const empty=make(new Map());empty.go("#review");check(!empty.app.innerHTML.includes('class="focus-review"')&&empty.w.KAZOEKATA_TEST.focusGroups().length===0,"empty review has no fabricated focus groups");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);console.log(count+" regression checks passed");

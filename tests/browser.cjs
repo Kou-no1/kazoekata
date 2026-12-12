@@ -457,6 +457,40 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS short practice start, resume, review and layout "+width);
    }finally{await context.close()}
   }
+  // Counter-focused review: real pending IDs, read-only preview, resume, and completion.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#review");
+    await p.evaluate(()=>localStorage.setItem("kazoekata-review-v1",JSON.stringify({version:1,pending:{1:["b0","b17","b1"],2:["r0","r2"],3:["a36"]},latest:null})));
+    await p.reload();
+    await p.locator(".focus-review").waitFor();
+    assert.equal(await p.locator(".focus-card").count(),4);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"focus review overflow "+width);
+    assert.ok(await p.locator(".focus-start").evaluateAll(nodes=>nodes.every(n=>n.getBoundingClientRect().height>=48)));
+    const card=p.locator('.focus-card[data-focus-card="1-本"]');
+    const before=await learningSnapshot(p);
+    await card.locator(".focus-study-link").click();await p.locator('.review-study-card[data-review-question="b0"]').waitFor();
+    await p.goto(url+"#review");await p.locator(".focus-review").waitFor();
+    assert.deepEqual(await learningSnapshot(p),before,"focus study link is read-only");
+    await card.locator(".focus-start").click();await p.locator(".choice").first().waitFor();
+    assert.deepEqual(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.map(q=>q.id)),["b0","b17"]);
+    const answer=()=>p.evaluate(()=>{const s=window.KAZOEKATA_TEST.getSession(),q=s.questions[s.index];return q.choices.indexOf(q.correct)});
+    await p.locator('.choice[data-answer="'+await answer()+'"]').click();await p.locator("#next").click();
+    await p.locator(".choice").first().waitFor();await p.locator("#quit").click();
+    await p.goto(url+"#review");await p.locator(".focus-review").waitFor();
+    assert.ok(await p.locator(".focus-start").evaluateAll(nodes=>nodes.every(n=>n.disabled)));
+    await p.reload();await p.locator('.resume-strip a[href="#play"]').click();await p.locator(".choice").first().waitFor();
+    assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().index),1);
+    await p.locator('.choice[data-answer="'+await answer()+'"]').click();await p.locator("#next").click();
+    await p.locator(".result-score").waitFor();assert.equal(await p.locator(".result-score").innerText(),"2 / 2");
+    await p.goto(url+"#review");await p.locator(".focus-review").waitFor();
+    assert.equal(await card.count(),0);
+    assert.deepEqual(await p.evaluate(()=>window.KAZOEKATA_TEST.getReview().pending),{1:["b1"],2:["r0","r2"],3:["a36"]});
+    console.log("PASS counter focus review grouping, resume and layout "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
