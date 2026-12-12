@@ -1,0 +1,35 @@
+"use strict";
+const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path");
+const {buildQueue,currentQueue}=require("../scripts/review-media-queue.cjs");
+const {photoReviewReasons}=require("../scripts/build-production.cjs");
+const root=path.resolve(__dirname,"..");
+const raw=fs.readFileSync(path.join(root,"assets/example-photos/catalog.json"),"utf8");
+const catalog=JSON.parse(raw);
+const queue=currentQueue(root);
+const expected=catalog.items.filter(i=>i.status==="registered"&&photoReviewReasons(i.photo).length);
+assert.equal(queue.withheld,expected.length);
+assert.equal(queue.registered,catalog.items.filter(i=>i.status==="registered").length);
+assert.deepEqual(new Set(queue.rows.map(r=>r.id)),new Set(expected.map(r=>r.id)));
+assert.equal(Object.values(queue.priorities).reduce((a,b)=>a+b,0),queue.withheld);
+for(const r of queue.rows){
+ const item=expected.find(i=>i.id===r.id);
+ assert.deepEqual(r.reasons,photoReviewReasons(item.photo));
+ assert.equal(r.publishAllowed,false);
+ assert.equal(r.status,"pending");
+ assert.ok(r.criterion&&r.action);
+ assert.ok(!r.quizIds.some(id=>typeof id!=="string"));
+}
+const first=["本","制服","家","給食","花束","缶入りジュース","箱入り菓子","米袋","図鑑","教室"];
+assert.deepEqual(queue.rows.filter(r=>r.priority==="P0").map(r=>r.name),first.filter(n=>expected.some(i=>i.name===n)));
+const film=queue.rows.find(r=>r.name==="映画");
+if(film?.reasons.includes("source-verification"))assert.equal(film.action,"verify-source");
+assert.equal(fs.readFileSync(path.join(root,"assets/example-photos/catalog.json"),"utf8"),raw);
+assert.deepEqual(currentQueue(root),queue);
+const source='const quickObjects=["新しい物"];\nconst quizPhotoRefs={"b9":"新しい物"};\nconst scenePhotoRefs={"2":["新しい物"]};';
+const fixture={items:[{id:"test",name:"新しい物",status:"registered",counters:["個"],photo:{additionalRightsReview:{reason:"個人情報"}}},{id:"pass",name:"確認済み",status:"registered",photo:{}}]};
+const dynamic=buildQueue(fixture,source,p=>p.additionalRightsReview?["additional-rights-review"]:[]);
+assert.equal(dynamic.withheld,1);assert.equal(dynamic.rows[0].priority,"P1");
+assert.equal(dynamic.rows[0].action,"replace");assert.deepEqual(dynamic.rows[0].quizIds,["b9"]);assert.deepEqual(dynamic.rows[0].sceneIds,["2:0"]);
+assert.throws(()=>buildQueue(fixture,"",()=>[]),/Missing inventory/);
+assert.throws(()=>buildQueue({items:[fixture.items[0],fixture.items[0]]},source,()=>[]),/Duplicate/);
+console.log("PASS media review queue: production-gate coverage, priority, source separation, read-only and new entries");
