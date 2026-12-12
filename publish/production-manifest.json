@@ -5,9 +5,9 @@ permalink: /production-manifest.json
 {% raw %}{
   "schemaVersion": 1,
   "releaseKind": "reviewed-media-subset",
-  "version": "2.7.0-prod1-5c512f633b00",
-  "sourceVersion": "2.7.0-r63-gallery-worksheet-rc",
-  "sourceSha": "5c512f633b007f11cd1c4872a42dd0725a483c95290b8e587c0c36b0c64f0783",
+  "version": "2.7.0-prod1-7fe1400c38f3",
+  "sourceVersion": "2.7.0-r64-art-batch2-preview",
+  "sourceSha": "7fe1400c38f3859a842fda96f2faa6a4d35ab1ded4f2f68f1b7ea598c69d0bd9",
   "counts": {
     "counters": 148,
     "usages": 591,
@@ -748,8 +748,8 @@ permalink: /production-manifest.json
   "files": [
     {
       "path": "app.js",
-      "bytes": 115689,
-      "sha256": "9bb38e8813254543770c832b6f07c3bbbc9ffdcffb07d4f25503f3c4f7158b85"
+      "bytes": 115990,
+      "sha256": "b3e211fee2dd05cdddce5d41d79a6079849e405168c8ea3bcbfb0e96453efe7c"
     },
     {
       "path": "assets/example-photos/object-3042-3081.webp",
@@ -1792,6 +1792,26 @@ permalink: /production-manifest.json
       "sha256": "49f12cf9705a839628235ec8db491acdb78bd3b4682d9a8c58b8e2aac99ef1a1"
     },
     {
+      "path": "assets/illustrations/books.webp",
+      "bytes": 3794,
+      "sha256": "7a4ee587def4b2753dffd746c09c8ad5487fbfeb3e0fda1a2f26f788f0177571"
+    },
+    {
+      "path": "assets/illustrations/chopsticks.webp",
+      "bytes": 3540,
+      "sha256": "c6e4fb9c041a8746919e1b2528d36ee9110ff150e73625284911154d0564c20e"
+    },
+    {
+      "path": "assets/illustrations/cup.webp",
+      "bytes": 3430,
+      "sha256": "d7426c6392fd5defb95d33caafa26869411cb302bae2e61e80b3b177b0605873"
+    },
+    {
+      "path": "assets/illustrations/paper.webp",
+      "bytes": 1290,
+      "sha256": "1ad66910cdf5bfac960af64bdaee39d3e0018737239dc5dfb0c1d67c12781eeb"
+    },
+    {
       "path": "assets/illustrations/pencil.webp",
       "bytes": 4378,
       "sha256": "04ad005a70dc3a8483830e9a1383a861eeae3b037030aba26fb5b858e88ca3e0"
@@ -1833,8 +1853,8 @@ permalink: /production-manifest.json
     },
     {
       "path": "illustrations.js",
-      "bytes": 25634,
-      "sha256": "d7f39c3a250d1ecfff9c765f8f58bfffebb65ca1ebeeb24ec88f11aa1c1abe66"
+      "bytes": 25845,
+      "sha256": "65a70a90dcb219297f59c1e1f5c4482efab119dc65768b08f1dd850fcbec8e58"
     },
     {
       "path": "index.html",
@@ -1863,8 +1883,8 @@ permalink: /production-manifest.json
     },
     {
       "path": "sw.js",
-      "bytes": 13011,
-      "sha256": "068207cb3a0fed1beb9615e9a145c4b13351a7c4f0c112d3449d0b7661672875"
+      "bytes": 13150,
+      "sha256": "cc81c41c05092d3e56b20d6f38e48005bfb6206da02d17244dac79534d97608d"
     }
   ],
   "note": "This artifact includes only the existing reviewed-media subset. The full catalog, pending reviews and full-coverage release gate remain unchanged in the source repository."

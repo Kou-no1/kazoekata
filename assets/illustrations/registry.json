@@ -97,7 +97,7 @@
     {
       "assetId": "paper",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "枚"
       ],
@@ -138,12 +138,36 @@
         "r24",
         "r25"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/paper.webp",
+        "masterRef": "2026-12-12 GPT Images 4-panel source, gen_id 07584791-87d4-413b-89a8-87c5e11d0efa (conversation master; not in public repository)",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "a00d091c1f9d0c1cb9e1ab8c45e457a30e8bdac17a5b0e925e9d83b2f5a3ee4b",
+        "sourceCrop": [
+          0,
+          0,
+          627,
+          627
+        ],
+        "cropWidth": 627,
+        "cropHeight": 627,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 38,
+        "sha256": "1ad66910cdf5bfac960af64bdaee39d3e0018737239dc5dfb0c1d67c12781eeb",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "白い紙1枚。薄い平面と輪郭が明瞭。新聞・絵画・海苔の実物画像ではない。 生成時の内部目視・ブランド・人物・文字の確認。法的保証・独立した人による承認ではない。Web試作用。個別高解像度印刷用原本は未制作。"
+      }
     },
     {
       "assetId": "books",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "冊",
         "話",
@@ -163,7 +187,31 @@
         "r13",
         "a19"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/books.webp",
+        "masterRef": "2026-12-12 GPT Images 4-panel source, gen_id 07584791-87d4-413b-89a8-87c5e11d0efa (conversation master; not in public repository)",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "a00d091c1f9d0c1cb9e1ab8c45e457a30e8bdac17a5b0e925e9d83b2f5a3ee4b",
+        "sourceCrop": [
+          627,
+          0,
+          1254,
+          627
+        ],
+        "cropWidth": 627,
+        "cropHeight": 627,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 38,
+        "sha256": "7a4ee587def4b2753dffd746c09c8ad5487fbfeb3e0fda1a2f26f788f0177571",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "無地の青い本1冊。表紙とページ、綴じの形が明瞭。ノート・図鑑の実物としては使わない。 生成時の内部目視・ブランド・人物・文字の確認。法的保証・独立した人による承認ではない。Web試作用。個別高解像度印刷用原本は未制作。"
+      }
     },
     {
       "assetId": "monitor",
@@ -539,7 +587,7 @@
     {
       "assetId": "cup",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "杯"
       ],
@@ -557,7 +605,31 @@
         "r7",
         "r8"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/cup.webp",
+        "masterRef": "2026-12-12 GPT Images 4-panel source, gen_id 07584791-87d4-413b-89a8-87c5e11d0efa (conversation master; not in public repository)",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "a00d091c1f9d0c1cb9e1ab8c45e457a30e8bdac17a5b0e925e9d83b2f5a3ee4b",
+        "sourceCrop": [
+          0,
+          627,
+          627,
+          1254
+        ],
+        "cropWidth": 627,
+        "cropHeight": 627,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 38,
+        "sha256": "d7426c6392fd5defb95d33caafa26869411cb302bae2e61e80b3b177b0605873",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "水の入った透明なコップ1個。ロゴ・目盛なし。量の実測を表さない。 生成時の内部目視・ブランド・人物・文字の確認。法的保証・独立した人による承認ではない。Web試作用。個別高解像度印刷用原本は未制作。"
+      }
     },
     {
       "assetId": "plate",
@@ -590,7 +662,7 @@
     {
       "assetId": "chopsticks",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "膳"
       ],
@@ -606,7 +678,31 @@
         "b18",
         "a10"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/chopsticks.webp",
+        "masterRef": "2026-12-12 GPT Images 4-panel source, gen_id 07584791-87d4-413b-89a8-87c5e11d0efa (conversation master; not in public repository)",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "a00d091c1f9d0c1cb9e1ab8c45e457a30e8bdac17a5b0e925e9d83b2f5a3ee4b",
+        "sourceCrop": [
+          627,
+          627,
+          1254,
+          1254
+        ],
+        "cropWidth": 627,
+        "cropHeight": 627,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 38,
+        "sha256": "c6e4fb9c041a8746919e1b2528d36ee9110ff150e73625284911154d0564c20e",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "無地の木製箸2本がそろった1膳。数量・まとまりの例示。 生成時の内部目視・ブランド・人物・文字の確認。法的保証・独立した人による承認ではない。Web試作用。個別高解像度印刷用原本は未制作。"
+      }
     },
     {
       "assetId": "slice",

@@ -92,7 +92,11 @@ async function controlWorker(page){
     assert.ok(withheld.some(i=>i.name===name),"fallback fixture must be a withheld photo: "+name);
     await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".object-page").waitFor();
     assert.equal(await page.locator(".object-page .object-photo").count(),0,"withheld photo rendered: "+name);
-    assert.ok(await page.locator(".object-photo-empty").isVisible(),"fallback remains visible: "+name);
+    if(name==="本"){
+     await page.locator('.object-page .generated-art[src="./assets/illustrations/books.webp"]').waitFor({state:"attached"});
+     await page.waitForFunction(()=>document.querySelector(".object-page .generated-art")?.naturalWidth===480);
+     assert.ok((await page.locator(".object-page").innerText()).includes("生成イラスト"));
+    }else assert.ok(await page.locator(".object-photo-empty").isVisible(),"fallback remains visible: "+name);
     assert.ok(await page.locator(".object-counter-card").count()>0,"counter learning remains available: "+name);
     await fit(page,width+" fallback "+name);
    }
@@ -108,6 +112,11 @@ async function controlWorker(page){
     }))),allowed.map(i=>({name:i.name,...i.photo})));
     assert.equal(decoded.length,allowed.length);assert.deepEqual(decoded.filter(x=>!x.ok),[],"all public photos must decode from the offline worker cache");
     console.log("PASS "+decoded.length+" public images decode offline");
+    const artDecoded=await page.evaluate(async paths=>Promise.all(paths.map(path=>new Promise(resolve=>{
+     const img=new Image(),timer=setTimeout(()=>resolve({path,ok:false}),10000);img.onload=()=>{clearTimeout(timer);resolve({path,ok:img.naturalWidth===480&&img.naturalHeight===480})};img.onerror=()=>{clearTimeout(timer);resolve({path,ok:false})};img.src=new URL(path,location.href).href;
+    }))),["assets/illustrations/apple.webp","assets/illustrations/pencil.webp","assets/illustrations/paper.webp","assets/illustrations/books.webp","assets/illustrations/cup.webp","assets/illustrations/chopsticks.webp"]);
+    assert.deepEqual(artDecoded.filter(x=>!x.ok),[],"all six generated illustrations decode offline");
+    console.log("PASS "+artDecoded.length+" generated illustrations decode offline");
    }
    await page.goto(url+"#worksheet");await page.locator(".worksheet-sheet").first().waitFor();
    assert.equal(await page.locator(".worksheet-sheet").count(),2);

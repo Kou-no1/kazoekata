@@ -568,5 +568,15 @@ function runPhase61to63(make,check){
  r.go("#about");check(r.app.innerHTML.includes('href="#worksheet"'),"62 adult entry");
  check(t.getMissions().done.join(",")==="pencil,shoes"&&store.get("unrelated")==="keep","63 prior records preserved");
 }
+
+function runArtRefreshTests(make,check){
+ const r=make(new Map()),t=r.w.KAZOEKATA_TEST;
+ for(const id of ["paper","books","cup","chopsticks"]){const html=r.w.counterArt(id,"例");check(html.includes('assets/illustrations/'+id+'.webp')&&html.includes('art-fallback'),"64 registered illustration and legacy fallback "+id);check(!r.w.counterArt(id,"例",false).includes("generated-art"),"64 prevent misleading generic replacement "+id);}
+ r.go("#scene/16");r.click({dataset:{sceneIndex:"0"}});
+ check(!r.app.innerHTML.includes('src="./assets/illustrations/paper.webp"'),"64 white paper is not the newspaper image");
+ r.go("#scene/15");r.click({dataset:{sceneIndex:"1"}});
+ check(r.app.innerHTML.includes('assets/illustrations/books.webp'),"64 book comparison illustration present");
+ for(const id of ["b2","a19"]){const l=id==="b2"?1:3;const q=t.pools[l].find(q=>q.id===id);t.start(l,[q]);r.go("#play");check(!r.app.innerHTML.includes('src="./assets/illustrations/books.webp"'),"64 do not depict a generic book as the specific quiz object "+id);}
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);console.log(count+" regression checks passed");
