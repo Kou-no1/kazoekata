@@ -109,6 +109,14 @@ async function controlWorker(page){
     assert.equal(decoded.length,allowed.length);assert.deepEqual(decoded.filter(x=>!x.ok),[],"all public photos must decode from the offline worker cache");
     console.log("PASS "+decoded.length+" public images decode offline");
    }
+   await page.goto(url+"#worksheet");await page.locator(".worksheet-sheet").first().waitFor();
+   assert.equal(await page.locator(".worksheet-sheet").count(),2);
+   assert.equal(await page.locator(".worksheet-question").count(),6);
+   await page.waitForFunction(()=>document.querySelector(".worksheet-qr img")?.naturalWidth>0);
+   await page.locator('[data-worksheet-band="2"]').click();await page.locator("#worksheetMono").click();
+   assert.equal(await page.locator(".worksheet-mono").count(),1);await fit(page,width+" offline worksheet");
+   const printRecords=await savedLearning(page);await page.reload();await page.locator(".worksheet-sheet").first().waitFor();
+   assert.deepEqual(await savedLearning(page),printRecords,"offline print preview leaves learning data untouched");
    // Deterministic single-question attempts isolate persistence and do not depend on random quiz selection.
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")])});
    await page.locator(".choice").first().waitFor();await touch(page,".choice",width+" quiz");

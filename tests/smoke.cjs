@@ -541,5 +541,32 @@ function runPhases57to60(make,check){
  r.click({id:"resetRecord",dataset:{}});check(t.getGame().correct.length===0&&t.learningTotals().sessions===0&&t.getMissions().done.length===0,"60 explicit reset clears new game record too");
  check(make(store).w.KAZOEKATA_TEST.getGame().correct.length===0&&store.get("unrelated")==="keep","60 reset persisted without touching unrelated storage");
 }
+
+function runPhase61to63(make,check){
+ const store=new Map([["kazoekata-missions-v1",'["pencil","shoes"]'],["unrelated","keep"]]);
+ const r=make(store),t=r.w.KAZOEKATA_TEST,original=JSON.stringify([...store]);
+ r.go("#book");
+ check(t.getGallery()&&r.app.innerHTML.includes('id="galleryToggle"')&&r.results.innerHTML.includes("visual-gallery"),"61 large gallery by default");
+ r.click({id:"galleryToggle",dataset:{}});check(!t.getGallery()&&!r.results.innerHTML.includes("visual-gallery"),"61 compact gallery");
+ r.click({id:"galleryToggle",dataset:{}});check(t.getGallery()&&r.results.innerHTML.includes("visual-gallery"),"61 larger cards restored");
+ check(JSON.stringify([...store])===original,"61 view preference does not touch learning data");
+ r.go("#entry/"+encodeURIComponent("本"));check(r.app.innerHTML.includes("visual-gallery")&&r.app.innerHTML.includes("写真"),"61 large dictionary example cards and media label");
+ const detailBefore=JSON.stringify([...store]);r.click({id:"galleryToggle",dataset:{}});check(!r.app.innerHTML.includes("visual-gallery")&&JSON.stringify([...store])===detailBefore,"61 detail view toggle preserves record");
+ r.go("#object/"+encodeURIComponent("鉛筆")+"/"+encodeURIComponent("本"));check(r.app.innerHTML.includes('class="object-page"')&&r.app.innerHTML.includes("object-photo"),"61 object detail preserves image");
+ r.go("#worksheet");const before=JSON.stringify([...store]);
+ check((r.app.innerHTML.match(/class="sample-sheet worksheet-sheet"/g)||[]).length===2,"62 two worksheet pages");
+ check((r.app.innerHTML.match(/class="worksheet-question"/g)||[]).length===6&&(r.app.innerHTML.match(/class="worksheet-answer"/g)||[]).length===6,"62 six matching questions and answers");
+ const groups=[];
+ for(let i=0;i<3;i++){r.click({dataset:{worksheetBand:String(i)}});const s=t.getWorksheet();groups.push(...s.ids);check(s.band===i&&s.ids.length===6&&s.ids.every(id=>r.app.innerHTML.includes('data-mission-id="'+id+'"')),"62 theme "+i);}
+ check(new Set(groups).size===18&&groups.every(id=>t.missions.some(m=>m.id===id)),"62 all 18 missions reachable");
+ r.click({dataset:{worksheetBand:"9"}});check(t.getWorksheet().band===2,"62 invalid band ignored");
+ r.click({id:"worksheetMono",dataset:{}});check(t.getWorksheet().mono&&r.app.innerHTML.includes("worksheet-mono"),"62 monochrome preview");
+ r.click({id:"worksheetMono",dataset:{}});check(!t.getWorksheet().mono&&!r.app.innerHTML.includes("worksheet-mono"),"62 return to color");
+ check(r.app.innerHTML.includes("data:image/png;base64,")&&r.app.innerHTML.includes("https://manabitane.jp/kazoekata/#mission"),"62 offline QR and visible canonical link");
+ check(JSON.stringify([...store])===before,"62 worksheet selections do not alter learning or mission data");
+ r.go("#sample");check((r.app.innerHTML.match(/class="sample-sheet"/g)||[]).length===3&&r.app.innerHTML.includes('href="#worksheet"'),"62 original three-page sample retained and linked");
+ r.go("#about");check(r.app.innerHTML.includes('href="#worksheet"'),"62 adult entry");
+ check(t.getMissions().done.join(",")==="pencil,shoes"&&store.get("unrelated")==="keep","63 prior records preserved");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);console.log(count+" regression checks passed");

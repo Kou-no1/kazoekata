@@ -521,6 +521,47 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS phases 57–60 reading, game, missions and records "+width);
    }finally{await context.close()}
   }
+  // Phase 61–62: visual gallery and worksheet, including PDF page count.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#book");await p.locator("#galleryToggle").waitFor();
+    assert.ok(await p.locator(".visual-gallery").count()>0);
+    await p.locator("#search").fill("えんぴつ");
+    const card=p.locator('.object-search-results .example-card[data-object-name="鉛筆"]');await card.waitFor();
+    assert.ok(await card.locator(".object-thumb").evaluate(n=>n.getBoundingClientRect().height>=90));
+    await p.locator("#galleryToggle").click();assert.equal(await p.locator(".visual-gallery").count(),0);
+    assert.equal(await p.locator("#search").inputValue(),"えんぴつ");await p.locator("#galleryToggle").click();
+    await card.waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    await p.goto(url+"#worksheet");await p.locator(".worksheet-sheet").first().waitFor();
+    assert.equal(await p.locator(".worksheet-sheet").count(),2);
+    const before=await learningSnapshot(p);
+    const ids=[];
+    for(let band=0;band<3;band++){
+     await p.locator('[data-worksheet-band="'+band+'"]').click();
+     assert.equal(await p.locator(".worksheet-question").count(),6);
+     assert.equal(await p.locator(".worksheet-answer").count(),6);
+     ids.push(...await p.locator(".worksheet-question").evaluateAll(nodes=>nodes.map(n=>n.dataset.missionId)));
+     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"worksheet overflow "+width);
+     if(width===1440){
+      await p.locator("#worksheetMono").click();await p.locator(".worksheet-mono").waitFor();
+      await p.emulateMedia({media:"print"});assert.equal(await p.locator(".worksheet-toolbar").isVisible(),false);
+      const pdf=await p.pdf({path:path.join(target,"worksheet-"+band+"-mono.pdf"),preferCSSPageSize:true,printBackground:true});
+      assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,2,"worksheet monochrome page count "+band);
+      await p.emulateMedia({media:"screen"});await p.locator("#worksheetMono").click();
+      await p.emulateMedia({media:"print"});
+      const color=await p.pdf({path:path.join(target,"worksheet-"+band+"-color.pdf"),preferCSSPageSize:true,printBackground:true});
+      assert.equal((color.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,2,"worksheet color page count "+band);
+      await p.emulateMedia({media:"screen"});
+     }
+    }
+    assert.equal(new Set(ids).size,18);
+    await p.waitForFunction(()=>document.querySelector(".worksheet-qr img")?.naturalWidth>0);
+    assert.deepEqual(await learningSnapshot(p),before,"print preview leaves storage untouched");
+    console.log("PASS Phase 61–62 gallery, worksheet and records "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
