@@ -134,6 +134,9 @@ async function controlWorker(page){
    await page.reload();await page.locator(".game-choice").first().waitFor();
    assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.getGame().correct.length),2,"offline game progress survives reload");
    assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.getGame().total),87);
+   const labRecords=await savedLearning(page);await page.goto(url+"#reading/counter/"+encodeURIComponent("分")+"/3");await page.locator(".lab-reading").waitFor();assert.equal(await page.locator(".lab-reading").innerText(),"さんぷん");
+   await fit(page,width+" offline expanded reading");assert.deepEqual(await savedLearning(page),labRecords,"reading route leaves saved learning untouched");
+   await page.goto(url+"#home");await page.locator(".daily-learning").waitFor();await fit(page,width+" offline daily recommendation");
    // Deterministic single-question attempts isolate persistence and do not depend on random quiz selection.
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")])});
    await page.locator(".choice").first().waitFor();await touch(page,".choice",width+" quiz");

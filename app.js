@@ -20,8 +20,10 @@ const REVIEW_KEY="kazoekata-review-v1";
 let review=restoreReview(load(REVIEW_KEY,null));
 const unsavedReview=new Map();
 let filter="すべて",search="",bookMode="all",objectLimit=24,visualGallery=true,session=restoreSession(load(SESSION_KEY,null)),summary=reviewSummary(review.latest);
-const labLabels=["本","匹","杯","人","つ","個","枚","冊"].filter(label=>by[label]?.readings.length===10&&!by[label].rareReadings);
-let labLabel=labLabels[0],labNumber=1,labRoute="",labPredict=false,labAnswerShown=false;
+const labGroups=[{"name":"よくつかう かぞえかた","labels":["本","匹","杯","人","つ","個","枚","冊"]},{"name":"もの・生きもの","labels":["着","足","台","頭","羽","軒","機","両"]},{"name":"食べもの・じかん","labels":["切れ","房","皿","回","分","歳","粒","束"]}].map(group=>({...group,labels:group.labels.filter(label=>by[label]?.readings.length===10&&!by[label].rareReadings)}));
+const labLabels=labGroups.flatMap(group=>group.labels);
+const labLink=(label,number=1)=>"#reading/counter/"+encodeURIComponent(label)+"/"+number;
+let labLabel=labLabels[0],labNumber=1,labRoute="",labPredict=false,labAnswerShown=false,labGroup=0;
 const SCENE_KEY="kazoekata-discovery-v1";
 const sceneId=(t,i)=>comparisons[t].name+"::"+comparisons[t].scenes[i].scene+"::"+comparisons[t].scenes[i].label;
 const sceneIds=new Set(comparisons.flatMap((c,t)=>c.scenes.map((_,i)=>sceneId(t,i))));
@@ -177,7 +179,8 @@ const reviewReadingRefs=Object.fromEntries([
  ["本",[["r0",1],["r1",3],["r2",6]]],["匹",[["r3",1],["r4",3],["r5",6]]],
  ["杯",[["r6",1],["r7",3],["r8",6]]],["個",[["r9",1],["r10",6],["r11",8]]],
  ["冊",[["r12",1],["r13",6]]],["人",[["r18",1],["r19",2],["r20",4]]],
- ["つ",[["r21",3],["r22",6],["r23",10]]],["枚",[["r24",1],["r25",3]]]
+ ["つ",[["r21",3],["r22",6],["r23",10]]],["枚",[["r24",1],["r25",3]]],
+ ["着",[["r14",1],["r15",6]]],["足",[["r16",1],["r17",6]]],["台",[["r26",1],["r27",6]]],["頭",[["r28",1],["r29",6]]],["羽",[["r30",2],["r31",4]]],["軒",[["r32",1],["r33",6]]],["機",[["r34",1],["r35",6]]],["両",[["r36",1]]],["切れ",[["r37",1]]],["房",[["r38",1]]],["皿",[["r39",2]]],["回",[["r40",1],["r41",6]]],["分",[["r42",1],["r43",3],["r44",6]]],["歳",[["r48",1]]]
 ].flatMap(([label,items])=>items.map(([id,number])=>[id,{label,number}])));
 function reviewReadingTarget(q){
  if(q?.view==="counter"&&labLabels.includes(q.correct))return {label:q.correct,number:1};
@@ -395,6 +398,27 @@ function samplePage(){
  return '<div class="sample-toolbar"><a class="breadcrumb" href="#about">← 保護者・先生向け案内</a><h1>学習パック 無料見本</h1><p>家庭・授業で試せるA4・3ページの見本です。全30ページの商品本編ではありません。印刷時はA4・倍率100%を目安にしてください。購入・登録は不要です。</p><button class="primary" id="printSample">A4の見本を印刷する</button><a class="minor worksheet-entry" href="#worksheet">テーマを えらべる 無料ワーク →</a></div><div class="print-sample"><section class="sample-sheet"><header><small>まなびたね 学習パックシリーズ｜無料見本 1 / 3</small><h2>かぞえかた カード</h2><p>ものを見て、数え方を声に出そう。</p></header><div class="sample-card-grid">'+sample.map(m=>'<article class="sample-card">'+art(m.art,m.object)+'<div><b>'+esc(m.object)+'</b><strong>1'+counter(m.label)+'</strong><span>'+esc(by[m.label].readings[0].split("/")[0])+'</span></div></article>').join("")+'</div><p class="sample-tip">アプリの「ずかん」「よみかたラボ」で、2から10までの読み方も調べよう。</p></section><section class="sample-sheet"><header><small>まなびたね 学習パックシリーズ｜無料見本 2 / 3</small><h2>ほんもの さがし ワーク</h2><p>見つけたものを数えよう。実物がなければ絵や図鑑でOK。</p></header><div class="sample-work">'+sample.map((m,i)=>'<article class="sample-work-row"><span class="sample-number">'+(i+1)+'</span><div>'+esc(m.task)+'<div class="sample-write">こたえ：　1（　　　　　　　）　　□ 声に出せた</div></div></article>').join("")+'</div><p class="sample-tip">アプリの「ほんもの さがし」で答えの例を確認し、自分でできた記録をつけよう。</p></section><section class="sample-sheet"><header><small>まなびたね 学習パックシリーズ｜無料見本 3 / 3</small><h2>答えの例・使い方</h2><p>違う数え方もあり得ます。理由を話してみましょう。</p></header><div class="sample-answers">'+sample.map((m,i)=>'<article><strong>'+(i+1)+'. 1'+counter(m.label)+'（'+esc(by[m.label].readings[0].split("/")[0])+'）</strong><p>'+esc(m.reason)+'</p></article>').join("")+'</div><div class="sample-adult"><h3>保護者・先生へ</h3><p>① 絵カードで予想 → ② 実物を探す → ③ 理由を聞く → ④ アプリで比べる。児童の記録は自己申告で、理解度を自動判定するものではありません。</p><p>関連ページ：<a href="#reading">読み方ラボ</a> ／ <a href="#compare">場面比較</a> ／ <a href="#mission">ほんものさがし</a></p><p class="small">© まなびたね　家庭・授業で使用できる無料見本。販売用の本編は未制作。</p></div></section></div>';
 }
 
+// Phase 68: a short recommendation based on existing records, never a new progress tracker.
+const localDay=d=>[d.getFullYear(),d.getMonth()+1,d.getDate()].join("-");
+function dailyPlan(now=new Date()){
+ const levelOrder=[1,2,3].sort((a,b)=>review.pending[b].length-review.pending[a].length||a-b);
+ const pending=levelOrder.find(l=>review.pending[l].length>0),band=bandFor(grade),recommended=band<0?1:band+1;
+ const level=pending||recommended,ids=pending?review.pending[level].slice(0,3):[];
+ const focus=ids.length?reviewReadingTarget(pools[level].find(q=>q.id===ids[0])):null;
+ const labels=labGroups[band<0?0:band].labels,day=now.getDate()-1;
+ const reading=focus||{label:labels[day%labels.length],number:[1,3,6,8][day%4]};
+ return {level,ids,kind:session?"resume":ids.length?"review":"quiz",count:session?session.questions.length:ids.length||3,reading,today:records.filter(r=>localDay(new Date(r.date))===localDay(now)).length};
+}
+function startDaily(){
+ if(session){goto("#play");return}
+ const p=dailyPlan(),items=p.ids.map(id=>pools[p.level].find(q=>q.id===id)).filter(Boolean);
+ if(items.length)start(p.level,items);else start(p.level,null,3);
+}
+function dailySection(){
+ const p=dailyPlan(),d=by[p.reading.label];
+ const title=p.kind==="resume"?"とちゅうの クイズの つづき":p.kind==="review"?"まちがえた もんだいを みなおそう":"きょうの 3もんに ちょうせん";
+ return '<section class="daily-learning" aria-labelledby="dailyTitle"><div class="eyebrow">まいにち すこしずつ</div><h2 id="dailyTitle">きょうの おすすめ（3分めやす）</h2><p class="small muted">きょうの クイズの きろく：'+p.today+'回。時間の はかりかたや ノルマは ないよ。</p><div class="daily-activities"><article><h3>'+title+'</h3><p>'+(p.kind==="resume"?"いまの クイズを そのまま つづけるよ。":rub(levels[p.level].name,levels[p.level].kana)+'・'+p.count+'もん'+(p.kind==="review"?"（ふくしゅう）":""))+'</p>'+(p.kind==="resume"?'<a class="primary daily-action" href="#play">つづきから →</a>':'<button type="button" class="primary daily-action" id="dailyStart">'+p.count+'もん はじめる →</button>')+'</article><article><h3>おまけ：よみかたを きこう</h3><p>'+p.reading.number+(d.label==="つ"&&p.reading.number===10?"":counter(d.label))+' の よみかた</p><a class="minor daily-reading" href="'+labLink(p.reading.label,p.reading.number)+'">よみかたラボへ →</a></article></div><p class="small muted">ふくしゅうが あるときは 先に おすすめするよ。いつでも すきな 学び方を えらべるよ。</p></section>';
+}
 function home(){
   const cards=[
     actionCard("book","ずかんで しらべる","ものの なまえから、かぞえかたを さがそう。",'<div class="mini-book">'+spec("本")+spec("匹")+'</div>',"card-book"),
@@ -402,28 +426,34 @@ function home(){
     actionCard("compare","ばめんを くらべる","おなじ ものでも、かたちが かわると？",'<div class="mini-scenes">'+comparisons[0].scenes.filter((_,i)=>i!==1).map(s=>'<div>'+art(s.art,s.scene)+'<b>1'+counter(s.label)+'</b></div>').join('<span class="mini-arrow">→</span>')+'</div>',"card-compare"),
     actionCard("quiz","10もんに ちょうせん","3つの レベルで かぞえかた名人を めざそう。",'<div class="mini-quiz">'+art("apple","りんご")+'<div><span>1'+counter("個")+'</span><span>1'+counter("本")+'</span><span>1'+counter("枚")+'</span><span>1'+counter("匹")+'</span></div></div>',"card-quiz")
   ];
-  return '<section class="home-heading"><div class="eyebrow">まなびたね　ことばのずかん</div><h1>なんて かぞえる？</h1><p>えで みる・きく・くらべる。ものの かぞえかたを まなぼう！</p></section>'+resumeLink()+reviewLink()+learningGuide()+'<div class="section-head free-heading"><h2>じゆうに まなぶ</h2></div><div class="action-grid" aria-label="まなびかたを えらぶ">'+cards.join("")+'</div><section class="home-mission"><a class="mission-cta" href="#mission">'+art("pencil","えんぴつ")+'<div><strong>ほんものを さがす</strong><p>おうちや 学校の ものを さがして、かぞえかたを つかってみよう。</p><b>'+missionDone.size+' / '+MISSIONS.length+' できたよ　さがしに いく →</b></div></a></section><div class="stats home-stats"><span><b>'+D.length+'</b> 種類の数え方</span><span><b>'+D.reduce((n,d)=>n+d.examples.length,0)+'</b> 件の使用例</span><span><b>'+comparisons.length+'</b> の比較テーマ</span></div><div class="section-head"><h2>きょうの はっけん</h2><a href="#compare">もっと見る →</a></div>'+compareCard(comparisons[new Date().getDate()%comparisons.length])+'<div class="callout"><strong>数え方は一つだけとは限らないよ。</strong><p>たとえば魚は、匹・尾・切れ。何をどう数えているのか考えると、日本語がもっとおもしろくなるね。</p></div>';
+  return '<section class="home-heading"><div class="eyebrow">まなびたね　ことばのずかん</div><h1>なんて かぞえる？</h1><p>えで みる・きく・くらべる。ものの かぞえかたを まなぼう！</p></section>'+resumeLink()+reviewLink()+dailySection()+learningGuide()+'<div class="section-head free-heading"><h2>じゆうに まなぶ</h2></div><div class="action-grid" aria-label="まなびかたを えらぶ">'+cards.join("")+'</div><section class="home-mission"><a class="mission-cta" href="#mission">'+art("pencil","えんぴつ")+'<div><strong>ほんものを さがす</strong><p>おうちや 学校の ものを さがして、かぞえかたを つかってみよう。</p><b>'+missionDone.size+' / '+MISSIONS.length+' できたよ　さがしに いく →</b></div></a></section><div class="stats home-stats"><span><b>'+D.length+'</b> 種類の数え方</span><span><b>'+D.reduce((n,d)=>n+d.examples.length,0)+'</b> 件の使用例</span><span><b>'+comparisons.length+'</b> の比較テーマ</span></div><div class="section-head"><h2>きょうの はっけん</h2><a href="#compare">もっと見る →</a></div>'+compareCard(comparisons[new Date().getDate()%comparisons.length])+'<div class="callout"><strong>数え方は一つだけとは限らないよ。</strong><p>たとえば魚は、匹・尾・切れ。何をどう数えているのか考えると、日本語がもっとおもしろくなるね。</p></div>';
 }
 function labReadingButtons(readingText){return speechButton(readingText)+'<button class="minor lab-slow" data-say="'+esc(readingText)+'" data-slow="true">ゆっくり きく</button>'}
+const labPatterns=Object.freeze({"本":[1,3,6],"匹":[1,3,6],"杯":[1,3,6],"人":[1,2,4],"つ":[1,6,10],"個":[1,6,8],"冊":[1,6,8],"着":[1,6,8],"足":[1,3,8],"頭":[1,6,8],"羽":[1,3,10],"軒":[1,6,8],"機":[1,6,8],"切れ":[1,2,6],"房":[1,2,3],"皿":[1,2,3],"回":[1,6,8],"分":[1,3,6],"歳":[1,8,10],"粒":[1,2,3],"束":[1,2,3]});
 function labPatternPanel(d){
- if(!["本","匹","杯"].includes(d.label))return "";
- const nums=[1,3,6],reads=nums.map(n=>d.readings[n-1].split("/")[0]);
- return '<section class="lab-pattern"><h3>おとの へんかを きこう</h3><div class="lab-pattern-grid">'+nums.map((n,i)=>'<button class="minor" data-say="'+esc(reads[i])+'"><b>'+n+counter(d.label)+'</b><span>'+esc(reads[i])+'</span></button>').join("")+'</div><button class="primary" data-say="'+esc(reads.join("。"))+'">3つ つづけて きく</button><p class="small muted">ここに ある よみかたの れいを くらべよう。</p></section>';
+ const nums=labPatterns[d.label];if(!nums)return "";
+ const reads=nums.map(n=>d.readings[n-1].split("/")[0]);
+ return '<section class="lab-pattern"><h3>おとの へんかを きこう</h3><div class="lab-pattern-grid">'+nums.map((n,i)=>'<button class="minor" data-say="'+esc(reads[i])+'"><b>'+n+(d.label==="つ"&&n===10?"":counter(d.label))+'</b><span>'+esc(reads[i])+'</span></button>').join("")+'</div><button class="primary" data-say="'+esc(reads.join("。"))+'">3つ つづけて きく</button><p class="small muted">ここに ある よみかたの れいを くらべよう。</p></section>';
+}
+function labCounterPicker(){
+ return '<div class="lab-group-buttons" aria-label="かぞえかたの グループ">'+labGroups.map((g,i)=>'<button type="button" class="minor" data-lab-group="'+i+'" aria-pressed="'+(labGroup===i)+'">'+esc(g.name)+'<small>'+g.labels.length+' しゅるい</small></button>').join("")+'</div><div class="lab-counter-grid" aria-label="かぞえかた">'+labGroups[labGroup].labels.map(label=>'<button class="lab-counter" data-lab-label="'+esc(label)+'" aria-pressed="'+(labLabel===label)+'">'+art(by[label].art,by[label].examples[0])+'<span>'+counter(label)+'</span><small>'+esc(by[label].examples[0])+'</small></button>').join("")+'</div>';
 }
 function readingLab(hash="reading"){
   let study=null,target=null;
   if(hash!=="reading"){
    const parts=hash.split("/");
-   try{if(parts.length===4&&parts[1]==="study"&&/^[123]$/.test(parts[2]))study=studyContext(parts[2],decodeURIComponent(parts[3]))}catch{}
-   target=study?reviewReadingTarget(study.q):null;
+   try{
+    if(parts.length===4&&parts[1]==="study"&&/^[123]$/.test(parts[2])){study=studyContext(parts[2],decodeURIComponent(parts[3]));target=study?reviewReadingTarget(study.q):null}
+    else if(parts.length===4&&parts[1]==="counter"&&/^(?:[1-9]|10)$/.test(parts[3])){const label=decodeURIComponent(parts[2]);if(labLabels.includes(label))target={label,number:Number(parts[3])}}
+   }catch{}
    if(!target)return studyMissing();
   }
-  if(target&&labRoute!==hash){labLabel=target.label;labNumber=target.number}
+  if(target&&labRoute!==hash){labLabel=target.label;labNumber=target.number;labGroup=labGroups.findIndex(g=>g.labels.includes(labLabel))}
   if(labRoute!==hash){labPredict=false;labAnswerShown=false}
   labRoute=hash;
   const d=by[labLabel],readingText=d.readings[labNumber-1].split("/"),hidden=labPredict&&!labAnswerShown;
   const written=labNumber+(labLabel==="つ"&&labNumber===10?"":displayLabel(labLabel));
-  return '<a class="breadcrumb'+(study?" review-study-return":"")+'" href="'+(study?studyLink(study.level,study.q.id):"#home")+'">'+(study?"← みなおしカードへ":"← まなびかたを えらぶ")+'</a>'+studyBrowseNote(study)+'<section class="reading-lab"><h1>よみかたを ためそう</h1><p class="pageintro">かぞえかたと かずを えらぶと、よみかたが かわるよ。</p><h2>1. かぞえかたを えらぶ</h2><div class="lab-counter-grid" aria-label="かぞえかた">'+labLabels.map(label=>'<button class="lab-counter" data-lab-label="'+esc(label)+'" aria-pressed="'+(labLabel===label)+'">'+art(by[label].art,by[label].examples[0])+'<span>'+counter(label)+'</span><small>'+esc(by[label].examples[0])+'</small></button>').join("")+'</div><h2>2. かずを えらぶ</h2><div class="lab-number-grid" aria-label="かず">'+Array.from({length:10},(_,i)=>'<button class="lab-number" data-lab-number="'+(i+1)+'" aria-pressed="'+(labNumber===i+1)+'">'+(i+1)+'</button>').join("")+'</div><div class="lab-predict-tools"><button class="minor" id="labPredict" aria-pressed="'+labPredict+'">'+(labPredict?'✓ よそうモード ON':'よそうしてから たしかめる')+'</button><span class="small muted">おとを きくのは ボタンを おした ときだけ。</span></div><section class="lab-result" aria-live="polite"><div>'+art(d.art,d.examples[0])+'<span class="small">イラストは ものの れいだよ</span></div><div><p class="lab-written">'+esc(written)+'</p>'+(hidden?'<p>なんて よむかな？</p><button class="primary" id="labReveal">よみかたを たしかめる</button>':'<p class="lab-reading">'+esc(readingText[0])+'</p>'+(readingText.length>1?'<p class="small">ほかの よみかた：'+readingText.slice(1).map(esc).join("・")+'</p>':'')+'<div class="lab-audio-actions">'+labReadingButtons(readingText[0])+'</div>')+'</div></section>'+(hidden?'<p class="small muted">よみかたを たしかめると、ほかの かずとも くらべられるよ。</p>':'<h2>3. よみかたを くらべる</h2><div class="lab-strip">'+d.readings.map((v,i)=>'<button class="lab-read" data-lab-number="'+(i+1)+'" aria-pressed="'+(labNumber===i+1)+'"><b>'+(i+1)+'</b><span>'+esc(v.split("/")[0])+'</span></button>').join("")+'</div>'+labPatternPanel(d))+'<p class="small muted">よみかたは、ちいきや ばめんによって ちがうことも あるよ。ここでは よくつかう よみかたを しょうかいするよ。</p><div class="quizactions"><a class="minor" href="'+studyCounterLink(labLabel,study)+'">ずかんで くわしく</a><button class="primary" data-start="2">よみかたクイズ 10もん →</button></div></section>';
+  return '<a class="breadcrumb'+(study?" review-study-return":"")+'" href="'+(study?studyLink(study.level,study.q.id):"#home")+'">'+(study?"← みなおしカードへ":"← まなびかたを えらぶ")+'</a>'+studyBrowseNote(study)+'<section class="reading-lab"><h1>よみかたを ためそう</h1><p class="pageintro">24しゅるいの かぞえかた。グループと かずを えらんで、よみかたを くらべよう。</p><h2>1. かぞえかたを えらぶ</h2>'+labCounterPicker()+'<h2>2. かずを えらぶ</h2><div class="lab-number-grid" aria-label="かず">'+Array.from({length:10},(_,i)=>'<button class="lab-number" data-lab-number="'+(i+1)+'" aria-pressed="'+(labNumber===i+1)+'">'+(i+1)+'</button>').join("")+'</div><div class="lab-predict-tools"><button class="minor" id="labPredict" aria-pressed="'+labPredict+'">'+(labPredict?'✓ よそうモード ON':'よそうしてから たしかめる')+'</button><span class="small muted">おとを きくのは ボタンを おした ときだけ。</span></div><section class="lab-result" aria-live="polite"><div>'+art(d.art,d.examples[0])+'<span class="small">イラストは ものの れいだよ</span></div><div><p class="lab-written">'+esc(written)+'</p>'+(hidden?'<p>なんて よむかな？</p><button class="primary" id="labReveal">よみかたを たしかめる</button>':'<p class="lab-reading">'+esc(readingText[0])+'</p>'+(readingText.length>1?'<div class="lab-alternate"><p class="small">ほかの よみかた：</p>'+readingText.slice(1).map(y=>'<button class="minor" data-say="'+esc(y)+'">▶ '+esc(y)+'</button>').join("")+'</div>':'')+'<div class="lab-audio-actions">'+labReadingButtons(readingText[0])+'</div>')+'</div></section>'+(hidden?'<p class="small muted">よみかたを たしかめると、ほかの かずとも くらべられるよ。</p>':'<h2>3. よみかたを くらべる</h2><div class="lab-strip">'+d.readings.map((v,i)=>'<button class="lab-read" data-lab-number="'+(i+1)+'" aria-pressed="'+(labNumber===i+1)+'"><b>'+(i+1)+'</b><span>'+esc(v.split("/")[0])+'</span></button>').join("")+'</div>'+labPatternPanel(d))+'<p class="small muted">よみかたは、ちいきや ばめんによって ちがうことも あるよ。ここでは よくつかう よみかたを しょうかいするよ。</p><div class="quizactions"><a class="minor" href="'+studyCounterLink(labLabel,study)+'">ずかんで くわしく</a><button class="primary" data-start="2">よみかたクイズ 10もん →</button></div></section>';
 }
 // Everyday search aliases supplement, not replace, dictionary headwords.
 const objectAliases={"自動車":["くるま","車"],"自転車":["じてんしゃ","チャリ"],"飛行機":["ひこうき"],"猫":["ねこ","ネコ"],"犬":["いぬ","イヌ"],"消しゴム":["けしごむ"],"傘":["かさ"],"椅子":["いす","イス"],"机":["つくえ","デスク"],"列車":["れっしゃ","電車","でんしゃ"],"卵":["たまご","玉子"],"ご飯":["ごはん","御飯"],"米":["おこめ","お米"],"お金":["おかね","お金"],"牛乳":["ぎゅうにゅう","ミルク"],"靴":["くつ","クツ"],"本":["ほん","書籍"]};
@@ -597,7 +627,8 @@ else if(el.id==="clearSearch"){search="";objectLimit=24;document.querySelector("
 else if(el.id==="moreObjects"&&bookMode!=="counters"){const previous=objectLimit;objectLimit=Math.min(objectCounters.size,objectLimit+24);bookResults();document.querySelectorAll(".object-search-results .example-card")[previous]?.focus({preventScroll:true})}
 else if(el.id==="labPredict"&&location.hash.split("/")[0]==="#reading"){labPredict=!labPredict;labAnswerShown=false;render(false);document.querySelector("#labPredict")?.focus({preventScroll:true})}
 else if(el.id==="labReveal"&&location.hash.split("/")[0]==="#reading"&&labPredict){labAnswerShown=true;render(false);document.querySelector(".lab-audio-actions button")?.focus({preventScroll:true})}
-else if(ds.labLabel&&labLabels.includes(ds.labLabel)){labLabel=ds.labLabel;labAnswerShown=false;render(false);document.querySelector('[data-lab-label="'+labLabel+'"]')?.focus({preventScroll:true})}
+else if(ds.labGroup!==undefined&&location.hash.split("/")[0]==="#reading"&&/^[012]$/.test(ds.labGroup)){labGroup=Number(ds.labGroup);if(!labGroups[labGroup].labels.includes(labLabel))labLabel=labGroups[labGroup].labels[0];labAnswerShown=false;render(false);document.querySelector('[data-lab-group="'+labGroup+'"]')?.focus({preventScroll:true})}
+else if(ds.labLabel&&labLabels.includes(ds.labLabel)){labLabel=ds.labLabel;labGroup=labGroups.findIndex(g=>g.labels.includes(labLabel));labAnswerShown=false;render(false);document.querySelector('[data-lab-label="'+labLabel+'"]')?.focus({preventScroll:true})}
 else if(ds.labNumber&&Number.isInteger(+ds.labNumber)&&+ds.labNumber>=1&&+ds.labNumber<=10){labNumber=+ds.labNumber;labAnswerShown=false;const group=el.classList.contains("lab-read")?".lab-read":".lab-number";render(false);document.querySelector(group+'[data-lab-number="'+labNumber+'"]')?.focus({preventScroll:true})}
 else if(ds.gameChoice!==undefined){if(/^\d+$/.test(ds.gameChoice))chooseGame(Number(ds.gameChoice))}
 else if(el.id==="gameNext"){nextGame()}
@@ -612,6 +643,7 @@ else if(el.id==="worksheetMono"&&location.hash==="#worksheet"){worksheetMono=!wo
 else if(el.id==="printWorksheet"&&location.hash==="#worksheet"){window.print()}
 else if(el.id==="printSample"){window.print()}
 else if(ds.say){if(!speech(ds.say,ds.slow==="true"?.65:.85)){alert("この端末では読み上げが使えません。")}}
+else if(el.id==="dailyStart"&&(location.hash===""||location.hash==="#home")){startDaily()}
 else if(ds.start){const level=Number(ds.start),count=ds.count===undefined?10:Number(ds.count);if([1,2,3].includes(level)&&PRACTICE_COUNTS.includes(count)&&(!session||confirm("途中のクイズをやめて、新しく始めますか？"))){if(ds.guideUnit)rememberGuideUnit(ds.guideUnit);start(level,null,count)}}
 else if(ds.focusLevel!==undefined){if(/^[123]$/.test(ds.focusLevel))startFocusReview(Number(ds.focusLevel),ds.focusLabel)}
 else if(ds.reviewStart!==undefined){startReview(+ds.reviewStart)}
@@ -630,6 +662,6 @@ document.addEventListener("load",e=>{if(e.target?.classList?.contains("quiz-ref-
 document.addEventListener("error",e=>{if(e.target?.classList?.contains("quiz-ref-img"))e.target.parentElement?.classList.remove("quiz-ref-loaded")},true);
 document.addEventListener("input",e=>{if(e.target.id==="search"){search=e.target.value;objectLimit=24;bookResults()}});
 window.addEventListener("hashchange",()=>render());
-window.KAZOEKATA_TEST={data:D,comparisons,pools,by,match:matches,shuffle,render,start,choose,next,getSession:()=>session,getSummary:()=>summary,getReview:()=>({pending:Object.fromEntries([1,2,3].map(level=>[level,[...review.pending[level]]])),total:reviewCount()}),startReview,startFocusReview,focusGroups,focusLabel,reviewReadingTarget,restoreSession,labLabels,getGallery:()=>visualGallery,getWorksheet:()=>({band:worksheetBand,mono:worksheetMono,ids:MISSIONS.filter(m=>m.band===worksheetBand).map(m=>m.id)}),getLab:()=>({label:labLabel,number:labNumber}),getLabPrediction:()=>({enabled:labPredict,revealed:labAnswerShown}),gameAccepted,getGame:()=>({state:gameState?{...gameState,options:[...gameState.options]}:null,correct:[...gameCorrect],total:gameIds.size,themes:[...gameThemes]}),learningTotals,getDiscovery:()=>({scenes:discovered.size,themes:themeCount(),theme:currentTheme,index:currentScene,revealed:sceneRevealed}),getGuide:()=>({grade,units:unitsFor(grade).map(u=>u.id),last:{...lastUnitByGrade}}),missions:MISSIONS,getMissions:()=>({done:[...missionDone],active:activeMission,revealed:missionRevealed}),objects:objectCounters,photos:photoMap,scenePhotoRefs,objectThemes,quizPhotoRefs,quizPhoto,beginnerTopics};
+window.KAZOEKATA_TEST={data:D,comparisons,pools,by,match:matches,shuffle,render,start,choose,next,getSession:()=>session,getSummary:()=>summary,getReview:()=>({pending:Object.fromEntries([1,2,3].map(level=>[level,[...review.pending[level]]])),total:reviewCount()}),startReview,startFocusReview,focusGroups,focusLabel,reviewReadingTarget,restoreSession,labLabels,labGroups,getLabGroup:()=>labGroup,dailyPlan,getGallery:()=>visualGallery,getWorksheet:()=>({band:worksheetBand,mono:worksheetMono,ids:MISSIONS.filter(m=>m.band===worksheetBand).map(m=>m.id)}),getLab:()=>({label:labLabel,number:labNumber}),getLabPrediction:()=>({enabled:labPredict,revealed:labAnswerShown}),gameAccepted,getGame:()=>({state:gameState?{...gameState,options:[...gameState.options]}:null,correct:[...gameCorrect],total:gameIds.size,themes:[...gameThemes]}),learningTotals,getDiscovery:()=>({scenes:discovered.size,themes:themeCount(),theme:currentTheme,index:currentScene,revealed:sceneRevealed}),getGuide:()=>({grade,units:unitsFor(grade).map(u=>u.id),last:{...lastUnitByGrade}}),missions:MISSIONS,getMissions:()=>({done:[...missionDone],active:activeMission,revealed:missionRevealed}),objects:objectCounters,photos:photoMap,scenePhotoRefs,objectThemes,quizPhotoRefs,quizPhoto,beginnerTopics};
 render();
 })();

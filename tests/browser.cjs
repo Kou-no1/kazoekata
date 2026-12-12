@@ -586,6 +586,30 @@ const learningSnapshot=page=>page.evaluate(()=>({
    }
    console.log("PASS four matched comparison illustration pairs and retained photo views");
   }finally{await pairContext.close()}
+  // 67–68: grouped reading navigation and daily practice with no session replacement.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#reading");await p.locator(".lab-counter").first().waitFor();
+    assert.equal(await p.locator(".lab-counter").count(),8);assert.equal(await p.locator("[data-lab-group]").count(),3);
+    await p.locator('[data-lab-group="2"]').click();await p.locator('.lab-counter[data-lab-label="分"]').click();
+    await p.locator('.lab-number[data-lab-number="3"]').click();assert.equal(await p.locator(".lab-reading").innerText(),"さんぷん");
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"expanded reading overflow "+width);
+    await p.goto(url+"#reading/counter/"+encodeURIComponent("足")+"/3");await p.locator(".lab-alternate button").waitFor();
+    assert.equal(await p.locator(".lab-reading").innerText(),"さんそく");
+    await p.goto(url+"#home");await p.locator("#dailyStart").waitFor();
+    await p.evaluate(()=>localStorage.setItem("kazoekata-review-v1",JSON.stringify({version:1,pending:{1:["b0"],2:["r14","r15","r42","r43"],3:[]},latest:null})));
+    await p.reload();await p.locator(".daily-reading").click();await p.locator(".lab-reading").waitFor();assert.equal(await p.locator(".lab-reading").innerText(),"いっちゃく");
+    await p.goto(url+"#home");await p.locator("#dailyStart").click();await p.locator(".choice").first().waitFor();
+    assert.deepEqual(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.map(q=>q.id)),["r14","r15","r42"]);
+    await p.goto(url+"#home");await p.locator('.daily-action[href="#play"]').waitFor();assert.equal(await p.locator("#dailyStart").count(),0);
+    const active=await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2"));await p.reload();await p.locator('.daily-action[href="#play"]').click();await p.locator(".choice").first().waitFor();
+    assert.equal(await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2")),active);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"daily practice overflow "+width);
+    console.log("PASS Phase 67–68 reading and daily practice "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
