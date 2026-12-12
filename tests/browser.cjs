@@ -234,6 +234,20 @@ const server=http.createServer((req,res)=>{
    assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.getSession().score),1);await page.reload();await page.locator("#next").waitFor();
    await page.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.parentElement.classList.contains("quiz-ref-loaded"));
    await page.locator("#next").click();await page.locator(".result-score").waitFor();
+   // Verify the shortened beginner display and the photo-backed mistake review without changing question data.
+   await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});
+   await page.locator(".quiz-topic").waitFor();assert.equal(await page.locator(".quiz-topic").innerText(),"えんぴつ");
+   assert.ok(await page.locator(".quiz-ask").isVisible());
+   const wrongIndex=await page.evaluate(()=>{const s=window.KAZOEKATA_TEST.getSession(),q=s.questions[0];return q.choices.findIndex(a=>a!==q.correct)});
+   await page.locator('.choice[data-answer="'+wrongIndex+'"]').click();await page.locator(".quiz-answer-reading").waitFor();
+   assert.ok((await page.locator(".quiz-answer-reading").innerText()).includes("いっぽん"));
+   await page.locator("#next").click();await page.locator(".mistake-photo-card").waitFor();
+   assert.ok(await page.locator(".mistake-photo-card").evaluate(el=>el.getBoundingClientRect().height>=48));
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"review card overflow "+width);
+   await page.screenshot({path:path.join(target,width+"x"+height+"-photo-review.png"),fullPage:true});
+   await page.locator(".mistake-photo-card").click();await page.locator(".object-page").waitFor();assert.equal(await page.locator(".breadcrumb").getAttribute("href"),"#result");
+   await page.locator(".breadcrumb").click();await page.locator("#retryWrong").waitFor();assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.getSummary().wrong.length),1);
+   await page.locator("#retryWrong").click();await page.locator(".quiz-topic").waitFor();assert.equal(await page.locator(".quiz-topic").innerText(),"えんぴつ");
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(2,[t.pools[2].find(q=>q.id==="r0")]);});
    await page.locator(".question").waitFor();assert.equal(await page.locator(".quiz-ref-img").count(),0);
    await page.goto(url+"#sample");await page.locator(".sample-sheet").first().waitFor();assert.equal(await page.locator(".sample-sheet").count(),3);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"sample overflow "+width);

@@ -92,7 +92,7 @@ function runTests(make,check){
  r.go("#record");check(r.app.innerHTML.includes("87 / 87"),"discovery record");
  r.click({id:"resetRecord",dataset:{}});check(t.getDiscovery().scenes===0,"reset discoveries");
  check(make(store).w.KAZOEKATA_TEST.getDiscovery().scenes===0,"reset persisted");
- const allQuizQuestions=t.pools.flat();check(Object.keys(t.quizPhotoRefs).length===62,"quiz photo map count");
+ const allQuizQuestions=t.pools.flat();check(Object.keys(t.quizPhotoRefs).length===66,"quiz photo map count");
  for(const [id,name] of Object.entries(t.quizPhotoRefs)){
   const q=allQuizQuestions.find(q=>q.id===id);check(q?.view==="counter"&&t.objects.get(name).includes(q.correct)&&t.quizPhoto(q)?.p.visualReview==="passed","validated quiz photo "+id);
  }
@@ -102,6 +102,14 @@ function runTests(make,check){
  pt.choose(pt.getSession().questions[0].choices.indexOf(pq.correct));check(photoRuntime.app.innerHTML.includes('class="minor quiz-object-link"')&&pt.getSession().score===1,"photo feedback link");
  photoRuntime.go("#object/"+encodeURIComponent("鉛筆")+"/"+encodeURIComponent("本"));check(photoRuntime.app.innerHTML.includes('class="minor object-quiz-return"'),"return from object to quiz");
  photoRuntime.go("#play");check(pt.getSession().chosen===pq.correct&&photoRuntime.app.innerHTML.includes('id="next"'),"preserve answered state");
+ check(Object.keys(t.beginnerTopics).length===44&&t.pools[1].every(q=>t.beginnerTopics[q.id]),"all beginner prompts covered");
+ check(photoRuntime.app.innerHTML.includes('class="quiz-answer-reading"')&&photoRuntime.app.innerHTML.includes("いっぽん"),"large first reading");
+ pt.next();photoRuntime.go("#result");
+ pt.start(1,[pq]);photoRuntime.go("#play");check(photoRuntime.app.innerHTML.includes('class="quiz-topic">えんぴつ')&&photoRuntime.app.innerHTML.includes("なんて かぞえる？"),"short beginner prompt");
+ pt.choose(pt.getSession().questions[0].choices.findIndex(a=>a!==pq.correct));pt.next();photoRuntime.go("#result");check(photoRuntime.app.innerHTML.includes('class="mistake-photo-card"')&&photoRuntime.app.innerHTML.includes("/review"),"photo review card");
+ photoRuntime.go("#object/"+encodeURIComponent("鉛筆")+"/"+encodeURIComponent("本")+"/review");check(photoRuntime.app.innerHTML.includes('href="#result">← ふくしゅうノートへ'),"review return");
+ photoRuntime.go("#result");check(pt.getSummary().wrong.length===1&&photoRuntime.app.innerHTML.includes('id="retryWrong"'),"review state preserved");
+ photoRuntime.go("#object/"+encodeURIComponent("猫")+"/"+encodeURIComponent("匹")+"/review");check(!photoRuntime.app.innerHTML.includes('href="#result">← ふくしゅうノートへ'),"invalid review origin ignored");
  r.go("#quiz");check(r.app.innerHTML.includes("level-action"),"level cards");
  t.start(1);r.go("#play");
  let q=t.getSession().questions[0];t.choose(q.choices.findIndex(a=>a!==q.correct));check(t.getSession().wrong.length===1,"wrong answer");

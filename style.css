@@ -373,3 +373,15 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .quiz-photo-credit .photo-credit{display:block;overflow-wrap:anywhere}
 .quiz-object-link,.object-quiz-return{display:inline-flex;min-height:48px;align-items:center;white-space:normal;max-width:100%;margin:5px}
 @media(max-width:480px){.quiz-photo-frame{height:clamp(126px,43vw,180px)}.quiz-photo-caption{font-size:.78rem}}
+
+/* Short, readable beginner question with separate instruction and explicit answer reading. */
+.quiz-topic,.quiz-ask{display:block;overflow-wrap:anywhere}
+.quiz-topic{font-size:clamp(1.25rem,4.7vw,1.8rem);line-height:1.5;font-weight:850}
+.quiz-ask{font-size:clamp(1rem,3.4vw,1.2rem);font-weight:700;color:var(--muted);margin-top:4px}
+.quiz-answer-reading{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;padding:8px 10px;margin:7px 0;border-left:4px solid var(--accent-quiz);border-radius:5px;background:var(--paper);color:var(--ink)}
+.quiz-answer-reading strong{font-size:clamp(1.35rem,4.5vw,1.8rem)}
+.quiz-answer-reading>span{font-size:1.05rem;font-weight:750}
+.mistake-photo-card{display:flex;align-items:center;gap:9px;min-height:68px;min-width:0;border:1px solid var(--rule);background:var(--paper);border-radius:8px;padding:6px;margin:8px 0;text-decoration:none}
+.mistake-photo-card>span:last-child{display:grid;gap:3px;min-width:0;overflow-wrap:anywhere}
+.mistake-photo-card small{font-size:.8rem;color:var(--accent-book)}
+.mistake-photo-card:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
