@@ -150,6 +150,10 @@ async function controlWorker(page){
    const mini=await page.evaluate(()=>{const p=window.KAZOEKATA_TEST.getLabPractice();return p.questions[p.index].number});
    await page.locator('[data-practice-answer="'+mini+'"]').click();await page.locator(".practice-feedback").waitFor();await fit(page,width+" offline mini-practice");
    assert.deepEqual(await savedLearning(page),miniRecords,"offline mini-practice is read-only");
+   const scaffoldRecords=await savedLearning(page);await page.goto(url+"#classify/play");await page.locator(".classify-choice").first().waitFor();
+   const cAnswer=await page.evaluate(()=>window.KAZOEKATA_TEST.getClassify().questions[0].group);await page.locator('[data-classify-answer="'+cAnswer+'"]').click();await page.locator(".classify-feedback").waitFor();await fit(page,width+" offline classification");
+   await page.goto(url+"#reading-practice/"+encodeURIComponent("本")+"/3/listen");await page.locator("#practiceShowText").click();await page.locator(".practice-reading").waitFor();await page.locator("#practiceHint").click();assert.equal(await page.locator(".practice-eliminated:disabled").count(),1);await fit(page,width+" offline listening fallback and hint");
+   assert.deepEqual(await savedLearning(page),scaffoldRecords,"offline new activities leave records untouched");
    // Deterministic single-question attempts isolate persistence and do not depend on random quiz selection.
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")])});
    await page.locator(".choice").first().waitFor();await touch(page,".choice",width+" quiz");

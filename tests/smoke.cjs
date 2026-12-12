@@ -802,5 +802,48 @@ function runPhases76to77(make,check){
  r.go("#reading/study/2/r1");check(!r.app.innerHTML.includes("lab-practice-link"),"76 no distracting link on review-linked route");
  const restored=make(store);check(restored.w.KAZOEKATA_TEST.getLabPractice()===null&&JSON.stringify(restored.w.KAZOEKATA_TEST.getSession())===active,"77 mini-practice is not persisted");
 }
+
+function runPhases78to80(make,check){
+ const store=new Map([["kazoekata-record-v1",JSON.stringify([{level:1,total:3,score:2,date:"2026-12-12T02:00:00.000Z",retry:false}])],["kazoekata-review-v1",JSON.stringify({version:1,pending:{1:["b0"],2:["r1"],3:[]},latest:null})],["unrelated","keep"]]);
+ const r=make(store),t=r.w.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]]);r.go("#play");
+ const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
+ r.go("#home");check(r.app.innerHTML.includes('href="#classify"'),"78 home entry");
+ r.go("#classify");check((r.app.innerHTML.match(/class="classify-group"/g)||[]).length===4&&(r.app.innerHTML.match(/class="classify-example"/g)||[]).length===12,"78 four groups and twelve contextual examples");
+ for(const e of t.classifyExamples)check(t.by[e.label]?.examples.includes(e.object)&&e.context.length>0,"78 existing dictionary example "+e.id);
+ for(let j=0;j<5;j++){
+  const q=t.classifyQuestions();check(q.length===4&&new Set(q.map(x=>x.group)).size===4,"78 one question per group "+j);
+ }
+ r.go("#classify/play");
+ r.click({id:"classifyNext",dataset:{}});check(t.getClassify().index===0,"78 no skip");
+ r.click({dataset:{classifyAnswer:"missing"}});check(t.getClassify().chosen===null,"78 invalid choice");
+ for(let i=0;i<4;i++){
+  const q=t.getClassify().questions[i],answer=i===1?["shape","group","living","container"].find(x=>x!==q.group):q.group;
+  r.click({dataset:{classifyAnswer:answer}});check(t.getClassify().chosen===answer&&r.app.innerHTML.includes("classify-feedback"),"78 classification feedback "+i);
+  const score=t.getClassify().score;r.click({dataset:{classifyAnswer:q.group}});check(t.getClassify().score===score,"78 no duplicate score "+i);
+  r.click({id:"classifyNext",dataset:{}});
+ }
+ check(t.getClassify().score===3&&r.app.innerHTML.includes('class="classify-score practice-score">3 / 4'),"78 exact score");
+ r.click({id:"classifyRestart",dataset:{}});check(t.getClassify().score===0&&t.getClassify().index===0,"78 restart");
+ r.go("#classify/unknown");check(!t.getClassify()&&r.app.innerHTML.includes("みつからない"),"78 invalid route");
+ for(const label of t.labLabels){
+  r.go("#reading/counter/"+encodeURIComponent(label)+"/3");check(r.app.innerHTML.includes('href="#reading-practice/'+encodeURIComponent(label)+'/3/listen"'),"79 lab link "+label);
+  r.go("#reading-practice/"+encodeURIComponent(label)+"/3/listen");
+  let p=t.getLabPractice(),q=p.questions[0];
+  check(p.listen&&!p.showText&&!r.app.innerHTML.includes('class="practice-reading"')&&r.app.innerHTML.includes('id="practiceListen"'),"79 listening begins with hidden text "+label);
+  r.click({id:"practiceListen",dataset:{}});check(t.getLabPractice().showText&&t.getLabPractice().audioError&&r.app.innerHTML.includes('class="practice-reading">'+q.reading),"79 unsupported audio reveals text "+label);
+  r.click({id:"practiceHint",dataset:{}});p=t.getLabPractice();check(p.hint===1&&r.app.innerHTML.includes("practice-eliminated"),"80 first hint narrows choices "+label);
+  const removed=q.options.find(n=>n!==q.number);
+  r.click({dataset:{practiceAnswer:String(removed)}});check(t.getLabPractice().chosen===null,"80 eliminated choice cannot submit "+label);
+  r.click({id:"practiceHint",dataset:{}});check(t.getLabPractice().hint===2&&r.app.innerHTML.includes("たしかめて えらぼう"),"80 second hint gives reading example "+label);
+  r.click({id:"practiceHint",dataset:{}});check(t.getLabPractice().hint===2,"80 hints bounded "+label);
+  r.click({dataset:{practiceAnswer:String(q.options.find(n=>n!==q.number&&n!==removed))}});
+  check(t.getLabPractice().score===0&&r.app.innerHTML.includes("practice-correction")&&r.app.innerHTML.includes("の よみかた"),"80 wrong choice comparison "+label);
+  r.click({id:"practiceNext",dataset:{}});p=t.getLabPractice();check(p.index===1&&p.hint===0&&!p.showText&&!p.audioError&&!r.app.innerHTML.includes('class="practice-reading"'),"79-80 new question clears hints and text "+label);
+  r.click({id:"practiceShowText",dataset:{}});check(t.getLabPractice().showText&&r.app.innerHTML.includes('class="practice-reading">'),"79 manual text fallback "+label);
+  r.go("#reading-practice/"+encodeURIComponent(label)+"/3");check(!t.getLabPractice().listen&&t.getLabPractice().index===0&&r.app.innerHTML.includes('class="practice-reading"'),"79 text mode still available "+label);
+ }
+ r.go("#reading-practice/本/3/listen/extra");check(!t.getLabPractice(),"79 rejects extra route");
+ check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"78-80 all activities read-only and active quiz preserved");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);console.log(count+" regression checks passed");

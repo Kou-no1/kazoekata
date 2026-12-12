@@ -690,6 +690,30 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS Phase 76–77 counter-specific mini-practice "+width);
    }finally{await context.close()}
   }
+  // 78–80: contextual sorting, listening with explicit text fallback and staged hints.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#classify");await p.locator(".classify-group").first().waitFor();const before=await learningSnapshot(p);
+    assert.equal(await p.locator(".classify-group").count(),4);assert.equal(await p.locator(".classify-example").count(),12);
+    await p.locator(".classify-start").click();await p.locator(".classify-choice").first().waitFor();
+    for(let i=0;i<4;i++){const q=await p.evaluate(()=>{const r=window.KAZOEKATA_TEST.getClassify();return r.questions[r.index]});await p.locator('[data-classify-answer="'+q.group+'"]').click();await p.locator(".classify-feedback").waitFor();await p.locator("#classifyNext").click()}
+    assert.equal(await p.locator(".classify-score").innerText(),"4 / 4");
+    await p.goto(url+"#reading-practice/"+encodeURIComponent("本")+"/3/listen");await p.locator("#practiceListen").waitFor();assert.equal(await p.locator(".practice-reading").count(),0);
+    await p.locator("#practiceShowText").click();await p.locator(".practice-reading").waitFor();
+    await p.locator("#practiceHint").click();assert.equal(await p.locator(".practice-eliminated:disabled").count(),1);
+    await p.locator("#practiceHint").click();assert.ok((await p.locator(".practice-hint").innerText()).includes("たしかめて"));
+    const q=await p.evaluate(()=>{const s=window.KAZOEKATA_TEST.getLabPractice();return s.questions[s.index]});
+    const removed=q.options.find(n=>n!==q.number),wrong=q.options.find(n=>n!==q.number&&n!==removed);
+    await p.locator('[data-practice-answer="'+wrong+'"]').click();await p.locator(".practice-correction").waitFor();
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"classify/listen overflow "+width);
+    await p.locator("#practiceNext").click();assert.equal(await p.locator(".practice-reading").count(),0);assert.equal(await p.locator(".practice-eliminated").count(),0);
+    await p.locator(".practice-mode-link").click();await p.locator(".practice-reading").waitFor();
+    assert.deepEqual(await learningSnapshot(p),before,"new learning modes are read-only");
+    console.log("PASS Phase 78–80 classification, listening and hints "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
