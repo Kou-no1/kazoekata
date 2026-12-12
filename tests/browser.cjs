@@ -503,7 +503,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     await p.locator('.lab-number[data-lab-number="3"]').click();assert.equal(await p.locator(".lab-reading").count(),0);
     await p.locator("#labReveal").click();assert.equal(await p.locator(".lab-reading").innerText(),"さんぼん");
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"lab prediction overflow "+width);
-    await p.goto(url+"#compare-game");await p.locator(".game-theme-card").first().waitFor();assert.equal(await p.locator(".game-theme-card").count(),8);
+    await p.goto(url+"#compare-game");await p.locator(".game-theme-card").first().waitFor();assert.equal(await p.locator(".game-theme-card").count(),35);
     await p.locator('a[href="#compare-game/1"]').click();await p.locator(".game-choice").first().waitFor();
     for(let j=0;j<2;j++){
      const i=await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,g=t.getGame().state;return g.options.indexOf(t.comparisons[g.theme].scenes[g.index].label)});
@@ -512,12 +512,17 @@ const learningSnapshot=page=>page.evaluate(()=>({
      await p.locator("#gameNext").click();
     }
     assert.equal(await p.locator(".game-result").innerText(),"2 / 2 もん");
+    await p.goto(url+"#compare-game/6");await p.locator(".game-choice").first().waitFor();
+    const chooseLabel=async label=>{const index=await p.evaluate(label=>window.KAZOEKATA_TEST.getGame().state.options.indexOf(label),label);assert.ok(index>=0);await p.locator('.game-choice[data-game-choice="'+index+'"]').click();await p.locator(".game-feedback").waitFor();};
+    await chooseLabel("枚");await p.locator("#gameNext").click();await chooseLabel("双");assert.ok((await p.locator(".game-feedback").innerText()).includes("その かぞえかたも つかえるよ"));await p.locator("#gameNext").click();await chooseLabel("組");await p.locator("#gameNext").click();assert.equal(await p.locator(".game-result").innerText(),"3 / 3 もん");
+    await p.goto(url+"#compare-game/34");await p.locator(".game-choice").first().waitFor();await chooseLabel("把");assert.ok(await p.locator(".game-right").count()>=2);assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"expanded game overflow "+width);
+
     await p.goto(url+"#mission");await p.locator(".mission-card").first().waitFor();assert.equal(await p.locator(".mission-card").count(),18);
     await p.locator('a[href="#mission/notebook"]').click();await p.locator("#missionReveal").click();await p.locator("#missionDone").click();
     await p.goto(url+"#mission");await p.locator("#missionFilter").click();assert.equal(await p.locator(".mission-card").count(),17);
-    await p.goto(url+"#record");await p.locator(".learning-dashboard").waitFor();assert.ok((await p.locator(".learning-dashboard").innerText()).includes("ばめんクイズ 2 / 17"));
+    await p.goto(url+"#record");await p.locator(".learning-dashboard").waitFor();assert.ok((await p.locator(".learning-dashboard").innerText()).includes("ばめんクイズ 6 / 87"));
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"learning dashboard overflow "+width);
-    await p.reload();assert.ok((await p.locator(".learning-dashboard").innerText()).includes("ばめんクイズ 2 / 17"));
+    await p.reload();assert.ok((await p.locator(".learning-dashboard").innerText()).includes("ばめんクイズ 6 / 87"));
     console.log("PASS phases 57–60 reading, game, missions and records "+width);
    }finally{await context.close()}
   }

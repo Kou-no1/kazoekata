@@ -127,6 +127,13 @@ async function controlWorker(page){
    assert.equal(await page.locator(".worksheet-mono").count(),1);await fit(page,width+" offline worksheet");
    const printRecords=await savedLearning(page);await page.reload();await page.locator(".worksheet-sheet").first().waitFor();
    assert.deepEqual(await savedLearning(page),printRecords,"offline print preview leaves learning data untouched");
+   await page.goto(url+"#compare-game/6");await page.locator(".game-choice").first().waitFor();
+   const gameSelect=async label=>{const index=await page.evaluate(label=>window.KAZOEKATA_TEST.getGame().state.options.indexOf(label),label);assert.ok(index>=0);await page.locator('.game-choice[data-game-choice="'+index+'"]').click();await page.locator(".game-feedback").waitFor();};
+   await gameSelect("枚");await page.locator("#gameNext").click();await gameSelect("双");
+   assert.ok((await page.locator(".game-feedback").innerText()).includes("その かぞえかたも つかえるよ"));await fit(page,width+" offline alternative answer");
+   await page.reload();await page.locator(".game-choice").first().waitFor();
+   assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.getGame().correct.length),2,"offline game progress survives reload");
+   assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.getGame().total),87);
    // Deterministic single-question attempts isolate persistence and do not depend on random quiz selection.
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")])});
    await page.locator(".choice").first().waitFor();await touch(page,".choice",width+" quiz");

@@ -514,7 +514,7 @@ function runPhases57to60(make,check){
  r.click({id:"labReveal",dataset:{}});check(r.app.innerHTML.includes('class="lab-reading">さんぼん'),"57 selected number");
  r.go("#home");r.go("#reading");check(!t.getLabPrediction().enabled,"57 ordinary reading route returns to explore mode");
  check(JSON.stringify([...store])===original,"57 no new storage");
- r.go("#compare-game");check((r.app.innerHTML.match(/class="game-theme-card"/g)||[]).length===8&&t.getGame().total===17,"58 eight themes seventeen scenes");
+ r.go("#compare-game");check((r.app.innerHTML.match(/class="game-theme-card"/g)||[]).length===35&&t.getGame().total===87,"66 thirty-five themes eighty-seven scenes");
  r.go("#compare-game/1");let g=t.getGame().state;check(g.options.length===2&&g.chosen===null,"58 first game question");
  const correct=t.comparisons[1].scenes[0].label;
  r.click({dataset:{gameChoice:String(g.options.indexOf(correct))}});check(t.getGame().state.score===1&&t.getGame().correct.length===1,"58 actual correct answer recorded");
@@ -535,7 +535,7 @@ function runPhases57to60(make,check){
  r.click({id:"missionFilter",dataset:{}});check((r.app.innerHTML.match(/class="mission-card"/g)||[]).length===18,"59 all missions accessible");
  r.go("#sample");check((r.app.innerHTML.match(/class="sample-card"/g)||[]).length===6,"59 existing six print cards unchanged");
  r.go("#record");check(JSON.stringify(t.learningTotals())===JSON.stringify({sessions:3,answered:15,correct:10,short:1,ten:1,retry:1,other:0}),"60 exact saved-record aggregation");
- check(r.app.innerHTML.includes("ばめんクイズ 1 / 17")&&r.app.innerHTML.includes("3 / 18")&&r.app.innerHTML.includes("7 / 10"),"60 separate game and mission progress with preserved ten best");
+ check(r.app.innerHTML.includes("ばめんクイズ 1 / 87")&&r.app.innerHTML.includes("3 / 18")&&r.app.innerHTML.includes("7 / 10"),"60 separate game and mission progress with preserved ten best");
  check(!r.app.innerHTML.includes("かぞえかた名人 認定！"),"60 certification unchanged");
  check(store.get("unrelated")==="keep","60 unrelated storage unchanged");
  r.click({id:"resetRecord",dataset:{}});check(t.getGame().correct.length===0&&t.learningTotals().sessions===0&&t.getMissions().done.length===0,"60 explicit reset clears new game record too");
@@ -616,5 +616,48 @@ function runBatch4ArtTests(make,check){
  check(r.app.innerHTML.includes('src="./assets/illustrations/chopsticks.webp"'),"64 paired chopsticks game image");
  r.go("#scene/5");check(r.app.innerHTML.includes("chopstick.webp")&&r.app.innerHTML.includes("chopsticks.webp"),"64 comparison retains both distinct art references");
 }
+
+function runPhase66(make,check){
+ const key="kazoekata-compare-game-v1",store=new Map([["unrelated","keep"]]);
+ let r=make(store),t=r.w.KAZOEKATA_TEST;
+ const old=t.comparisons[1],oldId=old.name+"::"+old.scenes[0].scene+"::"+old.scenes[0].label;
+ store.set(key,JSON.stringify([oldId]));
+ r=make(store);t=r.w.KAZOEKATA_TEST;
+ r.go("#compare-game");
+ check(t.getGame().total===87&&t.getGame().themes.length===35&&new Set(t.getGame().themes).size===35,"66 all themes unique and all scenes included");
+ check((r.app.innerHTML.match(/class="game-theme-card"/g)||[]).length===35&&(r.app.innerHTML.match(/class="game-theme-group"/g)||[]).length===4,"66 grouped theme menu");
+ check(t.getGame().correct.length===1&&t.getGame().correct[0]===oldId&&store.get(key)===JSON.stringify([oldId]),"66 old progress preserved without writes");
+ for(const theme of t.getGame().themes){
+  r.go("#compare-game");r.go("#compare-game/"+theme);
+  const c=t.comparisons[theme];
+  for(let i=0;i<c.scenes.length;i++){
+   const g=t.getGame().state,s=c.scenes[i],accepted=t.gameAccepted(theme,i);
+   check(g.theme===theme&&g.index===i&&g.chosen===null&&g.options.includes(s.label),"66 route and canonical choice "+theme+":"+i);
+   check(g.options.length>=2&&new Set(g.options).size===g.options.length&&g.options.every(x=>Object.hasOwn(t.by,x)),"66 valid distinct choices "+theme+":"+i);
+   check(accepted.every(x=>g.options.includes(x))&&g.options.some(x=>!accepted.includes(x)),"66 every accepted answer offered and at least one distinct distractor "+theme+":"+i);
+   r.click({dataset:{gameChoice:String(g.options.indexOf(s.label))}});
+   check(t.getGame().state.score===i+1&&r.app.innerHTML.includes("game-right"),"66 primary answer accepted "+theme+":"+i);
+   r.click({dataset:{gameChoice:String(g.options.indexOf(s.label))}});
+   check(t.getGame().state.score===i+1,"66 repeated tap not scored "+theme+":"+i);
+   r.click({id:"gameNext",dataset:{}});
+  }
+  check(r.app.innerHTML.includes(c.scenes.length+" / "+c.scenes.length+" もん"),"66 final result "+theme);
+ }
+ check(t.getGame().correct.length===87&&new Set(JSON.parse(store.get(key))).size===87,"66 all unique scene IDs saved");
+ check(!store.has("kazoekata-record-v1")&&!store.has("kazoekata-review-v1")&&!store.has("kazoekata-discovery-v1")&&store.get("unrelated")==="keep","66 quiz, review, discovery and unrelated records unchanged");
+ r=make(store);t=r.w.KAZOEKATA_TEST;
+ check(t.getGame().correct.length===87,"66 expanded progress persists after reload");
+ const altStore=new Map(),rr=make(altStore),tt=rr.w.KAZOEKATA_TEST;
+ for(const [theme,index,label] of [[0,0,"尾"],[0,1,"匹"],[6,1,"双"],[6,2,"組"],[11,2,"本"],[17,1,"隻"],[18,0,"名"],[18,1,"人"],[19,0,"羽"],[20,1,"匹"],[21,1,"着"],[27,1,"室"],[31,0,"岳"],[33,2,"体"],[34,0,"把"]]){
+  rr.go("#compare-game");rr.go("#compare-game/"+theme);
+  for(let i=0;i<index;i++){const g=tt.getGame().state;rr.click({dataset:{gameChoice:String(g.options.indexOf(tt.comparisons[theme].scenes[i].label))}});rr.click({id:"gameNext",dataset:{}});}
+  const g=tt.getGame().state,score=g.score;rr.click({dataset:{gameChoice:String(g.options.indexOf(label))}});
+  check(tt.getGame().state.score===score+1&&rr.app.innerHTML.includes("その かぞえかたも つかえるよ"),"66 documented alternative accepted "+theme+":"+index+" "+label);
+ }
+ rr.go("#compare-game");rr.go("#compare-game/18");const g=tt.getGame().state,score=g.score;rr.click({dataset:{gameChoice:String(g.options.findIndex(x=>!tt.gameAccepted(18,0).includes(x)))}});
+ check(tt.getGame().state.score===score&&rr.app.innerHTML.includes("ほかの かぞえかた"),"66 unrelated distractor not counted but neutral explanation");
+ rr.go("#record");check(rr.app.innerHTML.includes(" / 87"),"66 dashboard denominator updated");
+ rr.go("#compare-game/35");check(tt.getGame().state===null&&rr.app.innerHTML.includes("みつからない"),"66 invalid theme safe");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);console.log(count+" regression checks passed");
