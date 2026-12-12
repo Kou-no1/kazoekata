@@ -27,8 +27,8 @@ function runTests(make,check){
  r.click({dataset:{grade:"9"}});check(t.getGuide().grade==="free","invalid grade ignored");
  r.click({dataset:{grade:"1"}});r.click({dataset:{guideUnit:"quiz1",start:"1"}});check(t.getSession().level===1&&t.getGuide().last["1"]==="quiz1","start guide quiz");
  t.start(1);
- check(t.missions.length===12&&new Set(t.missions.map(m=>m.id)).size===12,"mission inventory");
- r.go("#mission");check(r.app.innerHTML.includes("ほんもの さがし")&&r.app.innerHTML.includes("0 / 12"),"mission menu");
+ check(t.missions.length===18&&new Set(t.missions.map(m=>m.id)).size===18,"mission inventory");
+ r.go("#mission");check(r.app.innerHTML.includes("ほんもの さがし")&&r.app.innerHTML.includes("0 / 18"),"mission menu");
  for(const m of t.missions){
   check(t.by[m.label]&&m.task&&m.reason,"mission data "+m.id);r.go("#mission/"+m.id);
   check(r.app.innerHTML.includes("missionReveal")&&!r.app.innerHTML.includes('id="missionAnswer"'),"mission hidden "+m.id);
@@ -37,10 +37,10 @@ function runTests(make,check){
   r.click({id:"missionDone",dataset:{}});check(t.getMissions().done.includes(m.id)&&t.getMissions().done.length===before+1,"mission saved "+m.id);
   r.click({id:"missionDone",dataset:{}});check(t.getMissions().done.length===before+1,"no double count "+m.id);
  }
- check(make(store).w.KAZOEKATA_TEST.getMissions().done.length===12,"mission restore");
+ check(make(store).w.KAZOEKATA_TEST.getMissions().done.length===18,"mission restore");
  r.go("#mission/constructor");check(r.app.innerHTML.includes("みつからない"),"invalid mission route");
  r.go("#sample");check((r.app.innerHTML.match(/class="sample-sheet"/g)||[]).length===3&&r.app.innerHTML.includes("printSample"),"three page print sample");
- r.go("#record");check(r.app.innerHTML.includes("12 / 12"),"mission record");
+ r.go("#record");check(r.app.innerHTML.includes("18 / 18"),"mission record");
  r.click({id:"resetRecord",dataset:{}});check(t.getMissions().done.length===0&&make(store).w.KAZOEKATA_TEST.getMissions().done.length===0,"mission reset");
  r.go("#reading");check(r.app.innerHTML.includes("いっぽん"),"reading initial");
  r.click({dataset:{labNumber:"3"},classList:{contains:()=>false}});check(r.app.innerHTML.includes("さんぼん")&&t.getLab().number===3,"reading 3");
@@ -499,5 +499,47 @@ function runFocusReviewTests(make,check){
  const restored=make(store);check(!restored.w.KAZOEKATA_TEST.focusGroups().some(g=>g.level===1&&g.label==="本"),"resolved group stays removed after reload");
  const empty=make(new Map());empty.go("#review");check(!empty.app.innerHTML.includes('class="focus-review"')&&empty.w.KAZOEKATA_TEST.focusGroups().length===0,"empty review has no fabricated focus groups");
 }
+
+function runPhases57to60(make,check){
+ const records=[{level:1,score:2,total:3,date:"2026-12-12T00:00:00Z",retry:false},{level:1,score:7,total:10,date:"2026-12-11T00:00:00Z",retry:false},{level:2,score:1,total:2,date:"2026-12-10T00:00:00Z",retry:true}];
+ const store=new Map([["kazoekata-record-v1",JSON.stringify(records)],["kazoekata-missions-v1",'["pencil","shoes"]'],["unrelated","keep"]]);
+ let r=make(store),t=r.w.KAZOEKATA_TEST;
+ const original=JSON.stringify([...store]);
+ r.go("#reading");
+ check(r.app.innerHTML.includes('class="lab-reading">いっぽん'),"57 default lab reading");
+ check(r.app.innerHTML.includes("ゆっくり きく")&&r.app.innerHTML.includes("いっぽん。さんぼん。ろっぽん"),"57 slow and sequence audio controls");
+ r.click({id:"labPredict",dataset:{}});check(t.getLabPrediction().enabled&&!r.app.innerHTML.includes('class="lab-reading"')&&!r.app.innerHTML.includes('class="lab-strip"'),"57 prediction hides answers");
+ r.click({id:"labReveal",dataset:{}});check(r.app.innerHTML.includes('class="lab-reading">いっぽん')&&t.getLabPrediction().revealed,"57 reveal correct reading");
+ r.click({dataset:{labNumber:"3"},classList:{contains:()=>false}});check(!t.getLabPrediction().revealed&&!r.app.innerHTML.includes('class="lab-reading"'),"57 new number hides answer again");
+ r.click({id:"labReveal",dataset:{}});check(r.app.innerHTML.includes('class="lab-reading">さんぼん'),"57 selected number");
+ r.go("#home");r.go("#reading");check(!t.getLabPrediction().enabled,"57 ordinary reading route returns to explore mode");
+ check(JSON.stringify([...store])===original,"57 no new storage");
+ r.go("#compare-game");check((r.app.innerHTML.match(/class="game-theme-card"/g)||[]).length===8&&t.getGame().total===17,"58 eight themes seventeen scenes");
+ r.go("#compare-game/1");let g=t.getGame().state;check(g.options.length===2&&g.chosen===null,"58 first game question");
+ const correct=t.comparisons[1].scenes[0].label;
+ r.click({dataset:{gameChoice:String(g.options.indexOf(correct))}});check(t.getGame().state.score===1&&t.getGame().correct.length===1,"58 actual correct answer recorded");
+ r.click({dataset:{gameChoice:String(g.options.indexOf(correct))}});check(t.getGame().state.score===1,"58 repeated tap ignored");
+ check(t.getDiscovery().scenes===0&&store.get("kazoekata-record-v1")===JSON.stringify(records),"58 separate from old discovery and quiz data");
+ r.click({id:"gameNext",dataset:{}});g=t.getGame().state;check(g.index===1&&g.chosen===null,"58 next question");
+ const expected=t.comparisons[1].scenes[1].label;
+ r.click({dataset:{gameChoice:String(g.options.findIndex(x=>x!==expected))}});
+ check(t.getGame().correct.length===1&&r.app.innerHTML.includes("ほかの かぞえかた"),"58 alternative answer caveat");
+ r.click({id:"gameNext",dataset:{}});check(r.app.innerHTML.includes("1 / 2 もん"),"58 final score");
+ r.click({id:"gameRestart",dataset:{}});check(t.getGame().state.index===0&&t.getGame().correct.length===1,"58 restart retains historical correct scenes");
+ r.go("#compare-game/999");check(t.getGame().state===null&&r.app.innerHTML.includes("みつからない"),"58 invalid theme safe");
+ r=make(store);t=r.w.KAZOEKATA_TEST;check(t.getGame().correct.length===1,"58 record restored");
+ r.go("#mission");check(t.missions.length===18&&t.getMissions().done.join(",")==="pencil,shoes","59 old IDs retained");
+ r.click({id:"missionFilter",dataset:{}});check((r.app.innerHTML.match(/class="mission-card"/g)||[]).length===16&&!r.app.innerHTML.includes('href="#mission/pencil"'),"59 filter unresolved");
+ r.go("#mission/notebook");r.click({id:"missionReveal",dataset:{}});r.click({id:"missionDone",dataset:{}});check(t.getMissions().done.includes("notebook"),"59 additional mission saved");
+ r.go("#mission");check((r.app.innerHTML.match(/class="mission-card"/g)||[]).length===15,"59 filter reflects completion");
+ r.click({id:"missionFilter",dataset:{}});check((r.app.innerHTML.match(/class="mission-card"/g)||[]).length===18,"59 all missions accessible");
+ r.go("#sample");check((r.app.innerHTML.match(/class="sample-card"/g)||[]).length===6,"59 existing six print cards unchanged");
+ r.go("#record");check(JSON.stringify(t.learningTotals())===JSON.stringify({sessions:3,answered:15,correct:10,short:1,ten:1,retry:1,other:0}),"60 exact saved-record aggregation");
+ check(r.app.innerHTML.includes("ばめんクイズ 1 / 17")&&r.app.innerHTML.includes("3 / 18")&&r.app.innerHTML.includes("7 / 10"),"60 separate game and mission progress with preserved ten best");
+ check(!r.app.innerHTML.includes("かぞえかた名人 認定！"),"60 certification unchanged");
+ check(store.get("unrelated")==="keep","60 unrelated storage unchanged");
+ r.click({id:"resetRecord",dataset:{}});check(t.getGame().correct.length===0&&t.learningTotals().sessions===0&&t.getMissions().done.length===0,"60 explicit reset clears new game record too");
+ check(make(store).w.KAZOEKATA_TEST.getGame().correct.length===0&&store.get("unrelated")==="keep","60 reset persisted without touching unrelated storage");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);console.log(count+" regression checks passed");
