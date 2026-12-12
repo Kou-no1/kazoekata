@@ -478,3 +478,17 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
  html[data-access-motion=true] *,html[data-access-motion=true] *::before,html[data-access-motion=true] *::after{scroll-behavior:auto!important;animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
 }
 @media print{.skip-control{display:none!important}}
+
+/* Phase 83: compact guided courses; reuse the existing display preferences. */
+.course-page{max-width:900px;margin:auto;min-width:0;overflow-wrap:anywhere}
+.course-group,.course-step{margin:16px 0;padding:clamp(12px,3vw,22px);background:var(--white);border:1px solid var(--rule);border-radius:14px}
+.course-group h2,.course-step h2{margin:0 0 10px}.course-step h2 span{display:inline-grid;place-items:center;min-width:2em;min-height:2em;margin-right:6px;border:1px solid currentColor;border-radius:50%;background:var(--blue)}
+.course-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.course-card{display:flex;flex-direction:column;gap:4px;align-items:center;text-align:center;background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:10px;min-width:0;min-height:88px;white-space:normal}
+.course-card .art{width:100%;height:clamp(62px,12vw,105px)}.course-card strong{font-size:1.25rem}.course-card small{overflow-wrap:anywhere}
+.course-examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.course-readings,.course-practices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.course-practices{grid-template-columns:repeat(2,minmax(0,1fr))}.course-reading,.course-step a,.course-page>.minor,.course-practices a{min-height:48px;white-space:normal;overflow-wrap:anywhere}
+.course-reading{min-width:0;padding:6px}.course-reading span{overflow-wrap:anywhere}
+html[data-access-contrast=true] .course-card,html[data-access-contrast=true] .course-step,html[data-access-contrast=true] .course-group{border:2px solid currentColor}
+@media(max-width:600px){.course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.course-examples{grid-template-columns:repeat(2,minmax(0,1fr))}.course-practices{grid-template-columns:1fr}}

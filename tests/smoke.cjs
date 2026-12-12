@@ -880,5 +880,31 @@ function runPhase81to82(make,check){
  r.go("#access");r.click({id:"resetAccess",dataset:{}});check(Object.values(t.getAccess()).every(v=>!v)&&JSON.parse(before).every(([k,v])=>store.get(k)===v),"82 reset display only");
  const malformed=make(new Map([[key,'{"large":"true","contrast":1,"motion":true}']]));check(JSON.stringify(malformed.w.KAZOEKATA_TEST.getAccess())==='{"large":false,"contrast":false,"motion":true}',"82 strict preference parsing");
 }
+
+function runPhase83(make,check){
+ const store=new Map([["kazoekata-record-v1",JSON.stringify([{level:1,total:3,score:2,date:"2026-12-12T02:00:00.000Z",retry:false}])],["unrelated","keep"]]);
+ const r=make(store),t=r.w.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]]);r.go("#play");
+ const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
+ r.go("#home");check(r.app.innerHTML.includes('href="#course"'),"83 home course entry");
+ r.go("#course");check((r.app.innerHTML.match(/class="course-card"/g)||[]).length===24,"83 all courses");
+ for(const label of t.labLabels){
+  const encoded=encodeURIComponent(label),route="#course/"+encoded;
+  r.go(route);check((r.app.innerHTML.match(/class="course-step"/g)||[]).length===3,"83 three steps "+label);
+  check((r.app.innerHTML.match(/class="course-reading readcard"/g)||[]).length===3,"83 three reading examples "+label);
+  check(t.by[label].examples.slice(0,3).every(name=>r.app.innerHTML.includes('data-object-name="'+name+'"')),"83 existing examples "+label);
+  for(const mode of ["","/listen"]){
+   r.go("#reading-practice/"+encoded+"/1"+mode+"/course");check(t.getLabPractice()?.course&&t.getLabPractice().listen===!!mode&&r.app.innerHTML.includes('href="'+route+'"'),"83 contextual return "+label+mode);
+   for(let i=0;i<3;i++){const p=t.getLabPractice();r.click({dataset:{practiceAnswer:String(p.questions[i].number)}});r.click({id:"practiceNext",dataset:{}})}
+   check(t.getLabPractice().score===3&&r.app.innerHTML.includes('href="'+route+'">コースに もどる'),"83 result returns to course "+label+mode);
+   r.go(route);check(!t.getLabPractice(),"83 reset ephemeral exercise "+label+mode);
+  }
+ }
+ r.go("#course/unknown");check(r.app.innerHTML.includes("みつからない"),"83 invalid course");
+ r.go("#course/本/extra");check(r.app.innerHTML.includes("みつからない"),"83 extra segment");
+ r.go("#reading-practice/本/1/course/listen");check(!t.getLabPractice(),"83 invalid suffix order");
+ r.go("#reading-practice/本/1/");check(!t.getLabPractice(),"83 trailing segment");
+ check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"83 courses preserve previous and interrupted records");
+}
+
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);runPhase83(make,check);console.log(count+" regression checks passed");

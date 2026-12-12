@@ -746,6 +746,26 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS Phase 81–82 media and accessibility "+width);
    }finally{await context.close()}
   }
+
+  // Phase 83: from a guided course to practice and back; do not overwrite an existing quiz.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#home");await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]])});await p.locator(".choice").first().waitFor();
+    await p.goto(url+"#home");const before=await learningSnapshot(p);await p.locator(".course-entry").click();await p.locator(".course-card").first().waitFor();
+    assert.equal(await p.locator(".course-card").count(),24);
+    await p.locator('.course-card[href="#course/'+encodeURIComponent("本")+'"]').click();await p.locator(".course-step").first().waitFor();
+    assert.equal(await p.locator(".course-step").count(),3);assert.equal(await p.locator(".course-reading").count(),3);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"course overflow "+width);
+    await p.locator(".course-practices .primary").click();await p.locator(".practice-choice").first().waitFor();
+    for(let i=0;i<3;i++){const n=await p.evaluate(()=>{const r=window.KAZOEKATA_TEST.getLabPractice();return r.questions[r.index].number});await p.locator('[data-practice-answer="'+n+'"]').click();await p.locator("#practiceNext").click()}
+    await p.locator(".practice-actions a").click();await p.locator(".course-step").first().waitFor();
+    await p.locator(".course-practices .minor").click();await p.locator("#practiceListen").waitFor();await p.locator(".lab-practice .breadcrumb").click();await p.locator(".course-step").first().waitFor();
+    assert.deepEqual(await learningSnapshot(p),before,"guided course must not overwrite learning");
+    console.log("PASS Phase 83 guided course "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
