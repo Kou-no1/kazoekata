@@ -704,5 +704,48 @@ function runPhases67to68(make,check){
  check(!newStore.has("kazoekata-record-v1"),"68 viewing home does not create records");
  n.click({id:"dailyStart",dataset:{}});check(nt.getSession().level===3&&nt.getSession().questions.length===3&&!nt.getSession().retry,"68 three question ordinary session");
 }
+
+function runPhases69to70(make,check){
+ const keys={seen:"kazoekata-seen-v1",scene:"kazoekata-discovery-v1",game:"kazoekata-compare-game-v1",mission:"kazoekata-missions-v1",simple:"kazoekata-simple-v1"};
+ const store=new Map(),seed=make(store),st=seed.w.KAZOEKATA_TEST,c=st.comparisons[1],sid=i=>c.name+"::"+c.scenes[i].scene+"::"+c.scenes[i].label;
+ const seen=st.data.slice(0,10).map(x=>x.label);
+ store.set(keys.seen,JSON.stringify([...seen,seen[0],"invalid"]));store.set(keys.scene,JSON.stringify([sid(0),sid(0),"invalid"]));store.set(keys.game,JSON.stringify([sid(1),"invalid"]));store.set(keys.mission,'["pencil","shoes","pencil","invalid"]');store.set("unrelated","keep");
+ let r=make(store),t=r.w.KAZOEKATA_TEST;
+ const snapshot=()=>JSON.stringify([...store]),before=snapshot();
+ check(!t.getSimpleMode(),"70 ordinary display is the default");
+ check(t.collectionStats().map(g=>g.count+"/"+g.total).join(",")==="10/148,1/87,1/87,2/18","69 separate exact activity counts");
+ check(t.collectionBadges().length===12&&t.collectionBadges().filter(b=>b.earned).length===5,"69 exact threshold badges");
+ r.go("#collection");check(r.app.innerHTML.includes("5 / 12")&&(r.app.innerHTML.match(/class="collection-item"/g)||[]).length===10,"69 collected dictionary entries");
+ for(const [id,count] of [["scenes",1],["game",1],["missions",2],["book",10]]){
+  r.click({dataset:{collectionTab:id}});check(t.getCollectionTab()===id&&(r.app.innerHTML.match(/class="collection-item"/g)||[]).length===count,"69 collection tab "+id);
+ }
+ r.click({dataset:{collectionTab:"constructor"}});check(t.getCollectionTab()==="book","69 invalid tab ignored");
+ r.go("#record");check(r.app.innerHTML.includes('href="#collection"'),"69 record entry");
+ r.go("#home");check(r.app.innerHTML.includes('href="#collection"')&&r.app.innerHTML.includes("なんねんせい？"),"69 normal home entry");
+ check(snapshot()===before,"69 no new or rewritten storage");
+ r.click({id:"simpleToggle",dataset:{}});check(t.getSimpleMode()&&store.get(keys.simple)==="true"&&r.app.innerHTML.includes('class="simple-home"')&&!r.app.innerHTML.includes("learning-guide"),"70 explicit preference and reduced home");
+ const baseline=JSON.parse(before);
+ check(baseline.every(([k,v])=>store.get(k)===v),"70 enabling mode preserves existing bytes");
+ for(const route of ["#book","#reading","#mission","#compare","#quiz","#collection","#record"])check(r.app.innerHTML.includes('href="'+route+'"'),"70 all destinations available "+route);
+ r.go("#quiz");check((r.app.innerHTML.match(/class="simple-quiz-start"/g)||[]).length===3&&!r.app.innerHTML.includes("level-action"),"70 three short quiz options");
+ r.click({dataset:{start:"1",count:"3"}});check(t.getSession().questions.length===3&&!t.getSession().retry,"70 ordinary short session");
+ r.go("#play");const active=store.get("kazoekata-session-v2");
+ check(r.app.innerHTML.includes("simple-quiz")&&r.app.innerHTML.includes('id="simpleToggle"'),"70 active quiz presentation");
+ r.click({id:"simpleToggle",dataset:{}});check(!t.getSimpleMode()&&store.get("kazoekata-session-v2")===active&&!r.app.innerHTML.includes('class="quizbox simple-quiz"'),"70 switching during play preserves exact session");
+ r.click({id:"simpleToggle",dataset:{}});r.go("#quiz");
+ check(r.app.innerHTML.includes("resume-strip")&&!r.app.innerHTML.includes("simple-quiz-start"),"70 no replace controls during active simple quiz");
+ r.go("#home");check(r.app.innerHTML.includes('href="#play"')&&!r.app.innerHTML.includes('id="dailyStart"'),"70 home prioritizes resume");
+ r=make(store);t=r.w.KAZOEKATA_TEST;
+ check(t.getSimpleMode()&&store.get("kazoekata-session-v2")===active&&t.getSession().questions.length===3,"70 preference and quiz restored");
+ r.go("#reading/counter/"+encodeURIComponent("本")+"/3");
+ check(r.app.innerHTML.includes("simple-reading")&&r.app.innerHTML.includes('class="lab-reading">さんぼん')&&!r.app.innerHTML.includes('class="lab-strip"')&&!r.app.innerHTML.includes('class="lab-pattern"')&&r.app.innerHTML.includes('data-start="2" data-count="3"'),"70 simple reading retains current answer and controls");
+ r.click({id:"simpleToggle",dataset:{}});check(!t.getSimpleMode()&&r.app.innerHTML.includes('class="lab-strip"')&&r.app.innerHTML.includes('class="lab-pattern"')&&t.getLab().number===3,"70 restore complete lab without changing selection");
+ check(store.get("kazoekata-session-v2")===active,"70 lab view switch does not alter session");
+ r.go("#home");r.click({id:"simpleToggle",dataset:{}});r.go("#record");r.click({id:"resetRecord",dataset:{}});
+ check(t.collectionBadges().every(b=>!b.earned)&&t.collectionStats().every(g=>g.count===0),"69 explicit record reset clears derived badges");
+ check(t.getSimpleMode()&&store.get(keys.simple)==="true"&&store.get("unrelated")==="keep","70 explicit learning reset keeps presentation preference");
+ const malformed=new Map([[keys.simple,'"true"']]),m=make(malformed);
+ check(!m.w.KAZOEKATA_TEST.getSimpleMode()&&malformed.get(keys.simple)==='"true"',"70 malformed preference falls back without rewriting");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);console.log(count+" regression checks passed");

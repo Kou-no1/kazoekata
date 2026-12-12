@@ -137,6 +137,12 @@ async function controlWorker(page){
    const labRecords=await savedLearning(page);await page.goto(url+"#reading/counter/"+encodeURIComponent("分")+"/3");await page.locator(".lab-reading").waitFor();assert.equal(await page.locator(".lab-reading").innerText(),"さんぷん");
    await fit(page,width+" offline expanded reading");assert.deepEqual(await savedLearning(page),labRecords,"reading route leaves saved learning untouched");
    await page.goto(url+"#home");await page.locator(".daily-learning").waitFor();await fit(page,width+" offline daily recommendation");
+   const collectionBefore=await savedLearning(page);await page.goto(url+"#collection");await page.locator(".collection-page").waitFor();
+   await page.locator('[data-collection-tab="game"]').click();assert.ok(await page.locator(".collection-item").count()>0);await fit(page,width+" offline collection");
+   assert.deepEqual(await savedLearning(page),collectionBefore,"offline collection is read-only");
+   await page.goto(url+"#home");await page.locator("#simpleToggle").click();await page.locator(".simple-home").waitFor();await fit(page,width+" offline simple home");
+   await page.reload();await page.locator(".simple-home").waitFor();await page.locator("#simpleToggle").click();await page.locator(".daily-learning").waitFor();
+   assert.deepEqual(await savedLearning(page),collectionBefore,"offline mode switch preserves learning records");
    // Deterministic single-question attempts isolate persistence and do not depend on random quiz selection.
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")])});
    await page.locator(".choice").first().waitFor();await touch(page,".choice",width+" quiz");

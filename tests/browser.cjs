@@ -610,6 +610,42 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS Phase 67–68 reading and daily practice "+width);
    }finally{await context.close()}
   }
+  // Phase 69–70: derived collection and persisted opt-in presentation.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#home");await p.locator("#simpleToggle").waitFor();
+    await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,c=t.comparisons[1];localStorage.setItem("kazoekata-seen-v1",JSON.stringify(t.data.slice(0,10).map(d=>d.label)));localStorage.setItem("kazoekata-discovery-v1",JSON.stringify([c.name+"::"+c.scenes[0].scene+"::"+c.scenes[0].label]));localStorage.setItem("kazoekata-missions-v1",'["pencil"]');});
+    await p.reload();const baseline=await learningSnapshot(p);
+    await p.locator('.collection-link[href="#collection"]').click();await p.locator(".collection-page").waitFor();
+    assert.equal(await p.locator(".collection-item").count(),10);
+    assert.equal(await p.locator(".collection-badge.earned").count(),2);
+    await p.locator('[data-collection-tab="scenes"]').click();assert.equal(await p.locator(".collection-item").count(),1);
+    await p.locator('[data-collection-tab="game"]').click();assert.equal(await p.locator(".collection-item").count(),0);
+    await p.locator('[data-collection-tab="missions"]').click();assert.equal(await p.locator(".collection-item").count(),1);
+    assert.deepEqual(await learningSnapshot(p),baseline,"collection browsing is read-only");
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"collection overflow "+width);
+    await p.goto(url+"#home");await p.locator("#simpleToggle").click();await p.locator(".simple-home").waitFor();
+    assert.equal(await p.locator(".learning-guide").count(),0);
+    assert.ok(await p.locator(".simple-main").evaluate(n=>n.getBoundingClientRect().height>=64));
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"simple home overflow "+width);
+    await p.reload();await p.locator(".simple-home").waitFor();
+    await p.goto(url+"#quiz");await p.locator(".simple-quiz-start").first().waitFor();assert.equal(await p.locator(".simple-quiz-start").count(),3);
+    await p.locator('.simple-quiz-start[data-start="1"]').click();await p.locator(".quizbox.simple-quiz").waitFor();
+    const paused=await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2"));
+    assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.length),3);
+    await p.locator("#simpleToggle").click();await p.locator(".quizbox:not(.simple-quiz)").waitFor();
+    assert.equal(await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2")),paused);
+    await p.locator("#simpleToggle").click();await p.goto(url+"#home");await p.locator('.simple-main[href="#play"]').waitFor();
+    await p.goto(url+"#reading/counter/"+encodeURIComponent("本")+"/3");await p.locator(".simple-reading").waitFor();
+    assert.equal(await p.locator(".lab-reading").innerText(),"さんぼん");assert.equal(await p.locator(".lab-strip").count(),0);
+    await p.locator("#simpleToggle").click();await p.locator(".lab-strip").waitFor();
+    assert.equal(await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2")),paused);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"simple reading overflow "+width);
+    console.log("PASS Phase 69–70 collection, simple mode and session retention "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
