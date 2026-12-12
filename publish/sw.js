@@ -3,7 +3,7 @@ layout: null
 permalink: /sw.js
 ---
 {% raw %}/* Bump VERSION whenever any shell asset changes. */
-const VERSION="3.0.0-rc1-prod1-563c2dad3e71";
+const VERSION="3.0.0-rc2-prod1-476a28650433";
 const BASE=new URL(self.registration.scope);
 const PREFIX="kazoekata-shell-"+BASE.pathname+"-";
 const CACHE=PREFIX+VERSION;

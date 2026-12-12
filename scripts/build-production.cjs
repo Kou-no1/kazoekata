@@ -10,7 +10,7 @@ const crypto = require("node:crypto");
 const assert = require("node:assert/strict");
 
 const ROOT = path.resolve(__dirname, "..");
-const RELEASE_PREFIX = "3.0.0-rc1-prod1";
+const RELEASE_PREFIX = "3.0.0-rc2-prod1";
 const SHELL = ["index.html", "style.css", "data.js", "illustrations.js", "questions.js", "example-photos.js", "example-diagrams.js", "example-texts.js", "app.js", "pwa.js", "manifest.webmanifest", "favicon.svg", "icons/icon-192.png", "icons/icon-512.png"];
 const COPYING = SHELL.filter(file => file !== "example-photos.js");
 const sha256 = bytes => crypto.createHash("sha256").update(bytes).digest("hex");

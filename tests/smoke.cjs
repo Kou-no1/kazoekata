@@ -764,5 +764,43 @@ function runPhase71to75(make,check){
  r.go("#worksheet");check((r.app.innerHTML.match(/class="sample-sheet worksheet-sheet"/g)||[]).length===2,"71 existing worksheet preserved");
  check(JSON.stringify([...store])===before,"74 print and guide navigation never changes existing storage");
 }
+
+function runPhases76to77(make,check){
+ const store=new Map([["kazoekata-record-v1",JSON.stringify([{level:1,total:3,score:2,date:"2026-12-12T02:00:00.000Z",retry:false}])],["kazoekata-review-v1",JSON.stringify({version:1,pending:{1:["b0"],2:["r1"],3:[]},latest:null})],["unrelated","keep"]]);
+ const r=make(store),t=r.w.KAZOEKATA_TEST;
+ t.start(1,[t.pools[1][0]]);r.go("#play");
+ const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
+ for(const label of t.labLabels){
+  for(let origin=1;origin<=10;origin++){
+   const questions=t.practiceQuestions(label,origin),d=t.by[label];
+   check(questions.length===3&&new Set(questions.map(q=>q.number)).size===3,"77 three unique numbers "+label+":"+origin);
+   check(questions.every(q=>q.reading===d.readings[q.number-1].split("/")[0]&&q.options.length===3&&new Set(q.options).size===3&&q.options.includes(q.number)&&q.options.filter(n=>d.readings[n-1].split("/").includes(q.reading)).length===1),"77 unambiguous dictionary options "+label+":"+origin);
+  }
+  const route="#reading-practice/"+encodeURIComponent(label)+"/3";
+  r.go(route);const p=t.getLabPractice();
+  check(p.label===label&&p.origin===3&&p.index===0&&r.app.innerHTML.includes('href="#reading/counter/'+encodeURIComponent(label)+'/3"'),"76 correct practice route "+label);
+  r.click({id:"practiceNext",dataset:{}});check(t.getLabPractice().index===0,"77 cannot skip unanswered "+label);
+  r.click({dataset:{practiceAnswer:"99"}});check(t.getLabPractice().chosen===null,"77 invalid choice ignored "+label);
+  for(let i=0;i<3;i++){
+   const state=t.getLabPractice(),q=state.questions[i];
+   const n=i===1?q.options.find(n=>n!==q.number):q.number;
+   r.click({dataset:{practiceAnswer:String(n)}});
+   check(t.getLabPractice().chosen===n&&r.app.innerHTML.includes("practice-feedback")&&r.app.innerHTML.includes("practice-correct"),"77 feedback "+label+":"+i);
+   const score=t.getLabPractice().score;
+   r.click({dataset:{practiceAnswer:String(q.number)}});
+   check(t.getLabPractice().score===score&&t.getLabPractice().chosen===n,"77 no double answer "+label+":"+i);
+   r.click({id:"practiceNext",dataset:{}});
+  }
+  check(t.getLabPractice().score===2&&r.app.innerHTML.includes('class="practice-score">2 / 3'),"77 exact final score "+label);
+  r.click({id:"practiceRestart",dataset:{}});check(t.getLabPractice().index===0&&t.getLabPractice().score===0,"77 restart "+label);
+  r.go("#reading/counter/"+encodeURIComponent(label)+"/3");check(t.getLabPractice()===null&&r.app.innerHTML.includes('href="#reading-practice/'+encodeURIComponent(label)+'/3"'),"76 back to selected lab "+label);
+ }
+ for(const route of ["#reading-practice/missing/1","#reading-practice/本/0","#reading-practice/本/11","#reading-practice/%E0%A4/1","#reading-practice/本/1/extra"]){r.go(route);check(!t.getLabPractice()&&r.app.innerHTML.includes("みつからない"),"77 invalid route "+route)}
+ check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"77 all mini practices leave old storage and active session untouched");
+ r.go("#entry/"+encodeURIComponent("本"));check(r.app.innerHTML.includes('class="entry-reading-actions"')&&r.app.innerHTML.includes('href="#reading/counter/'+encodeURIComponent("本")+'/1"')&&r.app.innerHTML.includes('href="#reading-practice/'+encodeURIComponent("本")+'/1"'),"76 dictionary entry links");
+ r.go("#entry/"+encodeURIComponent("本")+"/study/1/b0");check(!r.app.innerHTML.includes("entry-reading-actions"),"76 review origin remains isolated");
+ r.go("#reading/study/2/r1");check(!r.app.innerHTML.includes("lab-practice-link"),"76 no distracting link on review-linked route");
+ const restored=make(store);check(restored.w.KAZOEKATA_TEST.getLabPractice()===null&&JSON.stringify(restored.w.KAZOEKATA_TEST.getSession())===active,"77 mini-practice is not persisted");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);console.log(count+" regression checks passed");

@@ -146,6 +146,10 @@ async function controlWorker(page){
    const guideRecords=await savedLearning(page);await page.goto(url+"#teacher-guide");await page.locator(".teacher-sheet").first().waitFor();
    assert.equal(await page.locator(".teacher-sheet").count(),2);await fit(page,width+" offline teacher guide");
    assert.deepEqual(await savedLearning(page),guideRecords,"offline adult guide leaves records untouched");
+   const miniRecords=await savedLearning(page);await page.goto(url+"#reading-practice/"+encodeURIComponent("分")+"/3");await page.locator(".practice-choice").first().waitFor();
+   const mini=await page.evaluate(()=>{const p=window.KAZOEKATA_TEST.getLabPractice();return p.questions[p.index].number});
+   await page.locator('[data-practice-answer="'+mini+'"]').click();await page.locator(".practice-feedback").waitFor();await fit(page,width+" offline mini-practice");
+   assert.deepEqual(await savedLearning(page),miniRecords,"offline mini-practice is read-only");
    // Deterministic single-question attempts isolate persistence and do not depend on random quiz selection.
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")])});
    await page.locator(".choice").first().waitFor();await touch(page,".choice",width+" quiz");

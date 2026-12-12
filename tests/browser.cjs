@@ -663,6 +663,33 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS Phase 72 adult guide and print "+width);
    }finally{await context.close()}
   }
+  // Phase 76–77: exact reading routes, ephemeral mini-practice, preserved normal quiz.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#home");await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]])});await p.locator(".choice").first().waitFor();
+    await p.goto(url+"#entry/"+encodeURIComponent("本"));await p.locator(".entry-reading-actions").waitFor();
+    const baseline=await learningSnapshot(p);
+    await p.locator('.entry-reading-actions a[href^="#reading/counter/"]').click();await p.locator(".lab-reading").waitFor();
+    await p.locator('.lab-number[data-lab-number="3"]').click();await p.locator(".lab-practice-link").click();await p.locator(".lab-practice").waitFor();
+    assert.equal(await p.locator(".practice-choice").count(),3);
+    for(let i=0;i<3;i++){
+     const q=await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,s=t.getLabPractice();return s.questions[s.index]});
+     const n=i===1?q.options.find(n=>n!==q.number):q.number;
+     await p.locator('[data-practice-answer="'+n+'"]').click();await p.locator(".practice-feedback").waitFor();
+     assert.equal(await p.locator(".practice-correct").count(),1);
+     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"mini-practice overflow "+width);
+     await p.locator("#practiceNext").click();
+    }
+    await p.locator(".practice-score").waitFor();assert.equal(await p.locator(".practice-score").innerText(),"2 / 3");
+    await p.locator('#practiceRestart').click();await p.locator(".practice-choice").first().waitFor();
+    await p.locator(".lab-practice .breadcrumb").click();await p.locator(".lab-reading").waitFor();
+    assert.equal(await p.locator(".lab-reading").innerText(),"さんぼん");
+    assert.deepEqual(await learningSnapshot(p),baseline,"mini-practice must preserve all saved and active learning");
+    console.log("PASS Phase 76–77 counter-specific mini-practice "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});

@@ -8,5 +8,5 @@ assert.deepEqual(r.generated,{approved:1,total:2,priorityPending:["x"]});assert.
 const pass={...base,manualChecks:[{...base.manualChecks[0],status:"passed",evidence:"verified fixture"}],productChecks:[{...base.productChecks[0],evidence:"verified fixture"}]};
 assert.equal(summarize(pass,art,catalog,()=>[]).officialManualEvidenceReady,true);
 assert.throws(()=>summarize({...base,manualChecks:[]},art,catalog,()=>[]),/Invalid evidence/);
-const actual=current();assert.equal(actual.release,"3.0.0-rc.1");assert.ok(actual.manualBlockers.length&&actual.productBlockers.length,"candidate must not claim manual or commercial approval");assert.equal(actual.photos.withheld,103);assert.equal(actual.generated.approved,19);
+const actual=current();assert.equal(actual.release,"3.0.0-rc.2");assert.ok(actual.manualBlockers.length&&actual.productBlockers.length,"candidate must not claim manual or commercial approval");assert.equal(actual.photos.withheld,103);assert.equal(actual.generated.approved,19);
 console.log("PASS v3 release readiness: evidence required, current holds retained, no false approval");
