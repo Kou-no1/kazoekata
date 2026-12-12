@@ -11,6 +11,10 @@ const server=http.createServer((req,res)=>{
  res.setHeader("Content-Type",mime[path.extname(file)]||"application/octet-stream");
  res.setHeader("Cache-Control","no-store");fs.createReadStream(file).pipe(res);
 });
+const learningSnapshot=page=>page.evaluate(()=>({
+ storage:Object.fromEntries(Object.keys(localStorage).sort().map(key=>[key,localStorage.getItem(key)])),
+ summary:window.KAZOEKATA_TEST.getSummary(),session:window.KAZOEKATA_TEST.getSession(),review:window.KAZOEKATA_TEST.getReview()
+}));
 (async()=>{
  let browser;
  try{
@@ -275,6 +279,47 @@ const server=http.createServer((req,res)=>{
    assert.equal(reviewBoxes.length,3);assert.ok(reviewBoxes.every(b=>b.w>=47.5&&b.h>=47.5),"saved review touch targets "+width);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"saved review overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-saved-review.png"),fullPage:true});
+   // Study cards explain saved misses without changing any learning record or starting a quiz.
+   const beforeStudy=await learningSnapshot(page);
+   await page.locator('.review-notebook-link[href="#review/1"]').click();await page.locator(".review-study-card").waitFor();
+   assert.equal(await page.locator(".review-study-card").getAttribute("data-review-question"),pendingReview.pending[1][0]);
+   if(pendingReview.pending[1].length>1){
+    await page.locator(".review-study-next").click();await page.locator('.review-study-card[data-review-question="'+pendingReview.pending[1][1]+'"]').waitFor();
+    await page.locator(".review-study-prev").click();await page.locator('.review-study-card[data-review-question="'+pendingReview.pending[1][0]+'"]').waitFor();
+   }
+   await page.goto(url+"#review/1/b0");await page.locator('.review-study-card[data-review-question="b0"]').waitFor();
+   assert.ok((await page.locator(".review-study-answer").innerText()).includes("いっぽん"),"study card shows the answer immediately");
+   assert.equal(await page.locator(".choice").count(),0,"study card is not an unanswered quiz");
+   assert.ok((await page.locator(".review-study-note").innerText()).includes("細く長い物"));
+   await page.waitForFunction(()=>document.querySelector(".review-study .quiz-ref-img")?.naturalWidth>0);
+   const studyBoxes=await page.locator(".review-study-object,.review-study-counter,.review-study-lab,a.review-study-prev[href],a.review-study-next[href]").evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
+   assert.ok(studyBoxes.length>=3&&studyBoxes.every(b=>b.w>=47.5&&b.h>=47.5),"study card targets "+width);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"study card overflow "+width);
+   await page.screenshot({path:path.join(target,width+"x"+height+"-review-study.png"),fullPage:true});
+   await page.reload();await page.locator('.review-study-card[data-review-question="b0"]').waitFor();
+   for(const [link,content] of [[".review-study-object",".object-page"],[".review-study-counter",".detail"],[".review-study-lab",".reading-lab"]]){
+    await page.locator(link).click();await page.locator(content).waitFor();
+    assert.equal(await page.locator(".review-study-return").getAttribute("href"),"#review/1/b0","related page returns to its exact study card");
+    await page.reload();await page.locator(content).waitFor();
+    assert.equal(await page.locator(".review-study-return").getAttribute("href"),"#review/1/b0","related return survives offline reload");
+    assert.ok(await page.locator(".review-study-return").evaluate(el=>el.getBoundingClientRect().height>=48),"study return target "+link+" "+width);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"study related page overflow "+link+" "+width);
+    if(link===".review-study-lab"){
+     assert.deepEqual(await page.evaluate(()=>window.KAZOEKATA_TEST.getLab()),{label:"本",number:1});
+     await page.locator('.lab-number[data-lab-number="6"]').click();
+     assert.equal(await page.locator('.lab-number[data-lab-number="6"]').getAttribute("aria-pressed"),"true");
+     assert.equal(await page.locator(".lab-reading").innerText(),"ろっぽん","lab number selection is not reset by rendering its study route");
+     await page.locator('.reading-lab .quizactions a[href^="#entry/'+encodeURIComponent("本")+'"]').click();await page.locator(".detail").waitFor();
+    }else if(link===".review-study-object"){
+     await page.locator('.object-counter-card[href^="#entry/'+encodeURIComponent("本")+'"]').click();await page.locator(".detail").waitFor();
+    }else{
+     await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();
+    }
+    assert.equal(await page.locator(".review-study-return").getAttribute("href"),"#review/1/b0","secondary related links keep the original study card "+link);
+    await page.locator(".review-study-return").click();await page.locator('.review-study-card[data-review-question="b0"]').waitFor();
+   }
+   assert.deepEqual(await learningSnapshot(page),beforeStudy,"studying and following related pages never changes stored or active learning data");
+   await page.goto(url+"#review");await page.locator(".review-menu").waitFor();
    // The earlier random ten-question run can leave ten other misses: finish at most two batches.
    for(let batch=0;batch<2;batch++){
     const pending=await page.evaluate(()=>window.KAZOEKATA_TEST.getReview().pending[1]);if(!pending.length)break;
@@ -289,6 +334,12 @@ const server=http.createServer((req,res)=>{
      assert.deepEqual(await page.evaluate(()=>window.KAZOEKATA_TEST.getReview().pending[1]),pending,"partial quiz does not clear pending questions");
      await page.locator("#quit").click();await page.locator('.review-link[href="#review"]').click();await page.locator(".review-menu").waitFor();
      assert.ok(await page.locator("[data-review-start]").evaluateAll(nodes=>nodes.every(n=>n.disabled)),"pending quiz prevents review replacement");
+     const activeStudy=await learningSnapshot(page);
+     await page.locator('.review-notebook-link[href="#review/1"]').click();await page.locator(".review-study-card").waitFor();
+     assert.ok(await page.locator('[data-review-start="1"]').isDisabled(),"ongoing quiz still allows study without replacement");
+     await page.reload();await page.locator(".review-study-card").waitFor();
+     assert.deepEqual(await learningSnapshot(page),activeStudy,"study reload preserves the ongoing quiz and latest result");
+     await page.goto(url+"#review");await page.locator(".review-menu").waitFor();
      await page.locator('.review-latest[href="#result"]').click();await page.locator(".mistake-photo-card").waitFor();
      assert.equal(await page.locator("#retryWrong").isDisabled(),true,"saved result cannot replace an ongoing quiz");
      await page.reload();await page.locator(".result-score").waitFor();assert.equal(await page.locator("#retryWrong").isDisabled(),true);
@@ -311,12 +362,60 @@ const server=http.createServer((req,res)=>{
    assert.ok(!reviewed.pending[1].includes("b0"),"pencil question stays cleared after reload");
    assert.deepEqual(reviewed.pending[2],pendingReview.pending[2]);assert.deepEqual(reviewed.pending[3],pendingReview.pending[3]);
    assert.equal(await page.locator('[data-review-start="1"]').isDisabled(),true);assert.ok(await page.locator(".review-latest").isVisible());
+   await page.goto(url+"#review/1/b0");await page.locator(".review-study-empty").waitFor();
+   assert.equal(await page.locator(".review-study-card").count(),0,"a resolved question is not shown as a pending study card");
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(2,[t.pools[2].find(q=>q.id==="r0")]);});
    await page.locator(".question").waitFor();assert.equal(await page.locator(".quiz-ref-img").count(),0);
    await page.goto(url+"#sample");await page.locator(".sample-sheet").first().waitFor();assert.equal(await page.locator(".sample-sheet").count(),3);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"sample overflow "+width);
    if(width===1440){await page.emulateMedia({media:"print"});assert.equal(await page.locator(".sample-toolbar").isVisible(),false);const pdf=await page.pdf({path:path.join(target,"learning-pack-sample.pdf"),preferCSSPageSize:true,printBackground:true});assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,3,"A4 sample page count");await page.emulateMedia({media:"screen"})}
    await context.close();console.log("PASS "+width+"x"+height+" offline and layout");
   }
+  // An isolated browser profile supplies older misses, a different latest result, and more than ten cards.
+  const studyContext=await browser.newContext({viewport:{width:1440,height:900},serviceWorkers:"block"});
+  try{
+   const study=await studyContext.newPage();study.on("pageerror",e=>errors.push(e.message));
+   await study.goto(url+"#review");await study.locator(".review-menu").waitFor();
+   const olderIds=await study.evaluate(()=>{
+    const t=window.KAZOEKATA_TEST,ids=t.pools[1].slice(0,12).map(q=>q.id),latest=t.pools[3].find(q=>q.id==="a36");
+    localStorage.setItem("kazoekata-review-v1",JSON.stringify({version:1,pending:{1:ids,2:["r0","r23"],3:["a36"]},latest:{level:3,questions:[{id:latest.id,answer:latest.choices.find(a=>a!==latest.correct)}],date:new Date().toISOString(),retry:false}}));
+    return ids;
+   });
+   await study.reload();await study.locator(".review-menu").waitFor();
+   const baseline=await learningSnapshot(study);assert.deepEqual(baseline.summary.wrong.map(q=>q.id),["a36"]);
+   assert.equal(baseline.storage["kazoekata-seen-v1"],undefined,"fixture starts without any seen-counter record");
+   await study.locator('.review-notebook-link[href="#review/1"]').click();await study.locator('.review-study-card[data-review-question="'+olderIds[0]+'"]').waitFor();
+   for(const id of olderIds.slice(1)){
+    await study.locator(".review-study-next").click();await study.locator('.review-study-card[data-review-question="'+id+'"]').waitFor();
+   }
+   assert.equal(await study.locator(".review-study-next").count(),0,"the twelfth card is reachable without starting a new quiz");
+   await study.locator(".review-study-prev").click();await study.locator('.review-study-card[data-review-question="'+olderIds[10]+'"]').waitFor();
+   await study.goto(url+"#review/1/b0");await study.locator(".review-study-counter").click();await study.locator(".detail").waitFor();
+   await study.reload();await study.locator('.review-study-return[href="#review/1/b0"]').click();await study.locator('.review-study-card[data-review-question="b0"]').waitFor();
+   assert.deepEqual(await learningSnapshot(study),baseline,"an older card and its dictionary do not change seen counters or the newer result");
+   await study.goto(url+"#review/2/r23");await study.locator('.review-study-card[data-review-question="r23"]').waitFor();
+   assert.equal(await study.locator(".review-study-reading").innerText(),"とお");
+   assert.equal(await study.locator(".quiz-ref-img").count(),0,"reading study cards do not imply a photographed quantity");
+   await study.locator(".review-study-lab").click();await study.locator(".reading-lab").waitFor();
+   assert.deepEqual(await study.evaluate(()=>window.KAZOEKATA_TEST.getLab()),{label:"つ",number:10});
+   assert.equal(await study.locator(".lab-written").innerText(),"10","ten with the general counter has no つ suffix");
+   assert.equal(await study.locator(".lab-reading").innerText(),"とお");
+   await study.reload();await study.locator(".reading-lab").waitFor();
+   assert.equal(await study.locator(".lab-written").innerText(),"10");
+   await study.locator('.lab-number[data-lab-number="6"]').click();assert.equal(await study.locator(".lab-reading").innerText(),"むっつ");
+   await study.locator('.lab-counter[data-lab-label="本"]').click();
+   assert.deepEqual(await study.evaluate(()=>window.KAZOEKATA_TEST.getLab()),{label:"本",number:6},"both selections remain editable on a study-linked lab route");
+   assert.equal(await study.locator(".lab-reading").innerText(),"ろっぽん");
+   await study.locator('.review-study-return[href="#review/2/r23"]').click();await study.locator('.review-study-card[data-review-question="r23"]').waitFor();
+   await study.goto(url+"#review/3/a36");await study.locator('.review-study-card[data-review-question="a36"]').waitFor();
+   assert.equal(await study.locator(".review-study-reading").innerText(),"ついたち","advanced reading questions retain their reading answer");
+   assert.equal(await study.locator(".review-study-counter,.review-study-lab,.quiz-ref-img").count(),0,"date reading is not treated as a counter or an unrelated lab exercise");
+   for(const route of ["review/2/b0","review/1/missing","review/1/%E0%A4"]){
+    await study.goto(url+"#"+route);await study.locator(".review-study-empty").waitFor();
+    assert.equal(await study.locator(".review-study-card").count(),0,"invalid study route "+route);
+   }
+   assert.deepEqual(await learningSnapshot(study),baseline,"all study routes remain read-only, including invalid links");
+   console.log("PASS study cards beyond ten, reading targets, and read-only navigation");
+  }finally{await studyContext.close()}
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});

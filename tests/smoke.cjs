@@ -292,5 +292,131 @@ function runReviewTests(make,check){
  check(pausedTest.getReview().total===0&&pausedTest.getSummary()===null&&pausedTest.getSession()===null,"explicit record reset clears current review and quiz");
  check(reset.getReview().total===0&&reset.getSummary()===null&&reset.getSession()===null,"explicit review reset persists after reload");
 }
+function runReviewStudyTests(make,check){
+ const key="kazoekata-review-v1",date="2026-12-12T01:00:00.000Z",bank=make(new Map()).w.KAZOEKATA_TEST;
+ const q=(level,id)=>bank.pools[level].find(item=>item.id===id),ids=bank.pools[1].slice(0,12).map(item=>item.id);
+ const tags=(html,className,tag="[a-z][a-z0-9-]*")=>[...html.matchAll(new RegExp("<"+tag+"\\b[^>]*>","g"))].map(m=>m[0]).filter(s=>(s.match(/\bclass="([^"]*)"/)?.[1]||"").split(/\s+/).includes(className));
+ const href=(html,className)=>tags(html,className,"a")[0]?.match(/\bhref="([^"]*)"/)?.[1];
+ const linkText=(html,label)=>[...html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)].find(m=>m[2].replace(/<[^>]+>/g,"")===label)?.[1].match(/\bhref="([^"]*)"/)?.[1];
+ const cardId=html=>tags(html,"review-study-card")[0]?.match(/\bdata-review-question="([^"]*)"/)?.[1];
+ const textFor=(html,className)=>{
+  const opening=tags(html,className)[0];if(!opening)return "";
+  const name=opening.match(/^<([a-z][a-z0-9-]*)/)[1],start=html.indexOf(opening)+opening.length,end=html.indexOf("</"+name+">",start);
+  return html.slice(start,end).replace(/<[^>]+>/g,"");
+ };
+ const escape=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const latestQuestion=q(3,"a0"),latest={level:3,questions:[{id:latestQuestion.id,answer:latestQuestion.choices.find(a=>a!==latestQuestion.correct)}],date,retry:false};
+ const review={version:1,pending:{1:ids,2:["r1","r23","r14"],3:["a0","a25","a36","a37","ext28"]},latest};
+ const sessionStore=new Map(),sessionRuntime=make(sessionStore),sessionTest=sessionRuntime.w.KAZOEKATA_TEST;
+ sessionTest.start(2,[q(2,"r0"),q(2,"r1")]);
+ const first=sessionTest.getSession().questions[0];sessionTest.choose(first.choices.findIndex(a=>a!==first.correct));
+ const store=new Map([
+  [key,JSON.stringify(review,null,2)],
+  ["kazoekata-session-v2",sessionStore.get("kazoekata-session-v2")],
+  ["kazoekata-kana-v1","true"],
+  ["kazoekata-seen-v1","[]"],
+  ["kazoekata-record-v1",JSON.stringify([{level:3,score:0,total:1,date,retry:false}])],
+  ["kazoekata-discovery-v1","[]"],
+  ["kazoekata-guide-v1",'{"grade":"3","last":{"3":"grapes"}}'],
+  ["kazoekata-missions-v1",'["pencil"]'],
+  ["unrelated-data","unchanged"]
+ ]);
+ const before=JSON.stringify([...store]),r=make(store),t=r.w.KAZOEKATA_TEST;
+ const summaryBefore=JSON.stringify(t.getSummary()),sessionBefore=JSON.stringify(t.getSession()),pendingBefore=JSON.stringify(t.getReview());
+ r.go("#review");
+ check([1,2,3].every(level=>tags(r.app.innerHTML,"review-notebook-link","a").some(tag=>tag.includes('href="#review/'+level+'"'))),"saved levels offer a notebook entry");
+ const empty=make(new Map());empty.go("#review");check(tags(empty.app.innerHTML,"review-notebook-link").length===0,"empty levels do not offer a notebook");
+ r.go("#review/1");check(cardId(r.app.innerHTML)===ids[0],"notebook starts at the first pending question");
+ check(tags(r.app.innerHTML,"review-study").length===1&&tags(r.app.innerHTML,"review-study-answer").length===1,"notebook shows its answer immediately");
+ check(textFor(r.app.innerHTML,"review-study-answer").includes(q(1,"b0").correct)&&tags(r.app.innerHTML,"review-study-note").length===1&&r.app.innerHTML.includes(escape(q(1,"b0").note)),"notebook shows the canonical answer and explanation");
+ check(r.app.innerHTML.includes('data-quiz-ref="鉛筆"')&&!r.app.innerHTML.includes("えらんだ答え"),"older pending photo card does not invent a previous selected answer");
+ check(/1\s*\/\s*12/.test(textFor(r.app.innerHTML,"review-study-progress")),"notebook shows position among all pending questions");
+ check(tags(r.app.innerHTML,"review-study-prev").length===0&&href(r.app.innerHTML,"review-study-next")==="#review/1/"+ids[1],"first notebook card has only its next neighbor");
+ const startTag=r.app.innerHTML.match(/<button\b[^>]*data-review-start="1"[^>]*>/)?.[0];
+ check(!!startTag&&/\bdisabled(?:\s|>|=)/.test(startTag),"notebook retry is disabled while a quiz is active");
+ r.click({dataset:{reviewStart:"1"}});check(JSON.stringify(t.getSession())===sessionBefore,"notebook retry cannot replace the active quiz");
+ for(const [index,id] of ids.entries()){
+  r.go("#review/1/"+id);
+  check(cardId(r.app.innerHTML)===id,"notebook can open every pending card "+id);
+  check(href(r.app.innerHTML,"review-study-prev")===(index?"#review/1/"+ids[index-1]:undefined)&&href(r.app.innerHTML,"review-study-next")===(index+1<ids.length?"#review/1/"+ids[index+1]:undefined),"notebook preserves pending order and endpoints "+id);
+ }
+ r.go("#review/1/b7");check(!r.app.innerHTML.includes('class="quiz-ref-img"')&&tags(r.app.innerHTML,"review-study-answer").length===1,"a question without an approved photo still has a study card");
+
+ r.go("#review/1/b0");
+ const objectURL=href(r.app.innerHTML,"review-study-object"),counterURL=href(r.app.innerHTML,"review-study-counter"),labURL=href(r.app.innerHTML,"review-study-lab");
+ check(objectURL==="#object/"+encodeURIComponent("鉛筆")+"/"+encodeURIComponent("本")+"/study/1/b0","photo notebook links to its exact object and origin");
+ check(counterURL==="#entry/"+encodeURIComponent("本")+"/study/1/b0"&&labURL==="#reading/study/1/b0","counter notebook links retain the exact question origin");
+ for(const route of [objectURL,counterURL,labURL]){
+  r.go(route);check(href(r.app.innerHTML,"review-study-return")==="#review/1/b0","notebook destination returns to the exact old pending question "+route);
+  r.go(href(r.app.innerHTML,"review-study-return"));check(cardId(r.app.innerHTML)==="b0","return restores the source notebook card "+route);
+ }
+ // Related destinations must preserve the origin through a second in-context link.
+ const unchanged=()=>JSON.stringify([...store])===before&&JSON.stringify(t.getSummary())===summaryBefore&&JSON.stringify(t.getSession())===sessionBefore;
+ r.go(labURL);
+ const labDictionaryURL=linkText(r.app.innerHTML,"ずかんで くわしく");
+ check(labDictionaryURL===counterURL,"study lab keeps the origin on its matching dictionary link");
+ r.go(labDictionaryURL);r.go(href(r.app.innerHTML,"review-study-return"));
+ check(cardId(r.app.innerHTML)==="b0"&&unchanged(),"lab to dictionary to notebook preserves storage and quiz state");
+ r.go(objectURL);
+ const objectCounterURL=tags(r.app.innerHTML,"object-counter-card","a").find(tag=>tag.includes('href="#entry/'+encodeURIComponent("本")))?.match(/\bhref="([^"]*)"/)?.[1];
+ check(objectCounterURL===counterURL,"study object keeps the origin on its matching counter link");
+ r.go(objectCounterURL);r.go(href(r.app.innerHTML,"review-study-return"));
+ check(cardId(r.app.innerHTML)==="b0"&&unchanged(),"object to counter to notebook preserves storage and quiz state");
+ r.go(counterURL);
+ const sourcePhotoURL=tags(r.app.innerHTML,"example-card","a").find(tag=>tag.includes('data-object-name="鉛筆"'))?.match(/\bhref="([^"]*)"/)?.[1];
+ check(sourcePhotoURL===objectURL,"study counter keeps the origin on the original question's photo");
+ const otherObject=t.by["本"].examples.find(name=>name!=="鉛筆"),otherPhotoURL=tags(r.app.innerHTML,"example-card","a").find(tag=>tag.includes('data-object-name="'+escape(otherObject)+'"'))?.match(/\bhref="([^"]*)"/)?.[1];
+ check(otherPhotoURL==="#object/"+encodeURIComponent(otherObject)+"/"+encodeURIComponent("本"),"unrelated dictionary examples keep their ordinary object routes");
+ r.go(sourcePhotoURL);r.go(href(r.app.innerHTML,"review-study-return"));
+ check(cardId(r.app.innerHTML)==="b0"&&unchanged(),"counter to source photo to notebook preserves storage and quiz state");
+ r.go(labURL);r.click({dataset:{labLabel:"匹"},classList:{contains:()=>false}});
+ check(linkText(r.app.innerHTML,"ずかんで くわしく")==="#entry/"+encodeURIComponent("匹"),"a different lab counter opens its ordinary dictionary route");
+ check(JSON.stringify([...store])===before,"notebook and its dictionary destinations do not mark seen entries or write any storage");
+
+ // Reading targets are explicitly checked against the actual learning content.
+ const expectedReading={r0:["本",1],r1:["本",3],r2:["本",6],r3:["匹",1],r4:["匹",3],r5:["匹",6],r6:["杯",1],r7:["杯",3],r8:["杯",6],r9:["個",1],r10:["個",6],r11:["個",8],r12:["冊",1],r13:["冊",6],r18:["人",1],r19:["人",2],r20:["人",4],r21:["つ",3],r22:["つ",6],r23:["つ",10],r24:["枚",1],r25:["枚",3]};
+ for(const [id,[label,number]] of Object.entries(expectedReading)){
+  const target=t.reviewReadingTarget(q(2,id));
+  check(target?.label===label&&target?.number===number&&t.by[label].readings[number-1].split("/").includes(q(2,id).correct),"reading target matches the canonical answer "+id);
+ }
+ check(t.reviewReadingTarget(q(1,"b0"))?.label==="本"&&t.reviewReadingTarget(q(1,"b0"))?.number===1,"counter review starts at one unit in the lab");
+ check(!t.reviewReadingTarget({...q(2,"r1"),correct:"wrong reading"}),"changed answer cannot silently reuse an incompatible lab target");
+ for(const id of ["a25","a36","a37","ext28"])check(!t.reviewReadingTarget(q(3,id)),"ambiguous advanced reading has no guessed lab target "+id);
+ for(const id of ["r14","r26","r42","ext13"])check(!t.reviewReadingTarget(q(2,id)),"unsupported reading does not link to an unrelated lab "+id);
+ r.go("#review/2/r1");
+ check(!r.app.innerHTML.includes('class="quiz-ref-img"')&&r.app.innerHTML.includes("イラストは ものの れい")&&r.app.innerHTML.includes("もんだいに 書いてある かずと よみかた"),"reading notebook uses an illustration with a quantity caveat");
+ check(textFor(r.app.innerHTML,"review-study-answer").includes("さんぼん")&&r.app.innerHTML.includes(escape(q(2,"r1").note)),"reading notebook shows the requested reading, not a one-unit substitute");
+ r.go(href(r.app.innerHTML,"review-study-lab"));
+ check(t.getLab().label==="本"&&t.getLab().number===3&&href(r.app.innerHTML,"review-study-return")==="#review/2/r1","reading lab opens at the exact requested number");
+ r.click({dataset:{labNumber:"6"},classList:{contains:()=>false}});
+ r.click({dataset:{labLabel:"匹"},classList:{contains:()=>false}});
+ check(t.getLab().label==="匹"&&t.getLab().number===6,"lab controls are not reset by rerendering the study route");
+ r.go("#reading/study/2/r1");check(t.getLab().label==="匹"&&t.getLab().number===6,"same study URL preserves exploratory lab selection");
+ r.go("#review/2/r1");r.go("#reading/study/2/r1");
+ check(t.getLab().label==="本"&&t.getLab().number===3,"reentering from the notebook resets to the question's reading");
+ const directLab=make(store);directLab.go("#reading/study/2/r1");check(directLab.w.KAZOEKATA_TEST.getLab().label==="本"&&directLab.w.KAZOEKATA_TEST.getLab().number===3,"a fresh runtime opens the deep-linked reading target");
+ r.go("#review/2/r23");r.go(href(r.app.innerHTML,"review-study-lab"));
+ check(t.getLab().label==="つ"&&t.getLab().number===10&&r.app.innerHTML.includes('class="lab-written">10</p>')&&!r.app.innerHTML.includes('class="lab-written">10つ</p>'),"ten things keeps the special とお reading and written form");
+ for(const [level,id] of [[2,"r14"],[3,"a25"],[3,"a36"],[3,"a37"],[3,"ext28"]]){
+  r.go("#review/"+level+"/"+id);check(cardId(r.app.innerHTML)===id&&!href(r.app.innerHTML,"review-study-lab")&&textFor(r.app.innerHTML,"review-study-answer").includes(q(level,id).correct),"unsupported lab target keeps its canonical explanation "+id);
+ }
+
+ const badRoutes=["#review/0","#review/4","#review/no-level","#review/1/missing","#review/1/r1","#review/2/b0","#review/1/b37","#review/1/b0/extra","#review/1/%E0%A4%A","#object/"+encodeURIComponent("猫")+"/"+encodeURIComponent("匹")+"/study/1/b0",objectURL+"/extra","#entry/"+encodeURIComponent("匹")+"/study/1/b0",counterURL+"/extra","#reading/study/2/r14","#reading/study/2/r0","#reading/study/1/b0/extra"];
+ for(const route of badRoutes){r.go(route);check(tags(r.app.innerHTML,"review-study-empty").length===1&&!cardId(r.app.innerHTML),"invalid study route is handled safely "+route)}
+ const latestRef=t.quizPhoto(latestQuestion),oldResultURL="#object/"+encodeURIComponent(latestRef.name)+"/"+encodeURIComponent(latestQuestion.correct)+"/review";
+ r.go(oldResultURL);check(r.app.innerHTML.includes('href="#result">← ふくしゅうノートへ'),"existing latest-result photo route still returns to the result");
+ r.go("#object/"+encodeURIComponent("鉛筆")+"/"+encodeURIComponent("本")+"/review");check(!r.app.innerHTML.includes('href="#result">← ふくしゅうノートへ'),"older pending work cannot masquerade as the latest-result origin");
+ const reloaded=make(store);reloaded.go("#review/1/"+ids[11]);
+ check(cardId(reloaded.app.innerHTML)===ids[11]&&href(reloaded.app.innerHTML,"review-study-prev")==="#review/1/"+ids[10],"notebook deep link beyond ten survives reload");
+ check(JSON.stringify([...store])===before&&JSON.stringify(t.getSummary())===summaryBefore&&JSON.stringify(t.getSession())===sessionBefore&&JSON.stringify(t.getReview())===pendingBefore,"all study navigation preserves storage, latest result, active quiz and pending order");
+
+ const idleStore=new Map([[key,JSON.stringify(review)]]),idle=make(idleStore),idleTest=idle.w.KAZOEKATA_TEST;
+ idle.go("#review/1/b0");
+ const idleStart=idle.app.innerHTML.match(/<button\b[^>]*data-review-start="1"[^>]*>/)?.[0];
+ check(!!idleStart&&!/\bdisabled(?:\s|>|=)/.test(idleStart),"notebook retry is available without an active quiz");
+ idle.click({dataset:{reviewStart:"1"}});check(idleTest.getSession()?.level===1&&idleTest.getSession()?.questions.length===10&&idleTest.getReview().pending[1].length===12,"notebook starts the existing ten-question review without marking any card correct");
+ const ordinaryStore=new Map(),ordinary=make(ordinaryStore);ordinary.go("#entry/"+encodeURIComponent("本"));
+ check(JSON.parse(ordinaryStore.get("kazoekata-seen-v1")).includes("本"),"ordinary dictionary browsing still records seen counters");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);console.log(count+" regression checks passed");
