@@ -200,7 +200,8 @@ function reviewStudy(hash){
  const links=(ref?'<a class="minor review-study-object" href="'+objectLink(ref.name,q.correct)+suffix+'">写真の ものを みる →</a>':'')+(label?'<a class="minor review-study-counter" href="'+jump(label)+suffix+'">ずかんで かぞえかたを みる →</a>':'')+(lab?'<a class="minor review-study-lab" href="#reading'+suffix+'">かずを かえて よみかたを くらべる →</a>':'');
  return '<section class="review-study"><a class="breadcrumb" href="#review">← ふくしゅうの レベルへ</a><h1>みなおしカード</h1><p class="pageintro">こたえと かぞえかたを たしかめてから、れんしゅうしてみよう。</p>'+resumeLink()+'<article class="review-study-card" data-review-question="'+esc(q.id)+'"><div class="review-study-progress"><span>'+rub(levels[s.level].name,levels[s.level].kana)+'</span><span>'+(s.index+1)+' / '+s.questions.length+' まい</span></div>'+quizVisual(q)+(q.view==="reading"?'<p class="small muted">イラストは ものの れいだよ。もんだいに 書いてある かずと よみかたを たしかめよう。</p>':'')+'<div class="question review-study-question">'+quizQuestion(q,s.level)+'</div><section class="review-study-answer"><h2>こたえと かぞえかた</h2>'+answer+'<div class="review-study-speech">'+speechButton(say)+'</div><p class="review-study-note">'+esc(q.note)+'</p></section><div class="review-study-links">'+links+'</div></article><nav class="review-study-nav" aria-label="みなおしカードの いどう">'+(s.index>0?'<a class="minor review-study-prev" href="'+studyLink(s.level,s.questions[s.index-1].id)+'">← まえの カード</a>':'<span></span>')+(s.index+1<s.questions.length?'<a class="primary review-study-next" href="'+studyLink(s.level,s.questions[s.index+1].id)+'">つぎの カード →</a>':'<a class="minor" href="#review">レベルへ もどる →</a>')+'</nav><div class="review-study-practice"><p class="small muted">カードを 見るだけでは、ふくしゅうリストから はずれないよ。れんしゅうで 正解すると はずれるよ。</p>'+(session?'<p>とちゅうの クイズは「つづきから」で さいごまで やってみよう。</p>':'')+'<button class="primary" data-review-start="'+s.level+'" '+(session?'disabled':'')+'>このレベルを れんしゅう（'+Math.min(10,s.questions.length)+'もん）</button><p class="small muted">リストの はじめから、10もんまで れんしゅうするよ。</p></div></section>';
 }
-const art=(k,l="",allowGenerated=true)=>'<div class="art">'+window.counterArt(k,l,allowGenerated)+'</div>';
+const houseArtLabels=new Set(["家","住宅","軒","一つずつの家・店","家・マンション"]);
+const art=(k,l="",allowGenerated=true)=>'<div class="art">'+window.counterArt(k,l,allowGenerated&&(k!=="house"||houseArtLabels.has(l)))+'</div>';
 const reading=label=>by[label]?.kana||label;
 const rub=(word,yomi)=>kana&&word!==yomi?'<ruby>'+esc(word)+'<rt>'+esc(yomi)+'</rt></ruby>':esc(word);
 const displayLabel=label=>by[label]?.displayLabel||label;
@@ -227,7 +228,7 @@ const extraObjectThemes={"魚":[23],"魚の切り身":[23],"刺身":[0,23],"刺�
 const scenePhoto=(t,i)=>{const name=scenePhotoRefs[t]?.[i],p=name?photoOf(name):null;return p?.visualReview==="passed"?{name,p}:null;};
 function sceneVisual(t,i){
  const s=comparisons[t]?.scenes[i];if(!s)return "";
- const allowGenerated=s.art!=="paper"||t===15||t===26; // A white sheet is not a newspaper, painting or seaweed.
+ const allowGenerated=(s.art!=="paper"||t===15||t===26)&&!(s.art==="fishSlice"&&t===23)&&!(s.art==="house"&&t===32); // Do not substitute a sheet for a newspaper, a salmon steak for sashimi, or a house for a shrine.
  const ref=scenePhoto(t,i);if(!ref)return art(s.art,s.scene,allowGenerated);
  return '<div class="scene-reference" data-scene-ref="'+esc(ref.name)+'"><div class="scene-reference-frame">'+art(s.art,s.scene,allowGenerated)+'<img class="scene-ref-img" src="./'+esc(ref.p.path)+'" alt="" loading="lazy" decoding="async"></div><span class="scene-reference-kind"><span class="ref-label-photo">'+(ref.p.kind==="scene"?"資料の れい":"写真の れい")+'</span><span class="ref-label-fallback">イラスト</span></span></div>';
 }
@@ -246,7 +247,7 @@ function sceneFromHash(hash){
  if(parts.length!==5||parts[2]!=="from")return scenePage(-1);
  try{const name=decodeURIComponent(parts[3]),from=decodeURIComponent(parts[4]||"");const labels=objectCounters.get(name);if(!labels||!objectThemes(name).includes(t)||(from&&!labels.includes(from)))return scenePage(-1);return scenePage(t,{name,from});}catch{return scenePage(-1);}
 }
-const objectIllustrations=new Map([["鉛筆","pencil"],["りんご","apple"],["紙","paper"],["本","books"],["箸","chopsticks"]]);
+const objectIllustrations=new Map([["鉛筆","pencil"],["りんご","apple"],["紙","paper"],["本","books"],["箸","chopsticks"],["家","house"],["住宅","house"],["積み木","blocks"]]);
 function exampleThumb(name,large=false){
  const p=photoOf(name),fallback=objectIllustrations.get(name);
  if(p)return '<span class="object-thumb'+(large?' object-thumb-large':'')+'"><span class="object-photo-empty" aria-hidden="true">画像なし</span><img class="object-photo" src="./'+esc(p.path)+'" alt="" width="56" height="56" loading="'+(large?'eager':'lazy')+'" decoding="async"></span>';
@@ -459,7 +460,7 @@ const GAME_KEY="kazoekata-compare-game-v1";
 const gameThemes=Object.freeze([1,2,3,4,5,7,10,15]);
 // Show both states in the same illustrative style only for reviewed comparison pairs.
 // Ordinary dictionary/scene views continue to prefer the documented photographs.
-const gameIllustrationThemes=new Set([1,2,4]);
+const gameIllustrationThemes=new Set([1,2,4,5]);
 function gameVisual(t,i){
  const s=comparisons[t]?.scenes[i];
  if(s&&gameIllustrationThemes.has(t))return '<div class="game-illustration">'+art(s.art,s.scene)+'<p class="small muted">イラストの れい</p></div>';
@@ -470,7 +471,7 @@ function cleanGameIds(raw){return Array.isArray(raw)?raw.filter(id=>typeof id===
 let gameCorrect=new Set(cleanGameIds(load(GAME_KEY,[]))),gameState=null;
 function gameOptions(theme){return shuffle([...new Set(comparisons[theme].scenes.map(s=>s.label))])}
 function gameMenu(){
- return '<section class="compare-game"><a class="breadcrumb" href="#compare">← くらべる</a><h1>ばめんクイズ</h1><p class="pageintro">くらべる ずかんの かぞえかたの れいを えらぼう。</p><p class="small muted">ブドウ・バナナ・靴は、かたちの ちがいが わかる 生成イラストを つかうよ。画像の 個数を 数える 問題では ないよ。</p><p class="small">せいかいしたことのある ばめん '+gameCorrect.size+' / '+gameIds.size+'</p><div class="game-theme-grid">'+gameThemes.map(t=>'<a class="game-theme-card" href="#compare-game/'+t+'">'+gameVisual(t,0)+'<strong>'+esc(comparisons[t].name)+'</strong><span>'+comparisons[t].scenes.length+'もん　ためす →</span></a>').join("")+'</div></section>';
+ return '<section class="compare-game"><a class="breadcrumb" href="#compare">← くらべる</a><h1>ばめんクイズ</h1><p class="pageintro">くらべる ずかんの かぞえかたの れいを えらぼう。</p><p class="small muted">ブドウ・バナナ・靴・箸は、かたちの ちがいが わかる 生成イラストを つかうよ。画像の 個数を 数える 問題では ないよ。</p><p class="small">せいかいしたことのある ばめん '+gameCorrect.size+' / '+gameIds.size+'</p><div class="game-theme-grid">'+gameThemes.map(t=>'<a class="game-theme-card" href="#compare-game/'+t+'">'+gameVisual(t,0)+'<strong>'+esc(comparisons[t].name)+'</strong><span>'+comparisons[t].scenes.length+'もん　ためす →</span></a>').join("")+'</div></section>';
 }
 function gamePage(hash){
  if(hash==="compare-game"){gameState=null;return gameMenu()}
@@ -529,7 +530,7 @@ function quizPhoto(q){
  return p?.visualReview==="passed"&&objectCounters.get(name)?.includes(q.correct)?{name,p}:null;
 }
 function quizVisual(q){
- const ref=quizPhoto(q),fallback=window.counterArt(q.art,"問題のイラスト",!["b2","a19"].includes(q.id));
+ const ref=quizPhoto(q),fallback=window.counterArt(q.art,"問題のイラスト",!["b2","a19","a0","a39"].includes(q.id));
  if(!ref)return '<div class="quizart">'+fallback+'</div>';
  return '<div class="quiz-photo-visual" data-quiz-ref="'+esc(ref.name)+'"><div class="quizart quiz-photo-frame"><div class="quiz-photo-fallback">'+fallback+'</div><img class="quiz-ref-img" src="./'+esc(ref.p.path)+'" alt="" decoding="async"></div><p class="quiz-photo-caption"><span class="quiz-label-photo">'+(ref.p.kind==="scene"?"資料の れい":"写真の れい")+'</span><span class="quiz-label-fallback">イラスト</span>：ものの れいだよ。写っている 数や 量を こたえる 問題では ないよ。</p><details class="quiz-photo-credit"><summary>画像の 出典</summary>'+photoCredit(ref.p)+'</details></div>';
 }

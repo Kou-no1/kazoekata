@@ -567,7 +567,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
   const pairContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   try{
    const p=await pairContext.newPage();p.on("pageerror",e=>errors.push(e.message));
-   for(const [theme,first,second] of [[1,"grapeSingle","grapes"],[2,"banana","bananaBunch"],[4,"shoes","shoe"]]){
+   for(const [theme,first,second] of [[1,"grapeSingle","grapes"],[2,"banana","bananaBunch"],[4,"shoes","shoe"],[5,"chopstick","chopsticks"]]){
     await p.goto(url+"#compare-game/"+theme);const sel=id=>'.game-prompt .generated-art[src="./assets/illustrations/'+id+'.webp"]';
     await p.locator(sel(first)).waitFor({state:"attached"});
     await p.waitForFunction(id=>document.querySelector('.game-prompt .generated-art')?.naturalWidth===480&&document.querySelector('.game-prompt .generated-art')?.getAttribute("src").endsWith("/"+id+".webp"),first);
@@ -579,7 +579,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
     await p.goto(url+"#scene/"+theme);await p.locator(".scene-focus-art .scene-ref-img").waitFor({state:"attached"});
    }
-   console.log("PASS three matched comparison illustration pairs and retained photo views");
+   console.log("PASS four matched comparison illustration pairs and retained photo views");
   }finally{await pairContext.close()}
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());

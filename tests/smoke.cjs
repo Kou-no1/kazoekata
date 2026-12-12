@@ -598,5 +598,23 @@ function runBatch3ArtTests(make,check){
  }
  check(t.getReview().total===0&&t.getSummary()===null,"64 game remains separate from quiz and review");
 }
+
+function runBatch4ArtTests(make,check){
+ const r=make(new Map()),t=r.w.KAZOEKATA_TEST;
+ for(const id of ["fish","fishMarket","fishSlice","chopstick","blocks","house","quiz"]){
+  const html=r.w.counterArt(id,"例");check(html.includes("assets/illustrations/"+id+".webp")&&html.includes("art-fallback"),"64 batch4 registered with fallback "+id);
+  check(!r.w.counterArt(id,"例",false).includes("generated-art"),"64 batch4 suppress incompatible illustration "+id);
+ }
+ check(!r.w.counterArt("badge","例").includes("generated-art"),"64 unsuitable badge remains withheld");
+ r.go("#scene/32");check(!r.app.innerHTML.includes('src="./assets/illustrations/house.webp"'),"64 house is not shrine");
+ r.go("#scene/23");check(!r.app.innerHTML.includes('src="./assets/illustrations/fishSlice.webp"'),"64 salmon steak is not sashimi");
+ r.go("#entry/"+encodeURIComponent("世帯"));check(!r.app.innerHTML.includes('src="./assets/illustrations/house.webp"'),"64 household count is not building count");
+ for(const id of ["a0","a39"]){t.start(3,[t.pools[3].find(q=>q.id===id)]);r.go("#play");check(!r.app.innerHTML.includes(id==="a0"?'src="./assets/illustrations/fish.webp"':'src="./assets/illustrations/house.webp"'),"64 unrelated quiz illustration not used "+id);}
+ r.go("#compare-game/5");
+ check(r.app.innerHTML.includes('src="./assets/illustrations/chopstick.webp"')&&r.app.innerHTML.includes("イラストの れい"),"64 single chopstick game image");
+ const g=t.getGame().state,q=t.comparisons[5].scenes[0];r.click({dataset:{gameChoice:String(g.options.indexOf(q.label))}});r.click({id:"gameNext",dataset:{}});
+ check(r.app.innerHTML.includes('src="./assets/illustrations/chopsticks.webp"'),"64 paired chopsticks game image");
+ r.go("#scene/5");check(r.app.innerHTML.includes("chopstick.webp")&&r.app.innerHTML.includes("chopsticks.webp"),"64 comparison retains both distinct art references");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);console.log(count+" regression checks passed");

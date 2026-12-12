@@ -6,7 +6,7 @@
     {
       "assetId": "blocks",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "つ",
         "種類"
@@ -17,7 +17,31 @@
         "r22",
         "r23"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/blocks.webp",
+        "masterRef": "2026-12-12 GPT Images source, gen_id 69520199-5e2c-40dc-9255-30a9983a74b0 (conversation master; not published)",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "5f6c16d86473c3a42332c873028bb122af6bbc40925c1430fac8dd3727469f3e",
+        "sourceCrop": [
+          2,
+          2,
+          509,
+          333
+        ],
+        "cropWidth": 507,
+        "cropHeight": 331,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "1bfafc38d39caade4e567a2cc3729ec0499bbdd2c5d4629d2ecc9a69e6c0514f",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "色・形の異なる無地の積み木。数や種類の正確な数を採点根拠にしない。 生成時の内部目視確認。独立した人による審査・法的保証ではない。個別高解像度印刷用原本ではない。長方形の切り出しは縦横比を保ち余白を追加した。"
+      }
     },
     {
       "assetId": "apple",
@@ -466,7 +490,7 @@
     {
       "assetId": "fish",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "尾"
       ],
@@ -481,7 +505,31 @@
       "questionIds": [
         "a0"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/fish.webp",
+        "masterRef": "2026-12-12 GPT Images source, gen_id 09a7ccdb-7822-4f33-8d4c-ab824ed55e2e (conversation master; not published)",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "1440a37c766bde91c8ed13c6d1c7d8ff0c9a895b9d85ca3fb433248db547ba62",
+        "sourceCrop": [
+          3,
+          3,
+          622,
+          622
+        ],
+        "cropWidth": 619,
+        "cropHeight": 619,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "7d09a07dd2ae9d416167bb14feab86b157d5f70f73816f594143ed9ed168a535",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "水中を泳ぐ小魚の例。種の厳密な同定や数量判定には使わない。 生成時の内部目視確認。独立した人による審査・法的保証ではない。個別高解像度印刷用原本ではない。長方形の切り出しは縦横比を保ち余白を追加した。"
+      }
     },
     {
       "assetId": "person",
@@ -1114,7 +1162,7 @@
     {
       "assetId": "house",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "軒",
         "世帯",
@@ -1140,7 +1188,31 @@
         "r33",
         "a39"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/house.webp",
+        "masterRef": "2026-12-12 GPT Images source, gen_id 69520199-5e2c-40dc-9255-30a9983a74b0 (conversation master; not published)",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "5f6c16d86473c3a42332c873028bb122af6bbc40925c1430fac8dd3727469f3e",
+        "sourceCrop": [
+          2,
+          338,
+          509,
+          678
+        ],
+        "cropWidth": 507,
+        "cropHeight": 340,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "c6fd4389f81e278718cf210537dfe4282489b44f429ddfc2cabed8d323712a58",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "架空の戸建て住宅。神社・世帯人数を表す画像としては使わない。 生成時の内部目視確認。独立した人による審査・法的保証ではない。個別高解像度印刷用原本ではない。長方形の切り出しは縦横比を保ち余白を追加した。"
+      }
     },
     {
       "assetId": "building",
@@ -1293,7 +1365,7 @@
     {
       "assetId": "quiz",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "問",
         "題"
@@ -1302,7 +1374,31 @@
       "questionIds": [
         "b20"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/quiz.webp",
+        "masterRef": "2026-12-12 GPT Images source, gen_id 69520199-5e2c-40dc-9255-30a9983a74b0 (conversation master; not published)",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "5f6c16d86473c3a42332c873028bb122af6bbc40925c1430fac8dd3727469f3e",
+        "sourceCrop": [
+          1028,
+          338,
+          1533,
+          678
+        ],
+        "cropWidth": 505,
+        "cropHeight": 340,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "2db4cd7b6d6bac718ab311e130af7fe6a04f8e6415624a32964c6e618c2ec156",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "疑問符を描いた問題カードのイメージ。カードの枚数を問題数と同一視しない。 生成時の内部目視確認。独立した人による審査・法的保証ではない。個別高解像度印刷用原本ではない。長方形の切り出しは縦横比を保ち余白を追加した。"
+      }
     },
     {
       "assetId": "music",
@@ -1522,7 +1618,7 @@
     {
       "assetId": "fishMarket",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -1541,12 +1637,36 @@
       "questionIds": [
         "a1"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/fishMarket.webp",
+        "masterRef": "2026-12-12 GPT Images source, gen_id 09a7ccdb-7822-4f33-8d4c-ab824ed55e2e (conversation master; not published)",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "1440a37c766bde91c8ed13c6d1c7d8ff0c9a895b9d85ca3fb433248db547ba62",
+        "sourceCrop": [
+          630,
+          3,
+          1251,
+          622
+        ],
+        "cropWidth": 621,
+        "cropHeight": 619,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "7c98da3145e2fb20fb6f0b12024dc9e52aab11646d401c1455b4bac8125b5858",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "トレーに載った丸ごとの魚。尾の数え方の場面例。 生成時の内部目視確認。独立した人による審査・法的保証ではない。個別高解像度印刷用原本ではない。長方形の切り出しは縦横比を保ち余白を追加した。"
+      }
     },
     {
       "assetId": "fishSlice",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -1565,7 +1685,31 @@
       "questionIds": [
         "a2"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/fishSlice.webp",
+        "masterRef": "2026-12-12 GPT Images source, gen_id 09a7ccdb-7822-4f33-8d4c-ab824ed55e2e (conversation master; not published)",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "1440a37c766bde91c8ed13c6d1c7d8ff0c9a895b9d85ca3fb433248db547ba62",
+        "sourceCrop": [
+          3,
+          630,
+          622,
+          1251
+        ],
+        "cropWidth": 619,
+        "cropHeight": 621,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "fb2af20e57ca4c3f73a7eed381a0233a95eff432877f1e221a5e2c1eb88f3790",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "皮付きのサケの切り身1切れ。刺身の場面には流用しない。 生成時の内部目視確認。独立した人による審査・法的保証ではない。個別高解像度印刷用原本ではない。長方形の切り出しは縦横比を保ち余白を追加した。"
+      }
     },
     {
       "assetId": "grapeSingle",
@@ -1766,7 +1910,7 @@
     {
       "assetId": "chopstick",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -1777,7 +1921,31 @@
         }
       ],
       "questionIds": [],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/chopstick.webp",
+        "masterRef": "2026-12-12 GPT Images source, gen_id 09a7ccdb-7822-4f33-8d4c-ab824ed55e2e (conversation master; not published)",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "1440a37c766bde91c8ed13c6d1c7d8ff0c9a895b9d85ca3fb433248db547ba62",
+        "sourceCrop": [
+          630,
+          630,
+          1251,
+          1251
+        ],
+        "cropWidth": 621,
+        "cropHeight": 621,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "ad0ddf9a814a52cfd618b3aebdc64d8a42fecdb7f8fe3110c7002262e472d65b",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "木製の箸1本。2本一組の箸と区別する。 生成時の内部目視確認。独立した人による審査・法的保証ではない。個別高解像度印刷用原本ではない。長方形の切り出しは縦横比を保ち余白を追加した。"
+      }
     },
     {
       "assetId": "oneGlove",
