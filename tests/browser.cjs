@@ -577,7 +577,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     await p.locator(sel(second)).waitFor({state:"attached"});
     await p.waitForFunction(id=>document.querySelector('.game-prompt .generated-art')?.naturalWidth===480&&document.querySelector('.game-prompt .generated-art')?.getAttribute("src").endsWith("/"+id+".webp"),second);
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-    await p.goto(url+"#scene/"+theme);await p.locator(".scene-focus-art .scene-ref-img").waitFor({state:"attached"});
+    await p.goto(url+"#scene/"+theme);if(theme===5){await p.locator('.scene-focus-art .generated-art[src="./assets/illustrations/chopstick.webp"]').waitFor({state:"attached"});}else await p.locator(".scene-focus-art .scene-ref-img").waitFor({state:"attached"});
    }
    console.log("PASS four matched comparison illustration pairs and retained photo views");
   }finally{await pairContext.close()}
