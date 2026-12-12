@@ -578,5 +578,25 @@ function runArtRefreshTests(make,check){
  check(r.app.innerHTML.includes('assets/illustrations/books.webp'),"64 book comparison illustration present");
  for(const id of ["b2","a19"]){const l=id==="b2"?1:3;const q=t.pools[l].find(q=>q.id===id);t.start(l,[q]);r.go("#play");check(!r.app.innerHTML.includes('src="./assets/illustrations/books.webp"'),"64 do not depict a generic book as the specific quiz object "+id);}
 }
+
+function runBatch3ArtTests(make,check){
+ const store=new Map(),r=make(store),t=r.w.KAZOEKATA_TEST;
+ const pairs=[[1,"grapeSingle","grapes"],[2,"banana","bananaBunch"],[4,"shoes","shoe"]];
+ for(const [theme,first,second] of pairs){
+  r.go("#compare-game/"+theme);
+  check(r.app.innerHTML.includes('src="./assets/illustrations/'+first+'.webp"')&&r.app.innerHTML.includes("イラストの れい")&&!r.app.innerHTML.includes("scene-ref-img"),"64 batch3 first matched illustration "+theme);
+  let g=t.getGame().state;const q=t.comparisons[theme].scenes[0];
+  r.click({dataset:{gameChoice:String(g.options.indexOf(q.label))}});
+  r.click({id:"gameNext",dataset:{}});
+  check(r.app.innerHTML.includes('src="./assets/illustrations/'+second+'.webp"')&&!r.app.innerHTML.includes("scene-ref-img"),"64 batch3 second matched illustration "+theme);
+  r.go("#scene/"+theme);
+  check(r.app.innerHTML.includes("scene-ref-img"),"64 original photographic comparison retained "+theme);
+ }
+ for(const id of ["grapeSingle","banana","shoe","grapes","bananaBunch","shoes"]){
+  check(r.w.counterArt(id,"例").includes("assets/illustrations/"+id+".webp"),"64 batch3 registered "+id);
+  check(r.w.counterArt(id,"例").includes("art-fallback"),"64 batch3 offline fallback "+id);
+ }
+ check(t.getReview().total===0&&t.getSummary()===null,"64 game remains separate from quiz and review");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);console.log(count+" regression checks passed");

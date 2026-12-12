@@ -562,6 +562,25 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS Phase 61–62 gallery, worksheet and records "+width);
    }finally{await context.close()}
   }
+
+  // Comparison games use matched generated pairs; existing photo browsing remains available.
+  const pairContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
+  try{
+   const p=await pairContext.newPage();p.on("pageerror",e=>errors.push(e.message));
+   for(const [theme,first,second] of [[1,"grapeSingle","grapes"],[2,"banana","bananaBunch"],[4,"shoes","shoe"]]){
+    await p.goto(url+"#compare-game/"+theme);const sel=id=>'.game-prompt .generated-art[src="./assets/illustrations/'+id+'.webp"]';
+    await p.locator(sel(first)).waitFor({state:"attached"});
+    await p.waitForFunction(id=>document.querySelector('.game-prompt .generated-art')?.naturalWidth===480&&document.querySelector('.game-prompt .generated-art')?.getAttribute("src").endsWith("/"+id+".webp"),first);
+    assert.equal(await p.locator(".game-prompt .scene-ref-img").count(),0);
+    const answer=await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,g=t.getGame().state;return g.options.indexOf(t.comparisons[g.theme].scenes[g.index].label)});
+    await p.locator('.game-choice[data-game-choice="'+answer+'"]').click();await p.locator("#gameNext").click();
+    await p.locator(sel(second)).waitFor({state:"attached"});
+    await p.waitForFunction(id=>document.querySelector('.game-prompt .generated-art')?.naturalWidth===480&&document.querySelector('.game-prompt .generated-art')?.getAttribute("src").endsWith("/"+id+".webp"),second);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    await p.goto(url+"#scene/"+theme);await p.locator(".scene-focus-art .scene-ref-img").waitFor({state:"attached"});
+   }
+   console.log("PASS three matched comparison illustration pairs and retained photo views");
+  }finally{await pairContext.close()}
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});

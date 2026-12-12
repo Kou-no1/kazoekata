@@ -457,12 +457,20 @@ function detail(label,study=null){const d=by[label];if(!d)return '<p>この数�
 // Comparison practice is separate from discovery and the existing quiz record.
 const GAME_KEY="kazoekata-compare-game-v1";
 const gameThemes=Object.freeze([1,2,3,4,5,7,10,15]);
+// Show both states in the same illustrative style only for reviewed comparison pairs.
+// Ordinary dictionary/scene views continue to prefer the documented photographs.
+const gameIllustrationThemes=new Set([1,2,4]);
+function gameVisual(t,i){
+ const s=comparisons[t]?.scenes[i];
+ if(s&&gameIllustrationThemes.has(t))return '<div class="game-illustration">'+art(s.art,s.scene)+'<p class="small muted">イラストの れい</p></div>';
+ return sceneVisual(t,i);
+}
 const gameIds=new Set(gameThemes.flatMap(t=>comparisons[t].scenes.map((_,i)=>sceneId(t,i))));
 function cleanGameIds(raw){return Array.isArray(raw)?raw.filter(id=>typeof id==="string"&&gameIds.has(id)):[]}
 let gameCorrect=new Set(cleanGameIds(load(GAME_KEY,[]))),gameState=null;
 function gameOptions(theme){return shuffle([...new Set(comparisons[theme].scenes.map(s=>s.label))])}
 function gameMenu(){
- return '<section class="compare-game"><a class="breadcrumb" href="#compare">← くらべる</a><h1>ばめんクイズ</h1><p class="pageintro">くらべる ずかんの かぞえかたの れいを えらぼう。</p><p class="small">せいかいしたことのある ばめん '+gameCorrect.size+' / '+gameIds.size+'</p><div class="game-theme-grid">'+gameThemes.map(t=>'<a class="game-theme-card" href="#compare-game/'+t+'">'+sceneVisual(t,0)+'<strong>'+esc(comparisons[t].name)+'</strong><span>'+comparisons[t].scenes.length+'もん　ためす →</span></a>').join("")+'</div></section>';
+ return '<section class="compare-game"><a class="breadcrumb" href="#compare">← くらべる</a><h1>ばめんクイズ</h1><p class="pageintro">くらべる ずかんの かぞえかたの れいを えらぼう。</p><p class="small muted">ブドウ・バナナ・靴は、かたちの ちがいが わかる 生成イラストを つかうよ。画像の 個数を 数える 問題では ないよ。</p><p class="small">せいかいしたことのある ばめん '+gameCorrect.size+' / '+gameIds.size+'</p><div class="game-theme-grid">'+gameThemes.map(t=>'<a class="game-theme-card" href="#compare-game/'+t+'">'+gameVisual(t,0)+'<strong>'+esc(comparisons[t].name)+'</strong><span>'+comparisons[t].scenes.length+'もん　ためす →</span></a>').join("")+'</div></section>';
 }
 function gamePage(hash){
  if(hash==="compare-game"){gameState=null;return gameMenu()}
@@ -471,8 +479,8 @@ function gamePage(hash){
  if(!gameState||gameState.theme!==theme)gameState={theme,index:0,chosen:null,score:0,options:gameOptions(theme)};
  const g=gameState,c=comparisons[theme];
  if(g.index>=c.scenes.length)return '<section class="compare-game"><h1>おつかれさま！</h1><p class="game-result">'+g.score+' / '+c.scenes.length+' もん</p><p>図鑑の かぞえかたの れいを たしかめたね。</p><div class="quick"><button class="primary" id="gameRestart">もういちど</button><a class="minor" href="#compare-game">ほかの テーマ</a><a class="minor" href="#record">きろくを みる</a></div></section>';
- const s=c.scenes[g.index],answered=g.chosen!==null,photo=scenePhoto(theme,g.index);
- return '<section class="compare-game"><a class="breadcrumb" href="#compare-game">← テーマを えらぶ</a><h1>'+esc(c.name)+'</h1><p class="game-progress">'+(g.index+1)+' / '+c.scenes.length+' もん</p><div class="game-prompt">'+sceneVisual(theme,g.index)+'<h2>'+esc(s.scene)+'</h2><p>ずかんの かぞえかたの れいは どれ？</p>'+(photo?'<p class="small muted">画像は ものの れい。<a href="#photo-credits">出典</a></p>':'')+'</div><div class="game-options">'+g.options.map((label,i)=>'<button class="game-choice'+(answered&&label===s.label?' game-right':'')+(answered&&g.chosen===label&&label!==s.label?' game-selected':'')+'" data-game-choice="'+i+'" '+(answered?'disabled':'')+'>'+counter(label)+(answered&&label===s.label?'　○ れい':answered&&g.chosen===label?'　えらんだ こたえ':'')+'</button>').join("")+'</div>'+(answered?'<div class="game-feedback" role="status" tabindex="-1"><strong>'+(g.chosen===s.label?'○ ずかんの れいと おなじ！':'ずかんでは '+counter(s.label)+' と かぞえる れいだよ。')+'</strong><p>'+esc(c.note)+'</p><p class="small muted">ほかの かぞえかたが できる ばあいも あるよ。</p>'+speechButton(by[s.label].readings[0].split("/")[0])+'</div><button class="primary" id="gameNext">'+(g.index+1===c.scenes.length?'けっかを みる':'つぎの ばめん →')+'</button>':'')+'</section>';
+ const s=c.scenes[g.index],answered=g.chosen!==null,photo=gameIllustrationThemes.has(theme)?null:scenePhoto(theme,g.index);
+ return '<section class="compare-game"><a class="breadcrumb" href="#compare-game">← テーマを えらぶ</a><h1>'+esc(c.name)+'</h1><p class="game-progress">'+(g.index+1)+' / '+c.scenes.length+' もん</p><div class="game-prompt">'+gameVisual(theme,g.index)+'<h2>'+esc(s.scene)+'</h2><p>ずかんの かぞえかたの れいは どれ？</p>'+(photo?'<p class="small muted">画像は ものの れい。<a href="#photo-credits">出典</a></p>':'')+'</div><div class="game-options">'+g.options.map((label,i)=>'<button class="game-choice'+(answered&&label===s.label?' game-right':'')+(answered&&g.chosen===label&&label!==s.label?' game-selected':'')+'" data-game-choice="'+i+'" '+(answered?'disabled':'')+'>'+counter(label)+(answered&&label===s.label?'　○ れい':answered&&g.chosen===label?'　えらんだ こたえ':'')+'</button>').join("")+'</div>'+(answered?'<div class="game-feedback" role="status" tabindex="-1"><strong>'+(g.chosen===s.label?'○ ずかんの れいと おなじ！':'ずかんでは '+counter(s.label)+' と かぞえる れいだよ。')+'</strong><p>'+esc(c.note)+'</p><p class="small muted">ほかの かぞえかたが できる ばあいも あるよ。</p>'+speechButton(by[s.label].readings[0].split("/")[0])+'</div><button class="primary" id="gameNext">'+(g.index+1===c.scenes.length?'けっかを みる':'つぎの ばめん →')+'</button>':'')+'</section>';
 }
 function gameActive(){return gameState&&location.hash==="#compare-game/"+gameState.theme}
 function chooseGame(i){

@@ -12,6 +12,7 @@ const catalog=JSON.parse(fs.readFileSync(path.join(repo,"assets/example-photos/c
 const registered=catalog.filter(i=>i.status==="registered");
 const allowed=registered.filter(i=>i.photo.visualReview==="passed"&&i.photo.verification==="commons-api-and-reviewed-source"&&(!i.photo.additionalRightsReview||i.photo.additionalRightsReview.status==="passed"));
 const withheld=registered.filter(i=>!allowed.includes(i));
+const generated=JSON.parse(fs.readFileSync(path.join(repo,"assets/illustrations/registry.json"),"utf8")).assets.filter(x=>x.status==="approved").map(x=>x.generated);
 const fixture={};new Function("window",fs.readFileSync(path.join(repo,"questions.js"),"utf8"))(fixture);
 const pencil=fixture.QUESTION_POOLS[1].find(q=>q.id==="b0");
 assert.ok(pencil,"The compatibility fixture must use an existing question");
@@ -114,8 +115,8 @@ async function controlWorker(page){
     console.log("PASS "+decoded.length+" public images decode offline");
     const artDecoded=await page.evaluate(async paths=>Promise.all(paths.map(path=>new Promise(resolve=>{
      const img=new Image(),timer=setTimeout(()=>resolve({path,ok:false}),10000);img.onload=()=>{clearTimeout(timer);resolve({path,ok:img.naturalWidth===480&&img.naturalHeight===480})};img.onerror=()=>{clearTimeout(timer);resolve({path,ok:false})};img.src=new URL(path,location.href).href;
-    }))),["assets/illustrations/apple.webp","assets/illustrations/pencil.webp","assets/illustrations/paper.webp","assets/illustrations/books.webp","assets/illustrations/cup.webp","assets/illustrations/chopsticks.webp"]);
-    assert.deepEqual(artDecoded.filter(x=>!x.ok),[],"all six generated illustrations decode offline");
+    }))),generated.map(x=>x.webPath));
+    assert.deepEqual(artDecoded.filter(x=>!x.ok),[],"all registered generated illustrations decode offline");
     console.log("PASS "+artDecoded.length+" generated illustrations decode offline");
    }
    await page.goto(url+"#worksheet");await page.locator(".worksheet-sheet").first().waitFor();

@@ -734,7 +734,7 @@
     {
       "assetId": "grapes",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "房"
       ],
@@ -750,7 +750,31 @@
         "r38",
         "a5"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/grapes.webp",
+        "masterRef": "2026-12-12 GPT Images 3×2 sheet; gen_id 3c457f82-2032-4935-9a0f-c9077846f893 (conversation master, not published)",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "676eb22ad124e2bfc2ba891179308703f94a3aec051068ba06fb112d69c058df",
+        "sourceCrop": [
+          2,
+          514,
+          510,
+          1022
+        ],
+        "cropWidth": 508,
+        "cropHeight": 508,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "6d671013e9047ef7fb8aecc9a3a29c3f66ffc3ee053a06cbca59b54cd722782d",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "軸でつながった紫赤色のブドウの房。実の正確な個数は問わない。 生成時の内部目視確認。独立した人による審査・法的保証ではない。印刷用個別高解像度原本ではない。"
+      }
     },
     {
       "assetId": "noodles",
@@ -937,7 +961,7 @@
     {
       "assetId": "shoes",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "足"
       ],
@@ -955,7 +979,31 @@
         "r17",
         "a9"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/shoes.webp",
+        "masterRef": "2026-12-12 GPT Images 3×2 sheet; gen_id 3c457f82-2032-4935-9a0f-c9077846f893 (conversation master, not published)",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "676eb22ad124e2bfc2ba891179308703f94a3aec051068ba06fb112d69c058df",
+        "sourceCrop": [
+          1026,
+          514,
+          1534,
+          1022
+        ],
+        "cropWidth": 508,
+        "cropHeight": 508,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "f6a2640781397d80480d830e7b00e9270ee142a5d1f916606168247664ebbcbf",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "同じデザインの青い靴2個。左右一組の学習上の例示で、画像だけで厳密な左右の形状を判定する問題には使わない。 生成時の内部目視確認。独立した人による審査・法的保証ではない。印刷用個別高解像度原本ではない。"
+      }
     },
     {
       "assetId": "kimono",
@@ -1522,7 +1570,7 @@
     {
       "assetId": "grapeSingle",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -1535,12 +1583,36 @@
       "questionIds": [
         "a6"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/grapeSingle.webp",
+        "masterRef": "2026-12-12 GPT Images 3×2 sheet; gen_id 3c457f82-2032-4935-9a0f-c9077846f893 (conversation master, not published)",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "676eb22ad124e2bfc2ba891179308703f94a3aec051068ba06fb112d69c058df",
+        "sourceCrop": [
+          2,
+          2,
+          510,
+          510
+        ],
+        "cropWidth": 508,
+        "cropHeight": 508,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "7206a2e10ddb1c554c083e1e8120a4ba45c20ac88e31856641ac44f91e32328f",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "房から外したブドウ1粒。単独の実の形を示す。 生成時の内部目視確認。独立した人による審査・法的保証ではない。印刷用個別高解像度原本ではない。"
+      }
     },
     {
       "assetId": "banana",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -1553,12 +1625,36 @@
       "questionIds": [
         "b17"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/banana.webp",
+        "masterRef": "2026-12-12 GPT Images 3×2 sheet; gen_id 3c457f82-2032-4935-9a0f-c9077846f893 (conversation master, not published)",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "676eb22ad124e2bfc2ba891179308703f94a3aec051068ba06fb112d69c058df",
+        "sourceCrop": [
+          514,
+          2,
+          1022,
+          510
+        ],
+        "cropWidth": 508,
+        "cropHeight": 508,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "5d9fc82ee2278001c300da8e48f0061293e030695de437cef00cada5b299041d",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "房から分けたバナナ1本。曲がった形と単独の果実が明瞭。 生成時の内部目視確認。独立した人による審査・法的保証ではない。印刷用個別高解像度原本ではない。"
+      }
     },
     {
       "assetId": "bananaBunch",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -1569,7 +1665,31 @@
         }
       ],
       "questionIds": [],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/bananaBunch.webp",
+        "masterRef": "2026-12-12 GPT Images 3×2 sheet; gen_id 3c457f82-2032-4935-9a0f-c9077846f893 (conversation master, not published)",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "676eb22ad124e2bfc2ba891179308703f94a3aec051068ba06fb112d69c058df",
+        "sourceCrop": [
+          514,
+          514,
+          1022,
+          1022
+        ],
+        "cropWidth": 508,
+        "cropHeight": 508,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "f6f6a5e35367307dd0ba62d443c7340196e47274d2f047f0f9a84a650e79d488",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "茎でつながったバナナの房。個々の果実の本数を採点根拠にしない。 生成時の内部目視確認。独立した人による審査・法的保証ではない。印刷用個別高解像度原本ではない。"
+      }
     },
     {
       "assetId": "grain",
@@ -1606,7 +1726,7 @@
     {
       "assetId": "shoe",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -1617,7 +1737,31 @@
         }
       ],
       "questionIds": [],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/shoe.webp",
+        "masterRef": "2026-12-12 GPT Images 3×2 sheet; gen_id 3c457f82-2032-4935-9a0f-c9077846f893 (conversation master, not published)",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "676eb22ad124e2bfc2ba891179308703f94a3aec051068ba06fb112d69c058df",
+        "sourceCrop": [
+          1026,
+          2,
+          1534,
+          510
+        ],
+        "cropWidth": 508,
+        "cropHeight": 508,
+        "generatedAt": "2026-12-12",
+        "reviewedAt": "2026-12-12",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 40,
+        "sha256": "96995271f5e22520f2b40452fd40bdf6721ffaf1a11a35263e975d54d99deef0",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "青い運動靴1個。片方だけの例。ロゴ・文字なし。 生成時の内部目視確認。独立した人による審査・法的保証ではない。印刷用個別高解像度原本ではない。"
+      }
     },
     {
       "assetId": "chopstick",
