@@ -416,6 +416,47 @@ const learningSnapshot=page=>page.evaluate(()=>({
    assert.deepEqual(await learningSnapshot(study),baseline,"all study routes remain read-only, including invalid links");
    console.log("PASS study cards beyond ten, reading targets, and read-only navigation");
   }finally{await studyContext.close()}
+  // Short practice is tested separately from the existing ten-question and review paths.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#quiz");
+    await p.locator(".short-practice").waitFor();
+    assert.equal(await p.locator(".short-practice-button").count(),6);
+    assert.equal(await p.locator(".level-action").count(),3);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"short practice overflow "+width);
+    assert.ok(await p.locator(".short-practice-button").evaluateAll(nodes=>nodes.every(n=>n.getBoundingClientRect().height>=48)),"large short practice targets");
+    await p.locator('.short-practice-button[data-start="1"][data-count="3"]').click();
+    await p.locator(".choice").first().waitFor();
+    assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.length),3);
+    const wrong=await p.evaluate(()=>{const q=window.KAZOEKATA_TEST.getSession().questions[0];return {id:q.id,index:q.choices.findIndex(a=>a!==q.correct)}});
+    await p.locator('.choice[data-answer="'+wrong.index+'"]').click();
+    await p.locator("#next").waitFor();
+    const paused=await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2"));
+    await p.locator("#quit").click();
+    await p.locator(".short-practice").waitFor();
+    p.once("dialog",d=>d.dismiss());
+    await p.locator('.short-practice-button[data-start="2"][data-count="5"]').click();
+    assert.equal(await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2")),paused,"cancelled replacement preserves short session");
+    await p.reload();
+    await p.locator('.resume-strip a[href="#play"]').click();
+    await p.locator("#next").waitFor();
+    while(await p.evaluate(()=>!!window.KAZOEKATA_TEST.getSession())){
+     const answer=await p.evaluate(()=>{const s=window.KAZOEKATA_TEST.getSession(),q=s.questions[s.index];return s.chosen===null?q.choices.indexOf(q.correct):null});
+     if(answer!==null)await p.locator('.choice[data-answer="'+answer+'"]').click();
+     await p.locator("#next").click();
+    }
+    await p.locator(".result-score").waitFor();assert.equal(await p.locator(".result-score").innerText(),"2 / 3");
+    assert.ok(await p.evaluate(id=>window.KAZOEKATA_TEST.getReview().pending[1].includes(id),wrong.id));
+    await p.locator('.result-actions button[data-start="1"][data-count="3"]').waitFor();
+    await p.goto(url+"#quiz");
+    await p.locator('.short-practice-button[data-start="2"][data-count="5"]').click();
+    await p.locator(".choice").first().waitFor();
+    assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.length),5);
+    console.log("PASS short practice start, resume, review and layout "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});

@@ -5,6 +5,7 @@ on:
       - main
       - rebuild/master-v2.3-kazoekata
       - rebuild/example-photo-cards
+      - feature/media-review-queue-and-device-qa
   workflow_dispatch:
 permissions:
   contents: read
