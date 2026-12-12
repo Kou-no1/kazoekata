@@ -27,8 +27,8 @@ function runTests(make,check){
  r.click({dataset:{grade:"9"}});check(t.getGuide().grade==="free","invalid grade ignored");
  r.click({dataset:{grade:"1"}});r.click({dataset:{guideUnit:"quiz1",start:"1"}});check(t.getSession().level===1&&t.getGuide().last["1"]==="quiz1","start guide quiz");
  t.start(1);
- check(t.missions.length===12&&new Set(t.missions.map(m=>m.id)).size===12,"mission inventory");
- r.go("#mission");check(r.app.innerHTML.includes("ほんもの さがし")&&r.app.innerHTML.includes("0 / 12"),"mission menu");
+ check(t.missions.length===18&&new Set(t.missions.map(m=>m.id)).size===18,"mission inventory");
+ r.go("#mission");check(r.app.innerHTML.includes("ほんもの さがし")&&r.app.innerHTML.includes("0 / 18"),"mission menu");
  for(const m of t.missions){
   check(t.by[m.label]&&m.task&&m.reason,"mission data "+m.id);r.go("#mission/"+m.id);
   check(r.app.innerHTML.includes("missionReveal")&&!r.app.innerHTML.includes('id="missionAnswer"'),"mission hidden "+m.id);
@@ -37,10 +37,10 @@ function runTests(make,check){
   r.click({id:"missionDone",dataset:{}});check(t.getMissions().done.includes(m.id)&&t.getMissions().done.length===before+1,"mission saved "+m.id);
   r.click({id:"missionDone",dataset:{}});check(t.getMissions().done.length===before+1,"no double count "+m.id);
  }
- check(make(store).w.KAZOEKATA_TEST.getMissions().done.length===12,"mission restore");
+ check(make(store).w.KAZOEKATA_TEST.getMissions().done.length===18,"mission restore");
  r.go("#mission/constructor");check(r.app.innerHTML.includes("みつからない"),"invalid mission route");
  r.go("#sample");check((r.app.innerHTML.match(/class="sample-sheet"/g)||[]).length===3&&r.app.innerHTML.includes("printSample"),"three page print sample");
- r.go("#record");check(r.app.innerHTML.includes("12 / 12"),"mission record");
+ r.go("#record");check(r.app.innerHTML.includes("18 / 18"),"mission record");
  r.click({id:"resetRecord",dataset:{}});check(t.getMissions().done.length===0&&make(store).w.KAZOEKATA_TEST.getMissions().done.length===0,"mission reset");
  r.go("#reading");check(r.app.innerHTML.includes("いっぽん"),"reading initial");
  r.click({dataset:{labNumber:"3"},classList:{contains:()=>false}});check(r.app.innerHTML.includes("さんぼん")&&t.getLab().number===3,"reading 3");
@@ -418,5 +418,155 @@ function runReviewStudyTests(make,check){
  const ordinaryStore=new Map(),ordinary=make(ordinaryStore);ordinary.go("#entry/"+encodeURIComponent("本"));
  check(JSON.parse(ordinaryStore.get("kazoekata-seen-v1")).includes("本"),"ordinary dictionary browsing still records seen counters");
 }
+
+function runShortPracticeTests(make,check){
+ const store=new Map([["kazoekata-record-v1",JSON.stringify([{level:1,score:7,total:10,date:"2026-12-01T00:00:00Z",retry:false}])],["unrelated",JSON.stringify({keep:true})]]);
+ let r=make(store),t=r.w.KAZOEKATA_TEST;
+ r.go("#quiz");
+ check((r.app.innerHTML.match(/class="minor short-practice-button"/g)||[]).length===6,"three and five buttons for each level");
+ check((r.app.innerHTML.match(/class="level level-action"/g)||[]).length===3,"original ten question buttons retained");
+ const initial=store.get("kazoekata-record-v1");
+ r.click({dataset:{start:"1",count:"3"}});
+ check(t.getSession()?.questions.length===3&&!t.getSession().retry,"three question normal session");
+ check(new Set(t.getSession().questions.map(q=>q.id)).size===3,"three unique questions");
+ check(store.get("kazoekata-record-v1")===initial,"starting does not change scores");
+ let q=t.getSession().questions[0];t.choose(q.choices.findIndex(a=>a!==q.correct));
+ const missed=q.id,raw=store.get("kazoekata-session-v2");
+ const same=t.getSession();r.click({dataset:{start:"1",count:"4"}});
+ check(t.getSession()===same&&store.get("kazoekata-session-v2")===raw,"invalid count cannot replace interrupted quiz");
+ t.start(1,null,0);check(t.getSession()===same,"invalid direct count ignored");
+ r=make(store);t=r.w.KAZOEKATA_TEST;r.go("#play");
+ check(t.getSession().questions.length===3&&t.getSession().chosen!==null&&t.getSession().wrong[0].id===missed,"short answered state restores");
+ t.next();
+ while(t.getSession()){const s=t.getSession(),q=s.questions[s.index];t.choose(q.choices.indexOf(q.correct));t.next()}
+ check(t.getSummary().total===3&&t.getSummary().score===2&&!t.getSummary().retry,"short result denominator");
+ check(t.getReview().pending[1].includes(missed),"short wrong answer enters review");
+ r.go("#result");
+ check(r.app.innerHTML.includes("もう3もん やってみる")&&r.app.innerHTML.includes('data-count="3"'),"same length restart");
+ r.go("#record");
+ check(r.app.innerHTML.includes("7 / 10")&&!r.app.innerHTML.includes("かぞえかた名人 認定！"),"short results do not alter best or certification");
+ const log=JSON.parse(store.get("kazoekata-record-v1"));
+ check(log[0].score===2&&log[0].total===3&&!log[0].retry&&log[1].score===7,"short result uses existing record format");
+ check(store.get("unrelated")===JSON.stringify({keep:true}),"unrelated keys retained");
+ r.click({dataset:{start:"2",count:"5"}});check(t.getSession()?.questions.length===5&&t.getSession().level===2,"five question normal session");
+ while(t.getSession()){const s=t.getSession(),q=s.questions[s.index];t.choose(q.choices.indexOf(q.correct));t.next()}
+ check(t.getSummary().total===5&&t.getSummary().score===5&&!t.getSummary().retry,"five result correct");
+ r.go("#record");check(!r.app.innerHTML.includes("かぞえかた名人 認定！"),"perfect short practice is not certification");
+ r.click({dataset:{start:"3"}});check(t.getSession()?.questions.length===10,"default ten unchanged");
+ r=make(store);t=r.w.KAZOEKATA_TEST;check(t.getSession()?.questions.length===10,"legacy ten session restores");
+}
+
+function runFocusReviewTests(make,check){
+ const key="kazoekata-review-v1",store=new Map([[key,JSON.stringify({version:1,pending:{1:["b17","b1","b0","b4","b24"],2:["r0","r2","r14","r15","r23"],3:["a36","a8","a27"]},latest:null})],["unrelated","keep"]]);
+ let r=make(store),t=r.w.KAZOEKATA_TEST;
+ const snapshot=()=>JSON.stringify([...store]);
+ const before=snapshot();r.go("#review");
+ check(snapshot()===before,"focus menu is read-only");
+ const groups=t.focusGroups(),get=(level,label)=>groups.find(g=>g.level===level&&g.label===label);
+ check(groups.flatMap(g=>g.questions).length===13,"all pending questions in exactly one focus group");
+ check(new Set(groups.flatMap(g=>g.questions.map(q=>g.level+":"+q.id))).size===13,"no duplicate focus membership");
+ check(get(1,"本").questions.map(q=>q.id).join(",")==="b17,b0","pending order retained for same counter");
+ check(get(1,"枚").questions.map(q=>q.id).join(",")==="b1","different counter separated");
+ check(get(2,"本").questions.map(q=>q.id).join(",")==="r0,r2","reading variant grouped independently by level");
+ check(get(2,"着").questions.map(q=>q.id).join(",")==="r14,r15","literal validated reading outside lab");
+ check(get(2,"つ").questions[0].id==="r23","special ten reading");
+ check(get(3,"other-reading").questions[0].id==="a36","non-counter reading is not mislabeled");
+ check(get(3,"本").questions[0].id==="a8","advanced level stays separate");
+ check(groups[0].questions.length===2,"larger pending groups first");
+ check((r.app.innerHTML.match(/class="focus-card"/g)||[]).length===groups.length,"all focus groups reachable");
+ check(r.app.innerHTML.includes('href="#review/1/b17"'),"link to pending study card");
+ check(r.app.innerHTML.includes("focus-more"),"extra groups are available in expandable section");
+ for(const [l,label] of [[0,"本"],[4,"本"],["1","本"],[1,"constructor"],[1,"存在しない"],[3,null]]){t.startFocusReview(l,label);check(t.getSession()===null,"invalid focus start ignored")}
+ check(snapshot()===before,"invalid focus starts do not mutate storage");
+ r.click({dataset:{focusLevel:"1",focusLabel:"本"}});
+ check(t.getSession()?.retry===true&&t.getSession().questions.map(q=>q.id).join(",")==="b17,b0","targeted retry uses only matching pending IDs");
+ check(store.get(key)===JSON.parse(before).find(x=>x[0]===key)[1],"starting focus does not clear pending IDs");
+ const active=t.getSession(),raw=store.get("kazoekata-session-v2");
+ r.go("#review");check(/data-focus-level="1" data-focus-label="本" disabled/.test(r.app.innerHTML),"active quiz disables focus starts");
+ r.click({dataset:{focusLevel:"2",focusLabel:"本"}});
+ check(t.getSession()===active&&store.get("kazoekata-session-v2")===raw,"focus cannot replace active quiz");
+ let q=t.getSession().questions[0];t.choose(q.choices.indexOf(q.correct));t.next();
+ r=make(store);t=r.w.KAZOEKATA_TEST;check(t.getSession()?.retry&&t.getSession().index===1&&t.getSession().questions[1].id==="b0","focus session restores through existing storage");
+ check(t.getReview().pending[1].includes("b17"),"partial correct answer does not clear pending until completion");
+ q=t.getSession().questions[1];t.choose(q.choices.findIndex(x=>x!==q.correct));t.next();
+ check(t.getSummary().score===1&&t.getSummary().total===2&&t.getSummary().retry,"focus result uses actual denominator");
+ check(t.getReview().pending[1].join(",")==="b1,b4,b24,b0","only attempted correct removed; wrong moved by existing review logic");
+ check(t.getReview().pending[2].join(",")==="r0,r2,r14,r15,r23"&&t.getReview().pending[3].join(",")==="a36,a8,a27","other levels untouched");
+ r.go("#review");check(t.focusGroups().find(g=>g.level===1&&g.label==="本").questions.length===1,"focus count updates after completion");
+ t.startFocusReview(1,"本");q=t.getSession().questions[0];t.choose(q.choices.indexOf(q.correct));t.next();
+ check(!t.focusGroups().some(g=>g.level===1&&g.label==="本"),"resolved focus group disappears");
+ check(store.get("unrelated")==="keep","unrelated storage untouched");
+ const restored=make(store);check(!restored.w.KAZOEKATA_TEST.focusGroups().some(g=>g.level===1&&g.label==="本"),"resolved group stays removed after reload");
+ const empty=make(new Map());empty.go("#review");check(!empty.app.innerHTML.includes('class="focus-review"')&&empty.w.KAZOEKATA_TEST.focusGroups().length===0,"empty review has no fabricated focus groups");
+}
+
+function runPhases57to60(make,check){
+ const records=[{level:1,score:2,total:3,date:"2026-12-12T00:00:00Z",retry:false},{level:1,score:7,total:10,date:"2026-12-11T00:00:00Z",retry:false},{level:2,score:1,total:2,date:"2026-12-10T00:00:00Z",retry:true}];
+ const store=new Map([["kazoekata-record-v1",JSON.stringify(records)],["kazoekata-missions-v1",'["pencil","shoes"]'],["unrelated","keep"]]);
+ let r=make(store),t=r.w.KAZOEKATA_TEST;
+ const original=JSON.stringify([...store]);
+ r.go("#reading");
+ check(r.app.innerHTML.includes('class="lab-reading">いっぽん'),"57 default lab reading");
+ check(r.app.innerHTML.includes("ゆっくり きく")&&r.app.innerHTML.includes("いっぽん。さんぼん。ろっぽん"),"57 slow and sequence audio controls");
+ r.click({id:"labPredict",dataset:{}});check(t.getLabPrediction().enabled&&!r.app.innerHTML.includes('class="lab-reading"')&&!r.app.innerHTML.includes('class="lab-strip"'),"57 prediction hides answers");
+ r.click({id:"labReveal",dataset:{}});check(r.app.innerHTML.includes('class="lab-reading">いっぽん')&&t.getLabPrediction().revealed,"57 reveal correct reading");
+ r.click({dataset:{labNumber:"3"},classList:{contains:()=>false}});check(!t.getLabPrediction().revealed&&!r.app.innerHTML.includes('class="lab-reading"'),"57 new number hides answer again");
+ r.click({id:"labReveal",dataset:{}});check(r.app.innerHTML.includes('class="lab-reading">さんぼん'),"57 selected number");
+ r.go("#home");r.go("#reading");check(!t.getLabPrediction().enabled,"57 ordinary reading route returns to explore mode");
+ check(JSON.stringify([...store])===original,"57 no new storage");
+ r.go("#compare-game");check((r.app.innerHTML.match(/class="game-theme-card"/g)||[]).length===8&&t.getGame().total===17,"58 eight themes seventeen scenes");
+ r.go("#compare-game/1");let g=t.getGame().state;check(g.options.length===2&&g.chosen===null,"58 first game question");
+ const correct=t.comparisons[1].scenes[0].label;
+ r.click({dataset:{gameChoice:String(g.options.indexOf(correct))}});check(t.getGame().state.score===1&&t.getGame().correct.length===1,"58 actual correct answer recorded");
+ r.click({dataset:{gameChoice:String(g.options.indexOf(correct))}});check(t.getGame().state.score===1,"58 repeated tap ignored");
+ check(t.getDiscovery().scenes===0&&store.get("kazoekata-record-v1")===JSON.stringify(records),"58 separate from old discovery and quiz data");
+ r.click({id:"gameNext",dataset:{}});g=t.getGame().state;check(g.index===1&&g.chosen===null,"58 next question");
+ const expected=t.comparisons[1].scenes[1].label;
+ r.click({dataset:{gameChoice:String(g.options.findIndex(x=>x!==expected))}});
+ check(t.getGame().correct.length===1&&r.app.innerHTML.includes("ほかの かぞえかた"),"58 alternative answer caveat");
+ r.click({id:"gameNext",dataset:{}});check(r.app.innerHTML.includes("1 / 2 もん"),"58 final score");
+ r.click({id:"gameRestart",dataset:{}});check(t.getGame().state.index===0&&t.getGame().correct.length===1,"58 restart retains historical correct scenes");
+ r.go("#compare-game/999");check(t.getGame().state===null&&r.app.innerHTML.includes("みつからない"),"58 invalid theme safe");
+ r=make(store);t=r.w.KAZOEKATA_TEST;check(t.getGame().correct.length===1,"58 record restored");
+ r.go("#mission");check(t.missions.length===18&&t.getMissions().done.join(",")==="pencil,shoes","59 old IDs retained");
+ r.click({id:"missionFilter",dataset:{}});check((r.app.innerHTML.match(/class="mission-card"/g)||[]).length===16&&!r.app.innerHTML.includes('href="#mission/pencil"'),"59 filter unresolved");
+ r.go("#mission/notebook");r.click({id:"missionReveal",dataset:{}});r.click({id:"missionDone",dataset:{}});check(t.getMissions().done.includes("notebook"),"59 additional mission saved");
+ r.go("#mission");check((r.app.innerHTML.match(/class="mission-card"/g)||[]).length===15,"59 filter reflects completion");
+ r.click({id:"missionFilter",dataset:{}});check((r.app.innerHTML.match(/class="mission-card"/g)||[]).length===18,"59 all missions accessible");
+ r.go("#sample");check((r.app.innerHTML.match(/class="sample-card"/g)||[]).length===6,"59 existing six print cards unchanged");
+ r.go("#record");check(JSON.stringify(t.learningTotals())===JSON.stringify({sessions:3,answered:15,correct:10,short:1,ten:1,retry:1,other:0}),"60 exact saved-record aggregation");
+ check(r.app.innerHTML.includes("ばめんクイズ 1 / 17")&&r.app.innerHTML.includes("3 / 18")&&r.app.innerHTML.includes("7 / 10"),"60 separate game and mission progress with preserved ten best");
+ check(!r.app.innerHTML.includes("かぞえかた名人 認定！"),"60 certification unchanged");
+ check(store.get("unrelated")==="keep","60 unrelated storage unchanged");
+ r.click({id:"resetRecord",dataset:{}});check(t.getGame().correct.length===0&&t.learningTotals().sessions===0&&t.getMissions().done.length===0,"60 explicit reset clears new game record too");
+ check(make(store).w.KAZOEKATA_TEST.getGame().correct.length===0&&store.get("unrelated")==="keep","60 reset persisted without touching unrelated storage");
+}
+
+function runPhase61to63(make,check){
+ const store=new Map([["kazoekata-missions-v1",'["pencil","shoes"]'],["unrelated","keep"]]);
+ const r=make(store),t=r.w.KAZOEKATA_TEST,original=JSON.stringify([...store]);
+ r.go("#book");
+ check(t.getGallery()&&r.app.innerHTML.includes('id="galleryToggle"')&&r.results.innerHTML.includes("visual-gallery"),"61 large gallery by default");
+ r.click({id:"galleryToggle",dataset:{}});check(!t.getGallery()&&!r.results.innerHTML.includes("visual-gallery"),"61 compact gallery");
+ r.click({id:"galleryToggle",dataset:{}});check(t.getGallery()&&r.results.innerHTML.includes("visual-gallery"),"61 larger cards restored");
+ check(JSON.stringify([...store])===original,"61 view preference does not touch learning data");
+ r.go("#entry/"+encodeURIComponent("本"));check(r.app.innerHTML.includes("visual-gallery")&&r.app.innerHTML.includes("写真"),"61 large dictionary example cards and media label");
+ const detailBefore=JSON.stringify([...store]);r.click({id:"galleryToggle",dataset:{}});check(!r.app.innerHTML.includes("visual-gallery")&&JSON.stringify([...store])===detailBefore,"61 detail view toggle preserves record");
+ r.go("#object/"+encodeURIComponent("鉛筆")+"/"+encodeURIComponent("本"));check(r.app.innerHTML.includes('class="object-page"')&&r.app.innerHTML.includes("object-photo"),"61 object detail preserves image");
+ r.go("#worksheet");const before=JSON.stringify([...store]);
+ check((r.app.innerHTML.match(/class="sample-sheet worksheet-sheet"/g)||[]).length===2,"62 two worksheet pages");
+ check((r.app.innerHTML.match(/class="worksheet-question"/g)||[]).length===6&&(r.app.innerHTML.match(/class="worksheet-answer"/g)||[]).length===6,"62 six matching questions and answers");
+ const groups=[];
+ for(let i=0;i<3;i++){r.click({dataset:{worksheetBand:String(i)}});const s=t.getWorksheet();groups.push(...s.ids);check(s.band===i&&s.ids.length===6&&s.ids.every(id=>r.app.innerHTML.includes('data-mission-id="'+id+'"')),"62 theme "+i);}
+ check(new Set(groups).size===18&&groups.every(id=>t.missions.some(m=>m.id===id)),"62 all 18 missions reachable");
+ r.click({dataset:{worksheetBand:"9"}});check(t.getWorksheet().band===2,"62 invalid band ignored");
+ r.click({id:"worksheetMono",dataset:{}});check(t.getWorksheet().mono&&r.app.innerHTML.includes("worksheet-mono"),"62 monochrome preview");
+ r.click({id:"worksheetMono",dataset:{}});check(!t.getWorksheet().mono&&!r.app.innerHTML.includes("worksheet-mono"),"62 return to color");
+ check(r.app.innerHTML.includes("data:image/png;base64,")&&r.app.innerHTML.includes("https://manabitane.jp/kazoekata/#mission"),"62 offline QR and visible canonical link");
+ check(JSON.stringify([...store])===before,"62 worksheet selections do not alter learning or mission data");
+ r.go("#sample");check((r.app.innerHTML.match(/class="sample-sheet"/g)||[]).length===3&&r.app.innerHTML.includes('href="#worksheet"'),"62 original three-page sample retained and linked");
+ r.go("#about");check(r.app.innerHTML.includes('href="#worksheet"'),"62 adult entry");
+ check(t.getMissions().done.join(",")==="pencil,shoes"&&store.get("unrelated")==="keep","63 prior records preserved");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);console.log(count+" regression checks passed");

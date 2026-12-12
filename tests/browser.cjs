@@ -63,7 +63,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    assert.ok(page.url().endsWith("#object/"+encodeURIComponent("魚")+"/"+encodeURIComponent("匹")));await page.locator(".object-page").waitFor();
    await page.goto(url+"#scene/0");await page.locator('.scene-choice[data-scene-index="0"]').click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();assert.ok((await page.locator(".scene-reading").innerText()).includes("いっぴき"));
    await page.locator(".scene-choice[data-scene-index='2']").click();assert.equal(await page.locator("#sceneAnswer").count(),0);await page.locator("#sceneReveal").click();assert.ok((await page.locator(".scene-reading").innerText()).includes("ひときれ"));
-   await page.goto(url+"#mission/pencil");await page.locator(".mission-hero .generated-art").waitFor({state:"attached"});await page.waitForFunction(()=>document.querySelector(".mission-hero .generated-art")?.parentElement.classList.contains("art-loaded"));await page.locator("#missionReveal").click();assert.ok((await page.locator(".mission-reading").innerText()).includes("いっぽん"));await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("1 / 12"));
+   await page.goto(url+"#mission/pencil");await page.locator(".mission-hero .generated-art").waitFor({state:"attached"});await page.waitForFunction(()=>document.querySelector(".mission-hero .generated-art")?.parentElement.classList.contains("art-loaded"));await page.locator("#missionReveal").click();assert.ok((await page.locator(".mission-reading").innerText()).includes("いっぽん"));await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("1 / 18"));
    await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();
    assert.equal(await page.locator(".example-card").count(),33);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"example cards overflow "+width);
    const objectBoxes=await page.locator(".example-card").evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
@@ -219,7 +219,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    await page.goto(url+"#compare");await page.locator(".comparecard").first().waitFor();assert.equal(await page.locator(".comparecard").count(),35);
    await page.goto(url+"#scene/0");await page.locator(".scene-choice[data-scene-index='1']").click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();
    assert.ok((await page.locator(".scene-progress").innerText()).includes("3 / 87"));
-   await page.goto(url+"#mission");await page.locator(".mission-card").first().waitFor();await page.waitForFunction(()=>Array.from(document.querySelectorAll(".mission-card .generated-art")).every(i=>i.complete&&i.naturalWidth===480&&i.parentElement.classList.contains("art-loaded")));assert.ok((await page.locator(".mission-progress").innerText()).includes("1 / 12"));await page.goto(url+"#mission/shoes");await page.locator("#missionReveal").click();await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("2 / 12"));
+   await page.goto(url+"#mission");await page.locator(".mission-card").first().waitFor();await page.waitForFunction(()=>Array.from(document.querySelectorAll(".mission-card .generated-art")).every(i=>i.complete&&i.naturalWidth===480&&i.parentElement.classList.contains("art-loaded")));assert.ok((await page.locator(".mission-progress").innerText()).includes("1 / 18"));await page.goto(url+"#mission/shoes");await page.locator("#missionReveal").click();await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("2 / 18"));
    await page.goto(url+"#play");
    for(let i=1;i<10;i++){await page.locator(".choice").first().click();await page.locator("#next").click()}
    await page.locator(".result-score").waitFor();
@@ -416,6 +416,152 @@ const learningSnapshot=page=>page.evaluate(()=>({
    assert.deepEqual(await learningSnapshot(study),baseline,"all study routes remain read-only, including invalid links");
    console.log("PASS study cards beyond ten, reading targets, and read-only navigation");
   }finally{await studyContext.close()}
+  // Short practice is tested separately from the existing ten-question and review paths.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#quiz");
+    await p.locator(".short-practice").waitFor();
+    assert.equal(await p.locator(".short-practice-button").count(),6);
+    assert.equal(await p.locator(".level-action").count(),3);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"short practice overflow "+width);
+    assert.ok(await p.locator(".short-practice-button").evaluateAll(nodes=>nodes.every(n=>n.getBoundingClientRect().height>=48)),"large short practice targets");
+    await p.locator('.short-practice-button[data-start="1"][data-count="3"]').click();
+    await p.locator(".choice").first().waitFor();
+    assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.length),3);
+    const wrong=await p.evaluate(()=>{const q=window.KAZOEKATA_TEST.getSession().questions[0];return {id:q.id,index:q.choices.findIndex(a=>a!==q.correct)}});
+    await p.locator('.choice[data-answer="'+wrong.index+'"]').click();
+    await p.locator("#next").waitFor();
+    const paused=await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2"));
+    await p.locator("#quit").click();
+    await p.locator(".short-practice").waitFor();
+    p.once("dialog",d=>d.dismiss());
+    await p.locator('.short-practice-button[data-start="2"][data-count="5"]').click();
+    assert.equal(await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2")),paused,"cancelled replacement preserves short session");
+    await p.reload();
+    await p.locator('.resume-strip a[href="#play"]').click();
+    await p.locator("#next").waitFor();
+    while(await p.evaluate(()=>!!window.KAZOEKATA_TEST.getSession())){
+     const answer=await p.evaluate(()=>{const s=window.KAZOEKATA_TEST.getSession(),q=s.questions[s.index];return s.chosen===null?q.choices.indexOf(q.correct):null});
+     if(answer!==null)await p.locator('.choice[data-answer="'+answer+'"]').click();
+     await p.locator("#next").click();
+    }
+    await p.locator(".result-score").waitFor();assert.equal(await p.locator(".result-score").innerText(),"2 / 3");
+    assert.ok(await p.evaluate(id=>window.KAZOEKATA_TEST.getReview().pending[1].includes(id),wrong.id));
+    await p.locator('.result-actions button[data-start="1"][data-count="3"]').waitFor();
+    await p.goto(url+"#quiz");
+    await p.locator('.short-practice-button[data-start="2"][data-count="5"]').click();
+    await p.locator(".choice").first().waitFor();
+    assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.length),5);
+    console.log("PASS short practice start, resume, review and layout "+width);
+   }finally{await context.close()}
+  }
+  // Counter-focused review: real pending IDs, read-only preview, resume, and completion.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#review");
+    await p.evaluate(()=>localStorage.setItem("kazoekata-review-v1",JSON.stringify({version:1,pending:{1:["b0","b17","b1"],2:["r0","r2"],3:["a36"]},latest:null})));
+    await p.reload();
+    await p.locator(".focus-review").waitFor();
+    assert.equal(await p.locator(".focus-card").count(),4);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"focus review overflow "+width);
+    assert.ok(await p.locator(".focus-start").evaluateAll(nodes=>nodes.every(n=>n.getBoundingClientRect().height>=48)));
+    const card=p.locator('.focus-card[data-focus-card="1-本"]');
+    const before=await learningSnapshot(p);
+    await card.locator(".focus-study-link").click();await p.locator('.review-study-card[data-review-question="b0"]').waitFor();
+    await p.goto(url+"#review");await p.locator(".focus-review").waitFor();
+    assert.deepEqual(await learningSnapshot(p),before,"focus study link is read-only");
+    await card.locator(".focus-start").click();await p.locator(".choice").first().waitFor();
+    assert.deepEqual(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.map(q=>q.id)),["b0","b17"]);
+    const answer=()=>p.evaluate(()=>{const s=window.KAZOEKATA_TEST.getSession(),q=s.questions[s.index];return q.choices.indexOf(q.correct)});
+    await p.locator('.choice[data-answer="'+await answer()+'"]').click();await p.locator("#next").click();
+    await p.locator(".choice").first().waitFor();await p.locator("#quit").click();
+    await p.goto(url+"#review");await p.locator(".focus-review").waitFor();
+    assert.ok(await p.locator(".focus-start").evaluateAll(nodes=>nodes.every(n=>n.disabled)));
+    await p.reload();await p.locator('.resume-strip a[href="#play"]').click();await p.locator(".choice").first().waitFor();
+    assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().index),1);
+    await p.locator('.choice[data-answer="'+await answer()+'"]').click();await p.locator("#next").click();
+    await p.locator(".result-score").waitFor();assert.equal(await p.locator(".result-score").innerText(),"2 / 2");
+    await p.goto(url+"#review");await p.locator(".focus-review").waitFor();
+    assert.equal(await card.count(),0);
+    assert.deepEqual(await p.evaluate(()=>window.KAZOEKATA_TEST.getReview().pending),{1:["b1"],2:["r0","r2"],3:["a36"]});
+    console.log("PASS counter focus review grouping, resume and layout "+width);
+   }finally{await context.close()}
+  }
+  // Added learning activities are verified at both narrow and desktop widths.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#reading");await p.locator("#labPredict").click();
+    assert.equal(await p.locator(".lab-reading").count(),0);assert.equal(await p.locator(".lab-strip").count(),0);
+    await p.locator("#labReveal").click();assert.equal(await p.locator(".lab-reading").innerText(),"いっぽん");
+    assert.ok(await p.locator(".lab-slow").isVisible());
+    await p.locator('.lab-number[data-lab-number="3"]').click();assert.equal(await p.locator(".lab-reading").count(),0);
+    await p.locator("#labReveal").click();assert.equal(await p.locator(".lab-reading").innerText(),"さんぼん");
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"lab prediction overflow "+width);
+    await p.goto(url+"#compare-game");await p.locator(".game-theme-card").first().waitFor();assert.equal(await p.locator(".game-theme-card").count(),8);
+    await p.locator('a[href="#compare-game/1"]').click();await p.locator(".game-choice").first().waitFor();
+    for(let j=0;j<2;j++){
+     const i=await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,g=t.getGame().state;return g.options.indexOf(t.comparisons[g.theme].scenes[g.index].label)});
+     await p.locator('.game-choice[data-game-choice="'+i+'"]').click();await p.locator(".game-feedback").waitFor();
+     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"game overflow "+width);
+     await p.locator("#gameNext").click();
+    }
+    assert.equal(await p.locator(".game-result").innerText(),"2 / 2 もん");
+    await p.goto(url+"#mission");await p.locator(".mission-card").first().waitFor();assert.equal(await p.locator(".mission-card").count(),18);
+    await p.locator('a[href="#mission/notebook"]').click();await p.locator("#missionReveal").click();await p.locator("#missionDone").click();
+    await p.goto(url+"#mission");await p.locator("#missionFilter").click();assert.equal(await p.locator(".mission-card").count(),17);
+    await p.goto(url+"#record");await p.locator(".learning-dashboard").waitFor();assert.ok((await p.locator(".learning-dashboard").innerText()).includes("ばめんクイズ 2 / 17"));
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"learning dashboard overflow "+width);
+    await p.reload();assert.ok((await p.locator(".learning-dashboard").innerText()).includes("ばめんクイズ 2 / 17"));
+    console.log("PASS phases 57–60 reading, game, missions and records "+width);
+   }finally{await context.close()}
+  }
+  // Phase 61–62: visual gallery and worksheet, including PDF page count.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#book");await p.locator("#galleryToggle").waitFor();
+    assert.ok(await p.locator(".visual-gallery").count()>0);
+    await p.locator("#search").fill("えんぴつ");
+    const card=p.locator('.object-search-results .example-card[data-object-name="鉛筆"]');await card.waitFor();
+    assert.ok(await card.locator(".object-thumb").evaluate(n=>n.getBoundingClientRect().height>=90));
+    await p.locator("#galleryToggle").click();assert.equal(await p.locator(".visual-gallery").count(),0);
+    assert.equal(await p.locator("#search").inputValue(),"えんぴつ");await p.locator("#galleryToggle").click();
+    await card.waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    await p.goto(url+"#worksheet");await p.locator(".worksheet-sheet").first().waitFor();
+    assert.equal(await p.locator(".worksheet-sheet").count(),2);
+    const before=await learningSnapshot(p);
+    const ids=[];
+    for(let band=0;band<3;band++){
+     await p.locator('[data-worksheet-band="'+band+'"]').click();
+     assert.equal(await p.locator(".worksheet-question").count(),6);
+     assert.equal(await p.locator(".worksheet-answer").count(),6);
+     ids.push(...await p.locator(".worksheet-question").evaluateAll(nodes=>nodes.map(n=>n.dataset.missionId)));
+     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"worksheet overflow "+width);
+     if(width===1440){
+      await p.locator("#worksheetMono").click();await p.locator(".worksheet-mono").waitFor();
+      await p.emulateMedia({media:"print"});assert.equal(await p.locator(".worksheet-toolbar").isVisible(),false);
+      const pdf=await p.pdf({path:path.join(target,"worksheet-"+band+"-mono.pdf"),preferCSSPageSize:true,printBackground:true});
+      assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,2,"worksheet monochrome page count "+band);
+      await p.emulateMedia({media:"screen"});await p.locator("#worksheetMono").click();
+      await p.emulateMedia({media:"print"});
+      const color=await p.pdf({path:path.join(target,"worksheet-"+band+"-color.pdf"),preferCSSPageSize:true,printBackground:true});
+      assert.equal((color.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,2,"worksheet color page count "+band);
+      await p.emulateMedia({media:"screen"});
+     }
+    }
+    assert.equal(new Set(ids).size,18);
+    await p.waitForFunction(()=>document.querySelector(".worksheet-qr img")?.naturalWidth>0);
+    assert.deepEqual(await learningSnapshot(p),before,"print preview leaves storage untouched");
+    console.log("PASS Phase 61–62 gallery, worksheet and records "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
