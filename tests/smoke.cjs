@@ -418,5 +418,42 @@ function runReviewStudyTests(make,check){
  const ordinaryStore=new Map(),ordinary=make(ordinaryStore);ordinary.go("#entry/"+encodeURIComponent("本"));
  check(JSON.parse(ordinaryStore.get("kazoekata-seen-v1")).includes("本"),"ordinary dictionary browsing still records seen counters");
 }
+
+function runShortPracticeTests(make,check){
+ const store=new Map([["kazoekata-record-v1",JSON.stringify([{level:1,score:7,total:10,date:"2026-12-01T00:00:00Z",retry:false}])],["unrelated",JSON.stringify({keep:true})]]);
+ let r=make(store),t=r.w.KAZOEKATA_TEST;
+ r.go("#quiz");
+ check((r.app.innerHTML.match(/class="minor short-practice-button"/g)||[]).length===6,"three and five buttons for each level");
+ check((r.app.innerHTML.match(/class="level level-action"/g)||[]).length===3,"original ten question buttons retained");
+ const initial=store.get("kazoekata-record-v1");
+ r.click({dataset:{start:"1",count:"3"}});
+ check(t.getSession()?.questions.length===3&&!t.getSession().retry,"three question normal session");
+ check(new Set(t.getSession().questions.map(q=>q.id)).size===3,"three unique questions");
+ check(store.get("kazoekata-record-v1")===initial,"starting does not change scores");
+ let q=t.getSession().questions[0];t.choose(q.choices.findIndex(a=>a!==q.correct));
+ const missed=q.id,raw=store.get("kazoekata-session-v2");
+ const same=t.getSession();r.click({dataset:{start:"1",count:"4"}});
+ check(t.getSession()===same&&store.get("kazoekata-session-v2")===raw,"invalid count cannot replace interrupted quiz");
+ t.start(1,null,0);check(t.getSession()===same,"invalid direct count ignored");
+ r=make(store);t=r.w.KAZOEKATA_TEST;r.go("#play");
+ check(t.getSession().questions.length===3&&t.getSession().chosen!==null&&t.getSession().wrong[0].id===missed,"short answered state restores");
+ t.next();
+ while(t.getSession()){const s=t.getSession(),q=s.questions[s.index];t.choose(q.choices.indexOf(q.correct));t.next()}
+ check(t.getSummary().total===3&&t.getSummary().score===2&&!t.getSummary().retry,"short result denominator");
+ check(t.getReview().pending[1].includes(missed),"short wrong answer enters review");
+ r.go("#result");
+ check(r.app.innerHTML.includes("もう3もん やってみる")&&r.app.innerHTML.includes('data-count="3"'),"same length restart");
+ r.go("#record");
+ check(r.app.innerHTML.includes("7 / 10")&&!r.app.innerHTML.includes("かぞえかた名人 認定！"),"short results do not alter best or certification");
+ const log=JSON.parse(store.get("kazoekata-record-v1"));
+ check(log[0].score===2&&log[0].total===3&&!log[0].retry&&log[1].score===7,"short result uses existing record format");
+ check(store.get("unrelated")===JSON.stringify({keep:true}),"unrelated keys retained");
+ r.click({dataset:{start:"2",count:"5"}});check(t.getSession()?.questions.length===5&&t.getSession().level===2,"five question normal session");
+ while(t.getSession()){const s=t.getSession(),q=s.questions[s.index];t.choose(q.choices.indexOf(q.correct));t.next()}
+ check(t.getSummary().total===5&&t.getSummary().score===5&&!t.getSummary().retry,"five result correct");
+ r.go("#record");check(!r.app.innerHTML.includes("かぞえかた名人 認定！"),"perfect short practice is not certification");
+ r.click({dataset:{start:"3"}});check(t.getSession()?.questions.length===10,"default ten unchanged");
+ r=make(store);t=r.w.KAZOEKATA_TEST;check(t.getSession()?.questions.length===10,"legacy ten session restores");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);console.log(count+" regression checks passed");

@@ -399,3 +399,10 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .review-study-reading{font-size:clamp(1.6rem,5vw,2.2rem);font-weight:850;color:var(--ink);margin:6px 0 16px}.review-study-speech .minor{min-height:48px;min-width:100px}.review-study-links{display:grid;gap:10px;margin-top:18px}.review-study-links .minor{min-height:52px;white-space:normal;text-align:center;font-size:.95rem}
 .review-study-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}.review-study-nav a{min-height:56px;white-space:normal;text-align:center;overflow-wrap:anywhere;padding:10px;font-size:1rem}.review-study-practice{padding:18px 0;border-top:1px solid var(--rule);margin-top:22px}.review-study-practice button{min-height:56px;max-width:100%;white-space:normal}.review-study-practice button:disabled{background:var(--paper);color:var(--muted);border-color:var(--rule)}.review-study-practice>p:last-child{margin:12px 0 0}.review-study-return{min-height:48px;padding:8px 0}.review-study-empty{max-width:760px;margin:auto}
 @media(max-width:480px){.review-study-answer{padding:12px}.review-study-nav{gap:8px}.review-study-nav a{font-size:.92rem}.review-study-practice button{width:100%}}
+
+/* Short practice is an optional entry; the original ten-question cards are unchanged. */
+.short-practice{margin:24px 0;padding:clamp(14px,3vw,24px);background:var(--white);border:1px solid var(--rule);border-radius:12px}
+.short-practice-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--rule)}
+.short-practice-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.short-practice-button{min-height:56px;min-width:0;font-size:1.12rem;font-weight:800;white-space:normal}
+@media(max-width:360px){.short-practice-row{grid-template-columns:1fr;gap:6px}}
