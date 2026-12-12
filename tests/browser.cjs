@@ -245,9 +245,72 @@ const server=http.createServer((req,res)=>{
    assert.ok(await page.locator(".mistake-photo-card").evaluate(el=>el.getBoundingClientRect().height>=48));
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"review card overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-photo-review.png"),fullPage:true});
+   const completedReview=await page.evaluate(()=>({record:localStorage.getItem("kazoekata-record-v1"),review:localStorage.getItem("kazoekata-review-v1")}));
+   await page.reload();await page.locator(".mistake-photo-card").waitFor();
+   assert.equal(await page.locator(".result-score").innerText(),"0 / 1","completed result restores offline");
+   assert.deepEqual(await page.evaluate(()=>window.KAZOEKATA_TEST.getSummary().wrong.map(q=>q.id)),["b0"]);
+   await page.locator(".mistake-photo-card").scrollIntoViewIfNeeded();
+   await page.waitForFunction(()=>document.querySelector(".mistake-photo-card .object-photo")?.naturalWidth>0);
    await page.locator(".mistake-photo-card").click();await page.locator(".object-page").waitFor();assert.equal(await page.locator(".breadcrumb").getAttribute("href"),"#result");
+   await page.reload();await page.locator(".object-page").waitFor();
+   assert.equal(await page.locator(".breadcrumb").getAttribute("href"),"#result","photo detail retains its review return after reload");
    await page.locator(".breadcrumb").click();await page.locator("#retryWrong").waitFor();assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.getSummary().wrong.length),1);
+   assert.deepEqual(await page.evaluate(()=>({record:localStorage.getItem("kazoekata-record-v1"),review:localStorage.getItem("kazoekata-review-v1")})),completedReview,"opening saved results does not record another attempt");
    await page.locator("#retryWrong").click();await page.locator(".quiz-topic").waitFor();assert.equal(await page.locator(".quiz-topic").innerText(),"えんぴつ");
+   // A repeated miss stays one pending question, ready for the persistent review entry points.
+   const retryMiss=await page.evaluate(()=>{const s=window.KAZOEKATA_TEST.getSession(),q=s.questions[s.index];return q.choices.findIndex(a=>a!==q.correct)});
+   await page.locator('.choice[data-answer="'+retryMiss+'"]').click();await page.locator("#next").click();await page.locator(".result-score").waitFor();
+   const pendingReview=await page.evaluate(()=>window.KAZOEKATA_TEST.getReview());
+   assert.equal(pendingReview.pending[1].filter(id=>id==="b0").length,1);
+   for(const route of ["home","quiz","record"]){
+    await page.goto(url+"#"+route);const reviewLink=page.locator('.review-link[href="#review"]').first();await reviewLink.waitFor();
+    assert.ok(await reviewLink.evaluate(el=>el.getBoundingClientRect().height>=48),"review entry target "+route+" "+width);
+    await reviewLink.click();await page.locator(".review-menu").waitFor();assert.ok(page.url().endsWith("#review"));
+   }
+   await page.reload();await page.locator(".review-menu").waitFor();
+   assert.deepEqual(await page.evaluate(()=>window.KAZOEKATA_TEST.getReview()),pendingReview,"pending review survives offline navigation and reload");
+   assert.equal(await page.locator(".review-level-card").count(),3);
+   assert.ok((await page.locator(".review-total").innerText()).includes(String(pendingReview.total)));
+   const reviewBoxes=await page.locator("[data-review-start]").evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
+   assert.equal(reviewBoxes.length,3);assert.ok(reviewBoxes.every(b=>b.w>=47.5&&b.h>=47.5),"saved review touch targets "+width);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"saved review overflow "+width);
+   await page.screenshot({path:path.join(target,width+"x"+height+"-saved-review.png"),fullPage:true});
+   // The earlier random ten-question run can leave ten other misses: finish at most two batches.
+   for(let batch=0;batch<2;batch++){
+    const pending=await page.evaluate(()=>window.KAZOEKATA_TEST.getReview().pending[1]);if(!pending.length)break;
+    await page.locator('[data-review-start="1"]').click();await page.locator(".choice").first().waitFor();
+    const reviewIds=await page.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.map(q=>q.id));
+    assert.ok(reviewIds.length>=1&&reviewIds.length<=10&&reviewIds.every(id=>pending.includes(id)),"review uses pending questions in bounded batches");
+    assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.getSession().retry),true);
+    if(batch===0){
+     const answer=await page.evaluate(()=>{const s=window.KAZOEKATA_TEST.getSession(),q=s.questions[s.index];return q.choices.indexOf(q.correct)});
+     await page.locator('.choice[data-answer="'+answer+'"]').click();await page.locator("#next").waitFor();
+     const paused=await page.evaluate(()=>({session:localStorage.getItem("kazoekata-session-v2"),review:localStorage.getItem("kazoekata-review-v1")}));
+     assert.deepEqual(await page.evaluate(()=>window.KAZOEKATA_TEST.getReview().pending[1]),pending,"partial quiz does not clear pending questions");
+     await page.locator("#quit").click();await page.locator('.review-link[href="#review"]').click();await page.locator(".review-menu").waitFor();
+     assert.ok(await page.locator("[data-review-start]").evaluateAll(nodes=>nodes.every(n=>n.disabled)),"pending quiz prevents review replacement");
+     await page.locator('.review-latest[href="#result"]').click();await page.locator(".mistake-photo-card").waitFor();
+     assert.equal(await page.locator("#retryWrong").isDisabled(),true,"saved result cannot replace an ongoing quiz");
+     await page.reload();await page.locator(".result-score").waitFor();assert.equal(await page.locator("#retryWrong").isDisabled(),true);
+     assert.deepEqual(await page.evaluate(()=>({session:localStorage.getItem("kazoekata-session-v2"),review:localStorage.getItem("kazoekata-review-v1")})),paused,"viewing previous results leaves the active quiz and review data untouched");
+     assert.deepEqual(await page.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.map(q=>q.id)),reviewIds,"active quiz is restored alongside the saved result");
+     await page.goto(url+"#review");await page.locator('.resume-strip a[href="#play"]').click();await page.locator("#next").waitFor();
+    }
+    while(await page.evaluate(()=>!!window.KAZOEKATA_TEST.getSession())){
+     const answer=await page.evaluate(()=>{const s=window.KAZOEKATA_TEST.getSession(),q=s.questions[s.index];return s.chosen===null?q.choices.indexOf(q.correct):null});
+     if(answer!==null)await page.locator('.choice[data-answer="'+answer+'"]').click();
+     await page.locator("#next").click();
+    }
+    await page.locator(".result-score").waitFor();
+    assert.ok(await page.evaluate(ids=>ids.every(id=>!window.KAZOEKATA_TEST.getReview().pending[1].includes(id)),reviewIds),"completed correct answers leave the pending list");
+    await page.goto(url+"#review");await page.locator(".review-menu").waitFor();
+   }
+   await page.reload();await page.locator(".review-menu").waitFor();
+   const reviewed=await page.evaluate(()=>window.KAZOEKATA_TEST.getReview());
+   assert.equal(reviewed.pending[1].length,0,"all level-one pending questions are cleared after successful review");
+   assert.ok(!reviewed.pending[1].includes("b0"),"pencil question stays cleared after reload");
+   assert.deepEqual(reviewed.pending[2],pendingReview.pending[2]);assert.deepEqual(reviewed.pending[3],pendingReview.pending[3]);
+   assert.equal(await page.locator('[data-review-start="1"]').isDisabled(),true);assert.ok(await page.locator(".review-latest").isVisible());
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(2,[t.pools[2].find(q=>q.id==="r0")]);});
    await page.locator(".question").waitFor();assert.equal(await page.locator(".quiz-ref-img").count(),0);
    await page.goto(url+"#sample");await page.locator(".sample-sheet").first().waitFor();assert.equal(await page.locator(".sample-sheet").count(),3);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"sample overflow "+width);

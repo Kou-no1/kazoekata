@@ -2,11 +2,11 @@
 const fs=require("node:fs"),path=require("node:path");
 const source=Object.fromEntries(["data.js","illustrations.js","questions.js","example-photos.js","example-diagrams.js","example-texts.js","app.js"].map(p=>[p,fs.readFileSync(path.join(__dirname,"..",p),"utf8")]));
 function makeRuntime(source,store){
- const app={innerHTML:""},results={innerHTML:""},button={setAttribute(){},textContent:"",focus(){}},events={};
- const doc={querySelector(s){if(s==="#app")return app;if(s==="#bookResults")return results;return button},querySelectorAll(){return []},addEventListener(n,fn){events[n]=fn}};
+ const app={innerHTML:""},results={innerHTML:""},notice={hidden:true},button={setAttribute(){},textContent:"",focus(){}},events={};
+ const doc={querySelector(s){if(s==="#app")return app;if(s==="#bookResults")return results;if(s==="#storageNotice")return notice;return button},querySelectorAll(){return []},addEventListener(n,fn){events[n]=fn}};
  const location={hash:"#home"},w={addEventListener(){},scrollTo(){}},localStorage={getItem(k){return store.get(k)??null},setItem(k,v){store.set(k,v)}};
  for(const p of ["data.js","illustrations.js","questions.js","example-photos.js","example-diagrams.js","example-texts.js","app.js"])new Function("window","document","location","localStorage","confirm","alert",source[p])(w,doc,location,localStorage,()=>true,()=>{});
- return {w,app,results,go(hash){location.hash=hash;w.KAZOEKATA_TEST.render()},click(el){events.click({target:{closest:()=>el}})},input(target){events.input({target})}};
+ return {w,app,results,notice,go(hash){location.hash=hash;w.KAZOEKATA_TEST.render()},click(el){events.click({target:{closest:()=>el}})},input(target){events.input({target})}};
 }
 function runTests(make,check){
  const store=new Map();
@@ -124,4 +124,173 @@ function runTests(make,check){
  check(bt.restoreSession({level:1,questions:[{id:"missing",choices:[]}],index:0,chosen:null,answers:[]})===null,"invalid persisted state");
  const loaded=make(store);loaded.go("#record");check(loaded.app.innerHTML.includes("10 / 10"),"old record view");
 }
-let count=0;runTests(store=>makeRuntime(source,store),(ok,message)=>{if(!ok)throw Error("TEST "+message);count++});console.log(count+" regression checks passed");
+function runReviewTests(make,check){
+ const key="kazoekata-review-v1",date="2026-12-12T00:00:00.000Z",empty={1:[],2:[],3:[]};
+ const freshStore=new Map(),fresh=make(freshStore),bank=fresh.w.KAZOEKATA_TEST;
+ const question=(level,id)=>bank.pools[level].find(q=>q.id===id);
+ const pencil=question(1,"b0"),banana=question(1,"b17"),paper=question(1,"b1"),reading=question(2,"r0");
+ const wrong=q=>q.choices.find(a=>a!==q.correct);
+ const pending=runtime=>runtime.w.KAZOEKATA_TEST.getReview().pending;
+ const finish=(runtime,wrongIds=[])=>{
+  const t=runtime.w.KAZOEKATA_TEST;
+  while(t.getSession()){
+   const s=t.getSession(),q=s.questions[s.index];
+   if(s.chosen===null)t.choose(q.choices.indexOf(wrongIds.includes(q.id)?wrong(q):q.correct));
+   t.next();
+  }
+ };
+ const complete=(runtime,level,questions,wrongIds=[])=>{runtime.w.KAZOEKATA_TEST.start(level,questions);finish(runtime,wrongIds)};
+ const raw=(pendingValue=empty,latest=null)=>({version:1,pending:pendingValue,latest});
+ const fromRaw=value=>make(new Map([[key,JSON.stringify(value)]]));
+ check(bank.getReview().total===0&&bank.getSummary()===null&&!freshStore.has(key),"new review storage is optional and not written on load");
+ fresh.go("#review");check(fresh.app.innerHTML.includes("ふくしゅう"),"empty review route");
+ for(const level of [0,4,"1",null,NaN]){bank.startReview(level);check(bank.getSession()===null,"invalid review level ignored "+level)}
+ bank.startReview(1);check(bank.getSession()===null,"empty review does not create a quiz");
+
+ // Old records are not migrated or rewritten merely by opening the new app.
+ const sessionStore=new Map(),sessionRuntime=make(sessionStore);sessionRuntime.w.KAZOEKATA_TEST.start(1,[pencil]);
+ const legacy=new Map([
+  ["kazoekata-kana-v1","false"],
+  ["kazoekata-record-v1",JSON.stringify([{level:1,score:7,total:10,date,retry:false}],null,2)],
+  ["kazoekata-seen-v1",'[ "本", "枚" ]'],
+  ["kazoekata-session-v2",sessionStore.get("kazoekata-session-v2")],
+  ["kazoekata-discovery-v1","[]"],
+  ["kazoekata-guide-v1",'{"grade":"3","last":{"3":"grapes"}}'],
+  ["kazoekata-missions-v1",'["pencil"]'],
+  ["unrelated-data","keep this value"]
+ ]);
+ const legacyBefore=JSON.stringify([...legacy]),legacyRuntime=make(legacy);
+ for(const route of ["#home","#quiz","#review","#record"])legacyRuntime.go(route);
+ check(JSON.stringify([...legacy])===legacyBefore,"loading and browsing preserves every existing storage value byte for byte");
+ check(legacyRuntime.w.KAZOEKATA_TEST.getSession()?.questions[0].id===pencil.id&&legacyRuntime.app.innerHTML.includes("7 / 10"),"old session and score still load");
+ check(!legacy.has(key)&&legacyRuntime.w.KAZOEKATA_TEST.getReview().total===0,"old scores do not invent missing mistake details");
+
+ const store=new Map(),r=make(store),t=r.w.KAZOEKATA_TEST;
+ t.start(1,[pencil,banana,paper]);
+ const first=t.getSession().questions[0];t.choose(first.choices.indexOf(wrong(first)));
+ check(t.getReview().total===0&&!store.has(key),"answer alone does not commit review state");
+ finish(r,[banana.id]);
+ check(pending(r)[1].join(",")==="b0,b17"&&t.getReview().total===2,"completed mistakes become review questions");
+ check(pencil.correct===banana.correct,"fixture uses separate questions sharing one counter");
+ const saved=store.get(key),result=t.getSummary();t.next();
+ check(store.get(key)===saved&&JSON.parse(store.get("kazoekata-record-v1")).length===1,"repeated completion cannot duplicate review or score records");
+ const reloaded=make(store),rt=reloaded.w.KAZOEKATA_TEST;
+ reloaded.go("#result");
+ check(rt.getSummary()?.score===1&&rt.getSummary()?.total===3&&rt.getSummary()?.wrong.length===2,"latest result survives a fresh runtime");
+ check(rt.getSummary().wrong.every(q=>q.prompt===question(1,q.id).prompt&&q.correct===question(1,q.id).correct&&q.chosen===result.wrong.find(original=>original.id===q.id).chosen),"restored mistakes use canonical questions and selected answers");
+ check(reloaded.app.innerHTML.includes('class="mistake-photo-card"'),"restored result keeps photo review cards");
+ reloaded.go("#object/"+encodeURIComponent("鉛筆")+"/"+encodeURIComponent("本")+"/review");
+ check(reloaded.app.innerHTML.includes('href="#result">← ふくしゅうノートへ'),"restored photo detail can return to the latest notebook");
+ for(const route of ["#home","#quiz","#record"]){reloaded.go(route);check(reloaded.app.innerHTML.includes('href="#review"'),"review entry from "+route)}
+ complete(reloaded,2,[reading],[reading.id]);
+ check(pending(reloaded)[1].length===2&&pending(reloaded)[2].join(",")===reading.id,"other levels keep their own review questions");
+ rt.startReview(1);
+ check(rt.getSession()?.level===1&&rt.getSession()?.retry===true&&rt.getSession()?.questions.length===2,"saved review starts a same-level retry");
+ check(rt.getSession().questions.every(q=>[pencil.id,banana.id].includes(q.id)),"saved review contains only pending questions");
+ finish(reloaded,[banana.id]);
+ check(pending(reloaded)[1].join(",")===banana.id&&pending(reloaded)[2].join(",")===reading.id,"correct answer removes only its question, retaining same-counter and other-level mistakes");
+ complete(reloaded,1,[banana],[banana.id]);
+ check(pending(reloaded)[1].length===1&&rt.getReview().total===2,"repeated wrong answers are not duplicated");
+ rt.startReview(2);finish(reloaded);
+ check(pending(reloaded)[2].length===0&&pending(reloaded)[1].join(",")===banana.id,"correct retry clears only the reviewed level");
+
+ // Opening the previous result and review menu must not replace an unfinished quiz.
+ const previousSummary=JSON.stringify(rt.getSummary()),previousSaved=store.get(key);
+ rt.start(3);const active=rt.getSession(),activeRaw=store.get("kazoekata-session-v2");
+ rt.startReview(1);
+ check(rt.getSession()===active&&store.get("kazoekata-session-v2")===activeRaw,"review start preserves an active quiz");
+ reloaded.go("#review");reloaded.click({dataset:{reviewStart:"1"}});
+ check(rt.getSession()===active,"review click also preserves an active quiz");
+ reloaded.click({dataset:{reviewStart:"9"}});check(rt.getSession()===active,"invalid review button does not alter a session");
+ reloaded.go("#result");
+ check(JSON.stringify(rt.getSummary())===previousSummary&&store.get(key)===previousSaved,"starting another quiz keeps the previous result and pending work");
+ const activeQuestion=active.questions[0];rt.choose(activeQuestion.choices.indexOf(wrong(activeQuestion)));
+ const paused=make(store),pausedTest=paused.w.KAZOEKATA_TEST;
+ check(pausedTest.getSession()?.chosen===wrong(activeQuestion)&&pausedTest.getSession()?.level===3,"active answer resumes alongside persistent review");
+ check(JSON.stringify(pausedTest.getSummary())===previousSummary&&store.get(key)===previousSaved,"partial answers do not replace the last completed result");
+ finish(paused);
+ check(pausedTest.getSummary().level===3&&pending(paused)[3].includes(activeQuestion.id)&&pending(paused)[1].includes(banana.id),"finishing a resumed quiz updates review without losing other levels");
+
+ // The next batch reaches questions beyond the first ten, even after all ten are wrong.
+ const ids=bank.pools[1].slice(0,12).map(q=>q.id),queued=fromRaw(raw({1:ids,2:[reading.id],3:[]})),qt=queued.w.KAZOEKATA_TEST;
+ queued.go("#review");queued.click({dataset:{reviewStart:"1"}});
+ check(qt.getSession()?.questions.length===10&&qt.getSession().questions.every(q=>ids.slice(0,10).includes(q.id)),"review batches use at most ten pending questions");
+ finish(queued,ids);
+ check(pending(queued)[1].length===12&&new Set(pending(queued)[1]).size===12,"failed batch keeps each pending question once");
+ qt.startReview(1);
+ check(qt.getSession().questions.some(q=>q.id===ids[10])&&qt.getSession().questions.some(q=>q.id===ids[11]),"unattempted review questions are reached on the next batch");
+ check(qt.getSession().questions.every(q=>bank.pools[1].some(p=>p.id===q.id))&&pending(queued)[2].length===1,"review does not mix question levels");
+
+ const validLatest={level:1,questions:[{id:pencil.id,answer:wrong(pencil)}],date,retry:false};
+ const dirty=fromRaw(raw({1:[pencil.id,pencil.id,reading.id,"missing",null,17,{},"constructor"],2:"r0",3:["a0"]},{...validLatest,score:99,wrong:[],questions:[{id:pencil.id,answer:wrong(pencil),prompt:"FAKE QUESTION",correct:wrong(pencil),note:"FAKE NOTE"}]}));
+ const dirtyTest=dirty.w.KAZOEKATA_TEST;
+ check(pending(dirty)[1].join(",")===pencil.id&&pending(dirty)[2].length===0&&pending(dirty)[3].join(",")==="a0","invalid, duplicate and wrong-level pending IDs are ignored");
+ check(dirtyTest.getSummary()?.score===0&&dirtyTest.getSummary()?.wrong[0].prompt===pencil.prompt&&dirtyTest.getSummary()?.wrong[0].note===pencil.note,"stored prompt, answer key and score cannot override canonical content");
+ for(const bad of [null,[],"invalid",{version:2,pending:{1:[pencil.id]},latest:validLatest},{version:"1",pending:{1:[pencil.id]},latest:validLatest}]){
+  const broken=fromRaw(bad).w.KAZOEKATA_TEST;
+  check(broken.getReview().total===0&&broken.getSummary()===null,"unrecognized review payload is ignored "+JSON.stringify(bad));
+ }
+ const badLatest=[
+  {...validLatest,level:4},
+  {...validLatest,level:"1"},
+  {...validLatest,date:"bad date"},
+  {...validLatest,date:null},
+  {...validLatest,retry:"true"},
+  {...validLatest,questions:[]},
+  {...validLatest,questions:null},
+  {...validLatest,questions:[null]},
+  {...validLatest,questions:[{id:"missing",answer:wrong(pencil)}]},
+  {...validLatest,questions:[{id:reading.id,answer:wrong(reading)}]},
+  {...validLatest,questions:[{id:pencil.id,answer:"not a choice"}]},
+  {...validLatest,questions:[{id:pencil.id,answer:wrong(pencil)},{id:pencil.id,answer:pencil.correct}]},
+  {...validLatest,questions:bank.pools[1].slice(0,11).map(q=>({id:q.id,answer:q.correct}))}
+ ];
+ for(const [i,latest] of badLatest.entries()){
+  const payload=JSON.stringify(raw({1:[pencil.id],2:[],3:[]},latest)),brokenStore=new Map([[key,payload]]),broken=make(brokenStore).w.KAZOEKATA_TEST;
+  check(broken.getSummary()===null&&broken.getReview().total===1,"invalid latest result is isolated from valid pending work "+i);
+  check(brokenStore.get(key)===payload,"invalid stored data is not rewritten on load "+i);
+ }
+ const malformed=make(new Map([[key,"{ broken json"]]));check(malformed.w.KAZOEKATA_TEST.getReview().total===0&&malformed.w.KAZOEKATA_TEST.getSummary()===null,"malformed review JSON does not prevent startup");
+
+ const readBlocked=new Map();readBlocked.get=k=>{if(k===key)throw Error("storage read blocked");return Map.prototype.get.call(readBlocked,k)};
+ const noRead=make(readBlocked);check(noRead.notice.hidden===false&&noRead.w.KAZOEKATA_TEST.getReview().total===0,"unavailable storage shows a notice and leaves review usable");
+ const writeBlocked=new Map();writeBlocked.set=function(k,v){if(k===key)throw Error("storage full");return Map.prototype.set.call(this,k,v)};
+ const noWrite=make(writeBlocked);complete(noWrite,1,[pencil],[pencil.id]);noWrite.go("#result");
+ check(noWrite.notice.hidden===false&&!writeBlocked.has(key),"failed review save is reported");
+ check(noWrite.w.KAZOEKATA_TEST.getSummary()?.wrong[0].id===pencil.id&&noWrite.w.KAZOEKATA_TEST.getReview().total===1&&noWrite.app.innerHTML.includes("ふくしゅうノート"),"save failure retains the current result and review in memory");
+ check(JSON.parse(writeBlocked.get("kazoekata-record-v1")).length===1,"failed new storage does not block existing score recording");
+
+ // Separate tabs share storage but retain independent in-memory snapshots.
+ const sharedStore=new Map(),tabA=make(sharedStore),tabB=make(sharedStore);
+ complete(tabA,1,[pencil],[pencil.id]);
+ complete(tabB,2,[reading],[reading.id]);
+ const bothTabs=make(sharedStore);
+ check(pending(bothTabs)[1].includes(pencil.id)&&pending(bothTabs)[2].includes(reading.id),"a stale tab retains new review work completed in another level");
+ const tabC=make(sharedStore);
+ complete(tabA,1,[pencil]);
+ complete(tabC,1,[banana],[banana.id]);
+ const afterRemoval=make(sharedStore);
+ check(!pending(afterRemoval)[1].includes(pencil.id)&&pending(afterRemoval)[1].includes(banana.id)&&pending(afterRemoval)[2].includes(reading.id),"a stale tab cannot revive a question already answered correctly elsewhere");
+
+ // A temporary write failure must preserve both unsaved additions and removals.
+ const recoveryStore=new Map([[key,JSON.stringify(raw({1:[pencil.id,paper.id],2:[],3:[]}))]]),beforeFailure=recoveryStore.get(key);
+ let reviewWriteFails=true;
+ recoveryStore.set=function(k,v){if(k===key&&reviewWriteFails)throw Error("temporarily full");return Map.prototype.set.call(this,k,v)};
+ const recovering=make(recoveryStore);
+ complete(recovering,2,[reading],[reading.id]);
+ complete(recovering,1,[pencil,banana],[banana.id]);
+ check(recoveryStore.get(key)===beforeFailure&&recovering.notice.hidden===false,"temporary failures leave the last saved data intact and show a notice");
+ check(pending(recovering)[2].includes(reading.id)&&pending(recovering)[1].includes(banana.id)&&!pending(recovering)[1].includes(pencil.id),"successive failed saves keep all current review changes in memory");
+ reviewWriteFails=false;
+ const advanced=question(3,"a0");complete(recovering,3,[advanced],[advanced.id]);
+ const recovered=make(recoveryStore);
+ check(pending(recovered)[1].includes(paper.id)&&pending(recovered)[1].includes(banana.id)&&pending(recovered)[2].includes(reading.id)&&pending(recovered)[3].includes(advanced.id),"the next successful completion saves previously unsaved mistakes and untouched pending work");
+ check(!pending(recovered)[1].includes(pencil.id),"recovery does not resurrect a correct answer whose earlier save failed");
+
+ paused.go("#record");pausedTest.start(1,[pencil]);paused.click({id:"resetRecord",dataset:{}});
+ const reset=make(store).w.KAZOEKATA_TEST;
+ check(pausedTest.getReview().total===0&&pausedTest.getSummary()===null&&pausedTest.getSession()===null,"explicit record reset clears current review and quiz");
+ check(reset.getReview().total===0&&reset.getSummary()===null&&reset.getSession()===null,"explicit review reset persists after reload");
+}
+let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
+runTests(make,check);runReviewTests(make,check);console.log(count+" regression checks passed");

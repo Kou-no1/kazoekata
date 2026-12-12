@@ -385,3 +385,11 @@ button:active:not(:disabled),.action-card:active{filter:brightness(.94)}
 .mistake-photo-card>span:last-child{display:grid;gap:3px;min-width:0;overflow-wrap:anywhere}
 .mistake-photo-card small{font-size:.8rem;color:var(--accent-book)}
 .mistake-photo-card:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.review-link{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;padding:14px 18px;margin:14px 0 22px;border:2px solid var(--ink);border-radius:10px;background:var(--blue);text-align:left;overflow-wrap:anywhere}
+.review-link>span{display:grid;gap:4px;min-width:0}.review-link strong{font-size:1.15rem}.review-link small{font-size:.92rem}.review-link>b{font-size:1.5rem;flex:none}
+.review-link:hover{background:var(--paper)}.review-menu{max-width:1000px;margin:auto}.review-total{font-size:1.1rem;margin:20px 0}.review-total strong{font-size:1.8rem;color:var(--red)}
+.review-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0}.review-level-card{min-width:0;display:flex;flex-direction:column;border:1px solid var(--rule);border-top:5px solid var(--ink);border-radius:10px;padding:18px;background:var(--white);overflow-wrap:anywhere}
+.review-level-card:nth-child(2){border-top-color:#b18638}.review-level-card:nth-child(3){border-top-color:var(--red)}.review-level-card h2{font-size:1.3rem}.review-level-card p{margin-bottom:10px}.review-level-count strong{font-size:1.8rem}.review-level-card button{margin-top:auto;width:100%;min-height:56px;font-size:1rem;padding:10px}
+.review-level-card button:disabled,.result #retryWrong:disabled{background:var(--paper);border-color:var(--rule);color:var(--muted)}.review-pause-note{padding:12px;background:var(--paper);border-left:4px solid var(--ink)}.review-latest{margin:8px 0 18px;min-height:48px!important;max-width:100%;white-space:normal;text-align:center}.review-menu>a.minor{min-height:48px}
+.review-storage-note{margin-top:20px}.result .review-link{margin-top:22px}.result-date{margin-bottom:8px}
+@media(max-width:780px){.review-levels{grid-template-columns:1fr}.review-level-card{padding:16px}.review-link{padding:12px}.review-empty{padding:18px}}
