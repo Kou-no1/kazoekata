@@ -503,7 +503,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     await p.locator('.lab-number[data-lab-number="3"]').click();assert.equal(await p.locator(".lab-reading").count(),0);
     await p.locator("#labReveal").click();assert.equal(await p.locator(".lab-reading").innerText(),"さんぼん");
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"lab prediction overflow "+width);
-    await p.goto(url+"#compare-game");await p.locator(".game-theme-card").first().waitFor();assert.equal(await p.locator(".game-theme-card").count(),8);
+    await p.goto(url+"#compare-game");await p.locator(".game-theme-card").first().waitFor();assert.equal(await p.locator(".game-theme-card").count(),35);
     await p.locator('a[href="#compare-game/1"]').click();await p.locator(".game-choice").first().waitFor();
     for(let j=0;j<2;j++){
      const i=await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,g=t.getGame().state;return g.options.indexOf(t.comparisons[g.theme].scenes[g.index].label)});
@@ -512,12 +512,17 @@ const learningSnapshot=page=>page.evaluate(()=>({
      await p.locator("#gameNext").click();
     }
     assert.equal(await p.locator(".game-result").innerText(),"2 / 2 もん");
+    await p.goto(url+"#compare-game/6");await p.locator(".game-choice").first().waitFor();
+    const chooseLabel=async label=>{const index=await p.evaluate(label=>window.KAZOEKATA_TEST.getGame().state.options.indexOf(label),label);assert.ok(index>=0);await p.locator('.game-choice[data-game-choice="'+index+'"]').click();await p.locator(".game-feedback").waitFor();};
+    await chooseLabel("枚");await p.locator("#gameNext").click();await chooseLabel("双");assert.ok((await p.locator(".game-feedback").innerText()).includes("その かぞえかたも つかえるよ"));await p.locator("#gameNext").click();await chooseLabel("組");await p.locator("#gameNext").click();assert.equal(await p.locator(".game-result").innerText(),"3 / 3 もん");
+    await p.goto(url+"#compare-game/34");await p.locator(".game-choice").first().waitFor();await chooseLabel("把");assert.ok(await p.locator(".game-right").count()>=2);assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"expanded game overflow "+width);
+
     await p.goto(url+"#mission");await p.locator(".mission-card").first().waitFor();assert.equal(await p.locator(".mission-card").count(),18);
     await p.locator('a[href="#mission/notebook"]').click();await p.locator("#missionReveal").click();await p.locator("#missionDone").click();
     await p.goto(url+"#mission");await p.locator("#missionFilter").click();assert.equal(await p.locator(".mission-card").count(),17);
-    await p.goto(url+"#record");await p.locator(".learning-dashboard").waitFor();assert.ok((await p.locator(".learning-dashboard").innerText()).includes("ばめんクイズ 2 / 17"));
+    await p.goto(url+"#record");await p.locator(".learning-dashboard").waitFor();assert.ok((await p.locator(".learning-dashboard").innerText()).includes("ばめんクイズ 6 / 87"));
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"learning dashboard overflow "+width);
-    await p.reload();assert.ok((await p.locator(".learning-dashboard").innerText()).includes("ばめんクイズ 2 / 17"));
+    await p.reload();assert.ok((await p.locator(".learning-dashboard").innerText()).includes("ばめんクイズ 6 / 87"));
     console.log("PASS phases 57–60 reading, game, missions and records "+width);
    }finally{await context.close()}
   }
@@ -560,6 +565,219 @@ const learningSnapshot=page=>page.evaluate(()=>({
     await p.waitForFunction(()=>document.querySelector(".worksheet-qr img")?.naturalWidth>0);
     assert.deepEqual(await learningSnapshot(p),before,"print preview leaves storage untouched");
     console.log("PASS Phase 61–62 gallery, worksheet and records "+width);
+   }finally{await context.close()}
+  }
+
+  // Comparison games use matched generated pairs; existing photo browsing remains available.
+  const pairContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
+  try{
+   const p=await pairContext.newPage();p.on("pageerror",e=>errors.push(e.message));
+   for(const [theme,first,second] of [[1,"grapeSingle","grapes"],[2,"banana","bananaBunch"],[4,"shoes","shoe"],[5,"chopstick","chopsticks"]]){
+    await p.goto(url+"#compare-game/"+theme);const sel=id=>'.game-prompt .generated-art[src="./assets/illustrations/'+id+'.webp"]';
+    await p.locator(sel(first)).waitFor({state:"attached"});
+    await p.waitForFunction(id=>document.querySelector('.game-prompt .generated-art')?.naturalWidth===480&&document.querySelector('.game-prompt .generated-art')?.getAttribute("src").endsWith("/"+id+".webp"),first);
+    assert.equal(await p.locator(".game-prompt .scene-ref-img").count(),0);
+    const answer=await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,g=t.getGame().state;return g.options.indexOf(t.comparisons[g.theme].scenes[g.index].label)});
+    await p.locator('.game-choice[data-game-choice="'+answer+'"]').click();await p.locator("#gameNext").click();
+    await p.locator(sel(second)).waitFor({state:"attached"});
+    await p.waitForFunction(id=>document.querySelector('.game-prompt .generated-art')?.naturalWidth===480&&document.querySelector('.game-prompt .generated-art')?.getAttribute("src").endsWith("/"+id+".webp"),second);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    await p.goto(url+"#scene/"+theme);if(theme===5){await p.locator('.scene-focus-art .generated-art[src="./assets/illustrations/chopstick.webp"]').waitFor({state:"attached"});}else await p.locator(".scene-focus-art .scene-ref-img").waitFor({state:"attached"});
+   }
+   console.log("PASS four matched comparison illustration pairs and retained photo views");
+  }finally{await pairContext.close()}
+  // 67–68: grouped reading navigation and daily practice with no session replacement.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#reading");await p.locator(".lab-counter").first().waitFor();
+    assert.equal(await p.locator(".lab-counter").count(),8);assert.equal(await p.locator("[data-lab-group]").count(),3);
+    await p.locator('[data-lab-group="2"]').click();await p.locator('.lab-counter[data-lab-label="分"]').click();
+    await p.locator('.lab-number[data-lab-number="3"]').click();assert.equal(await p.locator(".lab-reading").innerText(),"さんぷん");
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"expanded reading overflow "+width);
+    await p.goto(url+"#reading/counter/"+encodeURIComponent("足")+"/3");await p.locator(".lab-alternate button").waitFor();
+    assert.equal(await p.locator(".lab-reading").innerText(),"さんそく");
+    await p.goto(url+"#home");await p.locator("#dailyStart").waitFor();
+    await p.evaluate(()=>localStorage.setItem("kazoekata-review-v1",JSON.stringify({version:1,pending:{1:["b0"],2:["r14","r15","r42","r43"],3:[]},latest:null})));
+    await p.reload();await p.locator(".daily-reading").click();await p.locator(".lab-reading").waitFor();assert.equal(await p.locator(".lab-reading").innerText(),"いっちゃく");
+    await p.goto(url+"#home");await p.locator("#dailyStart").click();await p.locator(".choice").first().waitFor();
+    assert.deepEqual(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.map(q=>q.id)),["r14","r15","r42"]);
+    await p.goto(url+"#home");await p.locator('.daily-action[href="#play"]').waitFor();assert.equal(await p.locator("#dailyStart").count(),0);
+    const active=await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2"));await p.reload();await p.locator('.daily-action[href="#play"]').click();await p.locator(".choice").first().waitFor();
+    assert.equal(await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2")),active);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"daily practice overflow "+width);
+    console.log("PASS Phase 67–68 reading and daily practice "+width);
+   }finally{await context.close()}
+  }
+  // Phase 69–70: derived collection and persisted opt-in presentation.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#home");await p.locator("#simpleToggle").waitFor();
+    await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,c=t.comparisons[1];localStorage.setItem("kazoekata-seen-v1",JSON.stringify(t.data.slice(0,10).map(d=>d.label)));localStorage.setItem("kazoekata-discovery-v1",JSON.stringify([c.name+"::"+c.scenes[0].scene+"::"+c.scenes[0].label]));localStorage.setItem("kazoekata-missions-v1",'["pencil"]');});
+    await p.reload();const baseline=await learningSnapshot(p);
+    await p.locator('.collection-link[href="#collection"]').click();await p.locator(".collection-page").waitFor();
+    assert.equal(await p.locator(".collection-item").count(),10);
+    assert.equal(await p.locator(".collection-badge.earned").count(),2);
+    await p.locator('[data-collection-tab="scenes"]').click();assert.equal(await p.locator(".collection-item").count(),1);
+    await p.locator('[data-collection-tab="game"]').click();assert.equal(await p.locator(".collection-item").count(),0);
+    await p.locator('[data-collection-tab="missions"]').click();assert.equal(await p.locator(".collection-item").count(),1);
+    assert.deepEqual(await learningSnapshot(p),baseline,"collection browsing is read-only");
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"collection overflow "+width);
+    await p.goto(url+"#home");await p.locator("#simpleToggle").click();await p.locator(".simple-home").waitFor();
+    assert.equal(await p.locator(".learning-guide").count(),0);
+    assert.ok(await p.locator(".simple-main").evaluate(n=>n.getBoundingClientRect().height>=64));
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"simple home overflow "+width);
+    await p.reload();await p.locator(".simple-home").waitFor();
+    await p.goto(url+"#quiz");await p.locator(".simple-quiz-start").first().waitFor();assert.equal(await p.locator(".simple-quiz-start").count(),3);
+    await p.locator('.simple-quiz-start[data-start="1"]').click();await p.locator(".quizbox.simple-quiz").waitFor();
+    const paused=await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2"));
+    assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.length),3);
+    await p.locator("#simpleToggle").click();await p.locator(".quizbox:not(.simple-quiz)").waitFor();
+    assert.equal(await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2")),paused);
+    await p.locator("#simpleToggle").click();await p.goto(url+"#home");await p.locator('.simple-main[href="#play"]').waitFor();
+    await p.goto(url+"#reading/counter/"+encodeURIComponent("本")+"/3");await p.locator(".simple-reading").waitFor();
+    assert.equal(await p.locator(".lab-reading").innerText(),"さんぼん");assert.equal(await p.locator(".lab-strip").count(),0);
+    await p.locator("#simpleToggle").click();await p.locator(".lab-strip").waitFor();
+    assert.equal(await p.evaluate(()=>localStorage.getItem("kazoekata-session-v2")),paused);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"simple reading overflow "+width);
+    console.log("PASS Phase 69–70 collection, simple mode and session retention "+width);
+   }finally{await context.close()}
+  }
+  // 71–75: free adult guide, both responsive and printable; no storage changes.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#about");await p.locator('a[href="#teacher-guide"]').click();
+    await p.locator(".teacher-sheet").first().waitFor();
+    const before=await learningSnapshot(p);
+    assert.equal(await p.locator(".teacher-sheet").count(),2);assert.equal(await p.locator(".teacher-step").count(),6);
+    assert.equal(await p.locator(".teacher-week a").count(),7);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"adult guide overflow "+width);
+    if(width===1440){await p.emulateMedia({media:"print"});assert.equal(await p.locator(".teacher-toolbar").isVisible(),false);const pdf=await p.pdf({path:path.join(target,"teacher-guide-preview.pdf"),preferCSSPageSize:true,printBackground:true});assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,2,"adult guide print page count");await p.emulateMedia({media:"screen"})}
+    assert.deepEqual(await learningSnapshot(p),before,"guide preview is read-only");
+    await p.locator('.teacher-actions a[href="#sample"]').click();await p.locator(".sample-sheet").first().waitFor();assert.equal(await p.locator(".sample-sheet").count(),3);
+    console.log("PASS Phase 72 adult guide and print "+width);
+   }finally{await context.close()}
+  }
+  // Phase 76–77: exact reading routes, ephemeral mini-practice, preserved normal quiz.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#home");await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]])});await p.locator(".choice").first().waitFor();
+    await p.goto(url+"#entry/"+encodeURIComponent("本"));await p.locator(".entry-reading-actions").waitFor();
+    const baseline=await learningSnapshot(p);
+    await p.locator('.entry-reading-actions a[href^="#reading/counter/"]').click();await p.locator(".lab-reading").waitFor();
+    await p.locator('.lab-number[data-lab-number="3"]').click();await p.locator(".lab-practice-link").click();await p.locator(".lab-practice").waitFor();
+    assert.equal(await p.locator(".practice-choice").count(),3);
+    for(let i=0;i<3;i++){
+     const q=await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,s=t.getLabPractice();return s.questions[s.index]});
+     const n=i===1?q.options.find(n=>n!==q.number):q.number;
+     await p.locator('[data-practice-answer="'+n+'"]').click();await p.locator(".practice-feedback").waitFor();
+     assert.equal(await p.locator(".practice-correct").count(),1);
+     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"mini-practice overflow "+width);
+     await p.locator("#practiceNext").click();
+    }
+    await p.locator(".practice-score").waitFor();assert.equal(await p.locator(".practice-score").innerText(),"2 / 3");
+    await p.locator('#practiceRestart').click();await p.locator(".practice-choice").first().waitFor();
+    await p.locator(".lab-practice .breadcrumb").click();await p.locator(".lab-reading").waitFor();
+    assert.equal(await p.locator(".lab-reading").innerText(),"さんぼん");
+    assert.deepEqual(await learningSnapshot(p),baseline,"mini-practice must preserve all saved and active learning");
+    console.log("PASS Phase 76–77 counter-specific mini-practice "+width);
+   }finally{await context.close()}
+  }
+  // 78–80: contextual sorting, listening with explicit text fallback and staged hints.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#classify");await p.locator(".classify-group").first().waitFor();const before=await learningSnapshot(p);
+    assert.equal(await p.locator(".classify-group").count(),4);assert.equal(await p.locator(".classify-example").count(),12);
+    await p.locator(".classify-start").click();await p.locator(".classify-choice").first().waitFor();
+    for(let i=0;i<4;i++){const q=await p.evaluate(()=>{const r=window.KAZOEKATA_TEST.getClassify();return r.questions[r.index]});await p.locator('[data-classify-answer="'+q.group+'"]').click();await p.locator(".classify-feedback").waitFor();await p.locator("#classifyNext").click()}
+    assert.equal(await p.locator(".classify-score").innerText(),"4 / 4");
+    await p.goto(url+"#reading-practice/"+encodeURIComponent("本")+"/3/listen");await p.locator("#practiceListen").waitFor();assert.equal(await p.locator(".practice-reading").count(),0);
+    await p.locator("#practiceShowText").click();await p.locator(".practice-reading").waitFor();
+    await p.locator("#practiceHint").click();assert.equal(await p.locator(".practice-eliminated:disabled").count(),1);
+    await p.locator("#practiceHint").click();assert.ok((await p.locator(".practice-hint").innerText()).includes("たしかめて"));
+    const q=await p.evaluate(()=>{const s=window.KAZOEKATA_TEST.getLabPractice();return s.questions[s.index]});
+    const removed=q.options.find(n=>n!==q.number),wrong=q.options.find(n=>n!==q.number&&n!==removed);
+    await p.locator('[data-practice-answer="'+wrong+'"]').click();await p.locator(".practice-correction").waitFor();
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"classify/listen overflow "+width);
+    await p.locator("#practiceNext").click();assert.equal(await p.locator(".practice-reading").count(),0);assert.equal(await p.locator(".practice-eliminated").count(),0);
+    await p.locator(".practice-mode-link").click();await p.locator(".practice-reading").waitFor();
+    assert.deepEqual(await learningSnapshot(p),before,"new learning modes are read-only");
+    console.log("PASS Phase 78–80 classification, listening and hints "+width);
+   }finally{await context.close()}
+  }
+  // Phase 81–82: media and independent display preferences.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#object/"+encodeURIComponent("バナナ"));await p.locator(".object-media-switch").waitFor();
+    await p.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.parentElement.classList.contains("photo-loaded"));
+    const baseline=await learningSnapshot(p);
+    await p.locator('[data-object-medium="art"]').click();await p.locator(".object-thumb-illustration").waitFor();
+    assert.equal(await p.locator(".object-page .object-photo").count(),0);await p.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/banana.webp"]')?.naturalWidth===480);
+    await p.locator('[data-object-medium="photo"]').click();await p.locator(".object-page .object-photo").waitFor();
+    assert.deepEqual(await learningSnapshot(p),baseline,"media switch is read-only");
+    await p.route("**/assets/example-photos/*.webp",route=>route.abort());
+    await p.goto(url+"#object/"+encodeURIComponent("魚"));await p.locator(".object-photo-alternate").waitFor();
+    await p.waitForFunction(()=>document.querySelector('.object-page .object-photo-alternate .generated-art')?.naturalWidth===480);
+    assert.ok(await p.locator(".object-photo-alternate").isVisible());
+    await p.goto(url+"#access");await p.locator('[data-access-option="large"]').click();
+    await p.locator('[data-access-option="contrast"]').click();await p.locator('[data-access-option="motion"]').click();
+    assert.equal(await p.evaluate(()=>getComputedStyle(document.documentElement).fontSize),"18px");
+    assert.equal(await p.evaluate(()=>document.documentElement.getAttribute("data-access-contrast")),"true");
+    await p.reload();await p.locator('[data-access-option="large"][aria-pressed="true"]').waitFor();
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"settings overflow "+width);
+    await p.goto(url+"#reading-practice/"+encodeURIComponent("本")+"/3/listen");await p.locator(".speech-stop").waitFor();await p.locator(".speech-stop").click();
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"large text listening overflow "+width);
+    await p.goto(url+"#home");await p.locator(".access-link").first().waitFor();await p.locator("#skipToContent").focus();await p.keyboard.press("Enter");
+    assert.equal(await p.evaluate(()=>document.activeElement.id),"app","keyboard skip focuses content");
+    await p.goto(url+"#access");await p.locator("#resetAccess").click();
+    assert.equal(await p.evaluate(()=>getComputedStyle(document.documentElement).fontSize),"16px");
+    const after=await learningSnapshot(p);delete after.storage["kazoekata-access-v1"];assert.deepEqual(after,baseline,"settings change only display preference");
+    console.log("PASS Phase 81–82 media and accessibility "+width);
+   }finally{await context.close()}
+  }
+
+  // Phase 83: from a guided course to practice and back; do not overwrite an existing quiz.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#home");await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]])});await p.locator(".choice").first().waitFor();
+    await p.goto(url+"#home");const before=await learningSnapshot(p);await p.locator(".course-entry").click();await p.locator(".course-card").first().waitFor();
+    assert.equal(await p.locator(".course-card").count(),24);
+    await p.locator('.course-card[href="#course/'+encodeURIComponent("本")+'"]').click();await p.locator(".course-step").first().waitFor();
+    assert.equal(await p.locator(".course-step").count(),3);assert.equal(await p.locator(".course-reading").count(),3);
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"course overflow "+width);
+    await p.locator(".course-practices .primary").click();await p.locator(".practice-choice").first().waitFor();
+    for(let i=0;i<3;i++){const n=await p.evaluate(()=>{const r=window.KAZOEKATA_TEST.getLabPractice();return r.questions[r.index].number});await p.locator('[data-practice-answer="'+n+'"]').click();await p.locator("#practiceNext").click()}
+    await p.locator(".practice-actions a").click();await p.locator(".course-step").first().waitFor();
+    await p.locator(".course-practices .minor").click();await p.locator("#practiceListen").waitFor();await p.locator(".lab-practice .breadcrumb").click();await p.locator(".course-step").first().waitFor();
+    assert.deepEqual(await learningSnapshot(p),before,"guided course must not overwrite learning");
+    console.log("PASS Phase 83 guided course "+width);
+   }finally{await context.close()}
+  }
+
+  // Phase 84: mixed scene comparison, corrective panel and exact missed-only retry.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#home");await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]])});await p.locator(".choice").first().waitFor();
+    await p.goto(url+"#compare");const before=await learningSnapshot(p);await p.locator(".drill-entry").click();await p.locator(".drill-start").click();
+    for(let i=0;i<6;i++){const choice=await p.evaluate(i=>{const t=window.KAZOEKATA_TEST,g=t.getDrill(),q=g.questions[g.index],a=t.gameAccepted(q.theme,q.index);return q.options.findIndex(x=>i===1?!a.includes(x):a.includes(x))},i);await p.locator('[data-drill-choice="'+choice+'"]').click();await p.locator(".drill-feedback").waitFor();assert.ok(await p.locator(".drill-context").count()>=2);assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"drill overflow "+width);await p.locator("#drillNext").click()}
+    assert.ok((await p.locator(".drill-score").innerText()).includes("5 / 6"));await p.locator("#drillRetry").click();
+    const choice=await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,q=t.getDrill().questions[0];return q.options.findIndex(x=>t.gameAccepted(q.theme,q.index).includes(x))});await p.locator('[data-drill-choice="'+choice+'"]').click();await p.locator("#drillNext").click();assert.ok((await p.locator(".drill-score").innerText()).includes("1 / 1"));assert.deepEqual(await learningSnapshot(p),before,"comparison drill preserves records");
+    console.log("PASS Phase 84 mixed comparison and retry "+width);
    }finally{await context.close()}
   }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});

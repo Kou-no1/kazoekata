@@ -17,7 +17,7 @@ const before = Object.fromEntries(sourcePaths.map(file => [file, sha256(read(fil
 const buildResult = JSON.parse(run([]));
 assert.equal(buildResult.status, "built");
 const manifest = JSON.parse(fs.readFileSync(path.join(output, "production-manifest.json"), "utf8"));
-assert.match(manifest.version, /^2\.7\.0-prod1-[a-f0-9]{12}$/);
+assert.match(manifest.version, /^3\.0\.0-rc6-prod1-[a-f0-9]{12}$/);
 assert.match(manifest.sourceSha, /^[a-f0-9]{64}$/);
 const catalog = JSON.parse(read("assets/example-photos/catalog.json")).items;
 const registered = catalog.filter(item => item.status === "registered");
