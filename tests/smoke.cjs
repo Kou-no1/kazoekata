@@ -939,5 +939,39 @@ function runPhase84(make,check){
  check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"84 drill preserves learning and interrupted quiz");
 }
 
+
+function runPhase85(make,check){
+ const store=new Map([["kazoekata-record-v1",JSON.stringify([{level:1,total:3,score:2,date:"2026-12-12T02:00:00.000Z",retry:false}])],["unrelated","keep"]]);
+ const r=make(store),t=r.w.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]]);r.go("#play");
+ const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
+ r.go("#quiz");check(r.app.innerHTML.includes('href="#photo-practice"'),"85 quiz entry");
+ r.go("#photo-practice");check((r.app.innerHTML.match(/class="photo-practice-card"/g)||[]).length===2,"85 two modes");
+ const allIds=[];
+ for(const [group,g] of Object.entries(t.photoPracticeGroups)){
+  check(g.ids.length===12,"85 twelve questions "+group);
+  for(const id of g.ids){allIds.push(id);const ref=t.practicePhoto(id),q=t.pools.flat().find(x=>x?.id===id);check(ref?.p.kind==="photo"&&ref.p.visualReview==="passed"&&ref.p.verification==="commons-api-and-reviewed-source"&&(!ref.p.additionalRightsReview||ref.p.additionalRightsReview.status==="passed")&&t.objects.get(ref.name).includes(q.correct),"85 reviewed photo mapping "+id)}
+  for(let n=0;n<5;n++){const qs=t.photoPracticeItems(group);check(qs.length===5&&new Set(qs.map(x=>x.id)).size===5&&qs.every(x=>g.ids.includes(x.id)),"85 sampled questions "+group)}
+  r.go("#photo-practice/"+group);r.click({id:"photoPracticeNext",dataset:{}});check(t.getPhotoPractice().index===0,"85 no skip");
+  r.click({dataset:{photoPracticeChoice:"999"}});check(t.getPhotoPractice().chosen===null,"85 invalid choice");
+  const misses=[];
+  for(let i=0;i<5;i++){const p=t.getPhotoPractice(),item=p.questions[i],q=t.pools[item.level].find(x=>x.id===item.id),wrong=i===1||i===3,choice=item.choices.findIndex(a=>wrong?a!==q.correct:a===q.correct);
+   check(r.app.innerHTML.includes("data-quiz-ref")&&r.app.innerHTML.includes('data-stop-speech="true"'),"85 photo and audio controls "+item.id);
+   if(wrong)misses.push(item.id);
+   r.click({dataset:{photoPracticeChoice:String(choice)}});check(r.app.innerHTML.includes("photo-practice-feedback")&&r.app.innerHTML.includes("quiz-answer-reading"),"85 corrective explanation "+item.id);
+   const score=t.getPhotoPractice().score;r.click({dataset:{photoPracticeChoice:String(item.choices.indexOf(q.correct))}});check(t.getPhotoPractice().score===score,"85 duplicate answer ignored");
+   r.click({id:"photoPracticeNext",dataset:{}});
+  }
+  check(t.getPhotoPractice().score===3&&JSON.stringify(t.getPhotoPractice().misses)===JSON.stringify(misses),"85 exact misses");
+  r.click({id:"photoPracticeRetry",dataset:{}});check(t.getPhotoPractice().retry&&t.getPhotoPractice().questions.length===2&&t.getPhotoPractice().questions.every(x=>misses.includes(x.id)),"85 exact retry");
+  r.go("#photo-practice");check(!t.getPhotoPractice(),"85 clear ephemeral state");
+ }
+ check(new Set(allIds).size===24,"85 twenty-four unique prompts");
+ check(!t.practicePhoto("b10")&&!t.practicePhoto("a19"),"85 withheld or nonallowlisted examples excluded");
+ const blocked=t.practicePhoto("b0");blocked.p.additionalRightsReview={status:"pending"};check(!t.practicePhoto("b0")&&!t.photoPracticeItems("everyday",["b0"]).length,"85 blocked on rights change");delete blocked.p.additionalRightsReview;
+ r.go("#photo-practice/constructor");check(!t.getPhotoPractice()&&r.app.innerHTML.includes("みつからない"),"85 bad route");
+ r.go("#photo-practice/life/extra");check(!t.getPhotoPractice(),"85 extra route");
+ check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"85 preserves existing learning data");
+}
+
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);runPhase83(make,check);runPhase84(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);runPhase83(make,check);runPhase84(make,check);runPhase85(make,check);console.log(count+" regression checks passed");

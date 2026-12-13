@@ -505,3 +505,17 @@ html[data-access-contrast=true] .course-card,html[data-access-contrast=true] .co
 .drill-finish{padding:16px;border:1px solid var(--rule);border-radius:12px;background:var(--white)}.drill-finish li{margin:10px 0}.drill-finish li a{display:block;text-decoration:underline}.drill-actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.drill-actions>*{min-height:48px;white-space:normal}
 html[data-access-contrast=true] .drill-theme,html[data-access-contrast=true] .drill-context{border:2px solid currentColor}
 @media(max-width:480px){.drill-themes{grid-template-columns:1fr 1fr;gap:6px}.drill-theme{padding:8px}.drill-contrast{grid-template-columns:repeat(2,minmax(0,1fr))}.drill-entry{margin-left:0}.drill-actions>*{width:100%}}
+
+/* Phase 85: photo-led practice with stable text fallback and big controls. */
+.photo-practice{max-width:760px;margin:auto;overflow-wrap:anywhere}
+.photo-practice-entry{display:flex;justify-content:center;min-height:52px;white-space:normal;margin:12px 0}
+.photo-practice-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.photo-practice-card{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:center;text-align:center;background:var(--white);border:1px solid var(--rule);border-radius:14px;padding:12px;min-width:0}
+.photo-practice-card .object-thumb{width:100%;height:100px;min-width:0}.photo-practice-card strong,.photo-practice-card small{grid-column:1/-1;white-space:normal}
+.photo-practice-card strong{font-size:1.2rem}.photo-practice-prompt{background:var(--white);border:1px solid var(--rule);border-radius:14px;padding:12px;text-align:center}
+.photo-practice-prompt .quick,.photo-practice-feedback .quick{justify-content:center;flex-wrap:wrap}.photo-practice-prompt button,.photo-practice-feedback button{min-height:48px;white-space:normal}
+.photo-practice-choices{margin:14px 0}.photo-practice-choice{min-height:60px;overflow-wrap:anywhere}
+.photo-practice-next{width:100%;min-height:52px}.photo-practice-finish{background:var(--white);border:1px solid var(--rule);border-radius:12px;padding:16px;text-align:center}
+.photo-practice-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.photo-practice-actions>*{min-height:48px;white-space:normal}
+html[data-access-contrast=true] .photo-practice-card,html[data-access-contrast=true] .photo-practice-prompt{border:2px solid currentColor}
+@media(max-width:480px){.photo-practice-menu{grid-template-columns:1fr}.photo-practice-actions>*{width:100%}}

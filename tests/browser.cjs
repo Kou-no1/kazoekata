@@ -780,6 +780,22 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS Phase 84 mixed comparison and retry "+width);
    }finally{await context.close()}
   }
+
+  // Phase 85: approved photo practice, fallback and unchanged learning storage.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#home");await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]])});await p.locator(".choice").first().waitFor();
+    await p.goto(url+"#quiz");const before=await learningSnapshot(p);await p.locator(".photo-practice-entry").click();assert.equal(await p.locator(".photo-practice-card").count(),2);
+    await p.locator('.photo-practice-card[href="#photo-practice/everyday"]').click();await p.locator(".quiz-ref-img").waitFor({state:"attached"});await p.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.naturalWidth>0);
+    for(let i=0;i<5;i++){const choice=await p.evaluate(i=>{const t=window.KAZOEKATA_TEST,r=t.getPhotoPractice(),item=r.questions[r.index],q=t.pools[item.level].find(x=>x.id===item.id);return item.choices.findIndex(a=>i===1?a!==q.correct:a===q.correct)},i);await p.locator('[data-photo-practice-choice="'+choice+'"]').click();await p.locator(".photo-practice-feedback").waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"photo practice overflow "+width);await p.locator("#photoPracticeNext").click()}
+    assert.equal(await p.locator(".practice-score").innerText(),"4 / 5");await p.locator("#photoPracticeRetry").click();assert.ok((await p.locator(".game-progress").innerText()).includes("1 / 1"));
+    await p.route("**/assets/example-photos/*.webp",route=>route.abort());await p.goto(url+"#photo-practice/life");await p.locator(".photo-practice-choice").first().waitFor();assert.ok(await p.locator(".photo-practice-prompt .question").isVisible());
+    assert.deepEqual(await learningSnapshot(p),before,"photo practice preserves records");
+    console.log("PASS Phase 85 photo practice "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
