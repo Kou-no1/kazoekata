@@ -533,3 +533,16 @@ html[data-access-contrast=true] .photo-practice-card,html[data-access-contrast=t
 html[data-access-contrast=true] .speech-status,html[data-access-contrast=true] .learner-step{border:2px solid currentColor}
 @media(max-width:480px){.learner-audio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.learner-audio .learner-say{grid-column:1/-1}.learner-audio button{width:100%;min-width:0}.quizbox .quizactions{flex-wrap:wrap}.quizbox #next{width:100%;order:-1}}
 @media print{.speech-status{display:none!important}}
+
+/* Phase 87: visual-first dictionary with explicit media labels and pagination. */
+.atlas-page{max-width:960px;margin:auto;overflow-wrap:anywhere}
+.atlas-entry,.atlas-more{display:flex;justify-content:center;min-height:52px;white-space:normal;margin:10px 0}
+.atlas-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0}
+.atlas-tab{display:flex;flex-direction:column;justify-content:center;gap:4px;min-width:0;min-height:72px;white-space:normal;text-align:center;overflow-wrap:anywhere}
+.atlas-tab small{font-size:.8rem;font-weight:500}.atlas-tab[aria-current=page]{border:2px solid var(--ink);background:var(--blue)}
+.atlas-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(154px,1fr));gap:10px;margin:12px 0}
+.atlas-card{display:flex;flex-direction:column;gap:6px;align-items:center;text-align:center;padding:10px;min-width:0;min-height:150px;border:1px solid var(--rule);border-radius:12px;background:var(--white);overflow-wrap:anywhere}
+.atlas-card .object-thumb,.atlas-card .object-thumb-large{width:100%;height:clamp(105px,16vw,160px);min-width:0;flex:none}
+.atlas-card .object-thumb img{object-fit:contain}.atlas-card .object-card-counters{justify-content:center;flex-wrap:wrap}.atlas-card strong{font-size:1.05rem}.atlas-card small{color:var(--muted)}
+html[data-access-contrast=true] .atlas-card,html[data-access-contrast=true] .atlas-tab{border:2px solid currentColor}
+@media(max-width:600px){.atlas-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.atlas-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.atlas-card{padding:7px}}

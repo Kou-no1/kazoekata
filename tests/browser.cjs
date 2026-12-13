@@ -816,6 +816,20 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS Phase 86 inline audio, stale events and focus "+width);
    }finally{await context.close()}
   }
+
+  // Phase 87: exact media views and large visual cards.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#book");const before=await learningSnapshot(p);await p.locator(".atlas-entry").click();assert.equal(await p.locator(".atlas-card").count(),24);
+    await p.locator("#atlasMore").click();assert.equal(await p.locator(".atlas-card").count(),48);
+    for(const kind of ["art","scene","diagram","text"]){await p.locator('.atlas-tab[href="#visual-book/'+kind+'"]').click();await p.locator(".atlas-card").first().waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"atlas overflow "+kind+" "+width)}
+    await p.locator('.atlas-tab[href="#visual-book/art"]').click();assert.equal(await p.locator(".atlas-card").count(),15);await p.locator('.atlas-card[data-atlas-name="水"]').click();await p.locator('[data-object-medium="art"]').click();await p.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/cup.webp"]')?.naturalWidth===480);
+    assert.deepEqual(await learningSnapshot(p),before,"atlas does not overwrite existing learning");
+    console.log("PASS Phase 87 visual atlas "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
