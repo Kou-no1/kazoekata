@@ -1026,5 +1026,31 @@ function runPhase87(make,check){
  check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"87 atlas preserves previous learning");
 }
 
+
+function runPhase88(make,check){
+ const store=new Map([["unrelated","keep"]]),r=make(store),t=r.w.KAZOEKATA_TEST;
+ t.start(1,t.pools[1].slice(0,3));r.go("#play");const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
+ r.go("#sample");check(r.app.innerHTML.includes('href="#course-sheet"'),"88 sample link");
+ r.go("#teacher-guide");check(r.app.innerHTML.includes('href="#course-sheet"'),"88 teacher link");
+ r.go("#course-sheet");check((r.app.innerHTML.match(/course-card course-sheet-card/g)||[]).length===24,"88 twenty-four printable courses");
+ for(const label of t.labLabels){
+  const enc=encodeURIComponent(label),route="#course-sheet/"+enc,rows=t.courseSheetRows(label);
+  check(rows.length===6&&new Set(rows.map(x=>x.n)).size===6,"88 six distinct reading tasks "+label);
+  for(const row of rows)check(row.n>=1&&row.n<=10&&row.readings.join("/")===t.by[label].readings[row.n-1].split("/").map(x=>x.trim()).filter(Boolean).join("/"),"88 existing answer bank "+label+row.n);
+  r.go("#course/"+enc);check(r.app.innerHTML.includes('href="'+route+'"'),"88 link from exact course "+label);
+  r.go(route);check((r.app.innerHTML.match(/class="course-sheet-problem"/g)||[]).length===6&&(r.app.innerHTML.match(/class="course-sheet-answer"/g)||[]).length===6,"88 two-page preview "+label);
+  check(r.app.innerHTML.includes('href="#course/'+enc+'"')&&r.app.innerHTML.includes('href="#reading-practice/'+enc+'/1/course"'),"88 return and practice "+label);
+  r.click({id:"courseSheetAnswers",dataset:{}});check(!t.getCourseSheet().answers&&!r.app.innerHTML.includes('class="sample-sheet course-sheet course-sheet-answers"')&&r.app.innerHTML.includes("1 / 1"),"88 pupil-only copy "+label);
+  r.click({id:"courseSheetMono",dataset:{}});check(t.getCourseSheet().mono&&r.app.innerHTML.includes("course-sheet-mono"),"88 monochrome "+label);
+  r.click({id:"courseSheetAnswers",dataset:{}});check(t.getCourseSheet().answers&&r.app.innerHTML.includes("2 / 2"),"88 restore answer sheet "+label);
+ }
+ check(t.courseSheetRows("つ").some(x=>x.n===10&&x.written==="10"),"88 ten special notation");
+ check(t.courseSheetRows("人").some(x=>x.n===1&&x.readings.includes("ひとり")),"88 irregular reading");
+ r.go("#course-sheet/unknown");check(r.app.innerHTML.includes("みつからない")&&!t.courseSheetRows("unknown").length,"88 invalid label");
+ r.go("#course-sheet/本/extra");check(r.app.innerHTML.includes("みつからない"),"88 extra route");
+ r.go("#home");check(!t.getCourseSheet().mono&&t.getCourseSheet().answers,"88 options reset");
+ check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"88 preview is read-only");
+}
+
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);runPhase83(make,check);runPhase84(make,check);runPhase85(make,check);runPhase86(make,check);runPhase87(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);runPhase83(make,check);runPhase84(make,check);runPhase85(make,check);runPhase86(make,check);runPhase87(make,check);runPhase88(make,check);console.log(count+" regression checks passed");

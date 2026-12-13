@@ -546,3 +546,30 @@ html[data-access-contrast=true] .speech-status,html[data-access-contrast=true] .
 .atlas-card .object-thumb img{object-fit:contain}.atlas-card .object-card-counters{justify-content:center;flex-wrap:wrap}.atlas-card strong{font-size:1.05rem}.atlas-card small{color:var(--muted)}
 html[data-access-contrast=true] .atlas-card,html[data-access-contrast=true] .atlas-tab{border:2px solid currentColor}
 @media(max-width:600px){.atlas-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.atlas-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.atlas-card{padding:7px}}
+
+/* Phase 88: A4 reading and transfer sheets; separate teacher answers from pupil copies. */
+.course-print-link,.course-sheet-entry{display:flex;min-height:48px;justify-content:center;white-space:normal;margin:12px 0}
+.course-print-link a{min-height:52px;white-space:normal}
+.course-sheet-card{justify-content:center;min-height:110px}
+.course-sheet-controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.course-sheet-controls>*{min-height:48px;white-space:normal}
+.course-sheet-controls [aria-pressed=true]{background:var(--blue);border:2px solid var(--ink)}
+.course-sheet h3{font-size:1.1rem;margin:10px 0}.course-sheet-reading-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.course-sheet-problem,.course-sheet-answer{display:grid;gap:7px;align-content:start;padding:10px;border:1px solid var(--rule);border-radius:8px;min-width:0;overflow-wrap:anywhere}
+.course-sheet-problem{grid-template-columns:28px minmax(0,1fr);align-items:center}.course-sheet-number{display:grid;place-items:center;border:1px solid currentColor;border-radius:50%;height:28px;font-weight:800}
+.course-sheet-problem strong,.course-sheet-answer strong{font-size:1.25rem}
+.course-sheet-write{grid-column:1/-1;min-height:42px;border-bottom:1px solid currentColor}
+.course-sheet-answer p{margin:0;font-size:1.1rem}
+.course-sheet-transfer,.course-sheet-teacher{border:1px solid var(--rule);border-radius:8px;padding:10px;margin-top:14px}
+.course-sheet-find{min-height:50px;border-bottom:1px solid currentColor;padding:5px 0;margin-top:7px}
+.course-sheet-mono .course-sheet{color:#111;background:#fff;filter:grayscale(1)}
+@media(max-width:480px){.course-sheet-controls>*{width:100%}.course-sheet-reading-grid{gap:6px}.course-sheet-problem,.course-sheet-answer{padding:7px}.course-sheet-problem{grid-template-columns:24px minmax(0,1fr)}.course-sheet-number{height:24px}}
+@media print{
+ .course-sheet-print .course-sheet{min-height:0!important;font-size:11pt;line-height:1.45;color:#111;background:#fff}
+ .course-sheet header{margin-bottom:4mm;padding-bottom:2mm}.course-sheet h2{font-size:18pt}.course-sheet h3{font-size:12pt;margin:3mm 0}.course-sheet p{font-size:11pt;line-height:1.4;margin:1.5mm 0}
+ .course-sheet-reading-grid{gap:3mm;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .course-sheet-problem,.course-sheet-answer{padding:3mm;border:1px solid #777;break-inside:avoid;gap:2mm}
+ .course-sheet-problem strong,.course-sheet-answer strong{font-size:15pt}.course-sheet-number{height:7mm;width:7mm}.course-sheet-write{min-height:10mm}
+ .course-sheet-transfer,.course-sheet-teacher{margin-top:4mm;padding:3mm;border-color:#777;break-inside:avoid}
+ .course-sheet-find{min-height:13mm;margin-top:2mm}.course-sheet .sample-tip{margin-top:4mm;padding-top:2mm;font-size:10pt}
+ .course-sheet-mono .course-sheet{filter:none}
+}

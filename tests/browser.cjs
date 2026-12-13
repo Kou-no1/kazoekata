@@ -830,6 +830,26 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS Phase 87 visual atlas "+width);
    }finally{await context.close()}
   }
+
+  // Phase 88: print previews and actual browser PDF page counts.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
+    await p.goto(url+"#course/"+encodeURIComponent("本"));const before=await learningSnapshot(p);
+    await p.locator(".course-print-link a").click();await p.locator(".course-sheet-question").waitFor();
+    assert.equal(await p.locator(".course-sheet-problem").count(),6);assert.equal(await p.locator(".course-sheet-answer").count(),6);
+    for(const label of ["本","つ","人","分"]){
+     await p.goto(url+"#course-sheet/"+encodeURIComponent(label));await p.locator(".course-sheet-question").waitFor();
+     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"course sheet overflow "+width+" "+label);
+     if(width===1440){await p.emulateMedia({media:"print"});assert.equal(await p.locator(".course-sheet-toolbar").isVisible(),false);const pdf=await p.pdf({preferCSSPageSize:true,printBackground:true});assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,2,"course sheet two-page "+label);await p.emulateMedia({media:"screen"})}
+     await p.locator("#courseSheetAnswers").click();await p.locator("#courseSheetMono").click();assert.equal(await p.locator(".course-sheet").count(),1);
+     if(width===1440){await p.emulateMedia({media:"print"});const pdf=await p.pdf({preferCSSPageSize:true,printBackground:true});assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,"course sheet one-page mono "+label);await p.emulateMedia({media:"screen"})}
+    }
+    assert.deepEqual(await learningSnapshot(p),before,"course print does not alter learning");
+    console.log("PASS Phase 88 course worksheets and printing "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
