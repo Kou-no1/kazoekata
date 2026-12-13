@@ -973,5 +973,36 @@ function runPhase85(make,check){
  check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"85 preserves existing learning data");
 }
 
+
+function runPhase86(make,check){
+ const store=new Map([["unrelated","keep"]]),r=make(store),t=r.w.KAZOEKATA_TEST;
+ const say=(str,slow=false)=>r.click({dataset:{say:str,slow:String(slow)}});
+ const stop=()=>r.click({dataset:{stopSpeech:"true"}});
+ t.start(1,t.pools[1].slice(0,3));r.go("#play");const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
+ check(r.app.innerHTML.includes('id="speechStatus"')&&r.app.innerHTML.includes("もんだいを きく")&&r.app.innerHTML.includes("ゆっくり きく")&&r.app.innerHTML.includes("こたえを えらぼう"),"86 standard quiz scaffold");
+ say("えんぴつ");check(t.getSpeechStatus().includes("おとを だせない"),"86 unavailable speech nonblocking");
+ let utterances=[],cancels=0;
+ r.w.SpeechSynthesisUtterance=function(str){this.text=str};
+ r.w.speechSynthesis={cancel(){cancels++},getVoices(){return [{lang:"en-US"},{lang:"ja-JP"}]},speak(u){utterances.push(u)}};
+ say("えんぴつ");let u=utterances.at(-1);check(u.lang==="ja-JP"&&u.rate===.85&&u.voice.lang==="ja-JP","86 standard Japanese voice");
+ u.onstart();check(t.getSpeechStatus().includes("よみあげ中"),"86 started");
+ say("えんぴつ",true);const slow=utterances.at(-1);check(slow.rate===.65&&cancels>0,"86 slow replaces previous");
+ u.onerror({error:"network"});check(t.getSpeechStatus().includes("じゅんび"),"86 stale error ignored");
+ slow.onstart();slow.onend();check(t.getSpeechStatus().includes("よみおわった"),"86 finished");
+ say("えんぴつ");u=utterances.at(-1);u.onerror({error:"voice-unavailable"});check(t.getSpeechStatus().includes("おとを だせない"),"86 asynchronous error inline");
+ say("えんぴつ");u=utterances.at(-1);stop();u.onend();check(t.getSpeechStatus()==="とめたよ。","86 stop invalidates events");
+ say("えんぴつ");u=utterances.at(-1);r.go("#quiz");u.onerror({error:"network"});check(t.getSpeechStatus()==="","86 route cancels audio");
+ r.go("#reading-practice/"+encodeURIComponent("本")+"/3/listen");r.click({id:"practiceListenSlow",dataset:{}});u=utterances.at(-1);check(u.rate===.65&&!t.getLabPractice().showText,"86 listening begins hidden");
+ u.onerror({error:"audio-busy"});check(t.getLabPractice().audioError&&t.getLabPractice().showText&&r.app.innerHTML.includes('class="practice-reading"')&&t.getSpeechStatus().includes("おとを だせない"),"86 async listening fallback reveals text");
+ r.go("#reading");u.onstart();check(t.getSpeechStatus()==="","86 stale listening event ignored");
+ r.go("#photo-practice/everyday");check(r.app.innerHTML.includes("もんだいを きく")&&r.app.innerHTML.includes("こたえを えらぼう"),"86 photo scaffold");
+ r.go("#compare-drill/play");check(r.app.innerHTML.includes("もんだいを きく")&&r.app.innerHTML.includes("こたえを えらぼう"),"86 comparison scaffold");
+ r.go("#play");check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"86 audio and practice preserve existing learning");
+ const q=t.getSession().questions[0];say("えんぴつ");u=utterances.at(-1);r.click({dataset:{answer:String(q.choices.indexOf(q.correct))}});u.onend();
+ check(t.getSpeechStatus()===""&&r.app.innerHTML.includes("こたえを たしかめよう")&&r.app.innerHTML.includes("こたえを きく"),"86 answer cancels prompt and changes instruction");
+ r.click({id:"next",dataset:{}});check(t.getSession().index===1&&r.app.innerHTML.includes('id="question" tabindex="-1"'),"86 next question focus target");
+ t.start(2,[t.pools[2].find(q=>q.view==="reading")]);r.go("#play");check(!r.app.innerHTML.includes("もんだいを きく")&&!r.app.innerHTML.includes("こたえを きく"),"86 no answer audio before reading question response");
+}
+
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);runPhase83(make,check);runPhase84(make,check);runPhase85(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);runPhase83(make,check);runPhase84(make,check);runPhase85(make,check);runPhase86(make,check);console.log(count+" regression checks passed");

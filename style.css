@@ -519,3 +519,17 @@ html[data-access-contrast=true] .drill-theme,html[data-access-contrast=true] .dr
 .photo-practice-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.photo-practice-actions>*{min-height:48px;white-space:normal}
 html[data-access-contrast=true] .photo-practice-card,html[data-access-contrast=true] .photo-practice-prompt{border:2px solid currentColor}
 @media(max-width:480px){.photo-practice-menu{grid-template-columns:1fr}.photo-practice-actions>*{width:100%}}
+
+/* Phase 86: consistent learner controls, inline audio status and explicit next action. */
+.speech-status{position:sticky;top:0;z-index:4;margin:0 0 10px;padding:8px 12px;background:var(--white);color:var(--ink);border:1px solid var(--rule);border-radius:8px;line-height:1.5;font-size:.9rem;overflow-wrap:anywhere}
+.speech-status:empty{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;padding:0;border:0}
+.learner-audio{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:8px 0 12px}
+.learner-audio button{min-height:48px;white-space:normal;overflow-wrap:anywhere}
+.learner-audio .learner-say{font-weight:800;border-color:var(--ink)}
+.learner-step{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:10px;padding:8px 10px;margin:12px 0;font-weight:800;line-height:1.4}
+.learner-step b{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;border:1px solid currentColor;background:var(--white)}
+.quizbox #question:focus-visible,.photo-practice #photoPracticeQuestion:focus-visible,.compare-drill #drillQuestion:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.simple-quiz .learner-audio button{min-height:52px}
+html[data-access-contrast=true] .speech-status,html[data-access-contrast=true] .learner-step{border:2px solid currentColor}
+@media(max-width:480px){.learner-audio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.learner-audio .learner-say{grid-column:1/-1}.learner-audio button{width:100%;min-width:0}.quizbox .quizactions{flex-wrap:wrap}.quizbox #next{width:100%;order:-1}}
+@media print{.speech-status{display:none!important}}

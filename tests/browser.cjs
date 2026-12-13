@@ -796,6 +796,26 @@ const learningSnapshot=page=>page.evaluate(()=>({
     console.log("PASS Phase 85 photo practice "+width);
    }finally{await context.close()}
   }
+
+  // Phase 86: deterministic speech stub, nonblocking fallback and focus at the next question.
+  for(const width of [320,1440]){
+   const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
+   try{
+    await context.addInitScript(()=>{window.__audio=[];window.__cancel=0;Object.defineProperty(window,"SpeechSynthesisUtterance",{configurable:true,value:function(text){this.text=text}});Object.defineProperty(window,"speechSynthesis",{configurable:true,value:{cancel(){window.__cancel++},getVoices(){return [{lang:"ja-JP"}]},speak(u){window.__audio.push(u)}}})});
+    const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));p.on("dialog",async d=>{errors.push("unexpected audio dialog");await d.dismiss()});
+    await p.goto(url+"#home");await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,t.pools[1].slice(0,3))});await p.locator(".learner-audio .learner-say").click();
+    assert.ok((await p.locator("#speechStatus").innerText()).includes("じゅんび"));await p.evaluate(()=>window.__audio.at(-1).onstart());assert.ok((await p.locator("#speechStatus").innerText()).includes("よみあげ中"));
+    await p.locator(".learner-audio .lab-slow").click();assert.equal(await p.evaluate(()=>window.__audio.at(-1).rate),.65);
+    await p.evaluate(()=>window.__audio.at(-2).onerror({error:"network"}));assert.ok((await p.locator("#speechStatus").innerText()).includes("じゅんび"));
+    await p.locator(".learner-audio .speech-stop").click();assert.equal(await p.locator("#speechStatus").innerText(),"とめたよ。");
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"audio controls overflow "+width);
+    await p.locator(".choice").first().click();assert.ok((await p.locator(".learner-step").innerText()).includes("たしかめよう"));await p.locator("#next").click();assert.equal(await p.evaluate(()=>document.activeElement.id),"question");
+    const before=await learningSnapshot(p);await p.goto(url+"#reading-practice/"+encodeURIComponent("本")+"/3/listen");await p.locator("#practiceListen").click();
+    await p.evaluate(()=>window.__audio.at(-1).onerror({error:"voice-unavailable"}));await p.locator(".practice-reading").waitFor();assert.ok((await p.locator("#speechStatus").innerText()).includes("おとを だせない"));
+    assert.deepEqual(await learningSnapshot(p),before,"speech failures do not overwrite learning");
+    console.log("PASS Phase 86 inline audio, stale events and focus "+width);
+   }finally{await context.close()}
+  }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
   await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
