@@ -39,6 +39,11 @@ for(const a of entries){
  assert.equal(g.contentReview,"passed","review content "+id);assert.equal(g.rightsReview,"passed","review rights "+id);
  assert.ok(typeof g.reviewNotes==="string"&&g.reviewNotes.trim(),"review notes "+id);
  const b=fs.readFileSync(path.join(root,g.webPath));const [width,height]=sizeWebP(b);
+ if(g.sha256!==undefined||g.masterSha256!==undefined){
+  assert.match(g.masterSha256||"",/^[0-9a-f]{64}$/,"record master hash "+id);
+  assert.match(g.sha256||"",/^[0-9a-f]{64}$/,"record derivative hash "+id);
+  assert.equal(require("node:crypto").createHash("sha256").update(b).digest("hex"),g.sha256,"derivative hash mismatch "+id);
+ }
  assert.equal(g.width,width);assert.equal(g.height,height);assert.ok(Math.max(width,height)>=480&&Math.min(width,height)>=240&&b.length<=300000,"derivative size or weight "+id);
  map[id]=g.webPath;totalBytes+=b.length;
 }
