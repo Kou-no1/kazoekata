@@ -64,7 +64,7 @@ async function controlWorker(page){
   };
   const legacyContext=await browser.newContext({viewport:{width:390,height:844},storageState:{cookies:[],origins:[{origin,localStorage:Object.entries(legacy).map(([name,value])=>({name,value}))}]}});
   const legacyPage=await legacyContext.newPage();legacyPage.on("pageerror",e=>errors.push(e.message));
-  for(const [route,selector] of [["home",".action-card"],["quiz",".resume-strip"],["review",".review-menu"],["record",".recordrow"]]){
+  for(const [route,selector] of [["home",".count-piece"],["quiz",".resume-strip"],["review",".review-menu"],["record",".recordrow"]]){
    await legacyPage.goto(url+"#"+route);await legacyPage.locator(selector).first().waitFor();
   }
   assert.ok((await legacyPage.locator(".recordrow").innerText()).includes("7 / 10"),"legacy score is visible");
@@ -74,29 +74,32 @@ async function controlWorker(page){
   await controlWorker(legacyPage);await legacyContext.setOffline(true);await legacyPage.reload();await legacyPage.locator(".recordrow").waitFor();
   assert.deepEqual(await legacyPage.evaluate(keys=>Object.fromEntries(keys.map(k=>[k,localStorage.getItem(k)])),Object.keys(legacy)),legacy,"offline reload preserves existing records and interrupted quiz");
   await legacyContext.close();console.log("PASS legacy score, interrupted quiz, preferences and unrelated storage retained");
-  for(const [width,height] of [[320,568],[375,667],[390,844],[768,1024],[1024,768],[1440,900],[844,390]]){
+  const viewports=[[320,568],[375,667],[390,844],[768,1024],[1024,768],[1440,900],[844,390]];
+  const workers=Math.min(3,Math.max(1,Number(process.env.QA_WORKERS)||1));
+  await Promise.all(Array.from({length:workers},async()=>{while(viewports.length){
+   const [width,height]=viewports.shift();
    const context=await browser.newContext({viewport:{width,height},reducedMotion:"reduce",hasTouch:width<=768});
    const page=await context.newPage();page.on("pageerror",e=>errors.push(width+": "+e.message));
-   await page.goto(url+"#home");await page.locator(".action-card").first().waitFor();await controlWorker(page);
-   await fit(page,width+" home");await touch(page,".action-card",width+" home");
+   await page.goto(url+"#home");await page.locator(".count-piece").first().waitFor();await controlWorker(page);
+   await fit(page,width+" home");await touch(page,".count-piece",width+" home");
    assert.deepEqual(await page.evaluate(()=>Object.keys(window.EXAMPLE_PHOTOS)),allowed.map(i=>i.name),"runtime media must match the independently filtered source catalog");
    assert.equal(await page.evaluate(()=>window.COUNTERS.length),148);
    assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.objects.size),475);
    await page.goto(url+"#book");await page.locator("#search").fill("えんぴつ");
    const direct=page.locator('.object-search-results .example-card[data-object-name="鉛筆"]');await direct.waitFor();assert.equal(await direct.count(),1);
    await touch(page,'.object-search-results .example-card',width+" search");await fit(page,width+" search");
-   await direct.click();await page.locator(".object-page").waitFor();
+   await direct.click();await page.locator(".object-thumb-illustration").waitFor();await page.locator('[data-object-medium="photo"]').click();
    await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);
    await page.locator(".breadcrumb").click();assert.equal(await page.locator("#search").inputValue(),"えんぴつ");
    // Both an additional-rights hold and an incomplete original-source check remain navigable without their images.
-   for(const name of ["本","映画"]){
+   for(const name of ["本","家","映画"]){
     assert.ok(withheld.some(i=>i.name===name),"fallback fixture must be a withheld photo: "+name);
     await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".object-page").waitFor();
     assert.equal(await page.locator(".object-page .object-photo").count(),0,"withheld photo rendered: "+name);
-    if(name==="本"){
+    if(name==="家"){assert.equal(await page.locator(".object-media-switch").count(),0);await page.locator(".object-thumb-illustration").waitFor()}else if(name==="本"){assert.equal(await page.locator(".object-media-switch").count(),0);
      await page.locator('.object-page .generated-art[src="./assets/illustrations/books.webp"]').waitFor({state:"attached"});
      await page.waitForFunction(()=>document.querySelector(".object-page .generated-art")?.naturalWidth===480);
-     assert.ok((await page.locator(".object-page").innerText()).includes("生成イラスト"));
+     assert.ok((await page.locator(".object-page").innerText()).includes("ひらいた本1冊の例"));
     }else assert.ok(await page.locator(".object-photo-empty").isVisible(),"fallback remains visible: "+name);
     assert.ok(await page.locator(".object-counter-card").count()>0,"counter learning remains available: "+name);
     await fit(page,width+" fallback "+name);
@@ -136,12 +139,12 @@ async function controlWorker(page){
    assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.getGame().total),87);
    const labRecords=await savedLearning(page);await page.goto(url+"#reading/counter/"+encodeURIComponent("分")+"/3");await page.locator(".lab-reading").waitFor();assert.equal(await page.locator(".lab-reading").innerText(),"さんぷん");
    await fit(page,width+" offline expanded reading");assert.deepEqual(await savedLearning(page),labRecords,"reading route leaves saved learning untouched");
-   await page.goto(url+"#home");await page.locator(".daily-learning").waitFor();await fit(page,width+" offline daily recommendation");
+   await page.goto(url+"#home");await page.locator(".count-stage").waitFor();await fit(page,width+" offline daily recommendation");
    const collectionBefore=await savedLearning(page);await page.goto(url+"#collection");await page.locator(".collection-page").waitFor();
    await page.locator('[data-collection-tab="game"]').click();assert.ok(await page.locator(".collection-item").count()>0);await fit(page,width+" offline collection");
    assert.deepEqual(await savedLearning(page),collectionBefore,"offline collection is read-only");
-   await page.goto(url+"#home");await page.locator("#simpleToggle").click();await page.locator(".simple-home").waitFor();await fit(page,width+" offline simple home");
-   await page.reload();await page.locator(".simple-home").waitFor();await page.locator("#simpleToggle").click();await page.locator(".daily-learning").waitFor();
+   await page.goto(url+"#home");await page.locator(".more-play summary").click();await page.locator("#simpleToggle").click();await page.locator(".simple-home").waitFor();await fit(page,width+" offline simple home");
+   await page.reload();await page.locator(".simple-home").waitFor();await page.locator(".more-play summary").click();await page.locator("#simpleToggle").click();await page.locator(".count-stage").waitFor();
    assert.deepEqual(await savedLearning(page),collectionBefore,"offline mode switch preserves learning records");
    const guideRecords=await savedLearning(page);await page.goto(url+"#teacher-guide");await page.locator(".teacher-sheet").first().waitFor();
    assert.equal(await page.locator(".teacher-sheet").count(),2);await fit(page,width+" offline teacher guide");
@@ -158,7 +161,7 @@ async function controlWorker(page){
    const drillRecords=await savedLearning(page);await page.goto(url+"#compare-drill/play");await page.locator(".drill-choice").first().click();await page.locator(".drill-feedback").waitFor();await fit(page,width+" offline comparison drill");assert.deepEqual(await savedLearning(page),drillRecords,"offline comparison drill leaves records untouched");
    const photoPracticeRecords=await savedLearning(page);await page.goto(url+"#photo-practice/everyday");await page.locator(".photo-practice-choice").first().waitFor();await page.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.naturalWidth>0);await page.locator(".photo-practice-choice").first().click();await page.locator(".photo-practice-feedback").waitFor();await fit(page,width+" offline photo practice");assert.deepEqual(await savedLearning(page),photoPracticeRecords,"offline photo practice leaves records untouched");
    const learnerRecords=await savedLearning(page);await page.goto(url+"#photo-practice/everyday");await page.locator(".photo-practice-prompt .learner-say").click();await page.locator(".photo-practice-prompt .speech-stop").click();assert.equal(await page.locator("#speechStatus").innerText(),"とめたよ。");await fit(page,width+" offline learner controls");assert.deepEqual(await savedLearning(page),learnerRecords,"offline learner audio preserves records");
-   const atlasRecords=await savedLearning(page);await page.goto(url+"#visual-book/photo");await page.locator(".atlas-card").first().waitFor();assert.equal(await page.locator(".atlas-card").count(),24);assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.atlasItems("photo").length),192);await page.locator('.atlas-tab[href="#visual-book/art"]').click();assert.equal(await page.locator(".atlas-card").count(),15);await fit(page,width+" offline visual atlas");assert.deepEqual(await savedLearning(page),atlasRecords,"offline visual atlas preserves records");
+   const atlasRecords=await savedLearning(page);await page.goto(url+"#visual-book/photo");await page.locator(".atlas-card").first().waitFor();assert.equal(await page.locator(".atlas-card").count(),24);assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.atlasItems("photo").length),192);await page.locator('.atlas-tab[href="#visual-book/art"]').click();await page.locator('.atlas-tab[href="#visual-book/art"][aria-current="page"]').waitFor();assert.equal(await page.locator(".atlas-card").count(),19);await fit(page,width+" offline visual atlas");assert.deepEqual(await savedLearning(page),atlasRecords,"offline visual atlas preserves records");
    const courseSheetRecords=await savedLearning(page);await page.goto(url+"#course-sheet/"+encodeURIComponent("本"));await page.locator(".course-sheet-question").waitFor();assert.equal(await page.locator(".course-sheet-problem").count(),6);assert.equal(await page.locator(".course-sheet-answer").count(),6);await page.locator("#courseSheetAnswers").click();await page.locator("#courseSheetMono").click();assert.equal(await page.locator(".course-sheet").count(),1);await fit(page,width+" offline course sheet");assert.deepEqual(await savedLearning(page),courseSheetRecords,"offline course sheet preserves records");
    const mediaRecords=await savedLearning(page);await page.goto(url+"#object/"+encodeURIComponent("ブドウの実"));await page.locator('[data-object-medium="art"]').click();await page.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/grapeSingle.webp"]')?.naturalWidth===480);await fit(page,width+" offline illustration alternative");
    await page.goto(url+"#access");await page.locator('[data-access-option="contrast"]').click();await page.reload();await page.locator('[data-access-option="contrast"][aria-pressed="true"]').waitFor();await fit(page,width+" offline display settings");await page.locator("#resetAccess").click();
@@ -185,7 +188,7 @@ async function controlWorker(page){
    await page.reload();await page.locator(".result-score").waitFor();
    assert.deepEqual(await page.evaluate(()=>window.KAZOEKATA_TEST.getReview().pending[1]),[],"successful completed review clears the saved miss");
    await fit(page,width+" completed review");await context.close();console.log("PASS public artifact "+width+"x"+height);
-  }
+  }}));
   assert.deepEqual(errors,[],"public artifact JavaScript errors");
   console.log("PASS production browser QA: 7 viewports, storage compatibility, fallback, review and offline media");
  }catch(error){console.error(error);process.exitCode=1}

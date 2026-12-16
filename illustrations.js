@@ -24,6 +24,7 @@ const plate=()=>ell(90,72,65,42,W)+ell(90,72,48,28,Y)+path("M50 65Q68 43 89 63Q1
 const bookstack=()=>book(47,29,B)+book(78,21,Y)+book(109,33,R);
 const train=()=>rect(24,35,65,52,B,7)+rect(95,35,61,52,Y,7)+rect(34,45,20,21,W,2)+rect(59,45,20,21,W,2)+rect(105,45,20,21,W,2)+rect(130,45,16,21,W,2)+line(89,76,95,76)+[40,73,109,142].map(x=>circ(x,94,8,I)).join("")+line(17,107,163,107);
 const art={
+car:"",dog:"",
 blocks:rect(35,65,43,43,Y)+rect(80,65,43,43,B)+rect(58,20,43,43,R),
 apple:apple(65,71)+apple(119,78),
 pencil:'<g transform="rotate(-30 90 70)">'+rect(78,13,24,83,Y,2)+rect(78,13,24,13,R,2)+path("M78 96L90 122L102 96Z",W)+path("M85 111L90 122L95 111Z",I)+line(90,28,90,96)+'</g>',
@@ -168,8 +169,8 @@ portion:ell(90,90,72,29,N)+ell(90,86,61,23,W)+path("M48 86Q52 34 88 35Q119 34 12
 telephone:rect(31,43,118,76,B,8)+path("M20 33Q25 10 50 10H130Q154 10 160 33L148 47L124 43V31H56V43L32 47Z",I)+rect(51,57,78,24,W,3)+[0,1,2].map(i=>[0,1,2].map(j=>rect(61+j*22,87+i*9,13,6,N,1)).join("")).join("")
 });
 
-const GENERATED_ART={"blocks":"assets/illustrations/blocks.webp","apple":"assets/illustrations/apple.webp","pencil":"assets/illustrations/pencil.webp","paper":"assets/illustrations/paper.webp","books":"assets/illustrations/books.webp","fish":"assets/illustrations/fish.webp","cup":"assets/illustrations/cup.webp","chopsticks":"assets/illustrations/chopsticks.webp","grapes":"assets/illustrations/grapes.webp","shoes":"assets/illustrations/shoes.webp","house":"assets/illustrations/house.webp","quiz":"assets/illustrations/quiz.webp","fishMarket":"assets/illustrations/fishMarket.webp","fishSlice":"assets/illustrations/fishSlice.webp","grapeSingle":"assets/illustrations/grapeSingle.webp","banana":"assets/illustrations/banana.webp","bananaBunch":"assets/illustrations/bananaBunch.webp","shoe":"assets/illustrations/shoe.webp","chopstick":"assets/illustrations/chopstick.webp"}; // sync-art: verified derivatives only
-const legacyArt=(key,label="")=>'<svg viewBox="0 0 180 138" role="img" aria-label="'+label.replace(/[<>&"']/g,"")+'のイラスト" xmlns="http://www.w3.org/2000/svg"><g stroke="'+I+'" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">'+(art[key]||art.blocks)+'</g></svg>';
+const GENERATED_ART={"blocks":"assets/illustrations/blocks.webp","apple":"assets/illustrations/apple.webp","pencil":"assets/illustrations/pencil.webp","paper":"assets/illustrations/paper.webp","books":"assets/illustrations/books.webp","flower":"assets/illustrations/flower.webp","cat":"assets/illustrations/cat.webp","fish":"assets/illustrations/fish.webp","cup":"assets/illustrations/cup.webp","chopsticks":"assets/illustrations/chopsticks.webp","grapes":"assets/illustrations/grapes.webp","shoes":"assets/illustrations/shoes.webp","house":"assets/illustrations/house.webp","quiz":"assets/illustrations/quiz.webp","fishMarket":"assets/illustrations/fishMarket.webp","fishSlice":"assets/illustrations/fishSlice.webp","grapeSingle":"assets/illustrations/grapeSingle.webp","banana":"assets/illustrations/banana.webp","bananaBunch":"assets/illustrations/bananaBunch.webp","shoe":"assets/illustrations/shoe.webp","chopstick":"assets/illustrations/chopstick.webp","car":"assets/illustrations/car.webp","dog":"assets/illustrations/dog.webp"}; // sync-art: verified derivatives only
+const legacyArt=(key,label="")=>'<svg viewBox="0 0 180 138" role="img" aria-label="'+label.replace(/[<>&"']/g,"")+'のイラスト" xmlns="http://www.w3.org/2000/svg"><g stroke="'+I+'" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">'+(art[key]??"")+'</g></svg>';
 window.counterArt=(key,label="",allowGenerated=true)=>{
  if(!allowGenerated||!Object.hasOwn(GENERATED_ART,key))return legacyArt(key,label);
  const safeLabel=String(label).replace(/[<>&"']/g,"");

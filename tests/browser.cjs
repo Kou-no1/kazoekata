@@ -20,11 +20,14 @@ const learningSnapshot=page=>page.evaluate(()=>({
  try{
   await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
   const url="http://127.0.0.1:"+server.address().port+"/kazoekata/";
-  browser=await chromium.launch({headless:true});const errors=[];
-  for(const [width,height] of [[320,568],[375,667],[390,844],[768,1024],[1024,768],[1440,900],[844,390]]){
+  browser=await chromium.launch({headless:true,executablePath:process.env.PLAYWRIGHT_EXECUTABLE_PATH||undefined});const errors=[];
+  const viewports=[[320,568],[375,667],[390,844],[768,1024],[1024,768],[1440,900],[844,390]];
+  const workers=Math.min(3,Math.max(1,Number(process.env.QA_WORKERS)||1));
+  await Promise.all(Array.from({length:workers},async()=>{while(viewports.length){
+   const [width,height]=viewports.shift();
    const context=await browser.newContext({viewport:{width,height},reducedMotion:"reduce",hasTouch:width<=768});
    const page=await context.newPage();page.on("pageerror",e=>errors.push(e.message));
-   await page.goto(url+"#home");await page.locator(".action-card").first().waitFor();
+   await page.goto(url+"#home");await page.locator(".count-stage").first().waitFor();
    // Finish initial control before navigating among hash routes or starting a quiz.
    // Exercise the same explicit recovery offered to the user if claim was missed.
    await page.waitForFunction(async()=>{const reg=await navigator.serviceWorker.getRegistration();return !!navigator.serviceWorker.controller||reg?.active?.state==="activated";},undefined,{timeout:60000});
@@ -33,9 +36,20 @@ const learningSnapshot=page=>page.evaluate(()=>({
     await page.evaluate(()=>{document.querySelector(".pwa-panel").open=true;if(!navigator.serviceWorker.controller)document.querySelector("#pwaUpdate").click();});
    }
    await page.waitForFunction(()=>!!navigator.serviceWorker.controller,undefined,{timeout:60000});
-   await page.locator(".action-card").first().waitFor();
+   await page.locator(".count-stage").first().waitFor();
    await page.locator(".generated-art").first().waitFor({state:"attached"});
    await page.waitForFunction(()=>Array.from(document.querySelectorAll(".generated-art")).every(i=>i.complete&&i.naturalWidth===480&&i.parentElement.classList.contains("art-loaded")));
+   assert.equal(await page.locator(".grade-button").count(),0);
+   const pieces=page.locator("[data-count-item]");
+   await pieces.nth(2).click(); await pieces.nth(2).click();
+   assert.equal(await page.locator(".count-mark").count(),1);
+   await pieces.first().click(); await pieces.nth(1).click();
+   await page.locator('[data-count-do="move"]').click();
+   await page.locator('[data-count-guess="4"]').click();
+   await page.locator(".count-hint").waitFor();
+   await page.locator('[data-count-guess="3"]').click();
+   await page.locator('[data-count-do="next"]').click();
+   await page.locator('footer [href="#adults"]').click();
    await page.locator(".grade-button[data-grade='3']").click();
    await page.locator(".guide-unit[data-guide-unit='grapes']").waitFor();
    assert.ok((await page.locator(".guide-recommend h3").innerText()).includes("3ねんせい"));
@@ -44,9 +58,9 @@ const learningSnapshot=page=>page.evaluate(()=>({
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"guide overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-grade3.png"),fullPage:true});
    await page.locator(".guide-unit[data-guide-unit='grapes']").click();await page.locator(".scene-lab").waitFor();assert.ok(page.url().endsWith("#scene/1"));
-   await page.goto(url+"#home");await page.reload();await page.locator(".grade-button[data-grade='3'][aria-pressed='true']").waitFor();assert.ok((await page.locator(".guide-last").first().innerText()).includes("まえに"));
-   await page.locator(".grade-free").click();assert.equal(await page.locator(".guide-recommend").count(),0);await page.locator(".action-card").first().waitFor();
-   for(const [route,selector] of [["home",".action-card"],["reading",".lab-number"],["book",".chip"],["compare",".scene-theme-card"],["scene/0",".scene-choice"],["mission",".mission-card"],["mission/pencil","#missionReveal"],["quiz",".level-action"]]){
+   await page.goto(url+"#adults");await page.reload();await page.locator(".grade-button[data-grade='3'][aria-pressed='true']").waitFor();assert.ok((await page.locator(".guide-last").first().innerText()).includes("まえに"));
+   await page.locator(".grade-free").click();assert.equal(await page.locator(".guide-recommend").count(),0);await page.goto(url+"#home");await page.locator(".count-stage").first().waitFor();
+   for(const [route,selector] of [["home",".count-piece"],["reading",".lab-number"],["book",".chip"],["compare",".scene-theme-card"],["scene/0",".scene-choice"],["mission",".mission-card"],["mission/pencil","#missionReveal"],["quiz",".level-action"]]){
     await page.goto(url+"#"+route);await page.locator(selector).first().waitFor();
     const dimensions=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(dimensions.scroll<=dimensions.width+1,"horizontal overflow "+width+" "+route);
@@ -57,7 +71,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    await page.goto(url+"#object/"+encodeURIComponent("魚")+"/"+encodeURIComponent("匹"));
    const related=page.locator('.object-scene-link').first();await related.waitFor();assert.ok(await related.evaluate(el=>el.getBoundingClientRect().height>=48),"scene link target "+width);
    await related.click();await page.locator(".scene-lab").waitFor();assert.ok(page.url().includes("/from/"));
-   await page.locator('.scene-choice[data-scene-index="0"]').click();await page.locator('.scene-focus-art .scene-ref-img').waitFor({state:"attached"});
+   await page.locator('.scene-choice[data-scene-index="0"]').click();await page.locator("[data-photo-key]").click();await page.locator('.scene-focus-art .scene-ref-img').waitFor({state:"attached"});
    await page.waitForFunction(()=>document.querySelector(".scene-focus-art .scene-ref-img")?.parentElement.classList.contains("scene-ref-loaded"));
    assert.ok((await page.locator(".scene-reference-note").innerText()).includes("数や 量"));await page.locator(".breadcrumb").click();
    assert.ok(page.url().endsWith("#object/"+encodeURIComponent("魚")+"/"+encodeURIComponent("匹")));await page.locator(".object-page").waitFor();
@@ -68,7 +82,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    assert.equal(await page.locator(".example-card").count(),33);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"example cards overflow "+width);
    const objectBoxes=await page.locator(".example-card").evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
    assert.ok(objectBoxes.every(b=>b.w>=47.5&&b.h>=47.5),"example target sizes");
-   const photoCount=await page.locator(".example-card .object-photo").count();assert.equal(photoCount,33,"all hon thumbnails");await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0&&n.parentElement.classList.contains("photo-loaded")));
+   const photoCount=await page.locator(".example-card .object-photo").count();assert.ok(photoCount<33);assert.equal(photoCount+await page.locator(".example-card .object-thumb-illustration").count(),33,"all hon thumbnails");await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0&&n.parentElement.classList.contains("photo-loaded")));
    await page.screenshot({path:path.join(target,width+"x"+height+"-example-cards.png"),fullPage:true});
    await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();assert.ok((await page.locator(".object-page h1").innerText()).includes("鉛筆"));await page.locator(".breadcrumb").click();await page.locator(".example-card").first().waitFor();
    if(width===1440){
@@ -78,6 +92,10 @@ const learningSnapshot=page=>page.evaluate(()=>({
    await page.goto(url+"#reading");await page.locator(".lab-number[data-lab-number='3']").click();
    assert.equal(await page.locator(".lab-reading").textContent(),"さんぼん");
    assert.equal(await page.locator(".lab-number[data-lab-number='3']").getAttribute("aria-pressed"),"true");
+   await page.goto(url+"#reading/counter/"+encodeURIComponent("人")+"/1");
+   await page.locator(".lab-reading").filter({hasText:"ひとり"}).waitFor();
+   const transforms=await page.locator(".lab-result svg [transform]").evaluateAll(nodes=>nodes.map(n=>getComputedStyle(n).transform));
+   assert.ok(transforms.length && transforms.every(t=>t!=="none"),"人 SVG placement under reduced motion");
    await page.goto(url+"#book");
    await page.locator('.quick-object-section .example-card[data-object-name="りんご"]').waitFor();
    await page.locator('.book-mode[data-book-mode="objects"]').click();
@@ -208,15 +226,15 @@ const learningSnapshot=page=>page.evaluate(()=>({
    if(width===1440){for(const name of texts){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".text-example-visual").waitFor();assert.ok(await page.locator(".text-example-note").isVisible(),name);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"text example "+name);assert.ok(await page.locator(".text-example-visual").evaluate(el=>el.scrollHeight<=el.clientHeight+1),"text example clipped "+name);}}
    if(width===1440){for(const name of diagrams){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".diagram-visual").waitFor();assert.ok(await page.locator(".diagram-note").isVisible(),name);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"diagram "+name);}}
    await page.goto(url+"#scene/1");await page.locator('.scene-choice[data-scene-index="0"]').click();
-   await page.waitForFunction(()=>document.querySelector(".scene-focus-art .scene-ref-img")?.parentElement.classList.contains("scene-ref-loaded"));
-   await page.locator('.scene-choice[data-scene-index="1"]').click();await page.waitForFunction(()=>document.querySelector(".scene-focus-art .scene-ref-img")?.parentElement.classList.contains("scene-ref-loaded"));
+   await page.locator("[data-photo-key]").click();await page.waitForFunction(()=>document.querySelector(".scene-focus-art .scene-ref-img")?.parentElement.classList.contains("scene-ref-loaded"));
+   await page.locator('.scene-choice[data-scene-index="1"]').click();await page.locator("[data-photo-key]").click();await page.waitForFunction(()=>document.querySelector(".scene-focus-art .scene-ref-img")?.parentElement.classList.contains("scene-ref-loaded"));
    assert.equal(await page.locator(".scene-focus-art .scene-reference").getAttribute("data-scene-ref"),"ブドウ");
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"offline scene photo overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-scene-photo.png"),fullPage:true});
-   await page.goto(url+"#book");await page.locator(".entry").first().waitFor();assert.equal(await page.locator(".entry").count(),148);
-   await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();assert.equal(await page.locator(".example-card").count(),33);assert.equal(await page.locator(".example-card .object-photo").count(),33);await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0));
+   await page.goto(url+"#book");await page.locator(".counter-list summary").click();await page.locator(".entry").first().waitFor();assert.equal(await page.locator(".entry").count(),148);
+   await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();assert.equal(await page.locator(".example-card").count(),33);assert.equal(await page.locator(".example-card .object-photo,.example-card .object-thumb-illustration").count(),33);await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0));
    await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();if(await page.locator(".object-page .object-photo").count())await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);
-   await page.goto(url+"#compare");await page.locator(".comparecard").first().waitFor();assert.equal(await page.locator(".comparecard").count(),35);
+   await page.goto(url+"#compare");await page.locator(".more-play summary").click();await page.locator(".comparecard").first().waitFor();assert.equal(await page.locator(".comparecard").count(),35);
    await page.goto(url+"#scene/0");await page.locator(".scene-choice[data-scene-index='1']").click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();
    assert.ok((await page.locator(".scene-progress").innerText()).includes("3 / 87"));
    await page.goto(url+"#mission");await page.locator(".mission-card").first().waitFor();await page.waitForFunction(()=>Array.from(document.querySelectorAll(".mission-card .generated-art")).every(i=>i.complete&&i.naturalWidth===480&&i.parentElement.classList.contains("art-loaded")));assert.ok((await page.locator(".mission-progress").innerText()).includes("1 / 18"));await page.goto(url+"#mission/shoes");await page.locator("#missionReveal").click();await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("2 / 18"));
@@ -227,7 +245,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    // Deterministic photo question, separate from the preceding normal ten-question run.
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});
    await page.locator('.quiz-photo-visual[data-quiz-ref="鉛筆"]').waitFor();
-   await page.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.parentElement.classList.contains("quiz-ref-loaded"));
+   await page.locator("[data-photo-key]").click();await page.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.parentElement.classList.contains("quiz-ref-loaded"));
    assert.ok(await page.locator(".quiz-label-photo").isVisible());assert.ok((await page.locator(".quiz-photo-caption").innerText()).includes("数や 量"));
    assert.equal(await page.locator(".quiz-object-link").count(),0);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"photo quiz overflow "+width);
@@ -236,7 +254,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    await page.locator('.choice[data-answer="'+correctIndex+'"]').click();await page.locator(".quiz-object-link").click();
    await page.locator(".object-page").waitFor();await page.locator(".object-quiz-return").click();await page.locator("#next").waitFor();
    assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.getSession().score),1);await page.reload();await page.locator("#next").waitFor();
-   await page.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.parentElement.classList.contains("quiz-ref-loaded"));
+   await page.locator("[data-photo-key]").click();await page.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.parentElement.classList.contains("quiz-ref-loaded"));
    await page.locator("#next").click();await page.locator(".result-score").waitFor();
    // Verify the shortened beginner display and the photo-backed mistake review without changing question data.
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});
@@ -254,7 +272,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    assert.equal(await page.locator(".result-score").innerText(),"0 / 1","completed result restores offline");
    assert.deepEqual(await page.evaluate(()=>window.KAZOEKATA_TEST.getSummary().wrong.map(q=>q.id)),["b0"]);
    await page.locator(".mistake-photo-card").scrollIntoViewIfNeeded();
-   await page.waitForFunction(()=>document.querySelector(".mistake-photo-card .object-photo")?.naturalWidth>0);
+   await page.waitForFunction(()=>document.querySelector(".mistake-photo-card .generated-art")?.naturalWidth>0);
    await page.locator(".mistake-photo-card").click();await page.locator(".object-page").waitFor();assert.equal(await page.locator(".breadcrumb").getAttribute("href"),"#result");
    await page.reload();await page.locator(".object-page").waitFor();
    assert.equal(await page.locator(".breadcrumb").getAttribute("href"),"#result","photo detail retains its review return after reload");
@@ -267,7 +285,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    const pendingReview=await page.evaluate(()=>window.KAZOEKATA_TEST.getReview());
    assert.equal(pendingReview.pending[1].filter(id=>id==="b0").length,1);
    for(const route of ["home","quiz","record"]){
-    await page.goto(url+"#"+route);const reviewLink=page.locator('.review-link[href="#review"]').first();await reviewLink.waitFor();
+    await page.goto(url+"#"+route);if(route==="home")await page.locator(".more-play summary").click();const reviewLink=page.locator('.review-link[href="#review"]').first();await reviewLink.waitFor();
     assert.ok(await reviewLink.evaluate(el=>el.getBoundingClientRect().height>=48),"review entry target "+route+" "+width);
     await reviewLink.click();await page.locator(".review-menu").waitFor();assert.ok(page.url().endsWith("#review"));
    }
@@ -291,7 +309,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    assert.ok((await page.locator(".review-study-answer").innerText()).includes("いっぽん"),"study card shows the answer immediately");
    assert.equal(await page.locator(".choice").count(),0,"study card is not an unanswered quiz");
    assert.ok((await page.locator(".review-study-note").innerText()).includes("細く長い物"));
-   await page.waitForFunction(()=>document.querySelector(".review-study .quiz-ref-img")?.naturalWidth>0);
+   await page.waitForFunction(()=>document.querySelector(".review-study .quizart .generated-art")?.naturalWidth>0);
    const studyBoxes=await page.locator(".review-study-object,.review-study-counter,.review-study-lab,a.review-study-prev[href],a.review-study-next[href]").evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
    assert.ok(studyBoxes.length>=3&&studyBoxes.every(b=>b.w>=47.5&&b.h>=47.5),"study card targets "+width);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"study card overflow "+width);
@@ -369,7 +387,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    await page.goto(url+"#sample");await page.locator(".sample-sheet").first().waitFor();assert.equal(await page.locator(".sample-sheet").count(),3);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"sample overflow "+width);
    if(width===1440){await page.emulateMedia({media:"print"});assert.equal(await page.locator(".sample-toolbar").isVisible(),false);const pdf=await page.pdf({path:path.join(target,"learning-pack-sample.pdf"),preferCSSPageSize:true,printBackground:true});assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,3,"A4 sample page count");await page.emulateMedia({media:"screen"})}
    await context.close();console.log("PASS "+width+"x"+height+" offline and layout");
-  }
+  }}));
   // An isolated browser profile supplies older misses, a different latest result, and more than ten cards.
   const studyContext=await browser.newContext({viewport:{width:1440,height:900},serviceWorkers:"block"});
   try{
@@ -582,7 +600,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     await p.locator(sel(second)).waitFor({state:"attached"});
     await p.waitForFunction(id=>document.querySelector('.game-prompt .generated-art')?.naturalWidth===480&&document.querySelector('.game-prompt .generated-art')?.getAttribute("src").endsWith("/"+id+".webp"),second);
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-    await p.goto(url+"#scene/"+theme);if(theme===5){await p.locator('.scene-focus-art .generated-art[src="./assets/illustrations/chopstick.webp"]').waitFor({state:"attached"});}else await p.locator(".scene-focus-art .scene-ref-img").waitFor({state:"attached"});
+    await p.goto(url+"#scene/"+theme);if(theme===5){await p.locator('.scene-focus-art .generated-art[src="./assets/illustrations/chopstick.webp"]').waitFor({state:"attached"});}else await p.locator(".scene-focus-art .generated-art").waitFor({state:"attached"});
    }
    console.log("PASS four matched comparison illustration pairs and retained photo views");
   }finally{await pairContext.close()}
@@ -600,7 +618,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     assert.equal(await p.locator(".lab-reading").innerText(),"さんそく");
     await p.goto(url+"#home");await p.locator("#dailyStart").waitFor();
     await p.evaluate(()=>localStorage.setItem("kazoekata-review-v1",JSON.stringify({version:1,pending:{1:["b0"],2:["r14","r15","r42","r43"],3:[]},latest:null})));
-    await p.reload();await p.locator(".daily-reading").click();await p.locator(".lab-reading").waitFor();assert.equal(await p.locator(".lab-reading").innerText(),"いっちゃく");
+    await p.reload();await p.locator(".more-play summary").click();await p.locator(".daily-reading").click();await p.locator(".lab-reading").waitFor();assert.equal(await p.locator(".lab-reading").innerText(),"いっちゃく");
     await p.goto(url+"#home");await p.locator("#dailyStart").click();await p.locator(".choice").first().waitFor();
     assert.deepEqual(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().questions.map(q=>q.id)),["r14","r15","r42"]);
     await p.goto(url+"#home");await p.locator('.daily-action[href="#play"]').waitFor();assert.equal(await p.locator("#dailyStart").count(),0);
@@ -615,10 +633,10 @@ const learningSnapshot=page=>page.evaluate(()=>({
    const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
    try{
     const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
-    await p.goto(url+"#home");await p.locator("#simpleToggle").waitFor();
+    await p.goto(url+"#home");await p.locator(".more-play summary").click();await p.locator("#simpleToggle").waitFor();
     await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,c=t.comparisons[1];localStorage.setItem("kazoekata-seen-v1",JSON.stringify(t.data.slice(0,10).map(d=>d.label)));localStorage.setItem("kazoekata-discovery-v1",JSON.stringify([c.name+"::"+c.scenes[0].scene+"::"+c.scenes[0].label]));localStorage.setItem("kazoekata-missions-v1",'["pencil"]');});
     await p.reload();const baseline=await learningSnapshot(p);
-    await p.locator('.collection-link[href="#collection"]').click();await p.locator(".collection-page").waitFor();
+    await p.locator(".more-play summary").click();await p.locator('.collection-link[href="#collection"]').click();await p.locator(".collection-page").waitFor();
     assert.equal(await p.locator(".collection-item").count(),10);
     assert.equal(await p.locator(".collection-badge.earned").count(),2);
     await p.locator('[data-collection-tab="scenes"]').click();assert.equal(await p.locator(".collection-item").count(),1);
@@ -626,7 +644,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     await p.locator('[data-collection-tab="missions"]').click();assert.equal(await p.locator(".collection-item").count(),1);
     assert.deepEqual(await learningSnapshot(p),baseline,"collection browsing is read-only");
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"collection overflow "+width);
-    await p.goto(url+"#home");await p.locator("#simpleToggle").click();await p.locator(".simple-home").waitFor();
+    await p.goto(url+"#home");await p.locator(".more-play summary").click();await p.locator("#simpleToggle").click();await p.locator(".simple-home").waitFor();
     assert.equal(await p.locator(".learning-guide").count(),0);
     assert.ok(await p.locator(".simple-main").evaluate(n=>n.getBoundingClientRect().height>=64));
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"simple home overflow "+width);
@@ -659,7 +677,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"adult guide overflow "+width);
     if(width===1440){await p.emulateMedia({media:"print"});assert.equal(await p.locator(".teacher-toolbar").isVisible(),false);const pdf=await p.pdf({path:path.join(target,"teacher-guide-preview.pdf"),preferCSSPageSize:true,printBackground:true});assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,2,"adult guide print page count");await p.emulateMedia({media:"screen"})}
     assert.deepEqual(await learningSnapshot(p),before,"guide preview is read-only");
-    await p.locator('.teacher-actions a[href="#sample"]').click();await p.locator(".sample-sheet").first().waitFor();assert.equal(await p.locator(".sample-sheet").count(),3);
+    await p.locator('.teacher-actions a[href="#sample"]').click();await p.locator(".teacher-sheet").first().waitFor({state:"detached"});await p.locator(".sample-sheet").first().waitFor();assert.equal(await p.locator(".sample-sheet").count(),3);
     console.log("PASS Phase 72 adult guide and print "+width);
    }finally{await context.close()}
   }
@@ -720,16 +738,16 @@ const learningSnapshot=page=>page.evaluate(()=>({
    try{
     const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
     await p.goto(url+"#object/"+encodeURIComponent("バナナ"));await p.locator(".object-media-switch").waitFor();
-    await p.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.parentElement.classList.contains("photo-loaded"));
+    await p.locator(".object-thumb-illustration").waitFor();await p.locator('[data-object-medium="photo"]').click();await p.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.parentElement.classList.contains("photo-loaded"));
     const baseline=await learningSnapshot(p);
     await p.locator('[data-object-medium="art"]').click();await p.locator(".object-thumb-illustration").waitFor();
     assert.equal(await p.locator(".object-page .object-photo").count(),0);await p.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/banana.webp"]')?.naturalWidth===480);
     await p.locator('[data-object-medium="photo"]').click();await p.locator(".object-page .object-photo").waitFor();
     assert.deepEqual(await learningSnapshot(p),baseline,"media switch is read-only");
     await p.route("**/assets/example-photos/*.webp",route=>route.abort());
-    await p.goto(url+"#object/"+encodeURIComponent("魚"));await p.locator(".object-photo-alternate").waitFor();
-    await p.waitForFunction(()=>document.querySelector('.object-page .object-photo-alternate .generated-art')?.naturalWidth===480);
-    assert.ok(await p.locator(".object-photo-alternate").isVisible());
+    await p.goto(url+"#object/"+encodeURIComponent("魚"));await p.locator('[data-object-medium="photo"]').click();await p.locator(".object-thumb-illustration").waitFor();
+    await p.waitForFunction(()=>document.querySelector('.object-page .object-thumb-illustration .generated-art')?.naturalWidth===480);
+    assert.ok(await p.locator(".object-thumb-illustration").isVisible());
     await p.goto(url+"#access");await p.locator('[data-access-option="large"]').click();
     await p.locator('[data-access-option="contrast"]').click();await p.locator('[data-access-option="motion"]').click();
     assert.equal(await p.evaluate(()=>getComputedStyle(document.documentElement).fontSize),"18px");
@@ -738,7 +756,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"settings overflow "+width);
     await p.goto(url+"#reading-practice/"+encodeURIComponent("本")+"/3/listen");await p.locator(".speech-stop").waitFor();await p.locator(".speech-stop").click();
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"large text listening overflow "+width);
-    await p.goto(url+"#home");await p.locator(".access-link").first().waitFor();await p.locator("#skipToContent").focus();await p.keyboard.press("Enter");
+    await p.goto(url+"#home");await p.locator(".more-play summary").click();await p.locator(".access-link").first().waitFor();await p.locator("#skipToContent").focus();await p.keyboard.press("Enter");
     assert.equal(await p.evaluate(()=>document.activeElement.id),"app","keyboard skip focuses content");
     await p.goto(url+"#access");await p.locator("#resetAccess").click();
     assert.equal(await p.evaluate(()=>getComputedStyle(document.documentElement).fontSize),"16px");
@@ -753,7 +771,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    try{
     const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
     await p.goto(url+"#home");await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]])});await p.locator(".choice").first().waitFor();
-    await p.goto(url+"#home");const before=await learningSnapshot(p);await p.locator(".course-entry").click();await p.locator(".course-card").first().waitFor();
+    await p.goto(url+"#home");const before=await learningSnapshot(p);await p.locator(".more-play summary").click();await p.locator(".course-entry").click();await p.locator(".course-card").first().waitFor();
     assert.equal(await p.locator(".course-card").count(),24);
     await p.locator('.course-card[href="#course/'+encodeURIComponent("本")+'"]').click();await p.locator(".course-step").first().waitFor();
     assert.equal(await p.locator(".course-step").count(),3);assert.equal(await p.locator(".course-reading").count(),3);
@@ -773,9 +791,9 @@ const learningSnapshot=page=>page.evaluate(()=>({
    try{
     const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
     await p.goto(url+"#home");await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]])});await p.locator(".choice").first().waitFor();
-    await p.goto(url+"#compare");const before=await learningSnapshot(p);await p.locator(".drill-entry").click();await p.locator(".drill-start").click();
+    await p.goto(url+"#compare");const before=await learningSnapshot(p);await p.locator(".drill-entry").click();await p.locator(".drill-start").click();await p.locator("[data-drill-choice]").first().waitFor();
     for(let i=0;i<6;i++){const choice=await p.evaluate(i=>{const t=window.KAZOEKATA_TEST,g=t.getDrill(),q=g.questions[g.index],a=t.gameAccepted(q.theme,q.index);return q.options.findIndex(x=>i===1?!a.includes(x):a.includes(x))},i);await p.locator('[data-drill-choice="'+choice+'"]').click();await p.locator(".drill-feedback").waitFor();assert.ok(await p.locator(".drill-context").count()>=2);assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"drill overflow "+width);await p.locator("#drillNext").click()}
-    assert.ok((await p.locator(".drill-score").innerText()).includes("5 / 6"));await p.locator("#drillRetry").click();
+    assert.ok((await p.locator(".drill-score").innerText()).includes("5 / 6"));await p.locator("#drillRetry").click();await p.locator("[data-drill-choice]").first().waitFor();
     const choice=await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,q=t.getDrill().questions[0];return q.options.findIndex(x=>t.gameAccepted(q.theme,q.index).includes(x))});await p.locator('[data-drill-choice="'+choice+'"]').click();await p.locator("#drillNext").click();assert.ok((await p.locator(".drill-score").innerText()).includes("1 / 1"));assert.deepEqual(await learningSnapshot(p),before,"comparison drill preserves records");
     console.log("PASS Phase 84 mixed comparison and retry "+width);
    }finally{await context.close()}
@@ -787,7 +805,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    try{
     const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
     await p.goto(url+"#home");await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]])});await p.locator(".choice").first().waitFor();
-    await p.goto(url+"#quiz");const before=await learningSnapshot(p);await p.locator(".photo-practice-entry").click();assert.equal(await p.locator(".photo-practice-card").count(),2);
+    await p.goto(url+"#quiz");const before=await learningSnapshot(p);await p.locator(".photo-practice-entry").click();await p.locator(".photo-practice-card").first().waitFor();assert.equal(await p.locator(".photo-practice-card").count(),2);
     await p.locator('.photo-practice-card[href="#photo-practice/everyday"]').click();await p.locator(".quiz-ref-img").waitFor({state:"attached"});await p.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.naturalWidth>0);
     for(let i=0;i<5;i++){const choice=await p.evaluate(i=>{const t=window.KAZOEKATA_TEST,r=t.getPhotoPractice(),item=r.questions[r.index],q=t.pools[item.level].find(x=>x.id===item.id);return item.choices.findIndex(a=>i===1?a!==q.correct:a===q.correct)},i);await p.locator('[data-photo-practice-choice="'+choice+'"]').click();await p.locator(".photo-practice-feedback").waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"photo practice overflow "+width);await p.locator("#photoPracticeNext").click()}
     assert.equal(await p.locator(".practice-score").innerText(),"4 / 5");await p.locator("#photoPracticeRetry").click();assert.ok((await p.locator(".game-progress").innerText()).includes("1 / 1"));
@@ -822,10 +840,10 @@ const learningSnapshot=page=>page.evaluate(()=>({
    const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:"block",reducedMotion:"reduce"});
    try{
     const p=await context.newPage();p.on("pageerror",e=>errors.push(e.message));
-    await p.goto(url+"#book");const before=await learningSnapshot(p);await p.locator(".atlas-entry").click();assert.equal(await p.locator(".atlas-card").count(),24);
+    await p.goto(url+"#book");const before=await learningSnapshot(p);await p.locator(".atlas-entry").click();await p.locator(".atlas-card").first().waitFor();assert.equal(await p.locator(".atlas-card").count(),24);
     await p.locator("#atlasMore").click();assert.equal(await p.locator(".atlas-card").count(),48);
-    for(const kind of ["art","scene","diagram","text"]){await p.locator('.atlas-tab[href="#visual-book/'+kind+'"]').click();await p.locator(".atlas-card").first().waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"atlas overflow "+kind+" "+width)}
-    await p.locator('.atlas-tab[href="#visual-book/art"]').click();assert.equal(await p.locator(".atlas-card").count(),15);await p.locator('.atlas-card[data-atlas-name="水"]').click();await p.locator('[data-object-medium="art"]').click();await p.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/cup.webp"]')?.naturalWidth===480);
+    for(const kind of ["art","scene","diagram","text"]){await p.locator('.atlas-tab[href="#visual-book/'+kind+'"]').click();await p.locator('.atlas-tab[href="#visual-book/'+kind+'"][aria-current="page"]').waitFor();await p.locator(".atlas-card").first().waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"atlas overflow "+kind+" "+width)}
+    await p.locator('.atlas-tab[href="#visual-book/art"]').click();await p.locator('.atlas-tab[href="#visual-book/art"][aria-current="page"]').waitFor();assert.equal(await p.locator(".atlas-card").count(),19);await p.locator('.atlas-card[data-atlas-name="水"]').click();await p.locator('[data-object-medium="art"]').click();await p.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/cup.webp"]')?.naturalWidth===480);
     assert.deepEqual(await learningSnapshot(p),before,"atlas does not overwrite existing learning");
     console.log("PASS Phase 87 visual atlas "+width);
    }finally{await context.close()}
@@ -852,9 +870,9 @@ const learningSnapshot=page=>page.evaluate(()=>({
   }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
-  await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator(".quiz-ref-img").waitFor({state:"attached"});
-  await fallback.waitForFunction(()=>{const i=document.querySelector(".quiz-ref-img");return i?.complete&&i.naturalWidth===0});
-  assert.ok(await fallback.locator(".quiz-photo-fallback").isVisible());assert.ok(await fallback.locator(".quiz-label-fallback").isVisible());assert.equal(await fallback.locator(".quiz-ref-loaded").count(),0);await fallback.locator(".choice").first().click();await fallback.locator("#next").waitFor();
+  await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator("[data-photo-key]").click();
+  await fallback.locator('[data-photo-key][aria-pressed="false"]').waitFor();
+  assert.ok(await fallback.locator(".quizart .art-fallback").isVisible());assert.equal(await fallback.locator(".quiz-photo-credit").count(),0);assert.equal(await fallback.locator(".quiz-ref-loaded").count(),0);await fallback.locator(".choice").first().click();await fallback.locator("#next").waitFor();
   await fallbackContext.close();
   assert.deepEqual(errors,[],"browser exceptions");
  }finally{if(browser)await browser.close();server.close()}

@@ -2,7 +2,7 @@
   "id": "./",
   "name": "かぞえかた名人",
   "short_name": "かぞえかた",
-  "description": "図鑑、読み方、場面比較、クイズで日本語の助数詞を学ぶ",
+  "description": "絵にさわって、ものの数え方をためそう",
   "lang": "ja",
   "start_url": "./#home",
   "scope": "./",
