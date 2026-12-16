@@ -2,11 +2,11 @@
 const fs=require("node:fs"),path=require("node:path");
 const source=Object.fromEntries(["data.js","illustrations.js","questions.js","example-photos.js","example-diagrams.js","example-texts.js","app.js"].map(p=>[p,fs.readFileSync(path.join(__dirname,"..",p),"utf8")]));
 function makeRuntime(source,store){
- const app={innerHTML:""},results={innerHTML:""},notice={hidden:true},button={setAttribute(){},textContent:"",focus(){}},events={};
- const doc={querySelector(s){if(s==="#app")return app;if(s==="#bookResults")return results;if(s==="#storageNotice")return notice;return button},querySelectorAll(){return []},addEventListener(n,fn){events[n]=fn}};
+ const app={innerHTML:""},quick={innerHTML:""},results={innerHTML:""},notice={hidden:true},button={setAttribute(){},textContent:"",focus(){}},events={};
+ const doc={querySelector(s){if(s==="#app")return app;if(s==="#quickObjects")return quick;if(s==="#bookResults")return results;if(s==="#storageNotice")return notice;return button},querySelectorAll(){return []},addEventListener(n,fn){events[n]=fn}};
  const location={hash:"#home"},w={addEventListener(){},scrollTo(){}},localStorage={getItem(k){return store.get(k)??null},setItem(k,v){store.set(k,v)}};
  for(const p of ["data.js","illustrations.js","questions.js","example-photos.js","example-diagrams.js","example-texts.js","app.js"])new Function("window","document","location","localStorage","confirm","alert",source[p])(w,doc,location,localStorage,()=>true,()=>{});
- return {w,app,results,notice,go(hash){location.hash=hash;w.KAZOEKATA_TEST.render()},click(el){events.click({target:{closest:()=>el}})},input(target){events.input({target})}};
+ return {w,app,quick,results,notice,go(hash){location.hash=hash;w.KAZOEKATA_TEST.render()},click(el){events.click({target:{closest:()=>el}})},input(target){events.input({target})}};
 }
 function runTests(make,check){
  const store=new Map();
@@ -18,10 +18,10 @@ function runTests(make,check){
  for(const label of t.labLabels)check(t.by[label].readings.length===10,"lab readings "+label);
  check(t.labLabels.length===24,"twenty-four lab counters");
  r.go("#home");for(const x of ["book","reading","compare","quiz"])check(r.app.innerHTML.includes('href="#'+x+'"'),"home "+x);
- check(t.getGuide().grade===""&&r.app.innerHTML.includes("なんねんせい？"),"guide initial");
+ check(!r.app.innerHTML.includes("learning-guide")&&r.app.innerHTML.includes("count-stage"),"touch before grade");r.go("#adults");check(t.getGuide().grade===""&&r.app.innerHTML.includes("学年から探す"),"guide initial");
  for(let g=1;g<=6;g++){r.click({dataset:{grade:String(g)}});const guide=t.getGuide();check(guide.grade===String(g)&&guide.units.length>0&&r.app.innerHTML.includes(g+"ねんせいに おすすめ"),"grade "+g);check(r.app.innerHTML.includes('href="#book"')&&r.app.innerHTML.includes('href="#quiz"'),"free routes grade "+g)}
  r.click({dataset:{grade:"3"}});r.click({dataset:{guideUnit:"grapes"}});check(t.getGuide().last["3"]==="grapes","remember guide unit");
- r.go("#home");check(r.app.innerHTML.includes("まえに えらんだ"),"last unit hint");
+ r.go("#adults");check(r.app.innerHTML.includes("まえに えらんだ"),"last unit hint");
  const guided=make(store);check(guided.w.KAZOEKATA_TEST.getGuide().grade==="3"&&guided.w.KAZOEKATA_TEST.getGuide().last["3"]==="grapes","restore guide");
  r.click({dataset:{grade:"free"}});check(t.getGuide().grade==="free"&&t.getGuide().units.length===0,"free selection");
  r.click({dataset:{grade:"9"}});check(t.getGuide().grade==="free","invalid grade ignored");
@@ -53,7 +53,7 @@ function runTests(make,check){
  r.go("#object/unknown");check(r.app.innerHTML.includes("みつからない"),"unknown object safe");
  r.go("#photo-credits");check(r.app.innerHTML.includes("出典・利用条件"),"credits route");
  r.go("#book");check(r.results.innerHTML.includes("148 / 148"),"book list");
- check(r.app.innerHTML.includes('data-book-mode="objects"')&&r.results.innerHTML.includes('class="quick-object-section"'),"browse without keyboard");
+ check(r.app.innerHTML.includes('data-book-mode="objects"')&&r.quick.innerHTML.includes('class="quick-object-section"'),"browse without keyboard");
  r.click({dataset:{bookMode:"objects"}});check((r.results.innerHTML.match(/data-object-name=/g)||[]).length===24&&r.results.innerHTML.includes("475 / 475"),"first 24 unique objects");
  r.click({id:"moreObjects",dataset:{}});check((r.results.innerHTML.match(/data-object-name=/g)||[]).length===48,"more objects");
  r.click({dataset:{filter:"生き物・人"}});check(r.results.innerHTML.includes('data-object-name="猫"')&&!r.results.innerHTML.includes('data-object-name="鉛筆"'),"object category");
@@ -98,7 +98,7 @@ function runTests(make,check){
  }
  for(const q of t.pools[2])check(!t.quizPhoto(q),"no misleading quantities on reading quiz "+q.id);
  const photoRuntime=make(new Map()),pt=photoRuntime.w.KAZOEKATA_TEST,pq=pt.pools[1].find(q=>q.id==="b0");
- pt.start(1,[pq]);photoRuntime.go("#play");check(photoRuntime.app.innerHTML.includes('data-quiz-ref="鉛筆"')&&photoRuntime.app.innerHTML.includes("画像の 出典")&&!photoRuntime.app.innerHTML.includes('class="minor quiz-object-link"'),"photo shown with credit before answer");
+ pt.start(1,[pq]);photoRuntime.go("#play");check(photoRuntime.app.innerHTML.includes('pencil.webp')&&!photoRuntime.app.innerHTML.includes("画像の 出典"),"pencil starts as illustration");photoRuntime.click({dataset:{photoKey:"quiz-b0-0"}});check(photoRuntime.app.innerHTML.includes('data-quiz-ref="鉛筆"')&&photoRuntime.app.innerHTML.includes("画像の 出典")&&!photoRuntime.app.innerHTML.includes('class="minor quiz-object-link"'),"photo shown with credit before answer");
  pt.choose(pt.getSession().questions[0].choices.indexOf(pq.correct));check(photoRuntime.app.innerHTML.includes('class="minor quiz-object-link"')&&pt.getSession().score===1,"photo feedback link");
  photoRuntime.go("#object/"+encodeURIComponent("鉛筆")+"/"+encodeURIComponent("本"));check(photoRuntime.app.innerHTML.includes('class="minor object-quiz-return"'),"return from object to quiz");
  photoRuntime.go("#play");check(pt.getSession().chosen===pq.correct&&photoRuntime.app.innerHTML.includes('id="next"'),"preserve answered state");
@@ -546,13 +546,13 @@ function runPhase61to63(make,check){
  const store=new Map([["kazoekata-missions-v1",'["pencil","shoes"]'],["unrelated","keep"]]);
  const r=make(store),t=r.w.KAZOEKATA_TEST,original=JSON.stringify([...store]);
  r.go("#book");
- check(t.getGallery()&&r.app.innerHTML.includes('id="galleryToggle"')&&r.results.innerHTML.includes("visual-gallery"),"61 large gallery by default");
- r.click({id:"galleryToggle",dataset:{}});check(!t.getGallery()&&!r.results.innerHTML.includes("visual-gallery"),"61 compact gallery");
- r.click({id:"galleryToggle",dataset:{}});check(t.getGallery()&&r.results.innerHTML.includes("visual-gallery"),"61 larger cards restored");
+ check(t.getGallery()&&r.app.innerHTML.includes('id="galleryToggle"')&&r.quick.innerHTML.includes("visual-gallery"),"61 large gallery by default");
+ r.click({id:"galleryToggle",dataset:{}});check(!t.getGallery()&&!r.quick.innerHTML.includes("visual-gallery"),"61 compact gallery");
+ r.click({id:"galleryToggle",dataset:{}});check(t.getGallery()&&r.quick.innerHTML.includes("visual-gallery"),"61 larger cards restored");
  check(JSON.stringify([...store])===original,"61 view preference does not touch learning data");
  r.go("#entry/"+encodeURIComponent("本"));check(r.app.innerHTML.includes("visual-gallery")&&r.app.innerHTML.includes("写真"),"61 large dictionary example cards and media label");
  const detailBefore=JSON.stringify([...store]);r.click({id:"galleryToggle",dataset:{}});check(!r.app.innerHTML.includes("visual-gallery")&&JSON.stringify([...store])===detailBefore,"61 detail view toggle preserves record");
- r.go("#object/"+encodeURIComponent("鉛筆")+"/"+encodeURIComponent("本"));check(r.app.innerHTML.includes('class="object-page"')&&r.app.innerHTML.includes("object-photo"),"61 object detail preserves image");
+ r.go("#object/"+encodeURIComponent("鉛筆")+"/"+encodeURIComponent("本"));check(r.app.innerHTML.includes('class="object-page"')&&r.app.innerHTML.includes("pencil.webp"),"61 object detail preserves image");
  r.go("#worksheet");const before=JSON.stringify([...store]);
  check((r.app.innerHTML.match(/class="sample-sheet worksheet-sheet"/g)||[]).length===2,"62 two worksheet pages");
  check((r.app.innerHTML.match(/class="worksheet-question"/g)||[]).length===6&&(r.app.innerHTML.match(/class="worksheet-answer"/g)||[]).length===6,"62 six matching questions and answers");
@@ -590,7 +590,7 @@ function runBatch3ArtTests(make,check){
   r.click({id:"gameNext",dataset:{}});
   check(r.app.innerHTML.includes('src="./assets/illustrations/'+second+'.webp"')&&!r.app.innerHTML.includes("scene-ref-img"),"64 batch3 second matched illustration "+theme);
   r.go("#scene/"+theme);
-  check(r.app.innerHTML.includes("scene-ref-img"),"64 original photographic comparison retained "+theme);
+  check(r.app.innerHTML.includes("data-photo-key"),"scene starts in art mode");r.click({dataset:{photoKey:"scene-"+theme+"-0"}});check(r.app.innerHTML.includes("scene-ref-img"),"64 original photographic comparison retained "+theme);
  }
  for(const id of ["grapeSingle","banana","shoe","grapes","bananaBunch","shoes"]){
   check(r.w.counterArt(id,"例").includes("assets/illustrations/"+id+".webp"),"64 batch3 registered "+id);
@@ -721,7 +721,7 @@ function runPhases69to70(make,check){
  }
  r.click({dataset:{collectionTab:"constructor"}});check(t.getCollectionTab()==="book","69 invalid tab ignored");
  r.go("#record");check(r.app.innerHTML.includes('href="#collection"'),"69 record entry");
- r.go("#home");check(r.app.innerHTML.includes('href="#collection"')&&r.app.innerHTML.includes("なんねんせい？"),"69 normal home entry");
+ r.go("#home");check(r.app.innerHTML.includes('href="#collection"')&&r.app.innerHTML.includes("count-stage"),"69 normal home entry");
  check(snapshot()===before,"69 no new or rewritten storage");
  r.click({id:"simpleToggle",dataset:{}});check(t.getSimpleMode()&&store.get(keys.simple)==="true"&&r.app.innerHTML.includes('class="simple-home"')&&!r.app.innerHTML.includes("learning-guide"),"70 explicit preference and reduced home");
  const baseline=JSON.parse(before);
@@ -850,19 +850,19 @@ function runPhase81to82(make,check){
  const store=new Map([["kazoekata-record-v1",JSON.stringify([{level:1,total:3,score:2,date:"2026-12-12T02:00:00.000Z",retry:false}])],["kazoekata-review-v1",JSON.stringify({version:1,pending:{1:["b0"],2:["r1"],3:[]},latest:null})],["unrelated","keep"]]);
  const r=make(store),t=r.w.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]]);r.go("#play");
  const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
- check(Object.keys(t.objectIllustrationInfo).length===15,"81/87 fifteen exact-object alternatives");
+ check(Object.keys(t.objectIllustrationInfo).length===19,"81/87 nineteen exact-object alternatives");
  for(const [name,info] of Object.entries(t.objectIllustrationInfo)){
   check(t.objects.has(name)&&r.w.counterArt(info.id,name).includes("assets/illustrations/"+info.id+".webp"),"81 existing object and registered art "+name);
   r.go("#object/"+encodeURIComponent(name));
-  check(t.getObjectMedia()==="photo"&&r.app.innerHTML.includes(info.id+".webp")&&r.app.innerHTML.includes("イラストの 内容"),"81 exact generated illustration alternative "+name);
+  check(t.getObjectMedia()==="art"&&r.app.innerHTML.includes(info.id+".webp")&&r.app.innerHTML.includes(info.note)&&!/(生成イラスト|採点)/.test(r.app.innerHTML),"81 exact generated illustration alternative "+name);
   if(t.photos[name]){
-   check(r.app.innerHTML.includes('class="object-photo"')&&r.app.innerHTML.includes("object-photo-alternate"),"81 photos preferred with alternate "+name);
+   check(!r.app.innerHTML.includes('class="object-photo"'),"art first");r.click({dataset:{objectMedium:"photo"}});check(r.app.innerHTML.includes('class="object-photo"')&&r.app.innerHTML.includes("object-photo-alternate"),"81 photos selectable with alternate "+name);
    r.click({dataset:{objectMedium:"art"}});
-   check(t.getObjectMedia()==="art"&&!r.app.innerHTML.includes('class="object-photo"')&&r.app.innerHTML.includes("生成イラストの れい"),"81 explicit art choice "+name);
+   check(t.getObjectMedia()==="art"&&!r.app.innerHTML.includes('class="object-photo"')&&r.app.innerHTML.includes(info.note),"81 explicit art choice "+name);
    r.click({dataset:{objectMedium:"photo"}});
    check(t.getObjectMedia()==="photo"&&r.app.innerHTML.includes('class="object-photo"'),"81 restore source image "+name);
   }
-  r.go("#book");check(t.getObjectMedia()==="photo","81 route departure resets display "+name);
+  r.go("#book");check(t.getObjectMedia()==="art","81 route departure resets display "+name);
  }
  r.go("#object/"+encodeURIComponent("図鑑"));check(!r.app.innerHTML.includes("object-media-switch")&&!r.app.innerHTML.includes("books.webp"),"81 do not reuse generic book for encyclopedia");
  r.go("#object/"+encodeURIComponent("バナナ"));check(r.app.innerHTML.includes("房から分けたバナナ1本の例"),"81 context-specific banana example");
@@ -1009,7 +1009,7 @@ function runPhase87(make,check){
  const store=new Map([["unrelated","keep"]]),r=make(store),t=r.w.KAZOEKATA_TEST;
  t.start(1,t.pools[1].slice(0,3));r.go("#play");const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
  r.go("#book");check(r.app.innerHTML.includes('href="#visual-book"'),"87 visual dictionary entry");
- const counts={photo:192,art:15,scene:15,diagram:100,text:45};
+ const counts={photo:192,art:19,scene:15,diagram:100,text:45};
  for(const [kind,count] of Object.entries(counts)){
   r.go("#visual-book/"+kind);const names=t.atlasItems(kind);check(names.length===count&&new Set(names).size===count,"87 exact media count "+kind);
   check((r.app.innerHTML.match(/data-atlas-name=/g)||[]).length===Math.min(24,count)&&r.app.innerHTML.includes('aria-current="page"'),"87 first page "+kind);
@@ -1052,5 +1052,76 @@ function runPhase88(make,check){
  check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"88 preview is read-only");
 }
 
+function checkIllustratedQuestions(make,check){
+ const r=make(new Map()),t=r.w.KAZOEKATA_TEST;
+ const expected=["b0","b4","b8","b9","b12","b17","b18","b32","a2","a5","a6","a9","a10"];
+ const actual=[];
+ for(const level of [1,2,3])for(const q of t.pools[level]){
+  t.start(level,[q]);r.go("#play");const html=r.app.innerHTML;
+  if(html.includes("data-photo-key")){
+   actual.push(q.id);
+   check(!html.includes("quiz-ref-img")&&!html.includes("画像の 出典")&&html.includes(t.objectIllustrationInfo[t.quizPhotoRefs[q.id]].id+".webp"),"exact match "+q.id);
+   r.click({dataset:{photoKey:"quiz-"+q.id+"-0"}});
+   check(r.app.innerHTML.includes("quiz-ref-img")&&r.app.innerHTML.includes("画像の 出典"),"photo source "+q.id);
+  }
+  if(["b1","b2","a0","a19"].includes(q.id)){
+   check(html.includes(t.photos[t.quizPhotoRefs[q.id]].path)&&!html.includes("generated-art"),"only exact photograph "+q.id);
+  }
+ }
+ check(expected.join()===actual.join(),"13 switchable questions");
+ for(const key of ["dog","car"])check(!r.w.counterArt(key,key,false).includes("<rect")&&!r.w.counterArt(key,key,false).includes("<path"),"no unrelated blocks "+key);
+}
+function runTouchTests(make,check){
+ const key="kazoekata-touch-v1",store=new Map(),state=()=>JSON.parse(store.get(key));
+ let r=make(store);
+ const hit=dataset=>r.click({dataset}),shown=str=>r.app.innerHTML.includes(str);
+ r.go("#home");
+ hit({countItem:"2"});hit({countItem:"2"});hit({countDo:"move"});
+ check(state().step==="touch"&&state().order.join()==="2"&&shown("いっこ"),"count each apple once, no early move");
+ r=make(store);r.go("#home");check(shown("✓ 1")&&shown("いっこ"),"restore touch progress");
+ const t=r.w.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]]);
+ const saved=store.get("kazoekata-session-v2");
+ r.go("#home");hit({countDo:"again"});
+ check(saved&&shown('href="#play"')&&state().order.length===0,"quiz can resume alongside counting");
+ r.go("#compare");hit({flipItem:"0"});check(shown("ひとつぶ"),"one grape reading");
+ hit({flipItem:"1"});check(shown("ひとふさ"),"one bunch reading");
+ r.go("#home");
+ const sizes=[3,3,4,5,6,10];
+ for(let seed=1;seed<=1000;seed++){
+   let v=seed;
+   const size=sizes[(seed-1)%sizes.length],answer=size===4?2:size;
+   const order=Array.from({length:size},(_,i)=>i);
+   for(let j=size-1;j>0;j--){
+     v=(Math.imul(v,1664525)+1013904223)>>>0;
+     const i=v%(j+1);[order[i],order[j]]=[order[j],order[i]];
+   }
+   for(const i of order){hit({countItem:String(i)});hit({countItem:String(i)})}
+   if(state().order.join()!==order.join()||!shown('data-count-do="move"'))throw Error("tap order seed "+seed);
+   hit({countDo:"move"});
+   if(seed<=6){
+    const sound=["さんこ","さんぼん","にぜん","ごつぶ","ろっぽん","じゅういっこ"][seed-1];
+    check(shown("<rt>"+sound+"</rt>"),"answer reading "+sound);
+    r.click({id:"kanaToggle",dataset:{}});check(!shown("<rt>"),"hide readings "+sound);r.click({id:"kanaToggle",dataset:{}});
+   }
+   hit({countGuess:String(answer+1)});
+   if(size===4&&shown('class="count-mark"'))throw Error("pairs must not show stick numbers");
+   if(!shown("count-hint")||state().step!=="guess")throw Error("hint seed "+seed);
+   if(size===4&&(r.app.innerHTML.match(/class="count-pair"/g)||[]).length!==2)throw Error("two pairs");
+   hit({countGuess:String(answer)});
+   if(state().step!=="done"||!shown('data-count-do="next"')||(size===4&&!shown("にぜん")))throw Error("answer seed "+seed);
+   hit({countDo:"next"});
+   if(state().round!==seed%sizes.length||state().order.length)throw Error("advance seed "+seed);
+ }
+ check(true,"1,000 seeded counting rounds");
+ check(store.get("kazoekata-session-v2")===saved,"counting never edits a quiz");
+ const demo=make(new Map());demo.go("#quiz");
+ demo.click({dataset:{flipItem:"0"}});
+ check(demo.app.innerHTML.includes("つながった ほうは？")&&!demo.w.KAZOEKATA_TEST.getSession(),"quiz example provides a hint without scoring");
+ demo.click({dataset:{flipItem:"1"}});
+ check(demo.app.innerHTML.includes("そう！ ひとふさ！"),"quiz example allows another try");
+ demo.go("#compare");check(!demo.app.innerHTML.includes("count-read"),"fruit examples keep separate state");
+ const bad=make(new Map([[key,JSON.stringify({round:2,order:[0,0],step:"touch"})]]));
+ bad.go("#home");check(bad.app.innerHTML.includes("りんごを タッチ！"),"recover invalid saved count");
+}
 let count=0;const check=(ok,message)=>{if(!ok)throw Error("TEST "+message);count++},make=store=>makeRuntime(source,store);
-runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);runPhase83(make,check);runPhase84(make,check);runPhase85(make,check);runPhase86(make,check);runPhase87(make,check);runPhase88(make,check);console.log(count+" regression checks passed");
+runTests(make,check);runReviewTests(make,check);runReviewStudyTests(make,check);runShortPracticeTests(make,check);runFocusReviewTests(make,check);runPhases57to60(make,check);runPhase61to63(make,check);runArtRefreshTests(make,check);runBatch3ArtTests(make,check);runBatch4ArtTests(make,check);runPhase66(make,check);runPhases67to68(make,check);runPhases69to70(make,check);runPhase71to75(make,check);runPhases76to77(make,check);runPhases78to80(make,check);runPhase81to82(make,check);runPhase83(make,check);runPhase84(make,check);runPhase85(make,check);runPhase86(make,check);runPhase87(make,check);runPhase88(make,check);checkIllustratedQuestions(make,check);runTouchTests(make,check);console.log(count+" regression checks passed");

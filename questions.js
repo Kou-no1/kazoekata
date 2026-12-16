@@ -91,7 +91,7 @@ window.COMPARISONS = [
   },
   {
     "name": "箸",
-    "note": "一本の棒としてなら本。食事に使う二本一組は膳。",
+    "note": "おはしは ばらばらなら「本」。食べるときの 2本を そろえると「1膳（いちぜん）」だよ。",
     "scenes": [
       {
         "label": "本",
@@ -324,7 +324,7 @@ window.COMPARISONS = [
   },
   {
     "name": "人の数",
-    "note": "日常では人、受付や名簿などでは名も使う。どちらも人数だよ。",
+    "note": "ふだんは「人」。うけつけや 名前の 表では「名」も つかうよ。",
     "scenes": [
       {
         "label": "人",
@@ -340,7 +340,7 @@ window.COMPARISONS = [
   },
   {
     "name": "ウサギと鳥",
-    "note": "ウサギは日常では匹、伝統的には羽とも数える。鳥は羽。飛べないペンギンも鳥だよ。",
+    "note": "うさぎは「匹」、昔からの 言い方では「羽」。鳥は「羽」だよ。とべない ペンギンも 鳥だよ。",
     "scenes": [
       {
         "label": "匹",
@@ -729,7 +729,7 @@ window.QUESTION_POOLS = [
         "枚",
         "冊"
       ],
-      "note": "主に大きな動物。専門的な数え方では虫にも使うことがあるよ。",
+      "note": "ゾウなど 大きな 動物に つかうよ。虫の 研究では、虫にも つかうよ。",
       "view": "counter"
     },
     {
@@ -743,7 +743,7 @@ window.QUESTION_POOLS = [
         "枚",
         "台"
       ],
-      "note": "鳥の数え方。ウサギは伝統的に羽とも数えるけれど、匹も自然。",
+      "note": "鳥は「羽」。うさぎは「匹」も、昔からの「羽」も つかうよ。",
       "view": "counter"
     },
     {
@@ -869,7 +869,7 @@ window.QUESTION_POOLS = [
         "羽",
         "軒"
       ],
-      "note": "切り分けた一部分を数える。",
+      "note": "切りわけた ものを ひとつずつ かぞえるよ。",
       "view": "counter"
     },
     {
@@ -1009,7 +1009,7 @@ window.QUESTION_POOLS = [
         "冊",
         "台"
       ],
-      "note": "主に大きな動物。専門的な数え方では虫にも使うことがあるよ。",
+      "note": "ゾウなど 大きな 動物に つかうよ。虫の 研究では、虫にも つかうよ。",
       "view": "counter"
     },
     {
@@ -1023,7 +1023,7 @@ window.QUESTION_POOLS = [
         "両",
         "冊"
       ],
-      "note": "鳥の数え方。ウサギは伝統的に羽とも数えるけれど、匹も自然。",
+      "note": "鳥は「羽」。うさぎは「匹」も、昔からの「羽」も つかうよ。",
       "view": "counter"
     },
     {
@@ -1182,7 +1182,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext0",
-      "prompt": "料理を種類ごとに数えるときの助数詞は？",
+      "prompt": "料理の しゅるいを どう かぞえる？",
       "art": "meal",
       "correct": "品",
       "choices": [
@@ -1210,7 +1210,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext2",
-      "prompt": "打ち上げた花火の数を表す助数詞は？",
+      "prompt": "うちあげた 花火は どう かぞえる？",
       "art": "fireworks",
       "correct": "発",
       "choices": [
@@ -1669,7 +1669,7 @@ window.QUESTION_POOLS = [
         "いっどう",
         "いちどう"
       ],
-      "note": "1頭は「いっとう」と読むよ。主に大きな動物。専門的な数え方では虫にも使うことがあるよ。",
+      "note": "1頭は「いっとう」と読むよ。ゾウなど 大きな 動物に つかうよ。虫の 研究では、虫にも つかうよ。",
       "view": "reading"
     },
     {
@@ -1683,7 +1683,7 @@ window.QUESTION_POOLS = [
         "ろくどう",
         "ろっどう"
       ],
-      "note": "6頭は「ろくとう」と読むよ。主に大きな動物。専門的な数え方では虫にも使うことがあるよ。",
+      "note": "6頭は「ろくとう」と読むよ。ゾウなど 大きな 動物に つかうよ。虫の 研究では、虫にも つかうよ。",
       "view": "reading"
     },
     {
@@ -1697,7 +1697,7 @@ window.QUESTION_POOLS = [
         "にば",
         "にぱ"
       ],
-      "note": "2羽は「にわ」と読むよ。鳥の数え方。ウサギは伝統的に羽とも数えるけれど、匹も自然。",
+      "note": "2羽は「にわ」と読むよ。鳥は「羽」。うさぎは「匹」も、昔からの「羽」も つかうよ。",
       "view": "reading"
     },
     {
@@ -1711,7 +1711,7 @@ window.QUESTION_POOLS = [
         "よんば",
         "よんぱ"
       ],
-      "note": "4羽は「よんわ」と読むよ。鳥の数え方。ウサギは伝統的に羽とも数えるけれど、匹も自然。",
+      "note": "4羽は「よんわ」と読むよ。鳥は「羽」。うさぎは「匹」も、昔からの「羽」も つかうよ。",
       "view": "reading"
     },
     {
@@ -1795,7 +1795,7 @@ window.QUESTION_POOLS = [
         "いっきり",
         "ひときり"
       ],
-      "note": "1切れは「ひときれ」と読むよ。切り分けた一部分を数える。",
+      "note": "1切れは「ひときれ」と読むよ。切りわけた ものを ひとつずつ かぞえるよ。",
       "view": "reading"
     },
     {
@@ -2082,7 +2082,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a1",
-      "prompt": "魚の取引で、丸ごとの魚を専門的に数える助数詞は？",
+      "prompt": "魚屋さんで 魚を まるごと かぞえるときは？",
       "art": "fishMarket",
       "correct": "尾",
       "choices": [
@@ -2110,7 +2110,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a3",
-      "prompt": "イカを食材として数える伝統的な助数詞は？",
+      "prompt": "魚屋さんで イカを かぞえるときは？",
       "art": "squidMarket",
       "correct": "杯",
       "choices": [
@@ -2124,7 +2124,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a4",
-      "prompt": "伝統的にウサギを数えるのに使われる、鳥と同じ助数詞は？",
+      "prompt": "うさぎを 鳥と おなじように かぞえると？",
       "art": "rabbit",
       "correct": "羽",
       "choices": [
@@ -2133,7 +2133,7 @@ window.QUESTION_POOLS = [
         "尾",
         "体"
       ],
-      "note": "ウサギは匹でも数えるよ。羽は伝統的な数え方。",
+      "note": "うさぎは「匹」とも かぞえるよ。「羽」は 昔からの 言い方だよ。",
       "view": "counter"
     },
     {
@@ -2166,7 +2166,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a7",
-      "prompt": "何本もの花をまとめて一つの単位として数える。どの助数詞が合う？",
+      "prompt": "花を ひもで まとめたら どう かぞえる？",
       "art": "bundle",
       "correct": "束",
       "choices": [
@@ -2194,7 +2194,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a9",
-      "prompt": "左右の靴を一組として数えるとき、靴専用の助数詞は？",
+      "prompt": "右と 左の くつを そろえたら？",
       "art": "shoes",
       "correct": "足",
       "choices": [
@@ -2208,7 +2208,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a10",
-      "prompt": "食事に使う箸を二本一組として数える伝統的な助数詞は？",
+      "prompt": "ごはんの おはし。2本で ひとくみは？",
       "art": "chopsticks",
       "correct": "膳",
       "choices": [
@@ -2222,7 +2222,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a11",
-      "prompt": "手袋を左右一そろいとして数える伝統的な助数詞は？",
+      "prompt": "手ぶくろを 左右 そろえたときの 昔からの かぞえかたは？",
       "art": "glove",
       "correct": "双",
       "choices": [
@@ -2236,7 +2236,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a12",
-      "prompt": "六両が連結された電車全体を一つとして数えるときは？",
+      "prompt": "電車の 6両を つないだ ひとまとまりは？",
       "art": "train",
       "correct": "編成",
       "choices": [
@@ -2250,7 +2250,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a13",
-      "prompt": "大きな貨物船に合う船舶の助数詞は？",
+      "prompt": "大きな 荷物を はこぶ 船は どう かぞえる？",
       "art": "ship",
       "correct": "隻",
       "choices": [
@@ -2259,12 +2259,12 @@ window.QUESTION_POOLS = [
         "機",
         "脚"
       ],
-      "note": "大型の船舶には隻を使う。",
+      "note": "大きな 船は「隻（せき）」で かぞえるよ。",
       "view": "counter"
     },
     {
       "id": "a14",
-      "prompt": "小舟を数える伝統的な助数詞は？",
+      "prompt": "小さな 舟は どう かぞえる？",
       "art": "boat",
       "correct": "艘",
       "choices": [
@@ -2273,12 +2273,12 @@ window.QUESTION_POOLS = [
         "機",
         "脚"
       ],
-      "note": "小型の舟には艘。隻で数えることもある。",
+      "note": "小さな 舟には「艘（そう）」。「隻（せき）」も つかえるよ。",
       "view": "counter"
     },
     {
       "id": "a15",
-      "prompt": "マンション一つの建築物全体を数えるときは？",
+      "prompt": "マンションの 建物を まるごと かぞえると？",
       "art": "building",
       "correct": "棟",
       "choices": [
@@ -2292,7 +2292,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a16",
-      "prompt": "マンションの独立した住まいを一世帯分ずつ数えるときは？",
+      "prompt": "マンションの 中の 家を ひとつずつ かぞえると？",
       "art": "door",
       "correct": "戸",
       "choices": [
@@ -2306,7 +2306,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a17",
-      "prompt": "学校という組織の数を数えるときは？",
+      "prompt": "学校の 数を どう かぞえる？",
       "art": "school",
       "correct": "校",
       "choices": [
@@ -2334,7 +2334,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a19",
-      "prompt": "紙をとじた図鑑を本として数えるのに合う助数詞は？",
+      "prompt": "本に なっている ずかんは どう かぞえる？",
       "art": "books",
       "correct": "冊",
       "choices": [
@@ -2348,7 +2348,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a20",
-      "prompt": "新聞を配布する人の数に合わせて、一そろいずつ数えるときは？",
+      "prompt": "くばる 新聞を ひとそろいずつ かぞえると？",
       "art": "newspaper",
       "correct": "部",
       "choices": [
@@ -2371,12 +2371,12 @@ window.QUESTION_POOLS = [
         "首",
         "句"
       ],
-      "note": "作品を数える助数詞は点。",
+      "note": "絵などの 作品は「点」で かぞえるよ。",
       "view": "counter"
     },
     {
       "id": "a22",
-      "prompt": "掛け軸に使われる伝統的な助数詞は？",
+      "prompt": "かけじくの 昔からの かぞえかたは？",
       "art": "scroll",
       "correct": "幅",
       "choices": [
@@ -2390,7 +2390,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a23",
-      "prompt": "和歌を一つずつ数えるのに使う助数詞は？",
+      "prompt": "和歌（わか）を どう かぞえる？",
       "art": "poem",
       "correct": "首",
       "choices": [
@@ -2404,7 +2404,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a24",
-      "prompt": "俳句を一つずつ数えるのに使う助数詞は？",
+      "prompt": "俳句（はいく）を どう かぞえる？",
       "art": "poem",
       "correct": "句",
       "choices": [
@@ -2432,7 +2432,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a26",
-      "prompt": "食パンを切っていない状態で、量を表す単位は？",
+      "prompt": "切る前の 食パンの 量を どう 表す？",
       "art": "bread",
       "correct": "斤",
       "choices": [
@@ -2446,7 +2446,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a27",
-      "prompt": "食パンを薄く切った一枚ずつの数は？",
+      "prompt": "うすく 切った 食パンは どう かぞえる？",
       "art": "breadSlice",
       "correct": "枚",
       "choices": [
@@ -2460,7 +2460,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a28",
-      "prompt": "豆腐一パック分を数える伝統的な助数詞は？",
+      "prompt": "とうふを ひとかたまりで かぞえると？",
       "art": "tofu",
       "correct": "丁",
       "choices": [
@@ -2474,7 +2474,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a29",
-      "prompt": "米を計量カップで約180mLずつ量るときの単位は？",
+      "prompt": "お米を カップで 約180mLずつ はかると？",
       "art": "rice",
       "correct": "合",
       "choices": [
@@ -2530,7 +2530,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a33",
-      "prompt": "設置された風力発電機を設備として数える助数詞は？",
+      "prompt": "風で 電気を つくる 大きな 風車は どう かぞえる？",
       "art": "tower",
       "correct": "基",
       "choices": [
@@ -2539,12 +2539,12 @@ window.QUESTION_POOLS = [
         "室",
         "首"
       ],
-      "note": "設備・構造物には基が使われる。",
+      "note": "大きな 風車など、地面に すえつけた ものは「基（き）」で かぞえるよ。",
       "view": "counter"
     },
     {
       "id": "a34",
-      "prompt": "椅子を家具専用の助数詞で数えるときは？",
+      "prompt": "いすを 家具として かぞえると？",
       "art": "chair",
       "correct": "脚",
       "choices": [
@@ -2558,7 +2558,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a35",
-      "prompt": "名簿や受付で人数を表すとき「人」の代わりに使える丁寧な助数詞は？",
+      "prompt": "うけつけで「人」の かわりに ていねいに 言うと？",
       "art": "badge",
       "correct": "名",
       "choices": [
@@ -2600,7 +2600,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a38",
-      "prompt": "根元から生えている苗のまとまりを数える助数詞は？",
+      "prompt": "根もとが ひとつの 苗（なえ）は どう かぞえる？",
       "art": "plant",
       "correct": "株",
       "choices": [
@@ -2614,7 +2614,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a39",
-      "prompt": "一つの家族など、生活をともにする集団を数える単位は？",
+      "prompt": "いっしょに くらす 家族を ひとまとまりで かぞえると？",
       "art": "house",
       "correct": "世帯",
       "choices": [
@@ -2628,7 +2628,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a40",
-      "prompt": "テントを張って使う道具として数える伝統的な助数詞は？",
+      "prompt": "はって つかう テントの 昔からの かぞえかたは？",
       "art": "tent",
       "correct": "張り",
       "choices": [
@@ -2642,7 +2642,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "a41",
-      "prompt": "薬の固形の錠剤に使う助数詞は？",
+      "prompt": "じょうざいは どう かぞえる？",
       "art": "pill",
       "correct": "錠",
       "choices": [
@@ -2670,7 +2670,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext15",
-      "prompt": "三味線や細長いようかんを数える伝統的な助数詞は？",
+      "prompt": "三味線と 長い ようかんに つかう かぞえかたは？",
       "art": "shamisen",
       "correct": "棹",
       "choices": [
@@ -2679,12 +2679,12 @@ window.QUESTION_POOLS = [
         "戸",
         "問"
       ],
-      "note": "三味線やようかんには棹という助数詞が使われる。",
+      "note": "三味線や ようかんは「棹（さお）」で かぞえることが あるよ。",
       "view": "counter"
     },
     {
       "id": "ext16",
-      "prompt": "囲碁の一勝負を数える専門的な助数詞は？",
+      "prompt": "囲碁（いご）の ひと勝負を どう かぞえる？",
       "art": "goBoard",
       "correct": "局",
       "choices": [
@@ -2698,7 +2698,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext17",
-      "prompt": "全形の海苔10枚を一まとまりにすると、何を一単位とする？",
+      "prompt": "切る前の のり 10枚を まとめると？",
       "art": "nori",
       "correct": "帖",
       "choices": [
@@ -2707,12 +2707,12 @@ window.QUESTION_POOLS = [
         "滴",
         "斤"
       ],
-      "note": "海苔の全形10枚は一般に一帖。",
+      "note": "切る前の 大きな のりは、10まいで ふつう「1帖（いちじょう）」だよ。",
       "view": "counter"
     },
     {
       "id": "ext18",
-      "prompt": "粉薬を袋で小分けにしたときの助数詞は？",
+      "prompt": "こなぐすりを 袋ごとに かぞえると？",
       "art": "sachet",
       "correct": "包",
       "choices": [
@@ -2726,7 +2726,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext19",
-      "prompt": "病院で入院患者用のベッドの数を表す専門用語は？",
+      "prompt": "病院で 入院用の ベッドを かぞえると？",
       "art": "hospitalBed",
       "correct": "床",
       "choices": [
@@ -2740,7 +2740,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext20",
-      "prompt": "騎手が乗っている馬を人と馬のまとまりとして数える助数詞は？",
+      "prompt": "馬と 乗っている 人を ひとくみに すると？",
       "art": "rider",
       "correct": "騎",
       "choices": [
@@ -2754,7 +2754,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext21",
-      "prompt": "山の数を数える助数詞として使われるのは？",
+      "prompt": "山を かぞえるときに つかうのは？",
       "art": "mountain",
       "correct": "座",
       "choices": [
@@ -2768,7 +2768,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext22",
-      "prompt": "たらこの左右二つのまとまりを数える助数詞は？",
+      "prompt": "たらこを 左右 ひとくみで かぞえると？",
       "art": "roe",
       "correct": "腹",
       "choices": [
@@ -2782,7 +2782,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext23",
-      "prompt": "料理の量ではなく、器に盛った飲食物の種類を数えるときは？",
+      "prompt": "お皿に のった 料理を しゅるいごとに かぞえると？",
       "art": "meal",
       "correct": "品",
       "choices": [
@@ -2796,7 +2796,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext24",
-      "prompt": "飛行機そのものではなく、運航する一回分の単位は？",
+      "prompt": "飛行機が 空港から 空港へ 1回 とぶと？",
       "art": "flight",
       "correct": "便",
       "choices": [
@@ -2810,7 +2810,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext25",
-      "prompt": "役所などの集計で寺院の件数を表すときに使う助数詞は？",
+      "prompt": "お寺の 数を かぞえると？",
       "art": "temple",
       "correct": "か寺",
       "choices": [
@@ -2824,7 +2824,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext26",
-      "prompt": "漫画やフィルムの一画面を数える助数詞は？",
+      "prompt": "まんがの ひとつの わくは どう かぞえる？",
       "art": "film",
       "correct": "こま",
       "choices": [
@@ -2866,7 +2866,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext29",
-      "prompt": "干した目刺しを串などでつないだまとまりとして数える助数詞は？",
+      "prompt": "目ざしを 串で つないだ ひとまとまりは？",
       "art": "driedFish",
       "correct": "連",
       "choices": [
@@ -2880,7 +2880,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext30",
-      "prompt": "小さなティーカップを食器として数える伝統的な助数詞は？",
+      "prompt": "小さな ティーカップの 昔からの かぞえかたは？",
       "art": "teaSet",
       "correct": "客",
       "choices": [
@@ -2894,7 +2894,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext31",
-      "prompt": "和本を保護する覆いと本の一そろいを数える古い助数詞は？",
+      "prompt": "昔の 和本を おおいごと まとめて かぞえると？",
       "art": "bookCase",
       "correct": "帙",
       "choices": [
@@ -2908,7 +2908,7 @@ window.QUESTION_POOLS = [
     },
     {
       "id": "ext32",
-      "prompt": "古い仏像の文化財の記録で「体」のほかに使われる助数詞は？",
+      "prompt": "仏像の きろくで「体」の ほかに つかうのは？",
       "art": "statue",
       "correct": "躯",
       "choices": [
@@ -2917,12 +2917,12 @@ window.QUESTION_POOLS = [
         "斤",
         "尾"
       ],
-      "note": "彫刻像などには躯という用語も使う。",
+      "note": "ほって つくった 像（ぞう）には「躯（く）」も つかうよ。",
       "view": "counter"
     },
     {
       "id": "ext33",
-      "prompt": "一回分の飲み薬を数える伝統的な助数詞は？",
+      "prompt": "のみぐすり 1回分の 昔からの かぞえかたは？",
       "art": "medicine",
       "correct": "服",
       "choices": [
