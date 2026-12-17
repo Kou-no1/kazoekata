@@ -40,14 +40,14 @@ const server=http.createServer((req,res)=>{
   assert.ok(await at(photo).evaluate(el=>el===document.activeElement&&el.getAttribute("aria-pressed")==="true"&&el.offsetHeight>=48));
   await go("object/犬",".object-thumb-illustration");assert.equal(await p.locator(".object-page .object-photo").count(),0);
   await go("compare",".flip-picks");await shot("07-compare");
-  await go("scene/1","[data-photo-key]");await shot("08-scene-art");await click("[data-photo-key]");await at(".scene-focus-art .scene-ref-loaded").waitFor();await shot("09-scene-photo");
+  await go("scene/1",".scene-source-link");await shot("08-scene-art");await click(".scene-source-link");await click('[data-object-medium="photo"]');await at(".photo-loaded").waitFor();await shot("09-scene-dictionary-photo");
   await go("quiz",".hear-prompt");await shot("10-quiz");
   await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,["b4","b0"].map(id=>t.pools[1].find(q=>q.id===id)))});
   await at(".choice").waitFor();await shot("11-b4-art");
   const state=()=>p.evaluate(()=>localStorage.getItem("kazoekata-session-v2"));
-  const before=await state();await click("[data-photo-key]");await at(".quiz-ref-loaded").waitFor();await shot("12-b4-photo");assert.equal(await state(),before);
+  const before=await state();assert.equal(await p.locator("[data-photo-key],.quiz-ref-img").count(),0);assert.equal(await state(),before);
   await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,q=t.getSession().questions[0];t.choose(q.choices.indexOf(q.correct))});
-  const answered=await state();assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().score),1);await click("[data-photo-key]");assert.equal(await state(),answered);
+  const answered=await state();assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().score),1);await click(".quiz-object-link");await click('[data-object-medium="photo"]');await at(".photo-loaded").waitFor();await shot("12-b4-dictionary-photo");await click(".object-quiz-return");await at("#next").waitFor();assert.equal(await state(),answered);
   await p.reload();await at("#next").waitFor();assert.equal(await state(),answered);assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().score),1);await click("#next");await at('.quizart [src$="/pencil.webp"]').waitFor({state:"attached"});
   await go("visual-book/photo",".atlas-card");await at('[data-atlas-name="りんご"] .object-photo').waitFor({state:"attached"});
   await go("photo-practice",".photo-practice-card");assert.ok(await p.locator(".photo-practice-card .object-photo").count()>0);
