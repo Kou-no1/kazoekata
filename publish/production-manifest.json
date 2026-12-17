@@ -5,9 +5,9 @@ permalink: /production-manifest.json
 {% raw %}{
   "schemaVersion": 1,
   "releaseKind": "reviewed-media-subset",
-  "version": "3.0.0-rc10-prod1-d5abe74f5cee",
-  "sourceVersion": "3.0.0-rc.10-quiz-art2",
-  "sourceSha": "d5abe74f5ceeaf59496b2d3a5c807c65a2aa3a443d1fd049fee7a0a521d03bd1",
+  "version": "3.0.0-rc10-prod1-7ab23694bba8",
+  "sourceVersion": "dev-5f9d14574c26",
+  "sourceSha": "7ab23694bba8e6381ded4a0bb17e0ad254076577733c09ca09853713a0dd0acf",
   "counts": {
     "counters": 148,
     "usages": 591,
@@ -748,8 +748,8 @@ permalink: /production-manifest.json
   "files": [
     {
       "path": "app.js",
-      "bytes": 221446,
-      "sha256": "85e15d4c8efe4a598ca837f757cf69e85f004a6ef2626502c79d0c57ef668641"
+      "bytes": 223758,
+      "sha256": "025eaa650e01397ea617690549cd072d5311d89f89625f22a76d509e5a8c303f"
     },
     {
       "path": "assets/example-photos/object-3042-3081.webp",
@@ -2408,13 +2408,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "illustrations.js",
-      "bytes": 34569,
-      "sha256": "d6e974abdc977a2ac908eced1b47e7292cf4660b962b712fb47b0d514876c187"
+      "bytes": 36393,
+      "sha256": "8c03f928ed279fdb6791b982543102d91695e3336ff256a648c4c273d5b71294"
     },
     {
       "path": "index.html",
-      "bytes": 3088,
-      "sha256": "12b8ef81389974e352e7525d2ab4d8fcef3d7ea5e4cb2627df3b6c4b2ab29bd1"
+      "bytes": 3223,
+      "sha256": "01f5dc5afdd85d23e246714a4d29264b29e41de60e55a4766da38fded9158fc0"
     },
     {
       "path": "manifest.webmanifest",
@@ -2433,13 +2433,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "style.css",
-      "bytes": 111969,
-      "sha256": "7cbd9d5066c08bd99819567c50c530fe556726d28caaa07785c061f6fcd8152d"
+      "bytes": 113678,
+      "sha256": "e30488cdcf5a04bc9e0ccce0502077be425dc9bf269ef46f98f28636c77aab18"
     },
     {
       "path": "sw.js",
-      "bytes": 17100,
-      "sha256": "1c544fe1731c0ac24b7b209d3eef9bba79540453d4eebec737d2143a74ee824f"
+      "bytes": 22095,
+      "sha256": "060f40173c91a40181a21bd59f6f0b70905ac5e1ce8334c7166dbc7b74d3eb22"
     }
   ],
   "note": "This artifact includes only the existing reviewed-media subset. The full catalog, pending reviews and full-coverage release gate remain unchanged in the source repository."

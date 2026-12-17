@@ -535,21 +535,89 @@ for(const [name,info] of Object.entries({
   "note": "木で できた 仏像"
  }
 })) objectIllustrationInfo.set(name,info);
+// Additional dictionary entries are independent of quiz and scene navigation.
+const catalogArt={
+ "店": {
+  "id": "store",
+  "note": "赤と 黄色の ひさしが ある 店"
+ },
+ "釣鐘": {
+  "id": "bell",
+  "note": "上に つり手が ついた 大きな かね"
+ },
+ "海苔": {
+  "id": "nori",
+  "note": "しかくい 板のりを 重ねた ところ"
+ },
+ "畳": {
+  "id": "tatami",
+  "note": "青い ふちの たたみ"
+ },
+ "碁盤": {
+  "id": "goBoard",
+  "note": "白と 黒の 石を おいた ごばん"
+ },
+ "たらこ": {
+  "id": "roe",
+  "note": "左右が つながった ピンク色の たらこ"
+ },
+ "錠剤": {
+  "id": "pill",
+  "note": "まるくて 白い じょうざい"
+ },
+ "飲み薬": {
+  "id": "medicine",
+  "note": "飲み薬と コップの 水"
+ },
+ "粉薬": {
+  "id": "sachet",
+  "note": "小さな ふくろに 入った こなぐすり"
+ },
+ "シャツ": {
+  "id": "shirt",
+  "note": "半そでの 白い シャツ"
+ },
+ "病床": {
+  "id": "hospitalBed",
+  "note": "さくが ついた 病院の ベッド"
+ },
+ "校舎": {
+  "id": "school",
+  "note": "校庭から 見た 学校の たてもの"
+ },
+ "米": {
+  "id": "rice",
+  "note": "はかる カップに 入れた お米"
+ },
+ "電話機": {
+  "id": "telephone",
+  "note": "水色の 受話器が ついた 電話機"
+ },
+ "連結した電車": {
+  "id": "trainSet",
+  "note": "6両を つないだ 電車"
+ }
+};
+for(const [name,info] of Object.entries(catalogArt))objectIllustrationInfo.set(name,info);
 const objectIllustrations=new Map([...objectIllustrationInfo].map(([name,m])=>[name,m.id]));
 const illustrationNames=new Map();
-for(const [name,id] of objectIllustrations)if(!illustrationNames.has(id))illustrationNames.set(id,name);
+for(const [name,id] of objectIllustrations)if(!Object.hasOwn(catalogArt,name)&&!illustrationNames.has(id))illustrationNames.set(id,name);
 let objectMediaRoute="",objectMediaChoice="art";
+const photoURL=p=>p.path+"?v="+p.sha256.slice(0,12);
+const artFirst=names=>[...names].sort((a,b)=>Number(objectIllustrations.has(b))-Number(objectIllustrations.has(a)));
+const textOnlyCards=new Set(["遺体","銃","大砲","弾丸","紙巻きたばこ","喫煙","たばこの箱","たばこの外箱"]);
+const nameOnly=name=>textOnlyCards.has(name)||(!objectIllustrations.has(name)&&!diagramOf(name)&&!textOf(name)&&!photoOf(name));
 function illustrationThumb(name,large=false){
  return '<span class="object-thumb object-thumb-illustration'+(large?' object-thumb-large':'')+'"><span class="object-art">'+art(objectIllustrations.get(name),name)+'</span></span>';
 }
 function exampleThumb(name,large=false,preferArt=true){
  const p=photoOf(name),fallback=objectIllustrations.get(name);
  if(preferArt&&fallback)return illustrationThumb(name,large);
- if(p)return '<span class="object-thumb'+(large?' object-thumb-large':'')+(fallback?' object-photo-has-alternate':'')+'">'+(fallback?'<span class="object-photo-alternate"><span class="object-art">'+art(fallback,name)+'</span></span>':'<span class="object-photo-empty" aria-hidden="true">画像なし</span>')+'<img class="object-photo" src="./'+esc(p.path)+'" alt="" width="56" height="56" loading="'+(large?'eager':'lazy')+'" decoding="async"></span>';
+ if(p)return '<span class="object-thumb'+(large?' object-thumb-large':'')+(fallback?' object-photo-has-alternate':'')+'">'+(fallback?'<span class="object-photo-alternate"><span class="object-art">'+art(fallback,name)+'</span></span>':'<span class="object-photo-empty" aria-hidden="true">画像なし</span>')+'<img class="object-photo" src="./'+esc(photoURL(p))+'" alt="" width="56" height="56" loading="'+(large?'eager':'lazy')+'" decoding="async"></span>';
  if(diagramOf(name)&&window.exampleDiagram)return '<span class="object-thumb object-thumb-diagram'+(large?' object-thumb-large':'')+'">'+window.exampleDiagram(name,large)+'</span>';
  if(textOf(name)&&window.exampleText)return '<span class="object-thumb object-thumb-text'+(large?' object-thumb-large':'')+'">'+window.exampleText(name,large)+'</span>';
  if(fallback)return illustrationThumb(name,large);
- return '<span class="object-thumb'+(large?' object-thumb-large':'')+'"><span class="object-photo-empty" aria-hidden="true">写真<br>準備中</span></span>';
+ return "";
 }
 function objectMediaSwitch(name,showArt){
  if(!photoOf(name)||!objectIllustrations.has(name))return "";
@@ -566,7 +634,8 @@ function galleryToggle(){return '<button type="button" class="minor gallery-togg
 const galleryClass=()=>visualGallery?' visual-gallery':'';
 function exampleCard(name,from,showCounters=false,study=null){
  const p=photoOf(name),fallback=objectIllustrations.has(name);
- return '<a class="example-card" href="'+studyObjectLink(name,from,study)+'" data-object-name="'+esc(name)+'" aria-label="'+esc(name+'の数え方を見る')+'">'+exampleThumb(name)+'<span class="example-name">'+exRub(name)+(fallback?'':p?.kind==="scene"?'<small class="example-kind">'+((name==="はがき"||p.sceneType==="document"||p.sceneType==="scan"||p.sceneType==="cultural-object"||p.sceneType==="cultural-building")?"資料例":"場面例")+'</small>':p?.kind==="photo"?'<span class="example-kind">'+'写真'+'</span>':!p&&diagramOf(name)?'<span class="example-kind">まなびの図</span>':!p&&textOf(name)?'<span class="example-kind">ことばの例</span>':!p&&fallback?'<span class="example-kind">イラスト</span>':'')+(showCounters?'<span class="object-card-counters">'+(objectCounters.get(name)||[]).slice(0,3).map(label=>'<span>'+esc(displayLabel(label))+'</span>').join("")+((objectCounters.get(name)||[]).length>3?'<span class="object-counter-more">ほか '+((objectCounters.get(name)||[]).length-3)+'</span>':"")+'</span>':"")+'</span></a>';
+ const plain=nameOnly(name);
+ return '<a class="example-card"'+(plain?' data-name-only="true"':'')+' href="'+studyObjectLink(name,from,study)+'" data-object-name="'+esc(name)+'" aria-label="'+esc(name+'の数え方を見る')+'">'+(plain?'':exampleThumb(name))+'<span class="example-name">'+exRub(name)+(plain||fallback?'':p?.kind==="scene"?'<small class="example-kind">'+((name==="はがき"||p.sceneType==="document"||p.sceneType==="scan"||p.sceneType==="cultural-object"||p.sceneType==="cultural-building")?"資料例":"場面例")+'</small>':p?.kind==="photo"?'<span class="example-kind">'+'写真'+'</span>':!p&&diagramOf(name)?'<span class="example-kind">まなびの図</span>':!p&&textOf(name)?'<span class="example-kind">ことばの例</span>':!p&&fallback?'<span class="example-kind">イラスト</span>':'')+(showCounters?'<span class="object-card-counters">'+(objectCounters.get(name)||[]).slice(0,3).map(label=>'<span>'+esc(displayLabel(label))+'</span>').join("")+((objectCounters.get(name)||[]).length>3?'<span class="object-counter-more">ほか '+((objectCounters.get(name)||[]).length-3)+'</span>':"")+'</span>':"")+'</span></a>';
 }
 function photoCredit(p){
  const license=p.licenseUrl?'<a href="'+esc(p.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(p.license)+'</a>':esc(p.license);
@@ -590,7 +659,7 @@ function objectPage(hash){
  const quantityExamples=new Map([["食パン","しゃしんは 食パンの れいだよ。1斤の りょうを はかった ものでは ないよ。"],["小麦粉","しゃしんは ふくろと 小麦粉の れいだよ。おもさを はかった ものでは ないよ。"],["米袋","しゃしんは 米ぶくろの れいだよ。中身の りょうや おもさは、しゃしんだけでは わからないよ。"],["米俵","しゃしんは 米俵の れいだよ。1俵の おもさを はかった ものでは ないよ。"],["麺料理","しゃしんは 麺料理の れいだよ。1人前の りょうは、お店や 料理によって かわるよ。"]]);
  const quantityNote=p&&quantityExamples.has(name)?'<p class="small muted photo-quantity-note">'+esc(quantityExamples.get(name))+'</p>':"";
  const safety=name==="紙巻きたばこ"?'<p class="small muted">たばこは健康を害するものだよ。数え方を知るための資料で、使うことをすすめるものではないよ。</p>':name==="錠剤"?'<p class="small muted">薬は、おうちの人や先生などの大人に確認してから使おうね。これは数え方の資料だよ。</p>':name==="刀剣"?'<p class="small muted">博物館などの展示で見られる歴史資料の例だよ。危ないので実物にさわらないでね。</p>':"";
- return '<a class="breadcrumb'+(study?" review-study-return":"")+'" href="'+back+'">'+(study?"← みなおしカードへ":fromReview?"← ふくしゅうノートへ":"← もとの ずかんへ")+'</a>'+studyBrowseNote(study)+(session?'<a class="minor object-quiz-return" href="#play">クイズに もどる →</a>':"")+'<article class="object-page"><div class="object-hero">'+exampleThumb(name,true,showArt)+'<div><h1>'+exRub(name)+'</h1>'+objectMediaSwitch(name,showArt)+'<p>'+(p?(p.kind==="scene"?(name==="はがき"?"むかしの はがきの 資料だよ。":p.sceneType==="scan"?"ほんものを スキャンした 資料だよ。":p.sceneType==="document"?"むかしの ものの 資料だよ。":p.sceneType==="cultural-object"||p.sceneType==="cultural-building"?"文化や 歴史を 学ぶための 資料だよ。":"この画像は 場面の れいだよ。"):"ほんものの 写真だよ。"):(diagram?"これは まなびの図（れい）だよ。写真では ないよ。":textExample?"これは このずかんのために 作った ことばの例だよ。":illustration?esc(illustration.note):"写真は 準備中だよ。"))+'</p>'+(illustration&&originalPhoto&&!showArt?'<p class="small muted object-media-note">写真・資料が 読みこめない ときは、イラストの 例を 表示するよ。</p>':'')+(p?.kind==="scene"?'<p class="small muted">'+esc(p.review)+'</p>':'')+safety+quantityNote+diagramNote+textNote+(name==="人体模型"&&p?'<p class="small muted">これは からだの つくりを 学ぶための 模型だよ。ほんものの 人の からだでは ないよ。</p>':"")+speechButton(exampleKana[name]||name)+'</div></div><h2>どんな かぞえかたが あるかな？</h2><div class="object-counters">'+labels.map(label=>'<a class="object-counter-card" href="'+studyCounterLink(label,study)+'"><strong>'+counter(label)+'</strong><span>'+esc(by[label].readings[0].split("/")[0])+'</span><small>くわしく みる →</small></a>').join("")+'</div><p class="small muted">かたちや ばめんによって、数え方が かわることも あるよ。</p>'+objectSceneSection(name,labels.includes(from)?from:"")+(p?photoCredit(p):"")+'</article>';
+ return '<a class="breadcrumb'+(study?" review-study-return":"")+'" href="'+back+'">'+(study?"← みなおしカードへ":fromReview?"← ふくしゅうノートへ":"← もとの ずかんへ")+'</a>'+studyBrowseNote(study)+(session?'<a class="minor object-quiz-return" href="#play">クイズに もどる →</a>':"")+'<article class="object-page"><div class="object-hero"'+(!p&&!diagram&&!textExample&&!illustration?' data-name-only="true"':'')+'>'+exampleThumb(name,true,showArt)+'<div><h1>'+exRub(name)+'</h1>'+objectMediaSwitch(name,showArt)+'<p>'+(p?(p.kind==="scene"?(name==="はがき"?"むかしの はがきの 資料だよ。":p.sceneType==="scan"?"ほんものを スキャンした 資料だよ。":p.sceneType==="document"?"むかしの ものの 資料だよ。":p.sceneType==="cultural-object"||p.sceneType==="cultural-building"?"文化や 歴史を 学ぶための 資料だよ。":"この画像は 場面の れいだよ。"):"ほんものの 写真だよ。"):(diagram?"これは まなびの図（れい）だよ。写真では ないよ。":textExample?"これは このずかんのために 作った ことばの例だよ。":illustration?esc(illustration.note):"下の 数え方を 見てみよう。"))+'</p>'+(illustration&&originalPhoto&&!showArt?'<p class="small muted object-media-note">写真・資料が 読みこめない ときは、イラストの 例を 表示するよ。</p>':'')+(p?.kind==="scene"?'<p class="small muted">'+esc(p.review)+'</p>':'')+safety+quantityNote+diagramNote+textNote+(name==="人体模型"&&p?'<p class="small muted">これは からだの つくりを 学ぶための 模型だよ。ほんものの 人の からだでは ないよ。</p>':"")+speechButton(exampleKana[name]||name)+'</div></div><h2>どんな かぞえかたが あるかな？</h2><div class="object-counters">'+labels.map(label=>'<a class="object-counter-card" href="'+studyCounterLink(label,study)+'"><strong>'+counter(label)+'</strong><span>'+esc(by[label].readings[0].split("/")[0])+'</span><small>くわしく みる →</small></a>').join("")+'</div><p class="small muted">かたちや ばめんによって、数え方が かわることも あるよ。</p>'+objectSceneSection(name,labels.includes(from)?from:"")+(p?photoCredit(p):"")+'</article>';
 }
 function photoCredits(){
  const photos=Object.entries(photoMap);
@@ -785,7 +854,7 @@ function nextClassify(){
   if(!labLabels.includes(label))return '<section class="course-page"><h1>コースが みつからないよ</h1><a class="primary" href="#course">コースを えらびなおす →</a></section>';
   const d=by[label],names=d.examples.slice(0,3),mission=MISSIONS.find(m=>m.label===label),readings=[1,3,6].map(n=>'<button type="button" class="course-reading readcard" data-say="'+esc(d.readings[n-1].split("/")[0])+'"><b>'+practiceWritten(label,n)+'</b><span>'+esc(d.readings[n-1].split("/")[0])+'</span></button>').join("");
   const missionLink=mission?'<a class="minor" href="#mission/'+mission.id+'">'+esc(mission.title)+' →</a>':'<a class="minor" href="#mission">ほかの ほんもの さがし →</a>';
-  return '<section class="course-page"><a class="breadcrumb" href="#course">← コースを えらぶ</a><h1>'+counter(label)+'の コース</h1><p class="pageintro">じぶんの ペースで 3つの ステップを ためそう。</p><section class="course-step"><h2><span>1</span> どんな もの？</h2><p>'+esc(d.description)+'</p><div class="course-examples visual-gallery example-photo-grid">'+names.map(name=>exampleCard(name,label)).join("")+'</div><p class="small muted">写真や 図は ものの れいだよ。写っている 数を こたえる 問題では ないよ。</p><a class="minor" href="'+jump(label)+'">ずかんで もっと みる →</a></section><section class="course-step"><h2><span>2</span> よみかたを きこう</h2><p>ボタンを おして、声に 出してみよう。</p><div class="course-readings">'+readings+'</div>'+stopSpeechButton()+' <a class="minor" href="'+labLink(label)+'">1〜10の よみかた →</a></section><section class="course-step"><h2><span>3</span> 3もん ためそう</h2><p>もじ・おと、どちらからでも いいよ。れんしゅうの 点数は 保存しないよ。</p><div class="course-practices"><a class="primary" href="'+labPracticeLink(label,1,false)+'/course">もじで 3もん →</a><a class="minor" href="'+labPracticeLink(label,1,true)+'/course">きいて 3もん →</a></div></section><aside class="callout"><strong>おまけ：くらしで ためそう</strong><p>みぢかな ものや 図鑑で、この かぞえかたが つかえる れいを さがしてみよう。</p>'+missionLink+'</aside><div class="course-print-link"><a class="minor" href="'+courseSheetLink(label)+'">この コースの A4ワーク →</a></div><a class="minor" href="#course">べつの コースを えらぶ →</a></section>';
+  return '<section class="course-page"><a class="breadcrumb" href="#course">← コースを えらぶ</a><h1>'+counter(label)+'の コース</h1><p class="pageintro">じぶんの ペースで 3つの ステップを ためそう。</p><section class="course-step"><h2><span>1</span> どんな もの？</h2><p>'+esc(d.description)+'</p><div class="course-examples visual-gallery example-photo-grid">'+artFirst(names).map(name=>exampleCard(name,label)).join("")+'</div><p class="small muted">写真や 図は ものの れいだよ。写っている 数を こたえる 問題では ないよ。</p><a class="minor" href="'+jump(label)+'">ずかんで もっと みる →</a></section><section class="course-step"><h2><span>2</span> よみかたを きこう</h2><p>ボタンを おして、声に 出してみよう。</p><div class="course-readings">'+readings+'</div>'+stopSpeechButton()+' <a class="minor" href="'+labLink(label)+'">1〜10の よみかた →</a></section><section class="course-step"><h2><span>3</span> 3もん ためそう</h2><p>もじ・おと、どちらからでも いいよ。れんしゅうの 点数は 保存しないよ。</p><div class="course-practices"><a class="primary" href="'+labPracticeLink(label,1,false)+'/course">もじで 3もん →</a><a class="minor" href="'+labPracticeLink(label,1,true)+'/course">きいて 3もん →</a></div></section><aside class="callout"><strong>おまけ：くらしで ためそう</strong><p>みぢかな ものや 図鑑で、この かぞえかたが つかえる れいを さがしてみよう。</p>'+missionLink+'</aside><div class="course-print-link"><a class="minor" href="'+courseSheetLink(label)+'">この コースの A4ワーク →</a></div><a class="minor" href="#course">べつの コースを えらぶ →</a></section>';
  }
  
  // Phase 88: deterministic print activities using the existing reading bank.
@@ -1055,25 +1124,29 @@ function matchingObjects(term,includeAll=false){
  const tokens=searchTokens(term);if(!tokens.length&&!includeAll)return [];
  const q=tokens.join(""),rank=name=>{const keys=objectSearchKeys(name);return keys.some(k=>k===q)?0:keys.some(k=>k.startsWith(q))?1:2};
  const list=[...objectCounters].filter(([name,labels])=>(!tokens.length||matchesExample(name,term))&&(filter==="すべて"||labels.some(label=>by[label].category===filter))).map(([name])=>name);
- return tokens.length?list.sort((a,b)=>rank(a)-rank(b)):list;
+ return artFirst(tokens.length?list.sort((a,b)=>rank(a)-rank(b)):list);
 }
 function bookResults(){
  const target=document.querySelector("#bookResults");if(!target)return;
  const term=search.trim(),hasTerm=searchTokens(term).length>0,showObjects=bookMode!=="counters",showCounters=bookMode!=="objects";
  const items=showCounters?D.filter(d=>(filter==="すべて"||d.category===filter)&&matches(d,term)):[];
  const objects=showObjects?matchingObjects(term,bookMode==="objects"):[];
- const quickSection=bookMode==="all"&&!hasTerm&&filter==="すべて"?'<section class="quick-object-section" aria-label="みぢかなもの"><h2>どれを かぞえる？</h2><div class="example-photo-grid quick-object-grid'+galleryClass()+'">'+quickObjects.map(name=>exampleCard(name,"",false)).join("")+'</div><button type="button" class="minor book-browse-all" data-book-mode="objects">ものを もっと さがす →</button></section>':"";
+ const quickSection=bookMode==="all"&&!hasTerm&&filter==="すべて"?'<section class="quick-object-section" aria-label="みぢかなもの"><h2>どれを かぞえる？</h2><div class="example-photo-grid quick-object-grid'+galleryClass()+'">'+artFirst(quickObjects).map(name=>exampleCard(name,"",false)).join("")+'</div><button type="button" class="minor book-browse-all" data-book-mode="objects">ものを もっと さがす →</button></section>':"";
  const quickTarget=document.querySelector("#quickObjects");
  if(quickTarget.innerHTML!==quickSection)quickTarget.innerHTML=quickSection;
  const visible=objects.slice(0,objectLimit);
  const objectSection=objects.length?'<section class="object-search-results" aria-label="ものの名前の検索結果"><h2>ものから さがす <span class="search-result-number">'+objects.length+'件</span></h2><div class="example-list example-photo-grid'+galleryClass()+'">'+visible.map(name=>exampleCard(name,"",true)).join("")+'</div>'+(visible.length<objects.length?'<button type="button" class="minor book-more" id="moreObjects">もっと みる（'+visible.length+' / '+objects.length+'）</button>':"")+'</section>':"";
  const heading=(hasTerm||quickSection)&&items.length?'<h2 class="counter-search-heading">数え方から さがす <span class="search-result-number">'+items.length+'種類</span></h2>':"";
+ // Sort a copy, leaving the original numbering and the dictionary data intact.
+ const pictured=d=>Object.hasOwn(counterImages,d.label)?window.hasGeneratedArt(counterImages[d.label]):
+  window.hasGeneratedArt(d.art)&&(d.art!=="house"||houseArtLabels.has(d.examples[0]));
+ items.sort((a,b)=>Number(pictured(b))-Number(pictured(a)));
  const counters=items.length?'<div class="bookgrid">'+items.map(d=>'<a class="entry" href="'+jump(d.label)+'" aria-label="'+esc(d.label+"（"+d.kana+"）")+'">'+counterPicture(d)+'<div class="entry-body"><span class="index-number">NO. '+String(by[d.label].id).padStart(2,"0")+(seen.includes(d.label)?"　✓":"")+(d.advanced?"　むずかしい":"")+'</span><span class="kanji">'+esc(displayLabel(d.label))+'</span><span class="yomi">'+esc(d.kana)+(d.displayLabel?'（'+esc(d.label.split('（')[1]||''):'')+'</span><span class="examples">'+[...d.examples].sort((x,y)=>Number(matchesExample(y,term))-Number(matchesExample(x,term))).slice(0,3).map(exRub).join("・")+'</span></div></a>').join("")+'</div>':"";
  const status=bookMode==="objects"?'もの '+objects.length+' / '+objectCounters.size+' 種類':(hasTerm&&showObjects?'もの '+objects.length+'件　・　数え方 ':"")+items.length+' / '+D.length+' 種類';
  target.innerHTML='<div class="countline" role="status">'+status+'　・　見た図鑑 '+seen.length+' 種類</div>'+objectSection+(objectSection.includes('class="object-photo"')?'<a class="minor" href="#photo-credits">写真の 出典</a>':'')+(quickSection?'<details class="more-play counter-list"'+(listOpen?' open':'')+'><summary>かぞえかたを ぜんぶ みる</summary>'+counters+'</details>':heading+counters)+(!objects.length&&!items.length?'<div class="empty">見つからなかったよ。別のことばでさがしてね。</div>':"");
 }
 const plainNums=["いち","に","さん","よん","ご","ろく","なな","はち","きゅう","じゅう"];
-function detail(label,study=null){const d=by[label];if(!d)return '<p>この数え方は見つかりませんでした。</p><a class="primary" href="#book">ずかんへ</a>';if(!study&&!seen.includes(label)){seen.push(label);save("kazoekata-seen-v1",seen)}const related=[...new Set(comparisons.filter(c=>c.scenes.some(s=>s.label===label)).flatMap(c=>c.scenes.map(s=>s.label)))].filter(x=>x!==label),id=d.id;return '<a class="breadcrumb'+(study?" review-study-return":"")+'" href="'+(study?studyLink(study.level,study.q.id):"#book")+'">'+(study?"← みなおしカードへ":"← ずかんへ")+'</a>'+studyBrowseNote(study)+(session?'<a class="minor" href="#play">クイズに戻る</a>':'')+'<article class="detail"><div class="detail-head">'+counterPicture(d)+'<div><div class="eyebrow">NO. '+String(id).padStart(2,"0")+' / '+esc(d.category)+'</div><h1>'+esc(d.label)+'</h1><span class="yomi">'+esc(d.kana)+'</span>'+(d.aliases?.length?'<p class="small muted">ほかの 書き方：'+d.aliases.map(esc).join('・')+'</p>':'')+'<p>'+esc(d.description)+'</p>'+speechButton(d.readings[0].split("/")[0])+'</div></div>'+(!study&&labLabels.includes(label)?'<div class="entry-reading-actions"><a class="minor" href="'+labLink(label)+'">1〜10の よみかたを ためす →</a><a class="primary" href="'+labPracticeLink(label)+'">この かぞえかたを 3もん れんしゅう →</a></div>':'')+'<div class="section-head"><h2>こんな物を数えるよ</h2></div><p class="small muted example-hint">えや なまえを おしてね。</p>'+galleryToggle()+'<div class="example-list example-photo-grid'+galleryClass()+'">'+d.examples.map(x=>exampleCard(x,label,false,study)).join("")+'</div><h2>'+(d.rareReadings?'よく つかう よみかた':'1から10までの よみかた')+'</h2><p class="small muted">すうじを おして、よみかたを きこう。</p><div class="readinggrid">'+d.readings.map((s,i)=>{const [main,...alt]=s.split("/"),changed=main!==plainNums[i]+d.kana;return '<button class="readcard '+(changed?"changed":"")+'" data-say="'+esc(main)+'" aria-label="'+esc((i+1)+displayLabel(label)+" "+main)+'"><b>'+(i+1)+(label==="つ"&&i===9?"":esc(displayLabel(label)))+'</b><span>'+esc(main)+'</span>'+(changed?'<span class="change-mark">音のへんか</span>':'')+(alt.length?'<span class="alternate">'+alt.map(esc).join(" / ")+'</span>':'')+'</button>'}).join("")+'</div><p class="subtle-note">※ '+(d.rareReadings?'よく つかう よみかたの れいだよ。':'よく つかう よみかただよ。')+'地域・場面によって別の読み方もあります。読み上げは端末の日本語音声に対応している場合に使えます。</p>'+(related.length?'<h2>いっしょにくらべてみよう</h2><div class="related">'+related.map(x=>'<a href="'+jump(x)+'">'+counter(x)+'</a>').join("")+'<a href="#compare">くらべて みる →</a></div>':'')+'<div class="quizactions">'+(id>1?'<a class="minor" href="'+jump(D[id-2].label)+'">← 前</a>':'')+(id<D.length?'<a class="minor" href="'+jump(D[id].label)+'">次 →</a>':'')+'</div></article>'}
+function detail(label,study=null){const d=by[label];if(!d)return '<p>この数え方は見つかりませんでした。</p><a class="primary" href="#book">ずかんへ</a>';if(!study&&!seen.includes(label)){seen.push(label);save("kazoekata-seen-v1",seen)}const related=[...new Set(comparisons.filter(c=>c.scenes.some(s=>s.label===label)).flatMap(c=>c.scenes.map(s=>s.label)))].filter(x=>x!==label),id=d.id;return '<a class="breadcrumb'+(study?" review-study-return":"")+'" href="'+(study?studyLink(study.level,study.q.id):"#book")+'">'+(study?"← みなおしカードへ":"← ずかんへ")+'</a>'+studyBrowseNote(study)+(session?'<a class="minor" href="#play">クイズに戻る</a>':'')+'<article class="detail"><div class="detail-head">'+counterPicture(d)+'<div><div class="eyebrow">NO. '+String(id).padStart(2,"0")+' / '+esc(d.category)+'</div><h1>'+esc(d.label)+'</h1><span class="yomi">'+esc(d.kana)+'</span>'+(d.aliases?.length?'<p class="small muted">ほかの 書き方：'+d.aliases.map(esc).join('・')+'</p>':'')+'<p>'+esc(d.description)+'</p>'+speechButton(d.readings[0].split("/")[0])+'</div></div>'+(!study&&labLabels.includes(label)?'<div class="entry-reading-actions"><a class="minor" href="'+labLink(label)+'">1〜10の よみかたを ためす →</a><a class="primary" href="'+labPracticeLink(label)+'">この かぞえかたを 3もん れんしゅう →</a></div>':'')+'<div class="section-head"><h2>こんな物を数えるよ</h2></div><p class="small muted example-hint">えや なまえを おしてね。</p>'+galleryToggle()+'<div class="example-list example-photo-grid'+galleryClass()+'">'+artFirst(d.examples).map(x=>exampleCard(x,label,false,study)).join("")+'</div><h2>'+(d.rareReadings?'よく つかう よみかた':'1から10までの よみかた')+'</h2><p class="small muted">すうじを おして、よみかたを きこう。</p><div class="readinggrid">'+d.readings.map((s,i)=>{const [main,...alt]=s.split("/"),changed=main!==plainNums[i]+d.kana;return '<button class="readcard '+(changed?"changed":"")+'" data-say="'+esc(main)+'" aria-label="'+esc((i+1)+displayLabel(label)+" "+main)+'"><b>'+(i+1)+(label==="つ"&&i===9?"":esc(displayLabel(label)))+'</b><span>'+esc(main)+'</span>'+(changed?'<span class="change-mark">音のへんか</span>':'')+(alt.length?'<span class="alternate">'+alt.map(esc).join(" / ")+'</span>':'')+'</button>'}).join("")+'</div><p class="subtle-note">※ '+(d.rareReadings?'よく つかう よみかたの れいだよ。':'よく つかう よみかただよ。')+'地域・場面によって別の読み方もあります。読み上げは端末の日本語音声に対応している場合に使えます。</p>'+(related.length?'<h2>いっしょにくらべてみよう</h2><div class="related">'+related.map(x=>'<a href="'+jump(x)+'">'+counter(x)+'</a>').join("")+'<a href="#compare">くらべて みる →</a></div>':'')+'<div class="quizactions">'+(id>1?'<a class="minor" href="'+jump(D[id-2].label)+'">← 前</a>':'')+(id<D.length?'<a class="minor" href="'+jump(D[id].label)+'">次 →</a>':'')+'</div></article>'}
 // Comparison practice is separate from discovery and the existing quiz record.
 const GAME_KEY="kazoekata-compare-game-v1";
 const gameGroups=Object.freeze([{"name":"たべもの・生きもの","themes":[0,1,2,3,10,11,12,13,20,23,24,28,34]},{"name":"みぢかな もの・くらし","themes":[4,5,6,14,15,16,21,26]},{"name":"のりもの・まち・人","themes":[7,8,9,17,18,27,30]},{"name":"もっと くわしく","themes":[19,22,25,29,31,32,33]}]);
@@ -1086,10 +1159,10 @@ function gameAccepted(theme,index){
  return [...new Set([s.label,...(gameAlternatives[theme+":"+index]||[])])];
 }
 // Show both states in the same illustrative style only for reviewed comparison pairs.
-// Ordinary dictionary/scene views continue to prefer the documented photographs.
+// Only matching illustrations replace the original scene drawings.
 function gameVisual(t,i){
  const scene=comparisons[t]?.scenes[i],id=sceneArt[t]?.[i];
- if(scene&&id)return '<div class="game-illustration">'+art(id,scene.scene)+'<p class="small muted">イラストの れい</p></div>';
+ if(scene&&id)return '<div class="game-illustration">'+art(id,scene.scene)+'</div>';
  return sceneVisual(t,i);
 }
 const gameIds=new Set(gameThemes.flatMap(t=>comparisons[t].scenes.map((_,i)=>sceneId(t,i))));
@@ -1225,7 +1298,7 @@ function practicePhotoVisual(q){
  const ref=quizPhoto(q),name=ref?.name,id=objectIllustrations.get(name);
  const fallback=window.counterArt(id||q.art,name||"問題のイラスト",!!id||(!name&&!["b2","a19","a0","a39"].includes(q.id)));
  if(!ref)return '<div class="quizart">'+fallback+'</div>';
- const media='<div class="quiz-photo-fallback">'+fallback+'</div><img class="quiz-ref-img" src="./'+esc(ref.p.path)+'" alt="" decoding="async">';
+ const media='<div class="quiz-photo-fallback">'+fallback+'</div><img class="quiz-ref-img" src="./'+esc(photoURL(ref.p))+'" alt="" decoding="async">';
  const label='<span class="quiz-label-photo">'+(ref.p.kind==="scene"?"資料の れい":"写真の れい")+'</span><span class="quiz-label-fallback">イラスト</span>';
  const credit='<details class="quiz-photo-credit"><summary>画像の 出典</summary>'+photoCredit(ref.p)+'</details>';
  return '<div class="quiz-photo-visual" data-quiz-ref="'+esc(name)+'"><div class="quizart quiz-photo-frame">'+media+'</div><div class="quiz-photo-meta"><p class="quiz-photo-caption">'+label+'<br>数や 量は れいだよ。</p>'+credit+'</div></div>';

@@ -73,7 +73,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    const related=page.locator('.object-scene-link').first();await related.waitFor();assert.ok(await related.evaluate(el=>el.getBoundingClientRect().height>=48),"scene link target "+width);
    await related.click();await page.locator(".scene-lab").waitFor();assert.ok(page.url().includes("/from/"));
    await page.locator('.scene-choice[data-scene-index="0"]').click();
-   await page.locator('.scene-focus-art .generated-art[src$="/fish.webp"]').waitFor();
+   await page.locator('.scene-focus-art .generated-art[src*="/fish.webp?v="]').waitFor();
    assert.equal(await page.locator("[data-photo-key],.scene-ref-img").count(),0);
    assert.ok(await page.locator(".scene-source-link").isVisible());await page.locator(".breadcrumb").click();
 
@@ -86,7 +86,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    assert.equal(await page.locator(".example-card").count(),33);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"example cards overflow "+width);
    const objectBoxes=await page.locator(".example-card").evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
    assert.ok(objectBoxes.every(b=>b.w>=47.5&&b.h>=47.5),"example target sizes");
-   const photoCount=await page.locator(".example-card .object-photo").count();assert.ok(photoCount<33);assert.equal(photoCount+await page.locator(".example-card .object-thumb-illustration").count(),33,"all hon thumbnails");await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0&&n.parentElement.classList.contains("photo-loaded")));
+   const photoCount=await page.locator(".example-card .object-photo").count();assert.ok(photoCount<33);assert.equal(photoCount+await page.locator(".example-card[data-name-only]").count()+await page.locator(".example-card .object-thumb-illustration").count(),33,"all hon thumbnails");await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0&&n.parentElement.classList.contains("photo-loaded")));
    await page.screenshot({path:path.join(target,width+"x"+height+"-example-cards.png"),fullPage:true});
    await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();assert.ok((await page.locator(".object-page h1").innerText()).includes("鉛筆"));await page.locator(".breadcrumb").click();await page.locator(".example-card").first().waitFor();
    if(width===1440){
@@ -148,7 +148,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
       const img=new Image(),timer=setTimeout(()=>resolve({name:asset.name,ok:false,reason:"timeout"}),10000);
       img.onload=()=>{clearTimeout(timer);resolve({name:asset.name,ok:img.naturalWidth===asset.width&&img.naturalHeight===asset.height,width:img.naturalWidth,height:img.naturalHeight})};
       img.onerror=()=>{clearTimeout(timer);resolve({name:asset.name,ok:false,reason:"load error"})};
-      img.src=new URL(asset.path,location.href).href;
+      img.src=new URL(asset.path+"?v="+asset.sha256.slice(0,12),location.href).href;
      })));
     },expected);
     assert.equal(decoded.length,expected.length,"all catalog assets included");
@@ -206,7 +206,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     const expectedPhoto=await page.evaluate(n=>window.EXAMPLE_PHOTOS[n]||null,name);
     await page.goto(url+"#object/"+encodeURIComponent(name));await showPhoto();await page.locator(".object-page").waitFor();
     const img=page.locator(".object-page .object-photo");assert.equal(await img.count(),expectedPhoto?1:0,"catalog render "+name);
-    if(expectedPhoto){assert.equal(await img.getAttribute("src"),"./"+expectedPhoto.path,name);await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"replacement overflow "+name);}
+    if(expectedPhoto){assert.equal(await img.getAttribute("src"),"./"+expectedPhoto.path+"?v="+expectedPhoto.sha256.slice(0,12),name);await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"replacement overflow "+name);}
    }
    for(const [name,phrase] of [["彫刻像","1躯"],["仏堂","1宇"],["騎馬","1騎"],["目刺し","1連"],["神輿","1基"],["神像","1体"],["編み笠","蓋（がい・かい）"],["お寺","1か寺"]]){
     const p=await page.evaluate(n=>window.EXAMPLE_PHOTOS[n]||null,name);if(p?.visualReview!=="passed")continue;
@@ -230,14 +230,14 @@ const learningSnapshot=page=>page.evaluate(()=>({
    if(width===1440){for(const name of texts){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".text-example-visual").waitFor();assert.ok(await page.locator(".text-example-note").isVisible(),name);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"text example "+name);assert.ok(await page.locator(".text-example-visual").evaluate(el=>el.scrollHeight<=el.clientHeight+1),"text example clipped "+name);}}
    if(width===1440){for(const name of diagrams){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".diagram-visual").waitFor();assert.ok(await page.locator(".diagram-note").isVisible(),name);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"diagram "+name);}}
    await page.goto(url+"#scene/1");await page.locator('.scene-choice[data-scene-index="0"]').click();
-   await page.locator('.scene-focus-art .generated-art[src$="/grapeSingle.webp"]').waitFor();
-   await page.locator('.scene-choice[data-scene-index="1"]').click();await page.locator('.scene-focus-art .generated-art[src$="/grapes.webp"]').waitFor();
+   await page.locator('.scene-focus-art .generated-art[src*="/grapeSingle.webp?v="]').waitFor();
+   await page.locator('.scene-choice[data-scene-index="1"]').click();await page.locator('.scene-focus-art .generated-art[src*="/grapes.webp?v="]').waitFor();
 
    assert.equal(await page.locator(".scene-focus-art .scene-reference").getAttribute("data-scene-ref"),"ブドウ");
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"offline scene photo overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-scene-photo.png"),fullPage:true});
    await page.goto(url+"#book");await page.locator(".counter-list summary").click();await page.locator(".entry").first().waitFor();assert.equal(await page.locator(".entry").count(),148);
-   await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();assert.equal(await page.locator(".example-card").count(),33);assert.equal(await page.locator(".example-card .object-photo,.example-card .object-thumb-illustration").count(),33);await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0));
+   await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();assert.equal(await page.locator(".example-card").count(),33);assert.equal(await page.locator(".example-card .object-photo,.example-card[data-name-only],.example-card .object-thumb-illustration").count(),33);await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0));
    await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();if(await page.locator(".object-page .object-photo").count())await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);
    await page.goto(url+"#compare");await page.locator(".more-play summary").click();await page.locator(".comparecard").first().waitFor();assert.equal(await page.locator(".comparecard").count(),35);
    await page.goto(url+"#scene/0");await page.locator(".scene-choice[data-scene-index='1']").click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();
@@ -601,16 +601,16 @@ const learningSnapshot=page=>page.evaluate(()=>({
   try{
    const p=await pairContext.newPage();p.on("pageerror",e=>errors.push(e.message));
    for(const [theme,first,second] of [[1,"grapeSingle","grapes"],[2,"banana","bananaBunch"],[4,"shoes","shoe"],[5,"chopstick","chopsticks"]]){
-    await p.goto(url+"#compare-game/"+theme);const sel=id=>'.game-prompt .generated-art[src="./assets/illustrations/'+id+'.webp"]';
+    await p.goto(url+"#compare-game/"+theme);const sel=id=>'.game-prompt .generated-art[src^="./assets/illustrations/'+id+'.webp?v="]';
     await p.locator(sel(first)).waitFor({state:"attached"});
-    await p.waitForFunction(id=>document.querySelector('.game-prompt .generated-art')?.naturalWidth===480&&document.querySelector('.game-prompt .generated-art')?.getAttribute("src").endsWith("/"+id+".webp"),first);
+    await p.waitForFunction(id=>document.querySelector('.game-prompt .generated-art')?.naturalWidth===480&&document.querySelector('.game-prompt .generated-art')?.getAttribute("src").includes("/"+id+".webp?v="),first);
     assert.equal(await p.locator(".game-prompt .scene-ref-img").count(),0);
     const answer=await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,g=t.getGame().state;return g.options.indexOf(t.comparisons[g.theme].scenes[g.index].label)});
     await p.locator('.game-choice[data-game-choice="'+answer+'"]').click();await p.locator("#gameNext").click();
     await p.locator(sel(second)).waitFor({state:"attached"});
-    await p.waitForFunction(id=>document.querySelector('.game-prompt .generated-art')?.naturalWidth===480&&document.querySelector('.game-prompt .generated-art')?.getAttribute("src").endsWith("/"+id+".webp"),second);
+    await p.waitForFunction(id=>document.querySelector('.game-prompt .generated-art')?.naturalWidth===480&&document.querySelector('.game-prompt .generated-art')?.getAttribute("src").includes("/"+id+".webp?v="),second);
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-    await p.goto(url+"#scene/"+theme);if(theme===5){await p.locator('.scene-focus-art .generated-art[src="./assets/illustrations/chopstick.webp"]').waitFor({state:"attached"});}else await p.locator(".scene-focus-art .generated-art").waitFor({state:"attached"});
+    await p.goto(url+"#scene/"+theme);if(theme===5){await p.locator('.scene-focus-art .generated-art[src^="./assets/illustrations/chopstick.webp?v="]').waitFor({state:"attached"});}else await p.locator(".scene-focus-art .generated-art").waitFor({state:"attached"});
    }
    console.log("PASS four matched comparison illustration pairs and retained photo views");
   }finally{await pairContext.close()}
@@ -751,10 +751,10 @@ const learningSnapshot=page=>page.evaluate(()=>({
     await p.locator(".object-thumb-illustration").waitFor();await p.locator('[data-object-medium="photo"]').click();await p.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.parentElement.classList.contains("photo-loaded"));
     const baseline=await learningSnapshot(p);
     await p.locator('[data-object-medium="art"]').click();await p.locator(".object-thumb-illustration").waitFor();
-    assert.equal(await p.locator(".object-page .object-photo").count(),0);await p.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/banana.webp"]')?.naturalWidth===480);
+    assert.equal(await p.locator(".object-page .object-photo").count(),0);await p.waitForFunction(()=>document.querySelector('.object-page .generated-art[src^="./assets/illustrations/banana.webp?v="]')?.naturalWidth===480);
     await p.locator('[data-object-medium="photo"]').click();await p.locator(".object-page .object-photo").waitFor();
     assert.deepEqual(await learningSnapshot(p),baseline,"media switch is read-only");
-    await p.route("**/assets/example-photos/*.webp",route=>route.abort());
+    await p.route("**/assets/example-photos/*.webp*",route=>route.abort());
     await p.goto(url+"#object/"+encodeURIComponent("魚"));await p.locator('[data-object-medium="photo"]').click();await p.locator(".object-thumb-illustration").waitFor();
     await p.waitForFunction(()=>document.querySelector('.object-page .object-thumb-illustration .generated-art')?.naturalWidth===480);
     assert.ok(await p.locator(".object-thumb-illustration").isVisible());
@@ -819,7 +819,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     await p.locator('.photo-practice-card[href="#photo-practice/everyday"]').click();await p.locator(".quiz-ref-img").waitFor({state:"attached"});await p.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.naturalWidth>0);
     for(let i=0;i<5;i++){const choice=await p.evaluate(i=>{const t=window.KAZOEKATA_TEST,r=t.getPhotoPractice(),item=r.questions[r.index],q=t.pools[item.level].find(x=>x.id===item.id);return item.choices.findIndex(a=>i===1?a!==q.correct:a===q.correct)},i);await p.locator('[data-photo-practice-choice="'+choice+'"]').click();await p.locator(".photo-practice-feedback").waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"photo practice overflow "+width);await p.locator("#photoPracticeNext").click()}
     assert.equal(await p.locator(".practice-score").innerText(),"4 / 5");await p.locator("#photoPracticeRetry").click();assert.ok((await p.locator(".game-progress").innerText()).includes("1 / 1"));
-    await p.route("**/assets/example-photos/*.webp",route=>route.abort());await p.goto(url+"#photo-practice/life");await p.locator(".photo-practice-choice").first().waitFor();assert.ok(await p.locator(".photo-practice-prompt .question").isVisible());
+    await p.route("**/assets/example-photos/*.webp*",route=>route.abort());await p.goto(url+"#photo-practice/life");await p.locator(".photo-practice-choice").first().waitFor();assert.ok(await p.locator(".photo-practice-prompt .question").isVisible());
     assert.deepEqual(await learningSnapshot(p),before,"photo practice preserves records");
     console.log("PASS Phase 85 photo practice "+width);
    }finally{await context.close()}
@@ -853,7 +853,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     await p.goto(url+"#book");const before=await learningSnapshot(p);await p.locator(".atlas-entry").click();await p.locator(".atlas-card").first().waitFor();assert.equal(await p.locator(".atlas-card").count(),24);
     await p.locator("#atlasMore").click();assert.equal(await p.locator(".atlas-card").count(),48);
     for(const kind of ["art","scene","diagram","text"]){await p.locator('.atlas-tab[href="#visual-book/'+kind+'"]').click();await p.locator('.atlas-tab[href="#visual-book/'+kind+'"][aria-current="page"]').waitFor();await p.locator(".atlas-card").first().waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"atlas overflow "+kind+" "+width)}
-    await p.locator('.atlas-tab[href="#visual-book/art"]').click();await p.locator('.atlas-tab[href="#visual-book/art"][aria-current="page"]').waitFor();assert.equal(await p.locator(".atlas-card").count(),24);while(await p.locator("#atlasMore").count())await p.locator("#atlasMore").click();assert.equal(await p.locator(".atlas-card").count(),70);await p.locator('.atlas-card[data-atlas-name="水"]').click();await p.locator('[data-object-medium="art"]').click();await p.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/cup.webp"]')?.naturalWidth===480);
+    await p.locator('.atlas-tab[href="#visual-book/art"]').click();await p.locator('.atlas-tab[href="#visual-book/art"][aria-current="page"]').waitFor();assert.equal(await p.locator(".atlas-card").count(),24);while(await p.locator("#atlasMore").count())await p.locator("#atlasMore").click();assert.equal(await p.locator(".atlas-card").count(),85);await p.locator('.atlas-card[data-atlas-name="水"]').click();await p.locator('[data-object-medium="art"]').click();await p.waitForFunction(()=>document.querySelector('.object-page .generated-art[src^="./assets/illustrations/cup.webp?v="]')?.naturalWidth===480);
     assert.deepEqual(await learningSnapshot(p),before,"atlas does not overwrite existing learning");
     console.log("PASS Phase 87 visual atlas "+width);
    }finally{await context.close()}
@@ -879,8 +879,8 @@ const learningSnapshot=page=>page.evaluate(()=>({
    }finally{await context.close()}
   }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
-  const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
-  await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});
+  const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp*",route=>route.abort());
+  await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp*",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});
   await fallback.waitForFunction(()=>document.querySelector(".quiz-illustration")?.hidden===true);
   assert.equal(await fallback.locator(".quizart svg,.quizart img:visible,.quizart .art-fallback").count(),0);assert.equal(await fallback.locator(".quiz-photo-credit").count(),0);assert.equal(await fallback.locator(".quiz-ref-loaded").count(),0);await fallback.locator(".choice").first().click();await fallback.locator("#next").waitFor();
   await fallbackContext.close();

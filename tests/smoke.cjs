@@ -573,10 +573,10 @@ function runArtRefreshTests(make,check){
  const r=make(new Map()),t=r.w.KAZOEKATA_TEST;
  for(const id of ["paper","books","cup","chopsticks"]){const html=r.w.counterArt(id,"例");check(html.includes('assets/illustrations/'+id+'.webp')&&html.includes('art-fallback'),"64 registered illustration and legacy fallback "+id);check(!r.w.counterArt(id,"例",false).includes("generated-art"),"64 prevent misleading generic replacement "+id);}
  r.go("#scene/16");r.click({dataset:{sceneIndex:"0"}});
- check(!r.app.innerHTML.includes('src="./assets/illustrations/paper.webp"'),"64 white paper is not the newspaper image");
+ check(!r.app.innerHTML.includes('src="./assets/illustrations/paper.webp?v='),"64 white paper is not the newspaper image");
  r.go("#scene/15");r.click({dataset:{sceneIndex:"1"}});
  check(r.app.innerHTML.includes('assets/illustrations/books.webp'),"64 book comparison illustration present");
- for(const id of ["b2","a19"]){const l=id==="b2"?1:3;const q=t.pools[l].find(q=>q.id===id);t.start(l,[q]);r.go("#play");check(!r.app.innerHTML.includes('src="./assets/illustrations/books.webp"'),"64 do not depict a generic book as the specific quiz object "+id);}
+ for(const id of ["b2","a19"]){const l=id==="b2"?1:3;const q=t.pools[l].find(q=>q.id===id);t.start(l,[q]);r.go("#play");check(!r.app.innerHTML.includes('src="./assets/illustrations/books.webp?v='),"64 do not depict a generic book as the specific quiz object "+id);}
 }
 
 function runBatch3ArtTests(make,check){
@@ -584,11 +584,11 @@ function runBatch3ArtTests(make,check){
  const pairs=[[1,"grapeSingle","grapes"],[2,"banana","bananaBunch"],[4,"shoes","shoe"]];
  for(const [theme,first,second] of pairs){
   r.go("#compare-game/"+theme);
-  check(r.app.innerHTML.includes('src="./assets/illustrations/'+first+'.webp"')&&r.app.innerHTML.includes("イラストの れい")&&!r.app.innerHTML.includes("scene-ref-img"),"64 batch3 first matched illustration "+theme);
+  check(r.app.innerHTML.includes('src="./assets/illustrations/'+first+'.webp?v=')&&!r.app.innerHTML.includes("イラストの れい")&&!r.app.innerHTML.includes("scene-ref-img"),"64 batch3 first matched illustration "+theme);
   let g=t.getGame().state;const q=t.comparisons[theme].scenes[0];
   r.click({dataset:{gameChoice:String(g.options.indexOf(q.label))}});
   r.click({id:"gameNext",dataset:{}});
-  check(r.app.innerHTML.includes('src="./assets/illustrations/'+second+'.webp"')&&!r.app.innerHTML.includes("scene-ref-img"),"64 batch3 second matched illustration "+theme);
+  check(r.app.innerHTML.includes('src="./assets/illustrations/'+second+'.webp?v=')&&!r.app.innerHTML.includes("scene-ref-img"),"64 batch3 second matched illustration "+theme);
   r.go("#scene/"+theme);
   check(!r.app.innerHTML.includes("data-photo-key")&&!r.app.innerHTML.includes("scene-ref-img")&&r.app.innerHTML.includes("scene-source-link"),"64 illustrated scene links to dictionary "+theme);
  }
@@ -606,14 +606,14 @@ function runBatch4ArtTests(make,check){
   check(!r.w.counterArt(id,"例",false).includes("generated-art"),"64 batch4 suppress incompatible illustration "+id);
  }
  check(r.w.counterArt("badge","例").includes("badge.webp")&&!r.w.counterArt("badge","例",false).includes("generated-art"),"blank badge replaces photo badge");
- r.go("#scene/32");check(!r.app.innerHTML.includes('src="./assets/illustrations/house.webp"'),"64 house is not shrine");
- r.go("#scene/23");check(!r.app.innerHTML.includes('src="./assets/illustrations/fishSlice.webp"'),"64 salmon steak is not sashimi");
- r.go("#entry/"+encodeURIComponent("世帯"));check(!r.app.innerHTML.includes('src="./assets/illustrations/house.webp"'),"64 household count is not building count");
- for(const id of ["a0","a39"]){t.start(3,[t.pools[3].find(q=>q.id===id)]);r.go("#play");check(!r.app.innerHTML.includes(id==="a0"?'src="./assets/illustrations/fish.webp"':'src="./assets/illustrations/house.webp"'),"64 unrelated quiz illustration not used "+id);}
+ r.go("#scene/32");check(!r.app.innerHTML.includes('src="./assets/illustrations/house.webp?v='),"64 house is not shrine");
+ r.go("#scene/23");check(!r.app.innerHTML.includes('src="./assets/illustrations/fishSlice.webp?v='),"64 salmon steak is not sashimi");
+ r.go("#entry/"+encodeURIComponent("世帯"));check(!r.app.innerHTML.includes('src="./assets/illustrations/house.webp?v='),"64 household count is not building count");
+ for(const id of ["a0","a39"]){t.start(3,[t.pools[3].find(q=>q.id===id)]);r.go("#play");check(!r.app.innerHTML.includes(id==="a0"?'src="./assets/illustrations/fish.webp?v=':'src="./assets/illustrations/house.webp?v='),"64 unrelated quiz illustration not used "+id);}
  r.go("#compare-game/5");
- check(r.app.innerHTML.includes('src="./assets/illustrations/chopstick.webp"')&&r.app.innerHTML.includes("イラストの れい"),"64 single chopstick game image");
+ check(r.app.innerHTML.includes('src="./assets/illustrations/chopstick.webp?v=')&&!r.app.innerHTML.includes("イラストの れい"),"64 single chopstick game image");
  const g=t.getGame().state,q=t.comparisons[5].scenes[0];r.click({dataset:{gameChoice:String(g.options.indexOf(q.label))}});r.click({id:"gameNext",dataset:{}});
- check(r.app.innerHTML.includes('src="./assets/illustrations/chopsticks.webp"'),"64 paired chopsticks game image");
+ check(r.app.innerHTML.includes('src="./assets/illustrations/chopsticks.webp?v='),"64 paired chopsticks game image");
  r.go("#scene/5");check(r.app.innerHTML.includes("chopstick.webp")&&r.app.innerHTML.includes("chopsticks.webp"),"64 comparison retains both distinct art references");
 }
 
@@ -850,7 +850,7 @@ function runPhase81to82(make,check){
  const store=new Map([["kazoekata-record-v1",JSON.stringify([{level:1,total:3,score:2,date:"2026-12-12T02:00:00.000Z",retry:false}])],["kazoekata-review-v1",JSON.stringify({version:1,pending:{1:["b0"],2:["r1"],3:[]},latest:null})],["unrelated","keep"]]);
  const r=make(store),t=r.w.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]]);r.go("#play");
  const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
- check(Object.keys(t.objectIllustrationInfo).length===70,"81/87 seventy exact-object alternatives");
+ check(Object.keys(t.objectIllustrationInfo).length===85,"81/87 eighty-five exact-object alternatives");
  for(const [name,info] of Object.entries(t.objectIllustrationInfo)){
   check(t.objects.has(name)&&r.w.counterArt(info.id,name).includes("assets/illustrations/"+info.id+".webp"),"81 existing object and registered art "+name);
   r.go("#object/"+encodeURIComponent(name));
@@ -1009,7 +1009,7 @@ function runPhase87(make,check){
  const store=new Map([["unrelated","keep"]]),r=make(store),t=r.w.KAZOEKATA_TEST;
  t.start(1,t.pools[1].slice(0,3));r.go("#play");const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
  r.go("#book");check(r.app.innerHTML.includes('href="#visual-book"'),"87 visual dictionary entry");
- const counts={photo:192,art:70,scene:15,diagram:100,text:45};
+ const counts={photo:192,art:85,scene:15,diagram:100,text:45};
  for(const [kind,count] of Object.entries(counts)){
   r.go("#visual-book/"+kind);const names=t.atlasItems(kind);check(names.length===count&&new Set(names).size===count,"87 exact media count "+kind);
   check((r.app.innerHTML.match(/data-atlas-name=/g)||[]).length===Math.min(24,count)&&r.app.innerHTML.includes('aria-current="page"'),"87 first page "+kind);
@@ -1059,7 +1059,7 @@ function checkIllustratedQuestions(make,check){
  check(new Set(all.map(q=>q.id)).size===163&&Object.keys(map).length===163,"exactly 163 distinct quiz ids");
  for(const level of [1,2,3])for(const q of t.pools[level]){
   t.start(level,[q]);r.go("#play");const html=r.app.innerHTML;
-  check(Object.hasOwn(map,q.id)&&html.includes('src="./assets/illustrations/'+map[q.id]+'.webp"'),"illustration "+q.id);
+  check(Object.hasOwn(map,q.id)&&html.includes('src="./assets/illustrations/'+map[q.id]+'.webp?v='),"illustration "+q.id);
   check((html.match(/class="quiz-illustration"/g)||[]).length===1&&!/data-photo-key|quiz-ref-img|画像の 出典|art-fallback|<svg|object-photo/.test(html),"one generated image, no alternate "+q.id);
   if(expected[q.id])check(map[q.id]===expected[q.id],"precise mapping "+q.id);
   check(!html.includes("quiz-object-link"),"no early answer link");
