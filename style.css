@@ -649,9 +649,7 @@ html[data-access-contrast=true] .count-mark{background:black;color:white}
 .object-thumb-illustration{background:white}
 .object-thumb-illustration .object-art{position:absolute;inset:0;display:block}
 .object-thumb-illustration .object-art .art,.object-thumb-illustration .art-layer,.object-thumb-illustration svg{display:block;width:100%;height:100%;margin:0;padding:0;min-height:0}
-.object-media-switch .minor,.media-toggle{min-height:48px;min-width:48px;white-space:normal}
-.media-toggle{display:block;margin:8px auto}
-.media-toggle[aria-pressed=true]{border:2px solid var(--ink)}
+.object-media-switch .minor{min-height:48px;min-width:48px;white-space:normal}
 
 .hear-prompt{min-height:48px;min-width:48px}
 .count-answers ruby{ruby-align:center}
@@ -675,8 +673,6 @@ html[data-access-contrast=true] .count-mark{background:black;color:white}
 }
 
 /* Keep both media in the same space, including the two button states. */
-button.media-toggle{display:flex;width:min(100%,15em);border:2px solid var(--rule)}
-.scene-focus-art:has(.media-toggle) .scene-reference-kind{display:none}
 .quiz-photo-meta{display:grid;grid-template-columns:minmax(0,1fr) 7em;align-items:center;min-height:48px;font-size:.8rem}
 .quiz-photo-meta .quiz-photo-caption{margin:0;line-height:1.35}
 .quiz-photo-meta .quiz-photo-caption:only-child{grid-column:1/-1}
@@ -687,6 +683,13 @@ button.media-toggle{display:flex;width:min(100%,15em);border:2px solid var(--rul
  .quizbox{padding:8px}
  .quizbox .progress{margin:4px 0 8px;height:6px}
  .quizbox .quizart{height:112px}
- .quizbox .media-toggle{margin:4px auto 0}
  .quizbox .question{margin:4px 0 8px}
 }
+
+/* Reserve the entire picture area even when loading fails. */
+.quizart.quiz-picture{height:clamp(190px,33vh,300px);max-width:520px;background:#fff;padding:0;overflow:hidden}
+.quiz-picture .quiz-illustration{display:block;width:100%;height:100%;object-fit:contain}
+.quiz-picture .quiz-illustration[hidden]{display:none}
+.quiz-picture[data-quiz-art=trainSet]{display:flex;align-items:center}
+.quiz-picture[data-quiz-art=trainSet] img{height:auto;max-height:none;flex:none}
+@media(max-height:620px){.quizbox .quiz-picture{height:clamp(112px,29vh,174px)}}

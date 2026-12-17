@@ -98,7 +98,7 @@ function runTests(make,check){
  }
  for(const q of t.pools[2])check(!t.quizPhoto(q),"no misleading quantities on reading quiz "+q.id);
  const photoRuntime=make(new Map()),pt=photoRuntime.w.KAZOEKATA_TEST,pq=pt.pools[1].find(q=>q.id==="b0");
- pt.start(1,[pq]);photoRuntime.go("#play");check(photoRuntime.app.innerHTML.includes('pencil.webp')&&!photoRuntime.app.innerHTML.includes("画像の 出典"),"pencil starts as illustration");photoRuntime.click({dataset:{photoKey:"quiz-b0-0"}});check(photoRuntime.app.innerHTML.includes('data-quiz-ref="鉛筆"')&&photoRuntime.app.innerHTML.includes("画像の 出典")&&!photoRuntime.app.innerHTML.includes('class="minor quiz-object-link"'),"photo shown with credit before answer");
+ pt.start(1,[pq]);photoRuntime.go("#play");check(photoRuntime.app.innerHTML.includes('pencil.webp')&&!photoRuntime.app.innerHTML.includes("画像の 出典"),"pencil starts as illustration");check(photoRuntime.app.innerHTML.includes('data-quiz-ref="鉛筆"')&&!photoRuntime.app.innerHTML.includes('class="minor quiz-object-link"')&&!photoRuntime.app.innerHTML.includes("data-photo-key"),"no photo or link before answer");
  pt.choose(pt.getSession().questions[0].choices.indexOf(pq.correct));check(photoRuntime.app.innerHTML.includes('class="minor quiz-object-link"')&&pt.getSession().score===1,"photo feedback link");
  photoRuntime.go("#object/"+encodeURIComponent("鉛筆")+"/"+encodeURIComponent("本"));check(photoRuntime.app.innerHTML.includes('class="minor object-quiz-return"'),"return from object to quiz");
  photoRuntime.go("#play");check(pt.getSession().chosen===pq.correct&&photoRuntime.app.innerHTML.includes('id="next"'),"preserve answered state");
@@ -590,7 +590,7 @@ function runBatch3ArtTests(make,check){
   r.click({id:"gameNext",dataset:{}});
   check(r.app.innerHTML.includes('src="./assets/illustrations/'+second+'.webp"')&&!r.app.innerHTML.includes("scene-ref-img"),"64 batch3 second matched illustration "+theme);
   r.go("#scene/"+theme);
-  check(r.app.innerHTML.includes("data-photo-key"),"scene starts in art mode");r.click({dataset:{photoKey:"scene-"+theme+"-0"}});check(r.app.innerHTML.includes("scene-ref-img"),"64 original photographic comparison retained "+theme);
+  check(!r.app.innerHTML.includes("data-photo-key")&&!r.app.innerHTML.includes("scene-ref-img")&&r.app.innerHTML.includes("scene-source-link"),"64 illustrated scene links to dictionary "+theme);
  }
  for(const id of ["grapeSingle","banana","shoe","grapes","bananaBunch","shoes"]){
   check(r.w.counterArt(id,"例").includes("assets/illustrations/"+id+".webp"),"64 batch3 registered "+id);
@@ -605,7 +605,7 @@ function runBatch4ArtTests(make,check){
   const html=r.w.counterArt(id,"例");check(html.includes("assets/illustrations/"+id+".webp")&&html.includes("art-fallback"),"64 batch4 registered with fallback "+id);
   check(!r.w.counterArt(id,"例",false).includes("generated-art"),"64 batch4 suppress incompatible illustration "+id);
  }
- check(!r.w.counterArt("badge","例").includes("generated-art"),"64 unsuitable badge remains withheld");
+ check(r.w.counterArt("badge","例").includes("badge.webp")&&!r.w.counterArt("badge","例",false).includes("generated-art"),"blank badge replaces photo badge");
  r.go("#scene/32");check(!r.app.innerHTML.includes('src="./assets/illustrations/house.webp"'),"64 house is not shrine");
  r.go("#scene/23");check(!r.app.innerHTML.includes('src="./assets/illustrations/fishSlice.webp"'),"64 salmon steak is not sashimi");
  r.go("#entry/"+encodeURIComponent("世帯"));check(!r.app.innerHTML.includes('src="./assets/illustrations/house.webp"'),"64 household count is not building count");
@@ -850,7 +850,7 @@ function runPhase81to82(make,check){
  const store=new Map([["kazoekata-record-v1",JSON.stringify([{level:1,total:3,score:2,date:"2026-12-12T02:00:00.000Z",retry:false}])],["kazoekata-review-v1",JSON.stringify({version:1,pending:{1:["b0"],2:["r1"],3:[]},latest:null})],["unrelated","keep"]]);
  const r=make(store),t=r.w.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]]);r.go("#play");
  const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
- check(Object.keys(t.objectIllustrationInfo).length===19,"81/87 nineteen exact-object alternatives");
+ check(Object.keys(t.objectIllustrationInfo).length===70,"81/87 seventy exact-object alternatives");
  for(const [name,info] of Object.entries(t.objectIllustrationInfo)){
   check(t.objects.has(name)&&r.w.counterArt(info.id,name).includes("assets/illustrations/"+info.id+".webp"),"81 existing object and registered art "+name);
   r.go("#object/"+encodeURIComponent(name));
@@ -864,7 +864,7 @@ function runPhase81to82(make,check){
   }
   r.go("#book");check(t.getObjectMedia()==="art","81 route departure resets display "+name);
  }
- r.go("#object/"+encodeURIComponent("図鑑"));check(!r.app.innerHTML.includes("object-media-switch")&&!r.app.innerHTML.includes("books.webp"),"81 do not reuse generic book for encyclopedia");
+ r.go("#object/"+encodeURIComponent("図鑑"));check(r.app.innerHTML.includes("zukan.webp")&&!r.app.innerHTML.includes("books.webp"),"81 do not reuse generic book for encyclopedia");
  r.go("#object/"+encodeURIComponent("バナナ"));check(r.app.innerHTML.includes("房から分けたバナナ1本の例"),"81 context-specific banana example");
  check(JSON.stringify([...store])===before&&JSON.stringify(t.getSession())===active,"81 media browsing is read-only");
  r.go("#home");check(r.app.innerHTML.includes('href="#access"'),"82 settings reachable");
@@ -1009,14 +1009,14 @@ function runPhase87(make,check){
  const store=new Map([["unrelated","keep"]]),r=make(store),t=r.w.KAZOEKATA_TEST;
  t.start(1,t.pools[1].slice(0,3));r.go("#play");const before=JSON.stringify([...store]),active=JSON.stringify(t.getSession());
  r.go("#book");check(r.app.innerHTML.includes('href="#visual-book"'),"87 visual dictionary entry");
- const counts={photo:192,art:19,scene:15,diagram:100,text:45};
+ const counts={photo:192,art:70,scene:15,diagram:100,text:45};
  for(const [kind,count] of Object.entries(counts)){
   r.go("#visual-book/"+kind);const names=t.atlasItems(kind);check(names.length===count&&new Set(names).size===count,"87 exact media count "+kind);
   check((r.app.innerHTML.match(/data-atlas-name=/g)||[]).length===Math.min(24,count)&&r.app.innerHTML.includes('aria-current="page"'),"87 first page "+kind);
   if(count>24){r.click({id:"atlasMore",dataset:{}});check((r.app.innerHTML.match(/data-atlas-name=/g)||[]).length===Math.min(48,count),"87 pagination "+kind)}
   for(const name of names){check(t.objects.has(name),"87 existing dictionary object "+name);if(kind==="photo"||kind==="scene")check(t.atlasPhoto(name)?.kind===kind&&t.atlasPhoto(name).visualReview==="passed","87 approved media "+name)}
  }
- r.go("#visual-book/art");check(r.app.innerHTML.includes('data-atlas-name="水"')&&r.app.innerHTML.includes("cup.webp"),"87 matching water illustration");
+ r.go("#visual-book/art");r.click({id:"atlasMore",dataset:{}});r.click({id:"atlasMore",dataset:{}});check(r.app.innerHTML.includes('data-atlas-name="水"')&&r.app.innerHTML.includes("cup.webp"),"87 matching water illustration");
  check(r.app.innerHTML.includes('data-atlas-name="本"')&&!r.app.innerHTML.includes("object-672c.webp"),"87 pending book photograph not shown in atlas art");
  r.go("#object/"+encodeURIComponent("水"));check(r.app.innerHTML.includes("cup.webp")&&r.app.innerHTML.includes("量をはかったものではないよ"),"87 water explanation");
  const p=t.atlasPhoto("水");p.additionalRightsReview={status:"pending"};check(!t.atlasPhoto("水")&&!t.atlasItems("photo").includes("水"),"87 rights regression excluded");delete p.additionalRightsReview;
@@ -1054,21 +1054,20 @@ function runPhase88(make,check){
 
 function checkIllustratedQuestions(make,check){
  const r=make(new Map()),t=r.w.KAZOEKATA_TEST;
- const expected=["b0","b4","b8","b9","b12","b17","b18","b32","a2","a5","a6","a9","a10"];
- const actual=[];
+ const expected={a0:"medaka",b2:"notebook",a19:"zukan",a12:"trainSet",b11:"railcar",b22:"kanji"};
+ const all=t.pools.flat(),map=r.w.QUIZ_ART;
+ check(new Set(all.map(q=>q.id)).size===163&&Object.keys(map).length===163,"exactly 163 distinct quiz ids");
  for(const level of [1,2,3])for(const q of t.pools[level]){
   t.start(level,[q]);r.go("#play");const html=r.app.innerHTML;
-  if(html.includes("data-photo-key")){
-   actual.push(q.id);
-   check(!html.includes("quiz-ref-img")&&!html.includes("画像の 出典")&&html.includes(t.objectIllustrationInfo[t.quizPhotoRefs[q.id]].id+".webp"),"exact match "+q.id);
-   r.click({dataset:{photoKey:"quiz-"+q.id+"-0"}});
-   check(r.app.innerHTML.includes("quiz-ref-img")&&r.app.innerHTML.includes("画像の 出典"),"photo source "+q.id);
-  }
-  if(["b1","b2","a0","a19"].includes(q.id)){
-   check(html.includes(t.photos[t.quizPhotoRefs[q.id]].path)&&!html.includes("generated-art"),"only exact photograph "+q.id);
-  }
+  check(Object.hasOwn(map,q.id)&&html.includes('src="./assets/illustrations/'+map[q.id]+'.webp"'),"illustration "+q.id);
+  check((html.match(/class="quiz-illustration"/g)||[]).length===1&&!/data-photo-key|quiz-ref-img|画像の 出典|art-fallback|<svg|object-photo/.test(html),"one generated image, no alternate "+q.id);
+  if(expected[q.id])check(map[q.id]===expected[q.id],"precise mapping "+q.id);
+  check(!html.includes("quiz-object-link"),"no early answer link");
+  t.choose(0);check(r.app.innerHTML.includes("quiz-object-link")===!!t.quizObject(q),"link after answer "+q.id);
  }
- check(expected.join()===actual.join(),"13 switchable questions");
+ for(let i=0;i<t.comparisons.length;i++){
+  r.go("#scene/"+i);check(t.sceneArt[i].length===t.comparisons[i].scenes.length&&!/data-photo-key|scene-ref-img/.test(r.app.innerHTML),"scene art "+i);
+ }
  for(const key of ["dog","car"])check(!r.w.counterArt(key,key,false).includes("<rect")&&!r.w.counterArt(key,key,false).includes("<path"),"no unrelated blocks "+key);
 }
 function runTouchTests(make,check){

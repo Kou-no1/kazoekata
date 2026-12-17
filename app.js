@@ -67,17 +67,15 @@ function scenePage(theme,origin=null){
  if(!enterScene(theme))return '<h1>ばめんが みつからないよ</h1><a class="primary" href="#compare">テーマを えらびなおす</a>';
  const c=comparisons[currentTheme],s=c.scenes[currentScene],d=by[s.label];
  const opened=c.scenes.filter((_,i)=>discovered.has(sceneId(currentTheme,i))).length;
- const source=scenePhoto(currentTheme,currentScene),key="scene-"+currentTheme+"-"+currentScene;
- const switchable=source&&objectIllustrations.has(source.name);
- const ref=switchable&&photoKey!==key?null:source;
- const referenceNote=ref?'<div class="scene-reference-note"><p class="small muted">画像は ものや ばめんの れい。写っている 数や 量を こたえに する わけでは ないよ。</p>'+photoCredit(ref.p)+'<a class="minor scene-source-link" href="'+objectLink(ref.name)+'">この ものを ずかんで みる →</a></div>':"";
+ const name=sceneObject(currentTheme,currentScene);
+ const referenceNote=name?'<div class="scene-reference-note"><a class="minor scene-source-link" href="'+objectLink(name)+'">この ものを ずかんで みる →</a></div>':"";
  const back=origin?objectLink(origin.name,origin.from):"#compare";
  const backLabel=origin?"← ものの ずかんへ":"← テーマを えらぶ";
  const nextScene=c.scenes.findIndex((_,i)=>!discovered.has(sceneId(currentTheme,i)));
  const nextTheme=comparisons.findIndex((x,t)=>!x.scenes.every((_,i)=>discovered.has(sceneId(t,i))));
  const show=sceneRevealed?'<div class="scene-answer" id="sceneAnswer" tabindex="-1"><p class="small">この ばめんの かぞえかたの れい</p><div class="scene-reading"><strong>1'+counter(s.label)+'</strong><span>'+esc(d.readings[0].split("/")[0])+'</span></div><div class="quick">'+speechButton(d.readings[0].split("/")[0])+'<a class="minor" href="'+jump(s.label)+'">ずかんで しらべる</a></div><p class="scene-explain">'+esc(c.note)+'</p><p class="small muted">べつの かぞえかたが できる ばあいも あるよ。</p></div>':'<div class="scene-answer scene-guess"><p>どんな かぞえかたに なるかな？</p><button class="primary scene-reveal" id="sceneReveal">こたえの れいを みる →</button></div>';
  const continuation=sceneRevealed?(nextScene>=0?'<button class="primary scene-next" data-scene-index="'+nextScene+'">まだ見ていない ばめんへ →</button>':nextTheme>=0?'<a class="primary scene-next" href="'+sceneLink(nextTheme)+'">べつの テーマへ →</a>':'<a class="primary scene-next" href="#record">はっけんの きろくを みる →</a>'):'';
- return '<a class="breadcrumb" href="'+back+'">'+backLabel+'</a><section class="scene-lab"><h1>ばめんチェンジ</h1><div class="scene-theme"><h2>'+esc(c.name)+'</h2><span>'+opened+' / '+c.scenes.length+' ばめん 発見</span></div><h2 class="scene-subtitle">どの えに する？</h2><div class="scene-choice-grid" aria-label="ばめんをえらぶ">'+c.scenes.map((item,i)=>'<button class="scene-choice" data-scene-index="'+i+'" aria-pressed="'+(i===currentScene)+'">'+sceneVisual(currentTheme,i)+'<span>'+esc(item.scene)+'</span>'+(discovered.has(sceneId(currentTheme,i))?'<small class="scene-done">✓ はっけん済み</small>':'<small>まだ見ていない</small>')+'</button>').join("")+'</div><h2 class="scene-subtitle">なんて かぞえる？</h2><div class="scene-focus"><div class="scene-focus-art">'+sceneVisual(currentTheme,currentScene,true)+(switchable?photoToggle(key):'')+'<p>'+esc(s.scene)+'</p></div>'+show+'</div>'+referenceNote+'<div class="scene-navigation">'+continuation+'<a class="minor" href="#compare">ほかの テーマを えらぶ</a></div>'+compareProgress()+'<aside class="callout"><strong>おうちや 学校で さがそう</strong><p>ほんものの ものを 見つけたら、どんな かぞえかたに なるか、おうちの人や 友だちと 話してみよう。こたえが 一つだけとは かぎらないよ。</p></aside></section>';
+ return '<a class="breadcrumb" href="'+back+'">'+backLabel+'</a><section class="scene-lab"><h1>ばめんチェンジ</h1><div class="scene-theme"><h2>'+esc(c.name)+'</h2><span>'+opened+' / '+c.scenes.length+' ばめん 発見</span></div><h2 class="scene-subtitle">どの えに する？</h2><div class="scene-choice-grid" aria-label="ばめんをえらぶ">'+c.scenes.map((item,i)=>'<button class="scene-choice" data-scene-index="'+i+'" aria-pressed="'+(i===currentScene)+'">'+sceneVisual(currentTheme,i)+'<span>'+esc(item.scene)+'</span>'+(discovered.has(sceneId(currentTheme,i))?'<small class="scene-done">✓ はっけん済み</small>':'<small>まだ見ていない</small>')+'</button>').join("")+'</div><h2 class="scene-subtitle">なんて かぞえる？</h2><div class="scene-focus"><div class="scene-focus-art">'+sceneVisual(currentTheme,currentScene,true)+'<p>'+esc(s.scene)+'</p></div>'+show+'</div>'+referenceNote+'<div class="scene-navigation">'+continuation+'<a class="minor" href="#compare">ほかの テーマを えらぶ</a></div>'+compareProgress()+'<aside class="callout"><strong>おうちや 学校で さがそう</strong><p>ほんものの ものを 見つけたら、どんな かぞえかたに なるか、おうちの人や 友だちと 話してみよう。こたえが 一つだけとは かぎらないよ。</p></aside></section>';
 }
 function restoreSession(raw){
   if(!raw||![1,2,3].includes(raw.level)||!Array.isArray(raw.questions)||raw.questions.length<1||raw.questions.length>10||!Number.isInteger(raw.index)||raw.index<0||raw.index>=raw.questions.length||!Array.isArray(raw.answers)||raw.answers.length!==raw.index+(raw.chosen===null?0:1))return null;
@@ -178,7 +176,7 @@ function focusReviewSection(){
  if(!groups.length)return "";
  function card(g){
   const d=g.label===FOCUS_OTHER?null:by[g.label];
-  return '<article class="focus-card" data-focus-card="'+g.level+'-'+esc(g.label)+'"><div class="focus-card-head">'+(d?art(d.art,d.label):'<div class="focus-reading-symbol" aria-hidden="true">あ</div>')+'<div><h3>'+(d?counter(d.label):'そのほかの よみかた')+'</h3><p class="small">'+rub(levels[g.level].name,levels[g.level].kana)+'</p><p class="focus-count">のこり <b>'+g.questions.length+'</b> もん</p></div></div><a class="minor focus-study-link" href="'+studyLink(g.level,g.questions[0].id)+'">こたえを みなおす →</a><button type="button" class="primary focus-start" data-focus-level="'+g.level+'" data-focus-label="'+esc(g.label)+'" '+(session?'disabled':'')+'>'+Math.min(5,g.questions.length)+'もん れんしゅう</button></article>';
+  return '<article class="focus-card" data-focus-card="'+g.level+'-'+esc(g.label)+'"><div class="focus-card-head">'+(d?counterPicture(d):'<div class="focus-reading-symbol" aria-hidden="true">あ</div>')+'<div><h3>'+(d?counter(d.label):'そのほかの よみかた')+'</h3><p class="small">'+rub(levels[g.level].name,levels[g.level].kana)+'</p><p class="focus-count">のこり <b>'+g.questions.length+'</b> もん</p></div></div><a class="minor focus-study-link" href="'+studyLink(g.level,g.questions[0].id)+'">こたえを みなおす →</a><button type="button" class="primary focus-start" data-focus-level="'+g.level+'" data-focus-label="'+esc(g.label)+'" '+(session?'disabled':'')+'>'+Math.min(5,g.questions.length)+'もん れんしゅう</button></article>';
  }
  const rest=groups.slice(6);
  return '<section class="focus-review" aria-label="かぞえかたごとの ふくしゅう"><h2>かぞえかたで れんしゅう</h2><p class="pageintro">まだ みなおす もんだいを、かぞえかたごとに えらべるよ。</p><div class="focus-grid">'+groups.slice(0,6).map(card).join("")+'</div>'+(rest.length?'<details class="focus-more"><summary>ほかの かぞえかた（'+rest.length+' グループ）</summary><div class="focus-grid">'+rest.map(card).join("")+'</div></details>':'')+'<p class="small muted">のこりは いまの ふくしゅうリストの 数だよ。できる・できないを 決めるものでは ないよ。さいごまで れんしゅうすると、正解した もんだいが リストから はずれるよ。</p></section>';
@@ -227,6 +225,13 @@ function reviewStudy(hash){
  return '<section class="review-study"><a class="breadcrumb" href="#review">← ふくしゅうの レベルへ</a><h1>みなおしカード</h1><p class="pageintro">こたえと かぞえかたを たしかめてから、れんしゅうしてみよう。</p>'+resumeLink()+'<article class="review-study-card" data-review-question="'+esc(q.id)+'"><div class="review-study-progress"><span>'+rub(levels[s.level].name,levels[s.level].kana)+'</span><span>'+(s.index+1)+' / '+s.questions.length+' まい</span></div>'+quizVisual(q)+(q.view==="reading"?'<p class="small muted">イラストは ものの れいだよ。もんだいに 書いてある かずと よみかたを たしかめよう。</p>':'')+'<div class="question review-study-question">'+quizQuestion(q,s.level)+'</div><section class="review-study-answer"><h2>こたえと かぞえかた</h2>'+answer+'<div class="review-study-speech">'+speechButton(say)+'</div><p class="review-study-note">'+esc(q.note)+'</p></section><div class="review-study-links">'+links+'</div></article><nav class="review-study-nav" aria-label="みなおしカードの いどう">'+(s.index>0?'<a class="minor review-study-prev" href="'+studyLink(s.level,s.questions[s.index-1].id)+'">← まえの カード</a>':'<span></span>')+(s.index+1<s.questions.length?'<a class="primary review-study-next" href="'+studyLink(s.level,s.questions[s.index+1].id)+'">つぎの カード →</a>':'<a class="minor" href="#review">レベルへ もどる →</a>')+'</nav><div class="review-study-practice"><p class="small muted">カードを 見るだけでは、ふくしゅうリストから はずれないよ。れんしゅうで 正解すると はずれるよ。</p>'+(session?'<p>とちゅうの クイズは「つづきから」で さいごまで やってみよう。</p>':'')+'<button class="primary" data-review-start="'+s.level+'" '+(session?'disabled':'')+'>このレベルを れんしゅう（'+Math.min(10,s.questions.length)+'もん）</button><p class="small muted">リストの はじめから、10もんまで れんしゅうするよ。</p></div></section>';
 }
 const houseArtLabels=new Set(["家","住宅","軒","一つずつの家・店","家・マンション"]);
+// Avoid reusing a label's old art key for a different concrete object.
+const counterImages={台:"bicycle",基:"tower",名:"person",体:"statue",粒:"beans",着:"shirt",隻:"ship",棟:"building",字:"kanji",作:null,筋:"stream"};
+function counterPicture(d){
+ if(!Object.hasOwn(counterImages,d.label))return art(d.art,d.examples[0]);
+ const id=counterImages[d.label];
+ return art(id||d.art,illustrationNames.get(id)||d.label,!!id);
+}
 const art=(k,l="",allowGenerated=true)=>'<div class="art">'+window.counterArt(k,l,allowGenerated&&(k!=="house"||houseArtLabels.has(l)))+'</div>';
 const reading=label=>by[label]?.kana||label;
 const rub=(word,yomi)=>kana&&word!==yomi?'<ruby>'+esc(word)+'<rt>'+esc(yomi)+'</rt></ruby>':esc(word);
@@ -285,20 +290,27 @@ const objectLink=(name,from="")=>"#object/"+encodeURIComponent(name)+(from?"/"+e
 const scenePhotoRefs={"0":["魚",null,"魚の切り身"],"1":["ブドウの実","ブドウ"],"2":["バナナ",null],"4":["靴",null],"6":[null,"手袋","手袋"],"7":["電車の車両","連結した電車"],"10":["皿",null],"14":[null,"花","花束"],"15":["紙",null],"17":["大型の船","小舟"],"29":[null,"騎手が乗った馬"],"30":["飛行機",null]};
 const extraObjectThemes={"魚":[23],"魚の切り身":[23],"刺身":[0,23],"刺身用の魚のかたまり":[23],"マグロの柵":[23],"靴下":[4],"列車":[7],"馬":[29],"騎馬":[29],"航空便":[30],"定期便":[30],"本":[15],"花":[14],"花束":[14]};
 const scenePhoto=(t,i)=>{const name=scenePhotoRefs[t]?.[i],p=name?photoOf(name):null;return p?.visualReview==="passed"?{name,p}:null;};
-// Temporary media choices belong to one visible example, never to the saved quiz.
-let photoKey="",mediaRoute="";
-function photoToggle(key){
- const active=photoKey===key;
- return '<button class="minor media-toggle" data-photo-key="'+esc(key)+'" aria-pressed="'+active+'">'+(active?'イラストに もどす':'ほんものを みる')+'</button>';
+// Audited by theme and scene. null keeps the original drawing when no matching image exists.
+const sceneArt=[
+ ["fish","fishMarket","fishSlice"],["grapeSingle","grapes"],["banana","bananaBunch"],
+ [null,"rice",null],["shoes","shoe"],["chopstick","chopsticks"],[null,"glove","glove"],
+ ["railcar","trainSet"],["building","house","homeDoor"],["school","school","classroom"],
+ ["emptyPlate","curry"],["cup",null,"can"],["bread","breadSlice"],["tofu",null],
+ ["flower","flower","bouquet"],["paper","books"],[null,"newspaper"],["ship","boat"],
+ ["person","badge"],["rabbit","bird"],[null,"squidMarket"],["uniform","shirt"],
+ ["painting",null,"hangingScroll"],["fishMarket","fishBlock",null],["dishes","mealOne","curry"],
+ ["medicine","sachet","pill"],["paper",null,null],[null,null,"tatami"],[null,"nori"],
+ [null,"rider"],["plane","flight"],["mountain","mountain","mountain"],[null,"temple","temple"],
+ ["statue","statue","statue"],[null,null,null]
+];
+function sceneObject(t,i){
+ const named=scenePhotoRefs[t]?.[i];
+ return named||illustrationNames.get(sceneArt[t]?.[i])||"";
 }
-function sceneVisual(t,i,large=false){
- const s=comparisons[t]?.scenes[i];if(!s)return "";
- const allowGenerated=(s.art!=="paper"||t===15||t===26)&&!(s.art==="fishSlice"&&t===23)&&!(s.art==="house"&&t===32); // Do not substitute a sheet for a newspaper, a salmon steak for sashimi, or a house for a shrine.
- const name=scenePhotoRefs[t]?.[i],key="scene-"+t+"-"+i;
- const ref=scenePhoto(t,i),id=objectIllustrations.get(name);
- if(id&&(!large||!ref||photoKey!==key))return '<div class="scene-reference" data-scene-ref="'+esc(name)+'">'+art(id,name)+'</div>';
- if(!ref)return art(s.art,s.scene,allowGenerated);
- return '<div class="scene-reference" data-scene-ref="'+esc(ref.name)+'"><div class="scene-reference-frame">'+art(s.art,s.scene,allowGenerated)+'<img class="scene-ref-img" src="./'+esc(ref.p.path)+'" alt="" loading="lazy" decoding="async"></div><span class="scene-reference-kind"><span class="ref-label-photo">'+(ref.p.kind==="scene"?"資料の れい":"写真の れい")+'</span><span class="ref-label-fallback">イラスト</span></span></div>';
+function sceneVisual(t,i){
+ const scene=comparisons[t]?.scenes[i];if(!scene)return "";
+ const id=sceneArt[t][i],name=sceneObject(t,i);
+ return '<div class="scene-reference" data-scene-ref="'+esc(name)+'">'+art(id||scene.art,scene.scene,!!id)+'</div>';
 }
 function objectThemes(name){
  const direct=Object.entries(scenePhotoRefs).filter(([,list])=>list.includes(name)).map(([t])=>Number(t));
@@ -317,7 +329,215 @@ function sceneFromHash(hash){
 }
 // Phase 81: approved, exact-object examples. Photo licensing remains independent.
 const objectIllustrationInfo=new Map([["鉛筆",{"id":"pencil","note":"緑のえんぴつ1本の例"}],["りんご",{"id":"apple","note":"葉のついた赤いりんご1個の例"}],["紙",{"id":"paper","note":"白い紙1枚の例"}],["本",{"id":"books","note":"ひらいた本1冊の例"}],["箸",{"id":"chopsticks","note":"おはし2本で1膳の例"}],["家",{"id":"house","note":"赤い屋根の家1軒の例"}],["住宅",{"id":"house","note":"赤い屋根の家1軒の例"}],["積み木",{"id":"blocks","note":"形と色が違う積み木3個の例"}],["バナナ",{"id":"banana","note":"房から分けたバナナ1本の例"}],["ブドウ",{"id":"grapes","note":"葉のついたぶどう1房の例"}],["ブドウの実",{"id":"grapeSingle","note":"ぶどうの実1粒の例"}],["靴",{"id":"shoes","note":"左右そろった青いくつ1足の例"}],["魚",{"id":"fish","note":"水中を泳ぐ魚1匹の例"}],["魚の切り身",{"id":"fishSlice","note":"皮つきのサケの切り身1切れの例"}],["水",{"id":"cup","note":"透明なコップに入った水の例。量をはかったものではないよ"}],["猫",{"id":"cat","note":"すわった 茶色と 白の ねこ"}],["犬",{"id":"dog","note":"座った茶色と白の犬1匹の例"}],["自動車",{"id":"car","note":"赤い自動車1台の例"}],["花",{"id":"flower","note":"ピンクのチューリップ1本の例"}]]);
+for(const [name,info] of Object.entries({
+ "ゾウ": {
+  "id": "elephant",
+  "note": "4本の あしが 見える はいいろの ゾウ"
+ },
+ "スズメ": {
+  "id": "bird",
+  "note": "茶色い すずめ"
+ },
+ "飛行機": {
+  "id": "plane",
+  "note": "旅客機1機"
+ },
+ "電車の車両": {
+  "id": "railcar",
+  "note": "うんてんせきの ない 電車の 車両"
+ },
+ "カレー": {
+  "id": "curry",
+  "note": "皿に盛ったカレー1皿"
+ },
+ "ケーキ": {
+  "id": "cakeSlice",
+  "note": "いちごの ケーキを ひときれ"
+ },
+ "花束": {
+  "id": "bouquet",
+  "note": "ひもで束ねた花束1つ"
+ },
+ "ティーカップ": {
+  "id": "teaSet",
+  "note": "うけざらに のった ティーカップ"
+ },
+ "三味線": {
+  "id": "shamisen",
+  "note": "げんが 3ぼん、糸まきが 3ぼん ある 三味線"
+ },
+ "折り紙": {
+  "id": "origami",
+  "note": "赤い おりがみ 1まい"
+ },
+ "ノート": {
+  "id": "notebook",
+  "note": "うすい 緑色の ひょうしを リングで とじた ノート"
+ },
+ "自転車": {
+  "id": "bicycle",
+  "note": "自転車1台"
+ },
+ "制服": {
+  "id": "uniform",
+  "note": "赤い リボンの ついた 制服"
+ },
+ "豆": {
+  "id": "beans",
+  "note": "豆が数粒"
+ },
+ "テレビ": {
+  "id": "television",
+  "note": "居間の薄型テレビ1台"
+ },
+ "カブトムシ": {
+  "id": "beetle",
+  "note": "カブトムシ1匹"
+ },
+ "キリン": {
+  "id": "giraffe",
+  "note": "キリン1頭"
+ },
+ "ペンギン": {
+  "id": "penguin",
+  "note": "ペンギン1羽"
+ },
+ "ボール": {
+  "id": "ball",
+  "note": "ボール1個"
+ },
+ "缶入りジュース": {
+  "id": "can",
+  "note": "缶ジュース1缶"
+ },
+ "箱入り菓子": {
+  "id": "box",
+  "note": "クッキーの 絵の ついた 箱"
+ },
+ "米袋": {
+  "id": "bag",
+  "note": "お米が 入った ふくろ"
+ },
+ "給食": {
+  "id": "schoolLunch",
+  "note": "パンと 牛乳と おかずが のった 給食の トレー"
+ },
+ "一人分の食事": {
+  "id": "mealOne",
+  "note": "ごはんと しるものと おかずが そろった ひとりぶんの 食事"
+ },
+ "メダカ": {
+  "id": "medaka",
+  "note": "おなかの うしろに 長い しりびれが ある オレンジ色の メダカ"
+ },
+ "ウサギ": {
+  "id": "rabbit",
+  "note": "ウサギ1羽"
+ },
+ "手袋": {
+  "id": "glove",
+  "note": "左右そろった手袋"
+ },
+ "貨物船": {
+  "id": "ship",
+  "note": "荷物を積んだ大きな貨物船"
+ },
+ "小舟": {
+  "id": "boat",
+  "note": "手こぎの小舟"
+ },
+ "マンション": {
+  "id": "building",
+  "note": "マンション1棟"
+ },
+ "集合住宅の住戸": {
+  "id": "homeDoor",
+  "note": "マンションの玄関ドア1つ"
+ },
+ "学校": {
+  "id": "school",
+  "note": "校舎と校庭"
+ },
+ "教室": {
+  "id": "classroom",
+  "note": "机の並んだ教室"
+ },
+ "図鑑": {
+  "id": "zukan",
+  "note": "キリンと ゾウの 絵が ある 図鑑"
+ },
+ "絵画": {
+  "id": "painting",
+  "note": "額に入った風景画1点"
+ },
+ "掛け軸": {
+  "id": "hangingScroll",
+  "note": "掛け軸1幅"
+ },
+ "食パン": {
+  "id": "bread",
+  "note": "切る まえの 食パンの れい。重さを はかった ものでは ないよ"
+ },
+ "切った食パン": {
+  "id": "breadSlice",
+  "note": "うすく切った食パン1枚"
+ },
+ "豆腐": {
+  "id": "tofu",
+  "note": "豆腐1丁"
+ },
+ "皿": {
+  "id": "emptyPlate",
+  "note": "何ものっていない皿1枚"
+ },
+ "水滴": {
+  "id": "drop",
+  "note": "水のしずく1滴"
+ },
+ "風力発電機": {
+  "id": "tower",
+  "note": "はねが 3まいの 風車"
+ },
+ "椅子": {
+  "id": "chair",
+  "note": "木の いす"
+ },
+ "苗": {
+  "id": "plant",
+  "note": "根もとが1つの苗1株"
+ },
+ "テント": {
+  "id": "tent",
+  "note": "張ったテント1張り"
+ },
+ "病院のベッド": {
+  "id": "hospitalBed",
+  "note": "病院のベッド1床"
+ },
+ "騎手が乗った馬": {
+  "id": "rider",
+  "note": "騎手が乗った馬"
+ },
+ "山": {
+  "id": "mountain",
+  "note": "山1座"
+ },
+ "寺院": {
+  "id": "temple",
+  "note": "寺の本堂"
+ },
+ "目刺し": {
+  "id": "driedFish",
+  "note": "イワシ 3びきの 目の ところに くしを とおした めざし"
+ },
+ "仏像": {
+  "id": "statue",
+  "note": "木で できた 仏像"
+ }
+})) objectIllustrationInfo.set(name,info);
 const objectIllustrations=new Map([...objectIllustrationInfo].map(([name,m])=>[name,m.id]));
+const illustrationNames=new Map();
+for(const [name,id] of objectIllustrations)if(!illustrationNames.has(id))illustrationNames.set(id,name);
 let objectMediaRoute="",objectMediaChoice="art";
 function illustrationThumb(name,large=false){
  return '<span class="object-thumb object-thumb-illustration'+(large?' object-thumb-large':'')+'"><span class="object-art">'+art(objectIllustrations.get(name),name)+'</span></span>';
@@ -380,7 +600,7 @@ function photoCredits(){
 function shuffle(arr){const out=[...arr];for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]]}return out}
 const best=l=>Math.max(0,...records.filter(r=>r.level===l&&r.total===10&&!r.retry).map(r=>r.score));
 const answerLabel=(q,a)=>q.view==="reading"?esc(a):counter(a);
-function compareCard(c){const t=comparisons.indexOf(c);return '<article class="comparecard"><h2>'+esc(c.name)+'</h2><div class="scenes">'+c.scenes.map((s,i)=>'<a class="scene" href="'+jump(s.label)+'">'+sceneVisual(t,i)+'<span>'+esc(s.scene)+'</span><b>1'+counter(s.label)+'</b></a>').join("")+'</div>'+(c.scenes.some((_,i)=>scenePhoto(t,i)&&!objectIllustrations.has(scenePhotoRefs[t]?.[i]))?'<p class="small muted scene-image-caption">写真・資料は ものの れい。 <a href="#photo-credits">出典</a></p>':"")+'<p>'+esc(c.note)+'</p>'+(t>=0?'<a class="minor scene-card-link" href="'+sceneLink(t)+'">ばめんを かえて ためす →</a>':'')+'</article>'}
+function compareCard(c){const t=comparisons.indexOf(c);return '<article class="comparecard"><h2>'+esc(c.name)+'</h2><div class="scenes">'+c.scenes.map((s,i)=>'<a class="scene" href="'+jump(s.label)+'">'+sceneVisual(t,i)+'<span>'+esc(s.scene)+'</span><b>1'+counter(s.label)+'</b></a>').join("")+'</div>'+(c.scenes.some((_,i)=>scenePhoto(t,i)&&!sceneArt[t][i])?'<p class="small muted scene-image-caption">写真・資料は ものの れい。 <a href="#photo-credits">出典</a></p>':"")+'<p>'+esc(c.note)+'</p>'+(t>=0?'<a class="minor scene-card-link" href="'+sceneLink(t)+'">ばめんを かえて ためす →</a>':'')+'</article>'}
 function resumeLink(){
   return session?'<aside class="resume-strip"><div><strong>クイズのつづきがあるよ！</strong><span>'+rub(levels[session.level].name,levels[session.level].kana)+'・'+(session.index+1)+' / '+session.questions.length+' 問</span></div><a class="primary" href="#play">つづきから →</a></aside>':'';
 }
@@ -560,7 +780,7 @@ function nextClassify(){
  const courseLink=label=>"#course/"+encodeURIComponent(label);
  function coursePage(hash){
   const parts=hash.split("/");
-  if(parts.length===1)return '<section class="course-page"><a class="breadcrumb" href="#home">← ホームへ</a><h1>ひとつずつ まなぶ コース</h1><p class="pageintro">ものを みる・よむ・3もん ためす。すきな かぞえかたから はじめよう。</p>'+labGroups.map(group=>'<section class="course-group"><h2>'+esc(group.name)+'</h2><div class="course-grid">'+group.labels.map(label=>'<a class="course-card" href="'+courseLink(label)+'">'+art(by[label].art,by[label].examples[0])+'<strong>'+counter(label)+'</strong><small>'+exRub(by[label].examples[0])+'</small></a>').join("")+'</div></section>').join("")+'<p class="small muted">コースは 学習の めやすだよ。できたことの 認定や 点数の 保存は しないよ。</p></section>';
+  if(parts.length===1)return '<section class="course-page"><a class="breadcrumb" href="#home">← ホームへ</a><h1>ひとつずつ まなぶ コース</h1><p class="pageintro">ものを みる・よむ・3もん ためす。すきな かぞえかたから はじめよう。</p>'+labGroups.map(group=>'<section class="course-group"><h2>'+esc(group.name)+'</h2><div class="course-grid">'+group.labels.map(label=>'<a class="course-card" href="'+courseLink(label)+'">'+counterPicture(by[label])+'<strong>'+counter(label)+'</strong><small>'+exRub(by[label].examples[0])+'</small></a>').join("")+'</div></section>').join("")+'<p class="small muted">コースは 学習の めやすだよ。できたことの 認定や 点数の 保存は しないよ。</p></section>';
   let label;try{if(parts.length===2)label=decodeURIComponent(parts[1])}catch{}
   if(!labLabels.includes(label))return '<section class="course-page"><h1>コースが みつからないよ</h1><a class="primary" href="#course">コースを えらびなおす →</a></section>';
   const d=by[label],names=d.examples.slice(0,3),mission=MISSIONS.find(m=>m.label===label),readings=[1,3,6].map(n=>'<button type="button" class="course-reading readcard" data-say="'+esc(d.readings[n-1].split("/")[0])+'"><b>'+practiceWritten(label,n)+'</b><span>'+esc(d.readings[n-1].split("/")[0])+'</span></button>').join("");
@@ -700,7 +920,7 @@ function labPatternPanel(d){
  return '<section class="lab-pattern"><h3>おとの へんかを きこう</h3><div class="lab-pattern-grid">'+nums.map((n,i)=>'<button class="minor" data-say="'+esc(reads[i])+'"><b>'+n+(d.label==="つ"&&n===10?"":counter(d.label))+'</b><span>'+esc(reads[i])+'</span></button>').join("")+'</div><button class="primary" data-say="'+esc(reads.join("。"))+'">3つ つづけて きく</button><p class="small muted">ここに ある よみかたの れいを くらべよう。</p></section>';
 }
 function labCounterPicker(){
- return '<div class="lab-group-buttons" aria-label="かぞえかたの グループ">'+labGroups.map((g,i)=>'<button type="button" class="minor" data-lab-group="'+i+'" aria-pressed="'+(labGroup===i)+'">'+esc(g.name)+'<small>'+g.labels.length+' しゅるい</small></button>').join("")+'</div><div class="lab-counter-grid" aria-label="かぞえかた">'+labGroups[labGroup].labels.map(label=>'<button class="lab-counter" data-lab-label="'+esc(label)+'" aria-pressed="'+(labLabel===label)+'">'+art(by[label].art,by[label].examples[0])+'<span>'+counter(label)+'</span><small>'+esc(by[label].examples[0])+'</small></button>').join("")+'</div>';
+ return '<div class="lab-group-buttons" aria-label="かぞえかたの グループ">'+labGroups.map((g,i)=>'<button type="button" class="minor" data-lab-group="'+i+'" aria-pressed="'+(labGroup===i)+'">'+esc(g.name)+'<small>'+g.labels.length+' しゅるい</small></button>').join("")+'</div><div class="lab-counter-grid" aria-label="かぞえかた">'+labGroups[labGroup].labels.map(label=>'<button class="lab-counter" data-lab-label="'+esc(label)+'" aria-pressed="'+(labLabel===label)+'">'+counterPicture(by[label])+'<span>'+counter(label)+'</span><small>'+esc(by[label].examples[0])+'</small></button>').join("")+'</div>';
 }
 // Phase 76–77: counter-specific, ephemeral three-question self-check.
 // Uses only readings in the existing dictionary. Never changes normal quiz or review state.
@@ -786,7 +1006,7 @@ function readingLab(hash="reading"){
   labRoute=hash;
   const d=by[labLabel],readingText=d.readings[labNumber-1].split("/"),hidden=labPredict&&!labAnswerShown;
   const written=labNumber+(labLabel==="つ"&&labNumber===10?"":displayLabel(labLabel));
-  return '<a class="breadcrumb'+(study?" review-study-return":"")+'" href="'+(study?studyLink(study.level,study.q.id):"#home")+'">'+(study?"← みなおしカードへ":"← ホームへ")+'</a>'+studyBrowseNote(study)+'<section class="reading-lab'+(simpleMode?' simple-reading':'')+'"><h1>すうじを おしてね</h1><div class="lab-number-grid" aria-label="かず">'+Array.from({length:10},(_,i)=>'<button class="lab-number" data-lab-number="'+(i+1)+'" aria-pressed="'+(labNumber===i+1)+'">'+(i+1)+'</button>').join("")+'</div><div class="lab-predict-tools"><button class="minor" id="labPredict" aria-pressed="'+labPredict+'">'+(labPredict?'✓ よそうモード ON':'よそうしてから たしかめる')+'</button><span class="small muted"></span></div><section class="lab-result" aria-live="polite"><div>'+art(d.art,d.examples[0])+'<span class="small">イラストは ものの れいだよ</span></div><div><p class="lab-written">'+esc(written)+'</p>'+(hidden?'<p>なんて よむかな？</p><button class="primary" id="labReveal">よみかたを たしかめる</button>':'<p class="lab-reading">'+esc(readingText[0])+'</p>'+(readingText.length>1?'<div class="lab-alternate"><p class="small">ほかの よみかた：</p>'+readingText.slice(1).map(y=>'<button class="minor" data-say="'+esc(y)+'">▶ '+esc(y)+'</button>').join("")+'</div>':'')+'<div class="lab-audio-actions">'+labReadingButtons(readingText[0])+'</div>')+'</div></section><h2>ほかの かぞえかた</h2>'+labCounterPicker()+modeSwitch()+(simpleMode?'':hidden?'<p class="small muted">よみかたを たしかめると、ほかの かずとも くらべられるよ。</p>':'<h2>よみかたを くらべる</h2><div class="lab-strip">'+d.readings.map((v,i)=>'<button class="lab-read" data-lab-number="'+(i+1)+'" aria-pressed="'+(labNumber===i+1)+'"><b>'+(i+1)+'</b><span>'+esc(v.split("/")[0])+'</span></button>').join("")+'</div>'+labPatternPanel(d))+'<p class="small muted">ほかの よみかたも あるよ。</p><div class="quizactions">'+(!study?'<a class="primary lab-practice-link" href="'+labPracticeLink(labLabel,labNumber)+'">この かぞえかたを 3もん ためす →</a><a class="minor lab-listen-link" href="'+labPracticeLink(labLabel,labNumber,true)+'">おとを きく 3もん →</a>':'')+'<a class="minor" href="'+studyCounterLink(labLabel,study)+'">ずかんで くわしく</a><button class="primary" data-start="2" data-count="'+(simpleMode?3:10)+'">よみかたクイズ '+(simpleMode?3:10)+'もん →</button></div></section>';
+  return '<a class="breadcrumb'+(study?" review-study-return":"")+'" href="'+(study?studyLink(study.level,study.q.id):"#home")+'">'+(study?"← みなおしカードへ":"← ホームへ")+'</a>'+studyBrowseNote(study)+'<section class="reading-lab'+(simpleMode?' simple-reading':'')+'"><h1>すうじを おしてね</h1><div class="lab-number-grid" aria-label="かず">'+Array.from({length:10},(_,i)=>'<button class="lab-number" data-lab-number="'+(i+1)+'" aria-pressed="'+(labNumber===i+1)+'">'+(i+1)+'</button>').join("")+'</div><div class="lab-predict-tools"><button class="minor" id="labPredict" aria-pressed="'+labPredict+'">'+(labPredict?'✓ よそうモード ON':'よそうしてから たしかめる')+'</button><span class="small muted"></span></div><section class="lab-result" aria-live="polite"><div>'+counterPicture(d)+'<span class="small">イラストは ものの れいだよ</span></div><div><p class="lab-written">'+esc(written)+'</p>'+(hidden?'<p>なんて よむかな？</p><button class="primary" id="labReveal">よみかたを たしかめる</button>':'<p class="lab-reading">'+esc(readingText[0])+'</p>'+(readingText.length>1?'<div class="lab-alternate"><p class="small">ほかの よみかた：</p>'+readingText.slice(1).map(y=>'<button class="minor" data-say="'+esc(y)+'">▶ '+esc(y)+'</button>').join("")+'</div>':'')+'<div class="lab-audio-actions">'+labReadingButtons(readingText[0])+'</div>')+'</div></section><h2>ほかの かぞえかた</h2>'+labCounterPicker()+modeSwitch()+(simpleMode?'':hidden?'<p class="small muted">よみかたを たしかめると、ほかの かずとも くらべられるよ。</p>':'<h2>よみかたを くらべる</h2><div class="lab-strip">'+d.readings.map((v,i)=>'<button class="lab-read" data-lab-number="'+(i+1)+'" aria-pressed="'+(labNumber===i+1)+'"><b>'+(i+1)+'</b><span>'+esc(v.split("/")[0])+'</span></button>').join("")+'</div>'+labPatternPanel(d))+'<p class="small muted">ほかの よみかたも あるよ。</p><div class="quizactions">'+(!study?'<a class="primary lab-practice-link" href="'+labPracticeLink(labLabel,labNumber)+'">この かぞえかたを 3もん ためす →</a><a class="minor lab-listen-link" href="'+labPracticeLink(labLabel,labNumber,true)+'">おとを きく 3もん →</a>':'')+'<a class="minor" href="'+studyCounterLink(labLabel,study)+'">ずかんで くわしく</a><button class="primary" data-start="2" data-count="'+(simpleMode?3:10)+'">よみかたクイズ '+(simpleMode?3:10)+'もん →</button></div></section>';
 }
 // Everyday search aliases supplement, not replace, dictionary headwords.
 const objectAliases={"自動車":["くるま","車"],"自転車":["じてんしゃ","チャリ"],"飛行機":["ひこうき"],"猫":["ねこ","ネコ"],"犬":["いぬ","イヌ"],"消しゴム":["けしごむ"],"傘":["かさ"],"椅子":["いす","イス"],"机":["つくえ","デスク"],"列車":["れっしゃ","電車","でんしゃ"],"卵":["たまご","玉子"],"ご飯":["ごはん","御飯"],"米":["おこめ","お米"],"お金":["おかね","お金"],"牛乳":["ぎゅうにゅう","ミルク"],"靴":["くつ","クツ"],"本":["ほん","書籍"]};
@@ -848,12 +1068,12 @@ function bookResults(){
  const visible=objects.slice(0,objectLimit);
  const objectSection=objects.length?'<section class="object-search-results" aria-label="ものの名前の検索結果"><h2>ものから さがす <span class="search-result-number">'+objects.length+'件</span></h2><div class="example-list example-photo-grid'+galleryClass()+'">'+visible.map(name=>exampleCard(name,"",true)).join("")+'</div>'+(visible.length<objects.length?'<button type="button" class="minor book-more" id="moreObjects">もっと みる（'+visible.length+' / '+objects.length+'）</button>':"")+'</section>':"";
  const heading=(hasTerm||quickSection)&&items.length?'<h2 class="counter-search-heading">数え方から さがす <span class="search-result-number">'+items.length+'種類</span></h2>':"";
- const counters=items.length?'<div class="bookgrid">'+items.map(d=>'<a class="entry" href="'+jump(d.label)+'" aria-label="'+esc(d.label+"（"+d.kana+"）")+'">'+art(d.art,d.examples[0])+'<div class="entry-body"><span class="index-number">NO. '+String(by[d.label].id).padStart(2,"0")+(seen.includes(d.label)?"　✓":"")+(d.advanced?"　むずかしい":"")+'</span><span class="kanji">'+esc(displayLabel(d.label))+'</span><span class="yomi">'+esc(d.kana)+(d.displayLabel?'（'+esc(d.label.split('（')[1]||''):'')+'</span><span class="examples">'+[...d.examples].sort((x,y)=>Number(matchesExample(y,term))-Number(matchesExample(x,term))).slice(0,3).map(exRub).join("・")+'</span></div></a>').join("")+'</div>':"";
+ const counters=items.length?'<div class="bookgrid">'+items.map(d=>'<a class="entry" href="'+jump(d.label)+'" aria-label="'+esc(d.label+"（"+d.kana+"）")+'">'+counterPicture(d)+'<div class="entry-body"><span class="index-number">NO. '+String(by[d.label].id).padStart(2,"0")+(seen.includes(d.label)?"　✓":"")+(d.advanced?"　むずかしい":"")+'</span><span class="kanji">'+esc(displayLabel(d.label))+'</span><span class="yomi">'+esc(d.kana)+(d.displayLabel?'（'+esc(d.label.split('（')[1]||''):'')+'</span><span class="examples">'+[...d.examples].sort((x,y)=>Number(matchesExample(y,term))-Number(matchesExample(x,term))).slice(0,3).map(exRub).join("・")+'</span></div></a>').join("")+'</div>':"";
  const status=bookMode==="objects"?'もの '+objects.length+' / '+objectCounters.size+' 種類':(hasTerm&&showObjects?'もの '+objects.length+'件　・　数え方 ':"")+items.length+' / '+D.length+' 種類';
  target.innerHTML='<div class="countline" role="status">'+status+'　・　見た図鑑 '+seen.length+' 種類</div>'+objectSection+(objectSection.includes('class="object-photo"')?'<a class="minor" href="#photo-credits">写真の 出典</a>':'')+(quickSection?'<details class="more-play counter-list"'+(listOpen?' open':'')+'><summary>かぞえかたを ぜんぶ みる</summary>'+counters+'</details>':heading+counters)+(!objects.length&&!items.length?'<div class="empty">見つからなかったよ。別のことばでさがしてね。</div>':"");
 }
 const plainNums=["いち","に","さん","よん","ご","ろく","なな","はち","きゅう","じゅう"];
-function detail(label,study=null){const d=by[label];if(!d)return '<p>この数え方は見つかりませんでした。</p><a class="primary" href="#book">ずかんへ</a>';if(!study&&!seen.includes(label)){seen.push(label);save("kazoekata-seen-v1",seen)}const related=[...new Set(comparisons.filter(c=>c.scenes.some(s=>s.label===label)).flatMap(c=>c.scenes.map(s=>s.label)))].filter(x=>x!==label),id=d.id;return '<a class="breadcrumb'+(study?" review-study-return":"")+'" href="'+(study?studyLink(study.level,study.q.id):"#book")+'">'+(study?"← みなおしカードへ":"← ずかんへ")+'</a>'+studyBrowseNote(study)+(session?'<a class="minor" href="#play">クイズに戻る</a>':'')+'<article class="detail"><div class="detail-head">'+art(d.art,d.examples[0])+'<div><div class="eyebrow">NO. '+String(id).padStart(2,"0")+' / '+esc(d.category)+'</div><h1>'+esc(d.label)+'</h1><span class="yomi">'+esc(d.kana)+'</span>'+(d.aliases?.length?'<p class="small muted">ほかの 書き方：'+d.aliases.map(esc).join('・')+'</p>':'')+'<p>'+esc(d.description)+'</p>'+speechButton(d.readings[0].split("/")[0])+'</div></div>'+(!study&&labLabels.includes(label)?'<div class="entry-reading-actions"><a class="minor" href="'+labLink(label)+'">1〜10の よみかたを ためす →</a><a class="primary" href="'+labPracticeLink(label)+'">この かぞえかたを 3もん れんしゅう →</a></div>':'')+'<div class="section-head"><h2>こんな物を数えるよ</h2></div><p class="small muted example-hint">えや なまえを おしてね。</p>'+galleryToggle()+'<div class="example-list example-photo-grid'+galleryClass()+'">'+d.examples.map(x=>exampleCard(x,label,false,study)).join("")+'</div><h2>'+(d.rareReadings?'よく つかう よみかた':'1から10までの よみかた')+'</h2><p class="small muted">すうじを おして、よみかたを きこう。</p><div class="readinggrid">'+d.readings.map((s,i)=>{const [main,...alt]=s.split("/"),changed=main!==plainNums[i]+d.kana;return '<button class="readcard '+(changed?"changed":"")+'" data-say="'+esc(main)+'" aria-label="'+esc((i+1)+displayLabel(label)+" "+main)+'"><b>'+(i+1)+(label==="つ"&&i===9?"":esc(displayLabel(label)))+'</b><span>'+esc(main)+'</span>'+(changed?'<span class="change-mark">音のへんか</span>':'')+(alt.length?'<span class="alternate">'+alt.map(esc).join(" / ")+'</span>':'')+'</button>'}).join("")+'</div><p class="subtle-note">※ '+(d.rareReadings?'よく つかう よみかたの れいだよ。':'よく つかう よみかただよ。')+'地域・場面によって別の読み方もあります。読み上げは端末の日本語音声に対応している場合に使えます。</p>'+(related.length?'<h2>いっしょにくらべてみよう</h2><div class="related">'+related.map(x=>'<a href="'+jump(x)+'">'+counter(x)+'</a>').join("")+'<a href="#compare">くらべて みる →</a></div>':'')+'<div class="quizactions">'+(id>1?'<a class="minor" href="'+jump(D[id-2].label)+'">← 前</a>':'')+(id<D.length?'<a class="minor" href="'+jump(D[id].label)+'">次 →</a>':'')+'</div></article>'}
+function detail(label,study=null){const d=by[label];if(!d)return '<p>この数え方は見つかりませんでした。</p><a class="primary" href="#book">ずかんへ</a>';if(!study&&!seen.includes(label)){seen.push(label);save("kazoekata-seen-v1",seen)}const related=[...new Set(comparisons.filter(c=>c.scenes.some(s=>s.label===label)).flatMap(c=>c.scenes.map(s=>s.label)))].filter(x=>x!==label),id=d.id;return '<a class="breadcrumb'+(study?" review-study-return":"")+'" href="'+(study?studyLink(study.level,study.q.id):"#book")+'">'+(study?"← みなおしカードへ":"← ずかんへ")+'</a>'+studyBrowseNote(study)+(session?'<a class="minor" href="#play">クイズに戻る</a>':'')+'<article class="detail"><div class="detail-head">'+counterPicture(d)+'<div><div class="eyebrow">NO. '+String(id).padStart(2,"0")+' / '+esc(d.category)+'</div><h1>'+esc(d.label)+'</h1><span class="yomi">'+esc(d.kana)+'</span>'+(d.aliases?.length?'<p class="small muted">ほかの 書き方：'+d.aliases.map(esc).join('・')+'</p>':'')+'<p>'+esc(d.description)+'</p>'+speechButton(d.readings[0].split("/")[0])+'</div></div>'+(!study&&labLabels.includes(label)?'<div class="entry-reading-actions"><a class="minor" href="'+labLink(label)+'">1〜10の よみかたを ためす →</a><a class="primary" href="'+labPracticeLink(label)+'">この かぞえかたを 3もん れんしゅう →</a></div>':'')+'<div class="section-head"><h2>こんな物を数えるよ</h2></div><p class="small muted example-hint">えや なまえを おしてね。</p>'+galleryToggle()+'<div class="example-list example-photo-grid'+galleryClass()+'">'+d.examples.map(x=>exampleCard(x,label,false,study)).join("")+'</div><h2>'+(d.rareReadings?'よく つかう よみかた':'1から10までの よみかた')+'</h2><p class="small muted">すうじを おして、よみかたを きこう。</p><div class="readinggrid">'+d.readings.map((s,i)=>{const [main,...alt]=s.split("/"),changed=main!==plainNums[i]+d.kana;return '<button class="readcard '+(changed?"changed":"")+'" data-say="'+esc(main)+'" aria-label="'+esc((i+1)+displayLabel(label)+" "+main)+'"><b>'+(i+1)+(label==="つ"&&i===9?"":esc(displayLabel(label)))+'</b><span>'+esc(main)+'</span>'+(changed?'<span class="change-mark">音のへんか</span>':'')+(alt.length?'<span class="alternate">'+alt.map(esc).join(" / ")+'</span>':'')+'</button>'}).join("")+'</div><p class="subtle-note">※ '+(d.rareReadings?'よく つかう よみかたの れいだよ。':'よく つかう よみかただよ。')+'地域・場面によって別の読み方もあります。読み上げは端末の日本語音声に対応している場合に使えます。</p>'+(related.length?'<h2>いっしょにくらべてみよう</h2><div class="related">'+related.map(x=>'<a href="'+jump(x)+'">'+counter(x)+'</a>').join("")+'<a href="#compare">くらべて みる →</a></div>':'')+'<div class="quizactions">'+(id>1?'<a class="minor" href="'+jump(D[id-2].label)+'">← 前</a>':'')+(id<D.length?'<a class="minor" href="'+jump(D[id].label)+'">次 →</a>':'')+'</div></article>'}
 // Comparison practice is separate from discovery and the existing quiz record.
 const GAME_KEY="kazoekata-compare-game-v1";
 const gameGroups=Object.freeze([{"name":"たべもの・生きもの","themes":[0,1,2,3,10,11,12,13,20,23,24,28,34]},{"name":"みぢかな もの・くらし","themes":[4,5,6,14,15,16,21,26]},{"name":"のりもの・まち・人","themes":[7,8,9,17,18,27,30]},{"name":"もっと くわしく","themes":[19,22,25,29,31,32,33]}]);
@@ -867,10 +1087,9 @@ function gameAccepted(theme,index){
 }
 // Show both states in the same illustrative style only for reviewed comparison pairs.
 // Ordinary dictionary/scene views continue to prefer the documented photographs.
-const gameIllustrationThemes=new Set([0,1,2,4,5]);
 function gameVisual(t,i){
- const s=comparisons[t]?.scenes[i];
- if(s&&gameIllustrationThemes.has(t))return '<div class="game-illustration">'+art(s.art,s.scene)+'<p class="small muted">イラストの れい</p></div>';
+ const scene=comparisons[t]?.scenes[i],id=sceneArt[t]?.[i];
+ if(scene&&id)return '<div class="game-illustration">'+art(id,scene.scene)+'<p class="small muted">イラストの れい</p></div>';
  return sceneVisual(t,i);
 }
 const gameIds=new Set(gameThemes.flatMap(t=>comparisons[t].scenes.map((_,i)=>sceneId(t,i))));
@@ -893,7 +1112,7 @@ function gamePage(hash){
  if(!gameState||gameState.theme!==theme)gameState={theme,index:0,chosen:null,score:0,options:gameOptions(theme,0)};
  const g=gameState,c=comparisons[theme];
  if(g.index>=c.scenes.length)return '<section class="compare-game"><h1>おつかれさま！</h1><p class="game-result">'+g.score+' / '+c.scenes.length+' もん</p><p>図鑑の かぞえかたの れいを たしかめたね。</p><div class="quick"><button class="primary" id="gameRestart">もういちど</button><a class="minor" href="#compare-game">ほかの テーマ</a><a class="minor" href="#record">きろくを みる</a></div></section>';
- const s=c.scenes[g.index],answered=g.chosen!==null,photo=gameIllustrationThemes.has(theme)||objectIllustrations.has(scenePhotoRefs[theme]?.[g.index])?null:scenePhoto(theme,g.index),accepted=gameAccepted(theme,g.index),isRight=label=>accepted.includes(label);
+ const s=c.scenes[g.index],answered=g.chosen!==null,photo=sceneArt[theme][g.index]?null:scenePhoto(theme,g.index),accepted=gameAccepted(theme,g.index),isRight=label=>accepted.includes(label);
  return '<section class="compare-game"><a class="breadcrumb" href="#compare-game">← テーマを えらぶ</a><h1>'+esc(c.name)+'</h1><p class="game-progress">'+(g.index+1)+' / '+c.scenes.length+' もん</p><div class="game-prompt">'+gameVisual(theme,g.index)+'<h2>'+esc(s.scene)+'</h2><p>'+esc(gamePrompts[theme+":"+g.index]||"ずかんの かぞえかたの れいは どれ？")+'</p>'+(photo?'<p class="small muted">画像は ものの れい。<a href="#photo-credits">出典</a></p>':'')+'</div><div class="game-options">'+g.options.map((label,i)=>'<button class="game-choice'+(answered&&isRight(label)?' game-right':'')+(answered&&g.chosen===label&&!isRight(label)?' game-selected':'')+'" data-game-choice="'+i+'" '+(answered?'disabled':'')+'>'+counter(label)+(answered&&isRight(label)?(label===s.label?'　○ ずかんの れい':'　○ べつの れい'):answered&&g.chosen===label?'　えらんだ こたえ':'')+'</button>').join("")+'</div>'+(answered?'<div class="game-feedback" role="status" tabindex="-1"><strong>'+(g.chosen===s.label?'○ ずかんの れいと おなじ！':isRight(g.chosen)?'○ その かぞえかたも つかえるよ！':'ずかんでは '+counter(s.label)+' と かぞえる れいだよ。')+'</strong><p>'+esc(c.note)+'</p><p class="small muted">ほかの かぞえかたが できる ばあいも あるよ。</p>'+(theme===25?'<p class="small muted">薬は おうちの人や 医師・薬剤師などの 指示に 従おう。これは 数え方の 学習だよ。</p>':'')+speechButton(by[s.label].readings[0].split("/")[0])+'</div><button class="primary" id="gameNext">'+(g.index+1===c.scenes.length?'けっかを みる':'つぎの ばめん →')+'</button>':'')+'</section>';
 }
 function gameActive(){return gameState&&location.hash==="#compare-game/"+gameState.theme}
@@ -933,7 +1152,7 @@ function nextGame(){
   const prompt=gamePrompts[q.theme+":"+q.index]||"この ばめんで、ずかんの かぞえかたの れいは どれ？";
   const choices=q.options.map((label,i)=>'<button type="button" class="game-choice drill-choice'+(answered&&accepted.includes(label)?' game-right':'')+(answered&&r.chosen===label&&!right?' game-selected':'')+'" data-drill-choice="'+i+'" '+(answered?'disabled':'')+'>'+counter(label)+(answered&&accepted.includes(label)?(label===s.label?'　○ れい':'　○ べつの れい'):answered&&r.chosen===label?'　えらんだ こたえ':'')+'</button>').join("");
   const feedback=answered?'<div class="drill-feedback game-feedback" role="status" tabindex="-1"><strong>'+(r.chosen===s.label?'○ せいかい！':right?'○ その かぞえかたも つかえるよ！':'ずかんの れいは '+counter(s.label)+' だよ。')+'</strong><p>'+esc(c.note)+'</p><h3>どこが ちがうかな？</h3><div class="drill-contrast">'+c.scenes.map((item,i)=>'<article class="drill-context'+(i===q.index?' drill-current':'')+'">'+gameVisual(q.theme,i)+'<span>'+esc(item.scene)+'</span><b>1'+(item.label==="つ"?counter("つ"):counter(item.label))+'</b>'+speechButton(by[item.label].readings[0].split("/")[0])+(i===q.index?'<small>いまの もんだい</small>':'')+'</article>').join("")+'</div><p class="small muted">ほかの かぞえかたが できる ばあいも あるよ。</p></div><button class="primary drill-next" id="drillNext">'+(r.index+1===total?'けっかを みる':'つぎの もんだい →')+'</button>':'';
-  return top+'<p class="game-progress">'+(r.retry?'もういちど：':'')+(r.index+1)+' / '+total+' もん</p><div class="game-prompt">'+gameVisual(q.theme,q.index)+'<h2 id="drillQuestion" tabindex="-1">'+esc(s.scene)+'</h2><p>'+esc(prompt)+'</p>'+learnerAudio(s.scene+"。"+prompt)+'<p class="small muted">画像は ものの れい。写っている 数を こたえる わけでは ないよ。'+(gameIllustrationThemes.has(q.theme)||!scenePhoto(q.theme,q.index)||objectIllustrations.has(scenePhotoRefs[q.theme]?.[q.index])?'':'<a href="#photo-credits">出典</a>')+'</p></div>'+learnerStep(answered)+'<div class="game-options drill-options">'+choices+'</div>'+feedback+'</section>';
+  return top+'<p class="game-progress">'+(r.retry?'もういちど：':'')+(r.index+1)+' / '+total+' もん</p><div class="game-prompt">'+gameVisual(q.theme,q.index)+'<h2 id="drillQuestion" tabindex="-1">'+esc(s.scene)+'</h2><p>'+esc(prompt)+'</p>'+learnerAudio(s.scene+"。"+prompt)+'<p class="small muted">画像は ものの れい。写っている 数を こたえる わけでは ないよ。'+(sceneArt[q.theme][q.index]||!scenePhoto(q.theme,q.index)?'':'<a href="#photo-credits">出典</a>')+'</p></div>'+learnerStep(answered)+'<div class="game-options drill-options">'+choices+'</div>'+feedback+'</section>';
  }
  function chooseDrill(i){
   const r=drillRound,q=r?.questions[r.index];if(!drillActive()||!q||r.chosen!==null||!Number.isInteger(i)||!q.options[i])return;
@@ -962,7 +1181,7 @@ function tryPair(quiz=false){
 }
 function compare(){
  const priority=[0,1,2,4,5,7];
- return tryPair()+'<a class="primary game-entry" href="#compare-game">ばめんクイズで ためす →</a><a class="minor drill-entry" href="#compare-drill">くらべる とっくん（6もん）→</a><section class="scene-start"><h2>ばめんチェンジ</h2><p>ほかの えも ためそう</p><div class="scene-theme-grid">'+priority.map(t=>'<a class="scene-theme-card" href="'+sceneLink(t)+'">'+art(comparisons[t].scenes[0].art,comparisons[t].name)+'<span>'+esc(comparisons[t].name)+'</span><small>'+comparisons[t].scenes.filter((_,i)=>discovered.has(sceneId(t,i))).length+' / '+comparisons[t].scenes.length+' ✓　ためす →</small></a>').join("")+'</div>'+compareProgress()+'</section><details class="more-play"><summary>もっと くらべる</summary><div class="comparegrid">'+comparisons.map(compareCard).join("")+'</div></details>';
+ return tryPair()+'<a class="primary game-entry" href="#compare-game">ばめんクイズで ためす →</a><a class="minor drill-entry" href="#compare-drill">くらべる とっくん（6もん）→</a><section class="scene-start"><h2>ばめんチェンジ</h2><p>ほかの えも ためそう</p><div class="scene-theme-grid">'+priority.map(t=>'<a class="scene-theme-card" href="'+sceneLink(t)+'">'+sceneVisual(t,0)+'<span>'+esc(comparisons[t].name)+'</span><small>'+comparisons[t].scenes.filter((_,i)=>discovered.has(sceneId(t,i))).length+' / '+comparisons[t].scenes.length+' ✓　ためす →</small></a>').join("")+'</div>'+compareProgress()+'</section><details class="more-play"><summary>もっと くらべる</summary><div class="comparegrid">'+comparisons.map(compareCard).join("")+'</div></details>';
 }
 const PRACTICE_COUNTS=Object.freeze([3,5,10]);
 function shortPracticeMenu(){return '<section class="short-practice"><h2>ちょこっと れんしゅう</h2><p class="pageintro">3もん・5もんから えらべるよ。10もんの チャレンジは 上から はじめよう。</p>'+[1,2,3].map(l=>'<div class="short-practice-row"><strong>'+rub(levels[l].name,levels[l].kana)+'</strong><div class="short-practice-buttons">'+[3,5].map(n=>'<button type="button" class="minor short-practice-button" data-start="'+l+'" data-count="'+n+'" aria-label="'+esc(levels[l].kana)+' '+n+'もん">'+n+'もん</button>').join("")+'</div></div>').join("")+'<p class="small muted">10もんで 名人を めざそう。</p></section>'}
@@ -992,24 +1211,29 @@ function quizPhoto(q){
  const name=quizPhotoRefs[q.id],p=photoOf(name);
  return p?.visualReview==="passed"&&objectCounters.get(name)?.includes(q.correct)?{name,p}:null;
 }
-function quizVisual(q,mode="card"){
- const ref=quizPhoto(q),name=q.view==="counter"&&Object.hasOwn(quizPhotoRefs,q.id)?quizPhotoRefs[q.id]:null;
- const id=objectIllustrations.get(name),key="quiz-"+q.id+"-"+session?.index;
- const toggle=id&&ref&&mode==="play"?photoToggle(key):"";
- const useArt=id&&mode!=="photo"&&(!toggle||photoKey!==key);
+function quizObject(q){
+ const name=illustrationNames.get(window.QUIZ_ART[q.id]);
+ return name&&objectCounters.has(name)?name:"";
+}
+function quizVisual(q){
+ const path=window.quizImagePath(q.id);
+ return '<div class="quizart quiz-picture" data-quiz-ref="'+esc(quizObject(q))+'" data-quiz-art="'+esc(window.QUIZ_ART[q.id]||"")+'">'+
+  (path?'<img class="quiz-illustration" src="./'+esc(path)+'" alt="" decoding="async">':'')+'</div>';
+}
+// Only the dedicated photo activity uses photo sources and credits.
+function practicePhotoVisual(q){
+ const ref=quizPhoto(q),name=ref?.name,id=objectIllustrations.get(name);
  const fallback=window.counterArt(id||q.art,name||"問題のイラスト",!!id||(!name&&!["b2","a19","a0","a39"].includes(q.id)));
- if(!ref&&!useArt)return '<div class="quizart">'+fallback+'</div>';
- const media=useArt?fallback:'<div class="quiz-photo-fallback">'+fallback+'</div><img class="quiz-ref-img" src="./'+esc(ref.p.path)+'" alt="" decoding="async">';
- const label=useArt?"イラスト":'<span class="quiz-label-photo">'+(ref.p.kind==="scene"?"資料の れい":"写真の れい")+'</span><span class="quiz-label-fallback">イラスト</span>';
- const credit=useArt?"":'<details class="quiz-photo-credit"><summary>画像の 出典</summary>'+photoCredit(ref.p)+'</details>';
- const meta=useArt&&!toggle?"":'<div class="quiz-photo-meta"><p class="quiz-photo-caption">'+label+'<br>数や 量は れいだよ。</p>'+credit+'</div>';
- return '<div class="quiz-photo-visual" data-quiz-ref="'+esc(useArt?name:ref.name)+'"><div class="quizart quiz-photo-frame">'+media+'</div>'+toggle+meta+'</div>';
+ if(!ref)return '<div class="quizart">'+fallback+'</div>';
+ const media='<div class="quiz-photo-fallback">'+fallback+'</div><img class="quiz-ref-img" src="./'+esc(ref.p.path)+'" alt="" decoding="async">';
+ const label='<span class="quiz-label-photo">'+(ref.p.kind==="scene"?"資料の れい":"写真の れい")+'</span><span class="quiz-label-fallback">イラスト</span>';
+ const credit='<details class="quiz-photo-credit"><summary>画像の 出典</summary>'+photoCredit(ref.p)+'</details>';
+ return '<div class="quiz-photo-visual" data-quiz-ref="'+esc(name)+'"><div class="quizart quiz-photo-frame">'+media+'</div><div class="quiz-photo-meta"><p class="quiz-photo-caption">'+label+'<br>数や 量は れいだよ。</p>'+credit+'</div></div>';
 }
-function quizPhotoReview(q){
- const ref=quizPhoto(q);
- return ref?'<a class="minor quiz-object-link" href="'+objectLink(ref.name,q.correct)+'">この ものを ずかんで見る →</a>':"";
+function quizObjectReview(q){
+ const name=quizObject(q);
+ return name?'<a class="minor quiz-object-link" href="'+objectLink(name,q.view==="counter"?q.correct:"")+'">この ものを ずかんで みる →</a>':"";
 }
-
  // Phase 85: photo practice uses an explicit reviewed production-subset allowlist.
  const photoPracticeGroups=Object.freeze({"everyday":{"title":"みぢかな もの","ids":["b0","b1","b2","b3","b4","b5","b6","b11","b13","b23","b24","b27"]},"life":{"title":"くらしの ばめん","ids":["b8","b9","b14","b15","b16","b17","b18","b32","a5","a6","a27","a28"]}});
  const photoPracticeAllowed=Object.freeze({"b0":{"name":"鉛筆","path":"assets/example-photos/object-925b-7b46.webp","sha256":"c9de5e3175da8e8897c5c01e445c943cd88936013e15e2c8002289bb1c727375"},"b1":{"name":"折り紙","path":"assets/example-photos/object-6298-308a-7d19.webp","sha256":"64f3c7b872f4c7f9fc0efaffae4fb929c1974127582e54a5f26ef4c5b856b578"},"b2":{"name":"ノート","path":"assets/example-photos/object-30ce-30fc-30c8.webp","sha256":"707c3b3f1fbd516db7b070f9498bc11a85590ebc1ad834ae609a689ed9ffd47a"},"b3":{"name":"自転車","path":"assets/example-photos/object-81ea-8ee2-8eca.webp","sha256":"bc493f64803adc37b0793758f65a755a67c365f65011d9be1e31197f1fee5bb7"},"b4":{"name":"猫","path":"assets/example-photos/object-732b.webp","sha256":"4c75206c33dd4d5cce975a724b751b3fe2d173c7027d661a040b41cf44b300b3"},"b5":{"name":"ゾウ","path":"assets/example-photos/object-30be-30a6.webp","sha256":"1d9b7e99884ca7a1f360b02800cd3c79a6656b0fac625bd5522d6608e5fdd78e"},"b6":{"name":"スズメ","path":"assets/example-photos/object-30b9-30ba-30e1.webp","sha256":"bc78744c9035a7036a8e2b3e5d1456efc755bf285d31d3f8da7f3b3ad15f6383"},"b11":{"name":"電車の車両","path":"assets/example-photos/object-96fb-8eca-306e-8eca-4e21.webp","sha256":"3e48d21260294f263c54aaca1caec90eee40cd89f4106678d2891a4f6c2e9809"},"b13":{"name":"飛行機","path":"assets/example-photos/object-98db-884c-6a5f.webp","sha256":"82c59217a0b3ff78f4dbf6e62ed0046361af8a7ccb67b845de48d8d84463e7e1"},"b23":{"name":"テレビ","path":"assets/example-photos/object-30c6-30ec-30d3.webp","sha256":"09606bdf45876c706818353a16963d176b9638dfdfc1333ebefeb5e4870a37c6"},"b24":{"name":"カブトムシ","path":"assets/example-photos/object-30ab-30d6-30c8-30e0-30b7.webp","sha256":"f157508f3c61cb97849a4b52d5e91ef0c5119bfcc1b2f6610300b480944986a5"},"b27":{"name":"ボール","path":"assets/example-photos/object-30dc-30fc-30eb.webp","sha256":"5b2516e5cefab5f48d245f92a05ae47d6d44418a7f2ccfc654bb193901e50f2f"},"b8":{"name":"水","path":"assets/example-photos/object-6c34.webp","sha256":"113608cb61389ddd3dddddd3d603e2f56bb0ce845dd695854b3c4e100c875d7c"},"b9":{"name":"靴","path":"assets/example-photos/object-9774.webp","sha256":"73024e9bd8ae0f4963784134b0c423c16fe6b69b9578f0a4d465cd61ca77c8b5"},"b14":{"name":"カレー","path":"assets/example-photos/object-30ab-30ec-30fc.webp","sha256":"e068621e76e6ef5a9260d77492df268c0c70a407f989f97be398720bf0a59785"},"b15":{"name":"ケーキ","path":"assets/example-photos/object-30b1-30fc-30ad.webp","sha256":"0b538bfe63d2e9ad171844e570870ce8a80a2bad673fbadbb375c8cb76d91d46"},"b16":{"name":"豆","path":"assets/example-photos/object-8c46.webp","sha256":"c536aa32633fefba154ea84864d52fa4e81d04c14339caf77e4f6aaace8c9fa1"},"b17":{"name":"バナナ","path":"assets/example-photos/object-30d0-30ca-30ca.webp","sha256":"3dd873547d1a6cb032da2dab82f6aec028f48670f59b8d1f6113c79d337f716f"},"b18":{"name":"箸","path":"assets/example-photos/object-7bb8.webp","sha256":"2d29aa7ee7f564852206d30096dd58b04398704d3f1e605074bb9a71be5ea9fe"},"b32":{"name":"花","path":"assets/example-photos/object-82b1.webp","sha256":"e420f475f097ebfd890839a74abb58d5c95ba491c9d3ab256fd334acfdcf74da"},"a5":{"name":"ブドウ","path":"assets/example-photos/object-30d6-30c9-30a6.webp","sha256":"b321549da69fb43685b5accbc81389a26dfdae9804efc6e6c42eb6c910fda277"},"a6":{"name":"ブドウの実","path":"assets/example-photos/object-30d6-30c9-30a6-306e-5b9f.webp","sha256":"b9b4cb99875392f934d8539e5d158c025e5fd4591fc3ea420c79c9f79e2a82dd"},"a27":{"name":"切った食パン","path":"assets/example-photos/object-5207-3063-305f-98df-30d1-30f3.webp","sha256":"ff9681dc05cfca04f9490541313fd462752f401873103a056371b43157e70884"},"a28":{"name":"豆腐","path":"assets/example-photos/object-8c46-8150.webp","sha256":"f40d05c890b3fb5d1d0b0b2b67a756a4395f52c78fb892f00cfdf17981c967bc"}});
@@ -1039,7 +1263,7 @@ function quizPhotoReview(q){
   const item=r.questions[r.index],q=photoPracticeBank[item.id].q,ref=practicePhoto(item.id),answered=r.chosen!==null,topic=item.level===1?beginnerTopic(q):null,prompt=topic&&kana?topic+"。なんて かぞえる？":q.prompt;
   const choices=item.choices.map((a,i)=>'<button type="button" class="choice photo-practice-choice'+(answered&&a===q.correct?' correct':'')+(answered&&a===r.chosen&&a!==q.correct?' wrong':'')+'" data-photo-practice-choice="'+i+'" '+(answered?'disabled':'')+'>'+(answered&&a===q.correct?'<span class="answer-mark">○ れい</span>':answered&&a===r.chosen?'<span class="answer-mark">えらんだ こたえ</span>':'')+answerLabel(q,a)+'</button>').join("");
   const feedback=answered?'<div class="photo-practice-feedback feedback" role="status" tabindex="-1"><strong>'+(r.chosen===q.correct?'○ せいかい！':'この もんだいの れいは '+counter(q.correct)+' だよ。')+'</strong>'+quizAnswerReading(q)+'<p>'+esc(q.note)+'</p>'+learnerAudio(by[q.correct].readings[0].split("/")[0],"answer")+'<p class="small muted">ほかの 数え方が できる ばあいも あるよ。</p></div><button class="primary photo-practice-next" id="photoPracticeNext">'+(r.index+1===total?'けっかを みる':'つぎの もんだい →')+'</button>':'';
-  return top+'<p class="game-progress">'+(r.retry?'もういちど：':'')+(r.index+1)+' / '+total+' もん</p><div class="photo-practice-prompt">'+(ref?quizVisual(q,"photo"):'<div class="quizart">'+art(q.art,"ものの れい")+'</div><p class="small muted">写真が つかえないときは ことばで 考えよう。</p>')+'<div class="question" id="photoPracticeQuestion" tabindex="-1">'+quizQuestion(q,item.level)+'</div>'+learnerAudio(prompt)+'</div>'+learnerStep(answered)+'<div class="choices photo-practice-choices" aria-labelledby="photoPracticeQuestion">'+choices+'</div>'+feedback+'</section>';
+  return top+'<p class="game-progress">'+(r.retry?'もういちど：':'')+(r.index+1)+' / '+total+' もん</p><div class="photo-practice-prompt">'+(ref?practicePhotoVisual(q):'<div class="quizart">'+art(q.art,"ものの れい")+'</div><p class="small muted">写真が つかえないときは ことばで 考えよう。</p>')+'<div class="question" id="photoPracticeQuestion" tabindex="-1">'+quizQuestion(q,item.level)+'</div>'+learnerAudio(prompt)+'</div>'+learnerStep(answered)+'<div class="choices photo-practice-choices" aria-labelledby="photoPracticeQuestion">'+choices+'</div>'+feedback+'</section>';
  }
  function choosePhotoPractice(i){
   const r=photoPracticeRound,item=r?.questions[r.index];if(!photoPracticeActive()||!item||r.chosen!==null||!Number.isInteger(i)||!item.choices[i])return;
@@ -1056,9 +1280,9 @@ function quizPhotoReview(q){
  }
  function photoPracticeEntry(){return '<a class="minor photo-practice-entry" href="#photo-practice">写真で チャレンジ（5もん）→</a>'}
 
-function quizPage(){if(!session)return quizMenu();const s=session,q=s.questions[s.index];if(!q)return quizMenu();const answered=s.chosen!==null;return '<section class="quizbox'+(simpleMode?' simple-quiz':'')+'"><div class="progressrow"><span>'+rub(levels[s.level].name,levels[s.level].kana)+(s.retry?"・復習":"")+'</span><span>'+ (s.index+1)+' / '+s.questions.length+' 問</span><span>正解 '+s.score+'</span></div><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="'+s.questions.length+'" aria-valuenow="'+(s.index+(answered?1:0))+'"><div style="width:'+((s.index+(answered?1:0))/s.questions.length*100)+'%"></div></div>'+quizVisual(q,"play")+'<div class="question" id="question" tabindex="-1">'+quizQuestion(q,s.level)+'</div>'+(q.view!=="reading"?learnerAudio(quizPromptSpeech(q,s.level)):'<p class="small muted" style="text-align:center">イラストは数え方の例だよ。こたえを えらんでから、よみかたを きけるよ。</p>')+learnerStep(answered)+'<div class="choices" aria-labelledby="question">'+q.choices.map((a,i)=>'<button class="choice'+(answered&&a===q.correct?' correct':'')+(answered&&a===s.chosen&&a!==q.correct?' wrong':'')+'" data-answer="'+i+'" '+(answered?"disabled":"")+'>'+(answered&&a===q.correct?'<span class="answer-mark">○ せいかい</span>':answered&&a===s.chosen?'<span class="answer-mark">× えらんだ こたえ</span>':'')+answerLabel(q,a)+'</button>').join("")+'</div>'+(answered?'<div class="feedback" role="status" tabindex="-1"><strong>'+(s.chosen===q.correct?"○ せいかい！":"正解は「"+esc(q.correct)+"」")+'</strong>'+quizAnswerReading(q)+'<p>'+esc(q.note)+'</p>'+learnerAudio(q.view==="reading"?q.correct:by[q.correct]?.readings[0]?.split("/")[0]||q.correct,"answer")+(by[q.correct]?'<a class="minor" href="'+jump(q.correct)+'">ずかんで見る</a>':'')+quizPhotoReview(q)+'</div>':'')+'<div class="quizactions"><button class="minor" id="quit">いったん やすむ</button>'+(answered?'<button class="primary" id="next">'+(s.index+1===s.questions.length?"けっかを みる":"つぎの もんだい →")+'</button>':'')+'</div>'+modeSwitch()+'</section>'}
+function quizPage(){if(!session)return quizMenu();const s=session,q=s.questions[s.index];if(!q)return quizMenu();const answered=s.chosen!==null;return '<section class="quizbox'+(simpleMode?' simple-quiz':'')+'"><div class="progressrow"><span>'+rub(levels[s.level].name,levels[s.level].kana)+(s.retry?"・復習":"")+'</span><span>'+ (s.index+1)+' / '+s.questions.length+' 問</span><span>正解 '+s.score+'</span></div><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="'+s.questions.length+'" aria-valuenow="'+(s.index+(answered?1:0))+'"><div style="width:'+((s.index+(answered?1:0))/s.questions.length*100)+'%"></div></div>'+quizVisual(q)+'<div class="question" id="question" tabindex="-1">'+quizQuestion(q,s.level)+'</div>'+(q.view!=="reading"?learnerAudio(quizPromptSpeech(q,s.level)):'<p class="small muted" style="text-align:center">イラストは数え方の例だよ。こたえを えらんでから、よみかたを きけるよ。</p>')+learnerStep(answered)+'<div class="choices" aria-labelledby="question">'+q.choices.map((a,i)=>'<button class="choice'+(answered&&a===q.correct?' correct':'')+(answered&&a===s.chosen&&a!==q.correct?' wrong':'')+'" data-answer="'+i+'" '+(answered?"disabled":"")+'>'+(answered&&a===q.correct?'<span class="answer-mark">○ せいかい</span>':answered&&a===s.chosen?'<span class="answer-mark">× えらんだ こたえ</span>':'')+answerLabel(q,a)+'</button>').join("")+'</div>'+(answered?'<div class="feedback" role="status" tabindex="-1"><strong>'+(s.chosen===q.correct?"○ せいかい！":"正解は「"+esc(q.correct)+"」")+'</strong>'+quizAnswerReading(q)+'<p>'+esc(q.note)+'</p>'+learnerAudio(q.view==="reading"?q.correct:by[q.correct]?.readings[0]?.split("/")[0]||q.correct,"answer")+(by[q.correct]?'<a class="minor" href="'+jump(q.correct)+'">ずかんで見る</a>':'')+quizObjectReview(q)+'</div>':'')+'<div class="quizactions"><button class="minor" id="quit">いったん やすむ</button>'+(answered?'<button class="primary" id="next">'+(s.index+1===s.questions.length?"けっかを みる":"つぎの もんだい →")+'</button>':'')+'</div>'+modeSwitch()+'</section>'}
 function choose(i){if(!session||session.chosen!==null)return;const q=session.questions[session.index],a=q.choices[i];if(a===undefined)return;session.chosen=a;session.answers.push(a);if(a===q.correct)session.score++;else session.wrong.push({...q,chosen:a});persistSession();render(false);document.querySelector(".feedback")?.focus()}
-function next(){photoKey="";
+function next(){
  if(!session||session.chosen===null)return;
  if(session.index+1<session.questions.length){session.index++;session.chosen=null;persistSession();render();document.querySelector("#question")?.focus({preventScroll:true});return}
  const date=new Date().toISOString();
@@ -1105,7 +1329,7 @@ function teacherGuide(){
  return '<div class="sample-toolbar teacher-toolbar"><a class="breadcrumb" href="#about">← 保護者・先生向け案内</a><h1>家庭・授業での活用ガイド</h1><p>無料アプリの活用案です。年齢・学習状況に応じて活動を選びます。特定学年の必修事項ではありません。</p><div class="teacher-actions"><a class="primary" href="#sample">絵カード・無料見本</a><a class="minor" href="#worksheet">無料ワーク</a><button class="minor" id="printTeacherGuide">A4の指導メモを印刷</button>'+courseSheetEntry()+'</div></div><div class="print-sample teacher-print"><section class="sample-sheet teacher-sheet"><header><small>まなびたね｜保護者・先生向け　1 / 2</small><h2>45分の授業案</h2><p>ねらい：ものの形・まとまり・場面に注目して数え方を選び、理由を説明する。</p></header><div class="teacher-flow">'+rows.map(([time,activity,hint,route])=>'<article class="teacher-step"><b>'+time+'</b><div><strong>'+esc(activity)+'</strong><p>'+esc(hint)+'</p><a href="'+route+'">関連教材を開く →</a></div></article>').join("")+'</div><p class="sample-tip">準備：絵カード、紙、鉛筆、本、左右の靴など。アプリの無料見本・ワークは必要なページだけ印刷。画像の個数・量・魚種だけで採点しない。</p></section><section class="sample-sheet teacher-sheet"><header><small>まなびたね｜保護者・先生向け　2 / 2</small><h2>つまずきに合わせる・家庭学習</h2><p>操作や学習時間は本人に合わせて調整する。</p></header><div class="teacher-support">'+support.map(([title,note])=>'<article><strong>'+esc(title)+'</strong><p>'+esc(note)+'</p></article>').join("")+'</div><h3>家庭での7日間（3〜10分目安）</h3><div class="teacher-week">'+week.map(([day,title,route])=>'<a href="#'+route+'"><b>'+day+'日目</b><span>'+esc(title)+'</span></a>').join("")+'</div><div class="teacher-observe"><h3>今日の見取り</h3><p>□ 支援があるとできる　□ 自分でできる　□ 理由も説明できる</p><p>次に試すこと：</p><div class="teacher-write"></div></div><p class="small muted">学習履歴は端末内に保存。バッジ・自己申告・得点だけで理解度を判定しない。個人情報を記入した紙は家庭・学校内で管理。読み上げ・使いやすさは端末や児童によって異なります。</p><p class="small">無料アプリ：<a href="https://manabitane.jp/kazoekata/">https://manabitane.jp/kazoekata/</a></p></section></div>';
 }
 function about(){return '<article class="about"><h1>このアプリについて</h1><p>日本語の数え方を、形・性質・場面の違いから学べる、無料の学習用Webアプリです。日常の数え方から発展的な言い方まで、代表的な例をまとめています。</p><h2>参考資料</h2><p>発想の参考：<a href="https://manamaru.net/kazoekata" target="_blank" rel="noopener noreferrer">まなまる「ものの数え方れんしゅう」</a>（別のサイトです）。<br>本アプリのデータ・文章・コード・イラストは独自に作成しています。</p><p>追加用法の照合：<a href="https://hyou.net/ka/kazoekata.htm" target="_blank" rel="noopener noreferrer">ものの数え方：一覧表</a>、<a href="https://www.benricho.org/kazu/" target="_blank" rel="noopener noreferrer">みんなの知識 ちょっと便利帳「ものの数え方辞典」</a>。<br>数え方の確認：<a href="https://accent.u-biq.org/counter1.html" target="_blank" rel="noopener noreferrer">日本語教育用アクセント辞典</a>、<a href="https://kotobank.jp/word/%E5%90%8D%E6%95%B0%E3%82%82%E3%81%AE%E6%95%B0%E3%81%88%E3%81%8B%E3%81%9F%E3%81%AE%E4%BE%8B-1614580" target="_blank" rel="noopener noreferrer">コトバンク「名数／ものの数え方の例」</a>。</p><h2>学習上の注意</h2><p>日本語の数え方は対象・形・目的・時代・地域によって変わり、複数の数え方が正しい場合があります。図鑑は代表的な使い方を示しており、ほかにも数え方があります。読み方にも違いがあります。クイズは、正解ができるだけ明確な場面を設定しています。</p><h2>記録と音声</h2><p>学習履歴とよみがな設定は端末内のブラウザにのみ保存します。音声はブラウザの読み上げ機能を使用し、機種によっては利用できません。写真とイラストは端末に保存できる同一サイト内の素材です。生成イラストは実物写真ではありません。<a href="#photo-credits">実物写真の出典・利用条件</a>をご確認ください。</p><h2>保護者・先生の方へ</h2><p><a class="primary" href="#teacher-guide">家庭・授業での活用ガイド →</a></p><p>図鑑・比較・読み方・クイズは無料で利用できます。家庭の具体物を使った数え方遊びや、授業での場面比較にご活用ください。</p><p><a class="primary" href="#sample">A4学習パックの無料見本を見る →</a></p><p><a class="minor" href="#worksheet">テーマを選べる A4無料ワーク →</a></p><a href="#home" class="primary">ホームへ</a></article>'}
-function render(scroll=true){stopSpeech();let hash=location.hash.slice(1)||"home";const route=hash.split("/")[0];if(mediaRoute!==hash){photoKey="";mediaRoute=hash}if(route!==flipRoute)flipItem=null;flipRoute=route;applyAccess();if(route!=="object"||objectMediaRoute!==hash){objectMediaChoice="art";objectMediaRoute=route==="object"?hash:""}if(route!=="reading")labRoute="";if(route!=="compare-game")gameState=null;if(route!=="compare-drill")drillRound=null;if(route!=="photo-practice")photoPracticeRound=null;if(route!=="visual-book"){atlasRoute="";atlasLimit=24}if(route!=="course-sheet"){sheetRoute="";sheetMono=false;sheetAnswers=true}if(route!=="reading-practice")labPractice=null;if(route!=="classify")classifyRound=null;let label="",entryStudy=null,invalidEntryStudy=false;if(route==="entry"){
+function render(scroll=true){stopSpeech();let hash=location.hash.slice(1)||"home";const route=hash.split("/")[0];if(route!==flipRoute)flipItem=null;flipRoute=route;applyAccess();if(route!=="object"||objectMediaRoute!==hash){objectMediaChoice="art";objectMediaRoute=route==="object"?hash:""}if(route!=="reading")labRoute="";if(route!=="compare-game")gameState=null;if(route!=="compare-drill")drillRound=null;if(route!=="photo-practice")photoPracticeRound=null;if(route!=="visual-book"){atlasRoute="";atlasLimit=24}if(route!=="course-sheet"){sheetRoute="";sheetMono=false;sheetAnswers=true}if(route!=="reading-practice")labPractice=null;if(route!=="classify")classifyRound=null;let label="",entryStudy=null,invalidEntryStudy=false;if(route==="entry"){
  const parts=hash.split("/");
  try{
   if(parts.length===5&&parts[2]==="study"&&/^[123]$/.test(parts[3])){label=decodeURIComponent(parts[1]);entryStudy=studyContext(parts[3],decodeURIComponent(parts[4]));invalidEntryStudy=!entryStudy||studyCounterLabel(entryStudy.q)!==label}
@@ -1123,10 +1347,6 @@ else if(ds.accessOption!==undefined){setAccess(ds.accessOption)}
 else if(el.id==="resetAccess"&&location.hash==="#access"){access=cleanAccess({});save(ACCESS_KEY,access);render(false);document.querySelector("#resetAccess")?.focus({preventScroll:true})}
 else if(el.id==="atlasMore"&&atlasRoute===location.hash.slice(1)&&location.hash.startsWith("#visual-book")){
  const previous=atlasLimit,kind=atlasRoute.split("/")[1]||"photo";atlasLimit=Math.min(atlasLimit+24,atlasItems(kind).length);render(false);document.querySelectorAll(".atlas-card")[previous]?.focus({preventScroll:true});
-}
-else if(ds.photoKey){
- photoKey=photoKey===ds.photoKey?"":ds.photoKey;
- render(false);document.querySelector("[data-photo-key]")?.focus({preventScroll:true});
 }
 else if(ds.objectMedium!==undefined){selectObjectMedium(ds.objectMedium)}
 else if(ds.stopSpeech==="true"){stopSpeech("とめたよ。")}
@@ -1162,7 +1382,7 @@ else if(ds.photoPracticeChoice!==undefined){if(/^\d+$/.test(ds.photoPracticeChoi
  else if(ds.gameChoice!==undefined){if(/^\d+$/.test(ds.gameChoice))chooseGame(Number(ds.gameChoice))}
 else if(el.id==="gameNext"){nextGame()}
 else if(el.id==="gameRestart"&&gameActive()&&gameState.index>=comparisons[gameState.theme].scenes.length){gameState=null;render(false)}
-else if(ds.sceneIndex!==undefined&&currentTheme>=0&&Number.isInteger(+ds.sceneIndex)&&+ds.sceneIndex>=0&&+ds.sceneIndex<comparisons[currentTheme].scenes.length){photoKey="";currentScene=+ds.sceneIndex;sceneRevealed=false;render(false);document.querySelector('.scene-choice[data-scene-index="'+currentScene+'"]')?.focus({preventScroll:true})}
+else if(ds.sceneIndex!==undefined&&currentTheme>=0&&Number.isInteger(+ds.sceneIndex)&&+ds.sceneIndex>=0&&+ds.sceneIndex<comparisons[currentTheme].scenes.length){currentScene=+ds.sceneIndex;sceneRevealed=false;render(false);document.querySelector('.scene-choice[data-scene-index="'+currentScene+'"]')?.focus({preventScroll:true})}
 else if(el.id==="sceneReveal"){revealScene();render(false);document.querySelector("#sceneAnswer")?.focus({preventScroll:true})}
 else if(el.id==="missionFilter"&&location.hash==="#mission"){missionOnlyPending=!missionOnlyPending;render(false);document.querySelector("#missionFilter")?.focus({preventScroll:true})}
 else if(el.id==="missionReveal"&&Object.hasOwn(missionBy,activeMission)){missionRevealed=true;render(false);document.querySelector("#missionAnswer")?.focus({preventScroll:true})}
@@ -1190,12 +1410,9 @@ document.addEventListener("load",e=>{if(e.target?.classList?.contains("generated
 document.addEventListener("load",e=>{if(e.target?.classList?.contains("object-photo")&&e.target.naturalWidth>0)e.target.parentElement?.classList.add("photo-loaded")},true);
 document.addEventListener("error",e=>{
  const img=e.target;if(!img?.isConnected)return;
+ if(img.classList?.contains("quiz-illustration")){img.hidden=true;return}
  if(img.matches?.(".object-hero .object-photo")&&img.closest(".object-photo-has-alternate")){
   selectObjectMedium("art","photo");speechStatus("しゃしんが ひらけないよ。");return;
- }
- if(photoKey&&img.matches?.(".scene-focus-art .scene-ref-img,.quiz-photo-visual .quiz-ref-img")){
-  photoKey="";render(false);document.querySelector("[data-photo-key]")?.focus({preventScroll:true});
-  speechStatus("しゃしんが ひらけないよ。");
  }
 },true);
 document.addEventListener("error",e=>{if(e.target?.classList?.contains("object-photo"))e.target.parentElement?.classList.remove("photo-loaded")},true);
@@ -1205,6 +1422,6 @@ document.addEventListener("load",e=>{if(e.target?.classList?.contains("quiz-ref-
 document.addEventListener("error",e=>{if(e.target?.classList?.contains("quiz-ref-img"))e.target.parentElement?.classList.remove("quiz-ref-loaded")},true);
 document.addEventListener("input",e=>{if(e.target.id==="search"){search=e.target.value;objectLimit=24;bookResults()}});
 window.addEventListener("hashchange",()=>{render();app.focus?.({preventScroll:true})});
-window.KAZOEKATA_TEST={data:D,comparisons,pools,by,match:matches,shuffle,render,start,choose,next,getSession:()=>session,getSummary:()=>summary,getReview:()=>({pending:Object.fromEntries([1,2,3].map(level=>[level,[...review.pending[level]]])),total:reviewCount()}),startReview,startFocusReview,focusGroups,focusLabel,reviewReadingTarget,restoreSession,labLabels,labGroups,getLabGroup:()=>labGroup,dailyPlan,collectionStats,collectionBadges,getSimpleMode:()=>simpleMode,getCollectionTab:()=>collectionTab,getGallery:()=>visualGallery,getAccess:()=>({...access}),getSpeechStatus:()=>speechMessage,courseSheetRows,getCourseSheet:()=>({route:sheetRoute,mono:sheetMono,answers:sheetAnswers}),atlasItems,atlasPhoto,getAtlasLimit:()=>atlasLimit,getObjectMedia:()=>objectMediaChoice,objectIllustrationInfo:Object.fromEntries(objectIllustrationInfo),getWorksheet:()=>({band:worksheetBand,mono:worksheetMono,ids:MISSIONS.filter(m=>m.band===worksheetBand).map(m=>m.id)}),getLab:()=>({label:labLabel,number:labNumber}),getLabPrediction:()=>({enabled:labPredict,revealed:labAnswerShown}),getLabPractice:()=>labPractice?JSON.parse(JSON.stringify(labPractice)):null,practiceQuestions,classifyExamples,classifyQuestions,getClassify:()=>classifyRound?JSON.parse(JSON.stringify(classifyRound)):null,photoPracticeGroups,practicePhoto,photoPracticeItems,getPhotoPractice:()=>photoPracticeRound?JSON.parse(JSON.stringify(photoPracticeRound)):null,gameAccepted,drillThemes,drillQuestions,getDrill:()=>drillRound?JSON.parse(JSON.stringify(drillRound)):null,getGame:()=>({state:gameState?{...gameState,options:[...gameState.options]}:null,correct:[...gameCorrect],total:gameIds.size,themes:[...gameThemes]}),learningTotals,getDiscovery:()=>({scenes:discovered.size,themes:themeCount(),theme:currentTheme,index:currentScene,revealed:sceneRevealed}),getGuide:()=>({grade,units:unitsFor(grade).map(u=>u.id),last:{...lastUnitByGrade}}),missions:MISSIONS,getMissions:()=>({done:[...missionDone],active:activeMission,revealed:missionRevealed}),objects:objectCounters,photos:photoMap,scenePhotoRefs,objectThemes,quizPhotoRefs,quizPhoto,beginnerTopics};
+window.KAZOEKATA_TEST={data:D,comparisons,pools,by,match:matches,shuffle,render,start,choose,next,getSession:()=>session,getSummary:()=>summary,getReview:()=>({pending:Object.fromEntries([1,2,3].map(level=>[level,[...review.pending[level]]])),total:reviewCount()}),startReview,startFocusReview,focusGroups,focusLabel,reviewReadingTarget,restoreSession,labLabels,labGroups,getLabGroup:()=>labGroup,dailyPlan,collectionStats,collectionBadges,getSimpleMode:()=>simpleMode,getCollectionTab:()=>collectionTab,getGallery:()=>visualGallery,getAccess:()=>({...access}),getSpeechStatus:()=>speechMessage,courseSheetRows,getCourseSheet:()=>({route:sheetRoute,mono:sheetMono,answers:sheetAnswers}),atlasItems,atlasPhoto,getAtlasLimit:()=>atlasLimit,getObjectMedia:()=>objectMediaChoice,objectIllustrationInfo:Object.fromEntries(objectIllustrationInfo),getWorksheet:()=>({band:worksheetBand,mono:worksheetMono,ids:MISSIONS.filter(m=>m.band===worksheetBand).map(m=>m.id)}),getLab:()=>({label:labLabel,number:labNumber}),getLabPrediction:()=>({enabled:labPredict,revealed:labAnswerShown}),getLabPractice:()=>labPractice?JSON.parse(JSON.stringify(labPractice)):null,practiceQuestions,classifyExamples,classifyQuestions,getClassify:()=>classifyRound?JSON.parse(JSON.stringify(classifyRound)):null,photoPracticeGroups,practicePhoto,photoPracticeItems,getPhotoPractice:()=>photoPracticeRound?JSON.parse(JSON.stringify(photoPracticeRound)):null,gameAccepted,drillThemes,drillQuestions,getDrill:()=>drillRound?JSON.parse(JSON.stringify(drillRound)):null,getGame:()=>({state:gameState?{...gameState,options:[...gameState.options]}:null,correct:[...gameCorrect],total:gameIds.size,themes:[...gameThemes]}),learningTotals,getDiscovery:()=>({scenes:discovered.size,themes:themeCount(),theme:currentTheme,index:currentScene,revealed:sceneRevealed}),getGuide:()=>({grade,units:unitsFor(grade).map(u=>u.id),last:{...lastUnitByGrade}}),missions:MISSIONS,getMissions:()=>({done:[...missionDone],active:activeMission,revealed:missionRevealed}),sceneArt,quizObject,objects:objectCounters,photos:photoMap,scenePhotoRefs,objectThemes,quizPhotoRefs,quizPhoto,beginnerTopics};
 render();
 })();

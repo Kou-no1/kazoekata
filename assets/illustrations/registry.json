@@ -1,7 +1,7 @@
 {
   "appId": "kazoekata",
   "schemaVersion": 1,
-  "notes": "Existing illustration IDs retained. Pending = generated image not created or not approved. Source masters are kept outside the public repository; only approved WebP derivatives are distributed.",
+  "notes": "questionIds follows QUIZ_ART. entryLabels and comparisonScenes record original data references. Generated images were checked internally, not independently cleared.",
   "assets": [
     {
       "assetId": "blocks",
@@ -162,7 +162,6 @@
         }
       ],
       "questionIds": [
-        "b1",
         "r24",
         "r25"
       ],
@@ -210,10 +209,8 @@
         }
       ],
       "questionIds": [
-        "b2",
         "r12",
-        "r13",
-        "a19"
+        "r13"
       ],
       "generated": {
         "origin": "GPT Images",
@@ -244,22 +241,42 @@
     {
       "assetId": "monitor",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "台"
       ],
       "comparisonScenes": [],
       "questionIds": [
-        "b23",
         "r26",
         "r27"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/monitor.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch07/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "df83d7d9b6078f5a84f585d80ebe460ac5d85c7f672ad1c27b3b0a8879e08c0d",
+        "sourceCell": [
+          0,
+          0,
+          256,
+          256
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "4d9e157954fc882092c519679b2034638e98d7238a6da1e20c2314c4be335967",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "パソコンのモニター1台。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "box",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "箱"
       ],
@@ -267,12 +284,33 @@
       "questionIds": [
         "b29"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/box.webp",
+        "masterRef": "masters/new1.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "544d147734364b7ba6e55ad30bb6c9b08c454acb01ae8708613dc36293a99a88",
+        "sourceCell": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "869f40481b48c90ed6313faa763c82580a82797ae212551ee789ec47792c0fd8",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "クッキーの 絵の ついた 箱。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "bag",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "袋"
       ],
@@ -280,7 +318,28 @@
       "questionIds": [
         "b31"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/bag.webp",
+        "masterRef": "masters/new1.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "544d147734364b7ba6e55ad30bb6c9b08c454acb01ae8708613dc36293a99a88",
+        "sourceCell": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "bf7708eca45f262f2660f14f8c8f482433fd6219204ffe94a6c2c1cdfdfaa4a9",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "お米が 入った ふくろ。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "bundle",
@@ -297,10 +356,7 @@
           "name": "花"
         }
       ],
-      "questionIds": [
-        "b30",
-        "a7"
-      ],
+      "questionIds": [],
       "generated": null
     },
     {
@@ -318,7 +374,7 @@
     {
       "assetId": "glove",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "双"
       ],
@@ -339,12 +395,33 @@
       "questionIds": [
         "a11"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/glove.webp",
+        "masterRef": "masters/new2.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "9f9a8cadb66ccb134b5e109d976ac144ef5f2abe32c53fb88bd6dff1b7a75ba9",
+        "sourceCell": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "404a67ec24c470e0edf64bc8e63e3f416ee0ee32152215ccfc0c37497aba6e06",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "左右そろった手袋。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "chair",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "脚"
       ],
@@ -352,7 +429,28 @@
       "questionIds": [
         "a34"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/chair.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch02/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "26884e67c0199242186bba414058c08b7cc3c5b206202a33f8b91f94b10d8d67",
+        "sourceCell": [
+          256,
+          0,
+          512,
+          256
+        ],
+        "generatedAt": "2026-12-14",
+        "width": 480,
+        "height": 480,
+        "sha256": "cec676219fc0e269ca7aef25cd74377f226f624b4f5a86a4f67dd5773f12be13",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "木の いす。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "mirror",
@@ -368,7 +466,7 @@
     {
       "assetId": "tofu",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "丁"
       ],
@@ -383,12 +481,33 @@
       "questionIds": [
         "a28"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/tofu.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch06/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "76474f4e366655ff5b9903836c5055f583f86ae56d149d6a4e5beb0399afaf8b",
+        "sourceCell": [
+          0,
+          0,
+          256,
+          256
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "1e803b11d29a5cd6b256e19208110a5fc408b87c2c1ec71a01bed3eb1cb4678a",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "豆腐1丁。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "tent",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "張り"
       ],
@@ -396,12 +515,33 @@
       "questionIds": [
         "a40"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/tent.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch07/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "df83d7d9b6078f5a84f585d80ebe460ac5d85c7f672ad1c27b3b0a8879e08c0d",
+        "sourceCell": [
+          1024,
+          0,
+          1280,
+          256
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "34798e11189b7d3904bddd818681507394119dee9673cb166a20939027d7eb20",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "張ったテント1張り。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "tower",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "基"
       ],
@@ -409,7 +549,28 @@
       "questionIds": [
         "a33"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/tower.webp",
+        "masterRef": "masters/new4.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "59e6906e2bae44273322f44f9a43c986b4b7d636296fd064247edfec7a3db4cf",
+        "sourceCell": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "918925c1c554918238f15fa985a7beeee512df91fc2b12bb20ad839bdd7794e6",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "はねが 3まいの 風車。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "flower",
@@ -505,7 +666,7 @@
     {
       "assetId": "elephant",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "頭"
       ],
@@ -515,12 +676,33 @@
         "r28",
         "r29"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/elephant.webp",
+        "masterRef": "masters/quiz-fix-six.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "8dc5306761de280a2adc9989fb5a2ced69e3601400e1c9a443d1df2527173329",
+        "sourceCell": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "38f9587983d596cc8b37c39a70f4cbe821bf086138fd17ec29aaffc888e0f9cd",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "4本の あしが 見える はいいろの ゾウ。形と個数、原本と権利表示を内部確認。第三者による権利審査は未実施。"
+      }
     },
     {
       "assetId": "bird",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "羽"
       ],
@@ -537,7 +719,28 @@
         "r30",
         "r31"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/bird.webp",
+        "masterRef": "masters/new0.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3e414664f34905aaceb3e132d6c0c6fbfa49198b6b30cf64ff7ec5753bd5dd3a",
+        "sourceCell": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "ed0e068d3ccfc0519a6407ebf95b2029815fd679bd1afd209d45c8308b4f32d4",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "茶色い すずめ。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "fish",
@@ -554,9 +757,7 @@
           "name": "魚の数え方"
         }
       ],
-      "questionIds": [
-        "a0"
-      ],
+      "questionIds": [],
       "generated": {
         "origin": "GPT Images",
         "webPath": "assets/illustrations/fish.webp",
@@ -586,7 +787,7 @@
     {
       "assetId": "person",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "人"
       ],
@@ -604,12 +805,33 @@
         "r19",
         "r20"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/person.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch06/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "76474f4e366655ff5b9903836c5055f583f86ae56d149d6a4e5beb0399afaf8b",
+        "sourceCell": [
+          1280,
+          768,
+          1536,
+          1024
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "15d342d554ae705ca31a7e1d743f0546649bb021cbd751335e70aaa3b28bf202",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "子ども1人の全身。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "badge",
       "priority": 1,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "名"
       ],
@@ -624,12 +846,33 @@
       "questionIds": [
         "a35"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/badge.webp",
+        "masterRef": "masters/new6.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "d490a77141413a0c228caee9fd3454a12b50d6b5e2451930c10e30c3f0111017",
+        "sourceCell": [
+          1024,
+          0,
+          1536,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "6aa908645097b75f058ed294ba45e98b1ca17ea4df2386ed092d940f10114e89",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "なまえを 書く まえの 名札。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "statue",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "体",
         "躯",
@@ -658,7 +901,28 @@
       "questionIds": [
         "ext32"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/statue.webp",
+        "masterRef": "masters/new5.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3aa2180241e2cb8ae4c5335a0cdddb2e78851012daf8dc46c5cd2a60fd6e0e87",
+        "sourceCell": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "a250c252eea0257f9cf6b6f128aa3d8208a19d821134a20edc01c6031c34fea9",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "木で できた 仏像。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "flock",
@@ -674,7 +938,7 @@
     {
       "assetId": "plant",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "株"
       ],
@@ -682,7 +946,28 @@
       "questionIds": [
         "a38"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/plant.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch07/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "df83d7d9b6078f5a84f585d80ebe460ac5d85c7f672ad1c27b3b0a8879e08c0d",
+        "sourceCell": [
+          1280,
+          0,
+          1536,
+          256
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "ca9fbb0ac9178750a804d4247b696be4c190da30dfd2f07a1860d87c8f1c1f6b",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "根もとが1つの苗1株。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "cup",
@@ -752,11 +1037,7 @@
           "name": "料理の品数と量"
         }
       ],
-      "questionIds": [
-        "b14",
-        "r39",
-        "a30"
-      ],
+      "questionIds": [],
       "generated": null
     },
     {
@@ -812,16 +1093,13 @@
         "切れ"
       ],
       "comparisonScenes": [],
-      "questionIds": [
-        "b15",
-        "r37"
-      ],
+      "questionIds": [],
       "generated": null
     },
     {
       "assetId": "beans",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "粒"
       ],
@@ -829,7 +1107,28 @@
       "questionIds": [
         "b16"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/beans.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch07/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "df83d7d9b6078f5a84f585d80ebe460ac5d85c7f672ad1c27b3b0a8879e08c0d",
+        "sourceCell": [
+          256,
+          256,
+          512,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "50516e915bb3f27a4e704d98ec8f1aca01ec043051908b9de863a049f869989e",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "豆が数粒。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "grapes",
@@ -897,7 +1196,7 @@
     {
       "assetId": "bread",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "斤"
       ],
@@ -912,12 +1211,33 @@
       "questionIds": [
         "a26"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/bread.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch06/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "76474f4e366655ff5b9903836c5055f583f86ae56d149d6a4e5beb0399afaf8b",
+        "sourceCell": [
+          0,
+          256,
+          256,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "90b48e81b091faf976a167e26cc714ed1530561f25477249ef787303a1052cc0",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "切る まえの 食パンの れい。重さを はかった ものでは ないよ。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "can",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "缶"
       ],
@@ -932,7 +1252,28 @@
       "questionIds": [
         "b28"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/can.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch06/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "76474f4e366655ff5b9903836c5055f583f86ae56d149d6a4e5beb0399afaf8b",
+        "sourceCell": [
+          768,
+          768,
+          1024,
+          1024
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "b6a3a99f7066ad4ed864aeea15e632b21e1acac2008b7265522652f1f2e24098",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "缶ジュース1缶。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "bottle",
@@ -955,7 +1296,7 @@
     {
       "assetId": "drop",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "滴"
       ],
@@ -963,7 +1304,28 @@
       "questionIds": [
         "a32"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/drop.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch07/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "df83d7d9b6078f5a84f585d80ebe460ac5d85c7f672ad1c27b3b0a8879e08c0d",
+        "sourceCell": [
+          768,
+          256,
+          1024,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "72b42d4251a87bf9a57bf6aef5ecda1148de010783dbd4be4488dfde3b3b79a5",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "水のしずく1滴。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "skewer",
@@ -979,7 +1341,7 @@
     {
       "assetId": "rice",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "合"
       ],
@@ -994,7 +1356,28 @@
       "questionIds": [
         "a29"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/rice.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch07/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "df83d7d9b6078f5a84f585d80ebe460ac5d85c7f672ad1c27b3b0a8879e08c0d",
+        "sourceCell": [
+          1280,
+          256,
+          1536,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "b7d44034b0725b15eb8eb1a1eb5623f3f0d12c765210f30bc1979e05cae7928c",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "1合用の計量カップとお米。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "bale",
@@ -1023,17 +1406,13 @@
           "name": "料理の品数と量"
         }
       ],
-      "questionIds": [
-        "b33",
-        "ext0",
-        "ext23"
-      ],
+      "questionIds": [],
       "generated": null
     },
     {
       "assetId": "shirt",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "着"
       ],
@@ -1052,11 +1431,31 @@
         }
       ],
       "questionIds": [
-        "b10",
         "r14",
         "r15"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/shirt.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch01/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "d3ae75d204c477f0b5f0617b345389a277760da839b1397461fb402af7ed356a",
+        "sourceCell": [
+          1024,
+          512,
+          1280,
+          768
+        ],
+        "generatedAt": "2026-12-14",
+        "width": 480,
+        "height": 480,
+        "sha256": "7c4e79d5ca417ce53df103654b83d294af3faa3bf75ebb5f9023ba2335c8e8e1",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "広げたシャツ1着。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "shoes",
@@ -1143,16 +1542,13 @@
           "name": "電車"
         }
       ],
-      "questionIds": [
-        "r36",
-        "a12"
-      ],
+      "questionIds": [],
       "generated": null
     },
     {
       "assetId": "plane",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "機"
       ],
@@ -1169,12 +1565,33 @@
         "r34",
         "r35"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/plane.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch03/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3b678b48b934ffea44a94016f39b79d441abda61ba2b4ed448be11dca036788b",
+        "sourceCell": [
+          0,
+          512,
+          256,
+          768
+        ],
+        "generatedAt": "2026-12-14",
+        "width": 480,
+        "height": 480,
+        "sha256": "a3a46e7ede518eccc25e0bc9f8908c5826af9134bc533131755df0eef368daf0",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "旅客機1機。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "ship",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "隻"
       ],
@@ -1189,12 +1606,33 @@
       "questionIds": [
         "a13"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/ship.webp",
+        "masterRef": "masters/new3.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "86e89315abb86f9d6b0a1e2a833b4bec1dd621416c1dfecd93c442047747679a",
+        "sourceCell": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "6126482196b7fbd324e837f9c3a5575a4c37d3e4bccf6e2eb1314e5fe683235b",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "荷物を積んだ大きな貨物船。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "boat",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "艘"
       ],
@@ -1209,7 +1647,28 @@
       "questionIds": [
         "a14"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/boat.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch07/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "df83d7d9b6078f5a84f585d80ebe460ac5d85c7f672ad1c27b3b0a8879e08c0d",
+        "sourceCell": [
+          1280,
+          512,
+          1536,
+          768
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "f24f4f215929e628822afe023ae06c8b9d59845e288357caaa3b23ef999e3638",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "手こぎの小舟。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "house",
@@ -1237,8 +1696,7 @@
       "questionIds": [
         "b12",
         "r32",
-        "r33",
-        "a39"
+        "r33"
       ],
       "generated": {
         "origin": "GPT Images",
@@ -1269,7 +1727,7 @@
     {
       "assetId": "building",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "棟"
       ],
@@ -1290,7 +1748,28 @@
       "questionIds": [
         "a15"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/building.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch07/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "df83d7d9b6078f5a84f585d80ebe460ac5d85c7f672ad1c27b3b0a8879e08c0d",
+        "sourceCell": [
+          0,
+          768,
+          256,
+          1024
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "4ea9d6d04431b0a53f4973ef83ac34fab1d88590630914cb3ce9c8c07592727d",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "マンション1棟。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "door",
@@ -1320,16 +1799,13 @@
           "name": "部屋の数と広さ"
         }
       ],
-      "questionIds": [
-        "a16",
-        "a18"
-      ],
+      "questionIds": [],
       "generated": null
     },
     {
       "assetId": "stairs",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "階"
       ],
@@ -1337,12 +1813,33 @@
       "questionIds": [
         "b35"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/stairs.webp",
+        "masterRef": "masters/new2.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "9f9a8cadb66ccb134b5e109d976ac144ef5f2abe32c53fb88bd6dff1b7a75ba9",
+        "sourceCell": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "354b480675f5e79d336a12919e8f18c257a0e2c6d766a0002fbb89e90f873c09",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "階の分かる3階建ての断面。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "school",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "校"
       ],
@@ -1357,7 +1854,28 @@
       "questionIds": [
         "a17"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/school.webp",
+        "masterRef": "masters/new3.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "86e89315abb86f9d6b0a1e2a833b4bec1dd621416c1dfecd93c442047747679a",
+        "sourceCell": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "4d3ce094346af2640acae72b9e1a7c3f98f874aa69d01f2a8d95198263797727",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "校舎と校庭。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "office",
@@ -1384,7 +1902,7 @@
     {
       "assetId": "letter",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "通",
         "字"
@@ -1398,10 +1916,30 @@
         }
       ],
       "questionIds": [
-        "b19",
-        "b22"
+        "b19"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/letter.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch02/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "26884e67c0199242186bba414058c08b7cc3c5b206202a33f8b91f94b10d8d67",
+        "sourceCell": [
+          1280,
+          0,
+          1536,
+          256
+        ],
+        "generatedAt": "2026-12-14",
+        "width": 480,
+        "height": 480,
+        "sha256": "02d184b054b96ef36994ff7d307e197daa34ed04ac9649dd95abf5f07b3cd7c9",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "封をした封筒1通。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "lines",
@@ -1455,7 +1993,7 @@
     {
       "assetId": "music",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "曲"
       ],
@@ -1463,12 +2001,33 @@
       "questionIds": [
         "b21"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/music.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch08/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f2686958975d6cfdcae8bd877cd1bd71d436a948678d5a4be13e0031e63184e8",
+        "sourceCell": [
+          1024,
+          0,
+          1280,
+          256
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "e112388df39183310ceca189a1b92777b045707ea6bae9979e10a98165858364",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "音符。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "painting",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "作",
         "点"
@@ -1484,12 +2043,33 @@
       "questionIds": [
         "a21"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/painting.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch08/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f2686958975d6cfdcae8bd877cd1bd71d436a948678d5a4be13e0031e63184e8",
+        "sourceCell": [
+          1280,
+          0,
+          1536,
+          256
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "1c2934cc415fdbb6522df81ea3fa81a9161898b2e8be9f78ad5429e924ba7d4e",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "額に入った風景画1点。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "newspaper",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "部",
         "紙"
@@ -1505,7 +2085,28 @@
       "questionIds": [
         "a20"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/newspaper.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch08/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f2686958975d6cfdcae8bd877cd1bd71d436a948678d5a4be13e0031e63184e8",
+        "sourceCell": [
+          0,
+          256,
+          256,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "03e8d72305fc039f7c3a26f9bc4c5523fbfeda35147af996e41901083c1feddf",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "折った新聞1部。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "scroll",
@@ -1523,10 +2124,7 @@
           "name": "絵画・掛け軸"
         }
       ],
-      "questionIds": [
-        "a22",
-        "a25"
-      ],
+      "questionIds": [],
       "generated": null
     },
     {
@@ -1538,16 +2136,13 @@
         "句"
       ],
       "comparisonScenes": [],
-      "questionIds": [
-        "a23",
-        "a24"
-      ],
+      "questionIds": [],
       "generated": null
     },
     {
       "assetId": "pill",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "錠"
       ],
@@ -1562,7 +2157,28 @@
       "questionIds": [
         "a41"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/pill.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch08/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f2686958975d6cfdcae8bd877cd1bd71d436a948678d5a4be13e0031e63184e8",
+        "sourceCell": [
+          768,
+          256,
+          1024,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "8fd7797a1b3e183cb1bb0718d16a324e75c8a4791d8a20aed79ce78b53d05cb3",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "丸い錠剤1錠。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "clipboard",
@@ -1578,18 +2194,38 @@
     {
       "assetId": "repeat",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "回",
         "度"
       ],
       "comparisonScenes": [],
       "questionIds": [
-        "b34",
         "r40",
         "r41"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/repeat.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch08/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f2686958975d6cfdcae8bd877cd1bd71d436a948678d5a4be13e0031e63184e8",
+        "sourceCell": [
+          1280,
+          256,
+          1536,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "51fc8e08178f07fa08a662321e6692270ccf4b035ebb804367f0744983b6fb32",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "くり返しを表す丸い矢印。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "numbers",
@@ -1610,16 +2246,13 @@
         "歳"
       ],
       "comparisonScenes": [],
-      "questionIds": [
-        "b36",
-        "r48"
-      ],
+      "questionIds": [],
       "generated": null
     },
     {
       "assetId": "coin",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "円"
       ],
@@ -1627,12 +2260,33 @@
       "questionIds": [
         "b37"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/coin.webp",
+        "masterRef": "masters/new2.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "9f9a8cadb66ccb134b5e109d976ac144ef5f2abe32c53fb88bd6dff1b7a75ba9",
+        "sourceCell": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "6789867a2537086c7904affb055aa3400c6144591797ca7f74499aa3bc77aa90",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "無地の硬貨。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "clock",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "秒",
         "分",
@@ -1644,12 +2298,33 @@
         "r43",
         "r44"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/clock.webp",
+        "masterRef": "masters/quiz-fix-four.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "96a57e271a44fffab6fac52e237015e90fb1dbaf2a6e9f8069bd8f08fb674182",
+        "sourceCell": [
+          0,
+          627,
+          627,
+          1254
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "2cb51ca674f670b5b7739e4b39d39ecbd6009b8dcff97c2d58af58c6978696e7",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "太くて みじかい はりと 細くて ながい はりが ある 時計。形と個数、原本と権利表示を内部確認。第三者による権利審査は未実施。針を原画に配置。"
+      }
     },
     {
       "assetId": "calendar",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "日",
         "月",
@@ -1661,11 +2336,30 @@
       "questionIds": [
         "r45",
         "r46",
-        "r47",
-        "a36",
-        "a37"
+        "r47"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/calendar.webp",
+        "masterRef": "masters/quiz-fix-four.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "96a57e271a44fffab6fac52e237015e90fb1dbaf2a6e9f8069bd8f08fb674182",
+        "sourceCell": [
+          0,
+          0,
+          627,
+          627
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "806f7443635b771370a2ca5e1b7dc2a5b8b71f795395d15afc30521d90fff186",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "1しゅうかんの 7日ぶんの ますが よこに ならぶ カレンダー。形と個数、原本と権利表示を内部確認。第三者による権利審査は未実施。7列のますを原画に配置。"
+      }
     },
     {
       "assetId": "fishMarket",
@@ -2018,7 +2712,7 @@
     {
       "assetId": "railcar",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -2029,14 +2723,36 @@
         }
       ],
       "questionIds": [
-        "b11"
+        "b11",
+        "r36"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/railcar.webp",
+        "masterRef": "masters/quiz-four.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "a74557c81321221c1026910956f2e5911fed64fb16fb43936c5004b3dda15734",
+        "sourceCell": [
+          438,
+          449,
+          1099,
+          757
+        ],
+        "generatedAt": "2026-12-16",
+        "width": 480,
+        "height": 480,
+        "sha256": "9ef8c050bfad811431e7aefa987b7413292f0e63cb119034647b30fe885dba29",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "うんてんせきの ない 電車の 車両。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "emptyPlate",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -2049,12 +2765,33 @@
       "questionIds": [
         "a31"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/emptyPlate.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch06/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "76474f4e366655ff5b9903836c5055f583f86ae56d149d6a4e5beb0399afaf8b",
+        "sourceCell": [
+          512,
+          256,
+          768,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "21790c039d5bd2cf578052fa5c660ce0315bd31692bdca63f70858107113351c",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "何ものっていない皿1枚。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "breadSlice",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -2067,7 +2804,28 @@
       "questionIds": [
         "a27"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/breadSlice.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch06/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "76474f4e366655ff5b9903836c5055f583f86ae56d149d6a4e5beb0399afaf8b",
+        "sourceCell": [
+          256,
+          256,
+          512,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "4e1b444a2996e23f33b1463ba3e998b0c2f3c74c0f93c838dcea61ad4eaccb08",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "うすく切った食パン1枚。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "tofuSlice",
@@ -2088,7 +2846,7 @@
     {
       "assetId": "rabbit",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -2101,7 +2859,28 @@
       "questionIds": [
         "a4"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/rabbit.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch03/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3b678b48b934ffea44a94016f39b79d441abda61ba2b4ed448be11dca036788b",
+        "sourceCell": [
+          256,
+          256,
+          512,
+          512
+        ],
+        "generatedAt": "2026-12-14",
+        "width": 480,
+        "height": 480,
+        "sha256": "5bc701fd590a133b6e2f5d60a7e4be5fb083e45a441237d9962d51365704cab8",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ウサギ1羽。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "squid",
@@ -2122,7 +2901,7 @@
     {
       "assetId": "squidMarket",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -2135,62 +2914,188 @@
       "questionIds": [
         "a3"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/squidMarket.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch08/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f2686958975d6cfdcae8bd877cd1bd71d436a948678d5a4be13e0031e63184e8",
+        "sourceCell": [
+          768,
+          768,
+          1024,
+          1024
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "e104ccda53c907a3088aae37eccf6b3d0f8ec222787094e410deb6891f6bd8fe",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "トレーに のった イカ。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "bicycle",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [],
       "questionIds": [
         "b3"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/bicycle.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch08/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f2686958975d6cfdcae8bd877cd1bd71d436a948678d5a4be13e0031e63184e8",
+        "sourceCell": [
+          1024,
+          768,
+          1280,
+          1024
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "990068b2c775c2045f53ab990f754e8619d6a16a14f62a943ca732c95e66d141",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "自転車1台。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "beetle",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [],
       "questionIds": [
         "b24"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/beetle.webp",
+        "masterRef": "masters/new5.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3aa2180241e2cb8ae4c5335a0cdddb2e78851012daf8dc46c5cd2a60fd6e0e87",
+        "sourceCell": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "12f70c8ecfb2ab02949b628739a1ea93e2e876981997a3872793cd76ef925673",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "カブトムシ1匹。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "giraffe",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [],
       "questionIds": [
         "b25"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/giraffe.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch09/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f215c8a92a0ed59444c4d5c32eff84a6c11559fc132e4d36cecc109f6506f24e",
+        "sourceCell": [
+          0,
+          0,
+          256,
+          256
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "8a336860b59620ad3301da9418d48a22f4554cf9756d6af31be01a06172e98ed",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "キリン1頭。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "penguin",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [],
       "questionIds": [
         "b26"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/penguin.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch03/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3b678b48b934ffea44a94016f39b79d441abda61ba2b4ed448be11dca036788b",
+        "sourceCell": [
+          768,
+          256,
+          1024,
+          512
+        ],
+        "generatedAt": "2026-12-14",
+        "width": 480,
+        "height": 480,
+        "sha256": "ba63ed4df38d4f3aa79f68f9c89b8f8900fbec63e8d8af2b86a40a4a3d3e70d8",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ペンギン1羽。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "ball",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [],
       "questionIds": [
         "b27"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/ball.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch09/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f215c8a92a0ed59444c4d5c32eff84a6c11559fc132e4d36cecc109f6506f24e",
+        "sourceCell": [
+          256,
+          0,
+          512,
+          256
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "5f589cd2a57af69728cdd9aed6348b556b3ada52356c53cba4235aed01252256",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ボール1個。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "memorial",
@@ -2206,7 +3111,7 @@
     {
       "assetId": "rider",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "騎"
       ],
@@ -2227,7 +3132,28 @@
       "questionIds": [
         "ext20"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/rider.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch09/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f215c8a92a0ed59444c4d5c32eff84a6c11559fc132e4d36cecc109f6506f24e",
+        "sourceCell": [
+          768,
+          0,
+          1024,
+          256
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "54c4f717adf5a24622fa8271384ea923689911034dfebc764ed556fc6a483d67",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "騎手が乗った馬。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "scissors",
@@ -2265,7 +3191,7 @@
     {
       "assetId": "teaSet",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "客"
       ],
@@ -2274,7 +3200,28 @@
         "ext6",
         "ext30"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/teaSet.webp",
+        "masterRef": "masters/new0.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3e414664f34905aaceb3e132d6c0c6fbfa49198b6b30cf64ff7ec5753bd5dd3a",
+        "sourceCell": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "b2469154a191d0d3cbe96375c3bd823b8d43061e1461b8a9bff1ab29eb3669ce",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "うけざらに のった ティーカップ。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "donation",
@@ -2290,7 +3237,7 @@
     {
       "assetId": "bell",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "口（器物）"
       ],
@@ -2298,7 +3245,28 @@
       "questionIds": [
         "ext28"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/bell.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch09/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f215c8a92a0ed59444c4d5c32eff84a6c11559fc132e4d36cecc109f6506f24e",
+        "sourceCell": [
+          512,
+          256,
+          768,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "be6be028428904d0d7d6f2d6b490bf5c89118bf072543464f19a5df4fb20d857",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "お寺の釣鐘。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "postcard",
@@ -2332,7 +3300,7 @@
     {
       "assetId": "medicine",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "服"
       ],
@@ -2347,12 +3315,33 @@
       "questionIds": [
         "ext33"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/medicine.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch09/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f215c8a92a0ed59444c4d5c32eff84a6c11559fc132e4d36cecc109f6506f24e",
+        "sourceCell": [
+          1280,
+          256,
+          1536,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "f3d1ccb4fd618922e52b88bb1a132292fb82dd1187e710eca3fd93867936f4b3",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "1回分の飲み薬と水。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "sachet",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "包"
       ],
@@ -2367,12 +3356,33 @@
       "questionIds": [
         "ext18"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/sachet.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch09/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f215c8a92a0ed59444c4d5c32eff84a6c11559fc132e4d36cecc109f6506f24e",
+        "sourceCell": [
+          0,
+          512,
+          256,
+          768
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "b16859e8c3eef5eb59edf87688c48edb11cced3ebb7c8285f910441d6b5302e5",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "粉薬の包み1つ。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "mountain",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "座",
         "山",
@@ -2402,12 +3412,33 @@
       "questionIds": [
         "ext21"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/mountain.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch09/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f215c8a92a0ed59444c4d5c32eff84a6c11559fc132e4d36cecc109f6506f24e",
+        "sourceCell": [
+          256,
+          512,
+          512,
+          768
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "26abbdb4c3d3be34fe9953b2c9101387ce2e588f39106cd77200ee5deb7e363d",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "山1座。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "stream",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "筋"
       ],
@@ -2415,7 +3446,28 @@
       "questionIds": [
         "ext27"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/stream.webp",
+        "masterRef": "masters/new5.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3aa2180241e2cb8ae4c5335a0cdddb2e78851012daf8dc46c5cd2a60fd6e0e87",
+        "sourceCell": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "2e0e7f6b67e1de7817a81ea454f4a04dae10dd4c9a3b9090afe7df20c7263af3",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ほおを細く流れる涙1筋。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "smoke",
@@ -2431,7 +3483,7 @@
     {
       "assetId": "goBoard",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "局"
       ],
@@ -2440,12 +3492,33 @@
         "ext7",
         "ext16"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/goBoard.webp",
+        "masterRef": "masters/new5.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3aa2180241e2cb8ae4c5335a0cdddb2e78851012daf8dc46c5cd2a60fd6e0e87",
+        "sourceCell": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "e23b42dc42aa9f4693663bf9247699a79e5685e24319acf9f97e1d81c94b3c1a",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "碁盤と白黒の碁石。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "fishBlock",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "さく"
       ],
@@ -2460,12 +3533,33 @@
       "questionIds": [
         "ext14"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/fishBlock.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch09/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f215c8a92a0ed59444c4d5c32eff84a6c11559fc132e4d36cecc109f6506f24e",
+        "sourceCell": [
+          1280,
+          512,
+          1536,
+          768
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "966d274cfb6dd45d3dc0b5422ec1147821901af50a0d8b10951e336b60659c72",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "細長い刺身用のさく。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "shamisen",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "棹"
       ],
@@ -2474,7 +3568,28 @@
         "ext12",
         "ext15"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/shamisen.webp",
+        "masterRef": "masters/quiz-fix-four.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "96a57e271a44fffab6fac52e237015e90fb1dbaf2a6e9f8069bd8f08fb674182",
+        "sourceCell": [
+          627,
+          627,
+          1254,
+          1254
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "b939139f8d1560d69e6228c5ec0e2b7dd29e8577d3dc9cb4d114b7b17228e266",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "げんが 3ぼん、糸まきが 3ぼん ある 三味線。形と個数、原本と権利表示を内部確認。第三者による権利審査は未実施。"
+      }
     },
     {
       "assetId": "stackBoxes",
@@ -2490,7 +3605,7 @@
     {
       "assetId": "manuscript",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "編"
       ],
@@ -2498,12 +3613,33 @@
       "questionIds": [
         "ext9"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/manuscript.webp",
+        "masterRef": "masters/new2.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "9f9a8cadb66ccb134b5e109d976ac144ef5f2abe32c53fb88bd6dff1b7a75ba9",
+        "sourceCell": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "b367840d19d1ded2909e3a310bfe5f6f17cb2f4f4276e013504d294093beef42",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ひもでとじた原稿1編。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "bookCase",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "帙"
       ],
@@ -2511,7 +3647,28 @@
       "questionIds": [
         "ext31"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/bookCase.webp",
+        "masterRef": "masters/new5.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3aa2180241e2cb8ae4c5335a0cdddb2e78851012daf8dc46c5cd2a60fd6e0e87",
+        "sourceCell": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "441c0be7143bb31fed8561466ebc6d385dec7003849750668c3768af5f3efc18",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "布張りのおおいに入った和本。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "storehouse",
@@ -2538,7 +3695,7 @@
     {
       "assetId": "tatami",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "畳"
       ],
@@ -2554,12 +3711,33 @@
         "ext4",
         "ext10"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/tatami.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch10/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f6804186717256d05a633927bb2c8fc9475526d35c991ef8c8c79f5c9b5be618",
+        "sourceCell": [
+          0,
+          0,
+          256,
+          256
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "3279c1cce2ee089da4b48cded98f0ae08746929f276dfbb901b426f60b79e1ab",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "畳1枚。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "nori",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "帖"
       ],
@@ -2575,7 +3753,28 @@
         "ext13",
         "ext17"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/nori.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch10/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f6804186717256d05a633927bb2c8fc9475526d35c991ef8c8c79f5c9b5be618",
+        "sourceCell": [
+          256,
+          0,
+          512,
+          256
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "a61ac86287a0a3ef88e35f71c6cbc3b3d67f444eec29e2561700b40a4b3ac153",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "四角い板のりを重ねた1帖。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "carton",
@@ -2591,7 +3790,7 @@
     {
       "assetId": "roe",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "腹"
       ],
@@ -2599,12 +3798,33 @@
       "questionIds": [
         "ext22"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/roe.webp",
+        "masterRef": "masters/quiz-fix-six.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "8dc5306761de280a2adc9989fb5a2ced69e3601400e1c9a443d1df2527173329",
+        "sourceCell": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "19e5bc9db6b427a42d200d02b0b247ae04aa973a475bd76c3ce8cfa5106e3157",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "つぶが 見えない なめらかな たらこが 左右に つながった ひとはら。形と個数、原本と権利表示を内部確認。第三者による権利審査は未実施。"
+      }
     },
     {
       "assetId": "fireworks",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "発"
       ],
@@ -2613,12 +3833,33 @@
         "ext2",
         "ext8"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/fireworks.webp",
+        "masterRef": "masters/new0.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3e414664f34905aaceb3e132d6c0c6fbfa49198b6b30cf64ff7ec5753bd5dd3a",
+        "sourceCell": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "60e0f5050009331cb625059b876dcfaee7d56967c72a8414e3aa723db8f58932",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "夜空に開いた花火1発。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "temple",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "寺",
         "か寺"
@@ -2634,7 +3875,28 @@
       "questionIds": [
         "ext25"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/temple.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch10/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f6804186717256d05a633927bb2c8fc9475526d35c991ef8c8c79f5c9b5be618",
+        "sourceCell": [
+          0,
+          256,
+          256,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "f7c9b4108edce752fb7e0445d820a3ba38f0fc329630d177fbe23420fd5f5b37",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "寺の本堂。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "templeHall",
@@ -2691,7 +3953,7 @@
     {
       "assetId": "flight",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "便"
       ],
@@ -2707,12 +3969,33 @@
         "ext11",
         "ext24"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/flight.webp",
+        "masterRef": "masters/new0.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3e414664f34905aaceb3e132d6c0c6fbfa49198b6b30cf64ff7ec5753bd5dd3a",
+        "sourceCell": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "46d247873cf3e8a6b6b06833c1d5124766514f6265daff1162fb45ccbae70f12",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "2つの空港を結ぶ線と飛行機。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "film",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "こま"
       ],
@@ -2720,7 +4003,28 @@
       "questionIds": [
         "ext26"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/film.webp",
+        "masterRef": "masters/new5.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3aa2180241e2cb8ae4c5335a0cdddb2e78851012daf8dc46c5cd2a60fd6e0e87",
+        "sourceCell": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "27d540d1134fadbbcbfc3725f0f9a12e0c670aa861e5d90d5a8a0997c4a7f154",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "わくを4つに分けた漫画の1ページ。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "setClothes",
@@ -2759,7 +4063,7 @@
     {
       "assetId": "hospitalBed",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "床"
       ],
@@ -2767,7 +4071,28 @@
       "questionIds": [
         "ext19"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/hospitalBed.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch10/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f6804186717256d05a633927bb2c8fc9475526d35c991ef8c8c79f5c9b5be618",
+        "sourceCell": [
+          768,
+          512,
+          1024,
+          768
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "0fd98d3f69a5d622c0414d672e76a2c05d70770f3e6f6838f1f7563271430839",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "病院のベッド1床。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "japaneseRoom",
@@ -2791,7 +4116,7 @@
     {
       "assetId": "store",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "店"
       ],
@@ -2799,12 +4124,33 @@
       "questionIds": [
         "ext3"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/store.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch10/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f6804186717256d05a633927bb2c8fc9475526d35c991ef8c8c79f5c9b5be618",
+        "sourceCell": [
+          1280,
+          512,
+          1536,
+          768
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "583b420d1b159f713a396124a6410f59140a750997399e18b1d95cdbd52c7e34",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "営業中のお店1軒。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "driedFish",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "連"
       ],
@@ -2812,7 +4158,28 @@
       "questionIds": [
         "ext29"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/driedFish.webp",
+        "masterRef": "masters/quiz-fix-six.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "8dc5306761de280a2adc9989fb5a2ced69e3601400e1c9a443d1df2527173329",
+        "sourceCell": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "2d127d52c7a7de6d06b8bae4459509a9e3f6f176eac8707d44e5221b08de5d1a",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "イワシ 3びきの 目の ところに くしを とおした めざし。形と個数、原本と権利表示を内部確認。第三者による権利審査は未実施。"
+      }
     },
     {
       "assetId": "dryNoodles",
@@ -2853,15 +4220,13 @@
           "name": "料理の品数と量"
         }
       ],
-      "questionIds": [
-        "ext1"
-      ],
+      "questionIds": [],
       "generated": null
     },
     {
       "assetId": "telephone",
       "priority": 3,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "通話"
       ],
@@ -2869,7 +4234,28 @@
       "questionIds": [
         "ext5"
       ],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/telephone.webp",
+        "masterRef": "masters/new2.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "9f9a8cadb66ccb134b5e109d976ac144ef5f2abe32c53fb88bd6dff1b7a75ba9",
+        "sourceCell": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "3e29af344fd6970b0db1ad7da182ce6ebfdd2d269d41e3ae8de688829cce9775",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "受話器を上げた電話。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "car",
@@ -2935,6 +4321,859 @@
         "contentReview": "passed",
         "rightsReview": "passed",
         "reviewNotes": "座った茶色と白の犬1匹。提供された生成原本から白地に切り直し、形・個数・枠の残りとロゴ等の有無を内部目視確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "experiment",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b34"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/experiment.webp",
+        "masterRef": "masters/new6.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "d490a77141413a0c228caee9fd3454a12b50d6b5e2451930c10e30c3f0111017",
+        "sourceCell": [
+          0,
+          0,
+          512,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "3031e449d753ab930258cb78e46076a2cba5f1b6f59284e46a271e2bebafc1ef",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ビーカーと 試験管。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "curry",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b14",
+        "a30"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/curry.webp",
+        "masterRef": "masters/new0.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "3e414664f34905aaceb3e132d6c0c6fbfa49198b6b30cf64ff7ec5753bd5dd3a",
+        "sourceCell": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "9617c9847586ed940a643bff87ef455a5133f705d7b13e89248d72eb859c17a1",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "皿に盛ったカレー1皿。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "cakeSlice",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b15",
+        "r37"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/cakeSlice.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch02/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "26884e67c0199242186bba414058c08b7cc3c5b206202a33f8b91f94b10d8d67",
+        "sourceCell": [
+          1024,
+          512,
+          1280,
+          768
+        ],
+        "generatedAt": "2026-12-14",
+        "width": 480,
+        "height": 480,
+        "sha256": "f625954b4eaf99c87357cb57e2406cf9b89b2b73177f294786f023900e3faa79",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "いちごの ケーキを ひときれ。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "bouquet",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b30",
+        "a7"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/bouquet.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch06/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "76474f4e366655ff5b9903836c5055f583f86ae56d149d6a4e5beb0399afaf8b",
+        "sourceCell": [
+          1280,
+          0,
+          1536,
+          256
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "3c04df53c2895926c061da767ac889872e0935b08dc79afd2662adeca21b7d34",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ひもで束ねた花束1つ。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "birthdayCake",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b36",
+        "r48"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/birthdayCake.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch08/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f2686958975d6cfdcae8bd877cd1bd71d436a948678d5a4be13e0031e63184e8",
+        "sourceCell": [
+          256,
+          512,
+          512,
+          768
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "36f6ac6e0b39ef9aef1a773b26dcab7ba8378b7a474b5997c340a416e872e7e9",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ろうそくの立った丸いケーキ。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "dishes",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext0",
+        "ext23"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/dishes.webp",
+        "masterRef": "masters/quiz-fix-six.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "8dc5306761de280a2adc9989fb5a2ced69e3601400e1c9a443d1df2527173329",
+        "sourceCell": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "4cddfc6ab4a0559020c794f9bafd928ea4905eeeb73c10b0960f5ae9d07bff3f",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "さけ、たまごやき、ブロッコリーを 別々の うつわに もった 料理。形と個数、原本と権利表示を内部確認。第三者による権利審査は未実施。"
+      }
+    },
+    {
+      "assetId": "origami",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b1"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/origami.webp",
+        "masterRef": "masters/new1.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "544d147734364b7ba6e55ad30bb6c9b08c454acb01ae8708613dc36293a99a88",
+        "sourceCell": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "6989e44a9faf0bf4a74265f97cc194557b831b13d2f4477dc0d1a4734fcbf1ca",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "赤い おりがみ 1まい。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "notebook",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b2"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/notebook.webp",
+        "masterRef": "masters/quiz-fix-six.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "8dc5306761de280a2adc9989fb5a2ced69e3601400e1c9a443d1df2527173329",
+        "sourceCell": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "2c8d3d6d1b7dcaf3a04795aa4214bc4ff95fe66814d43b15ca01b17a62bc2fd6",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "うすい 緑色の ひょうしを リングで とじた ノート。形と個数、原本と権利表示を内部確認。第三者による権利審査は未実施。"
+      }
+    },
+    {
+      "assetId": "uniform",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b10"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/uniform.webp",
+        "masterRef": "masters/new1.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "544d147734364b7ba6e55ad30bb6c9b08c454acb01ae8708613dc36293a99a88",
+        "sourceCell": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "e1a78ff869b8f4461dd48696ab4d897951b060c7ac393d8992c4149264b1560b",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "赤い リボンの ついた 制服。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "kanji",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b22"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/kanji.webp",
+        "masterRef": "masters/new6.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "d490a77141413a0c228caee9fd3454a12b50d6b5e2451930c10e30c3f0111017",
+        "sourceCell": [
+          512,
+          0,
+          1024,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "099310deda3832dfa68da4476290efded72c841e461f6ea5dff9e963419f009d",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ますの 中に 教科書に 近い 字で 書いた「山」。形と個数、原本と権利表示を内部確認。第三者による権利審査は未実施。Klee One SemiBold（SIL Open Font License 1.1）で組版。",
+        "fontName": "Klee One SemiBold",
+        "fontLicense": "SIL Open Font License 1.1 (OFL-1.1)",
+        "fontCopyright": "Copyright 2020 The Klee Project Authors",
+        "fontSource": "@fontsource/klee-one@5.3.2 / https://github.com/fontworks-fonts/Klee",
+        "typesetAt": "2026-12-17"
+      }
+    },
+    {
+      "assetId": "television",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b23"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/television.webp",
+        "masterRef": "masters/new1.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "544d147734364b7ba6e55ad30bb6c9b08c454acb01ae8708613dc36293a99a88",
+        "sourceCell": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "b55850706b3d5a1b375002fc45a8ba83e36b0b4da9fdb2159244e4e360cbe2e6",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "居間の薄型テレビ1台。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "schoolLunch",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "b33"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/schoolLunch.webp",
+        "masterRef": "masters/new1.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "544d147734364b7ba6e55ad30bb6c9b08c454acb01ae8708613dc36293a99a88",
+        "sourceCell": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "26d37ce5529d47414927c35bc898e42560429b885cebfded1736309f1e595e6c",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "パンと 牛乳と おかずが のった 給食の トレー。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "mealOne",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "ext1"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/mealOne.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch07/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "df83d7d9b6078f5a84f585d80ebe460ac5d85c7f672ad1c27b3b0a8879e08c0d",
+        "sourceCell": [
+          256,
+          512,
+          512,
+          768
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "e75708524f7390f2f9aff1a532cea84a8b01c4fc970e79461f815040046b41a8",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ごはんと しるものと おかずが そろった ひとりぶんの 食事。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "plates",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "r39"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/plates.webp",
+        "masterRef": "masters/new2.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "9f9a8cadb66ccb134b5e109d976ac144ef5f2abe32c53fb88bd6dff1b7a75ba9",
+        "sourceCell": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "2a076dffb81250219a604ba612b31d8b12ac01dc570d708ba7ba13157ce972dc",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "同じ料理を盛った皿2枚。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "medaka",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a0"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/medaka.webp",
+        "masterRef": "masters/quiz-fix-six.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "8dc5306761de280a2adc9989fb5a2ced69e3601400e1c9a443d1df2527173329",
+        "sourceCell": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "1ae7a0b5cf44ff33512e16d1cc582ffa501d05f9b08f994654110b89068b4916",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "おなかの うしろに 長い しりびれが ある オレンジ色の メダカ。形と個数、原本と権利表示を内部確認。第三者による権利審査は未実施。",
+        "composite": {
+          "base": "0d57048 assets/illustrations/medaka.webp",
+          "baseSha256": "0bee6ab3ca4629fc1c26e93ba821b12caaca30c9979abe33793bd78185c03584",
+          "region": [
+            186,
+            254,
+            182,
+            58
+          ],
+          "detail": "しりびれの周囲だけを差し替え"
+        }
+      }
+    },
+    {
+      "assetId": "trainSet",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a12"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/trainSet.webp",
+        "masterRef": "masters/quiz-four.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "a74557c81321221c1026910956f2e5911fed64fb16fb43936c5004b3dda15734",
+        "sourceCell": [
+          19,
+          802,
+          1517,
+          990
+        ],
+        "generatedAt": "2026-12-16",
+        "width": 480,
+        "height": 480,
+        "sha256": "ffd570811ac8e9710ba2c561967127bd7755fbe55b079066b86dc2b3d26ab169",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "6両 つながった 電車。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "homeDoor",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a16"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/homeDoor.webp",
+        "masterRef": "masters/new3.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "86e89315abb86f9d6b0a1e2a833b4bec1dd621416c1dfecd93c442047747679a",
+        "sourceCell": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "e2ee8714ac4149a02739a50cb91c3eb71012ac761ce5df12cf5aca465a594531",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "マンションの玄関ドア1つ。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "classroom",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a18"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/classroom.webp",
+        "masterRef": "masters/new3.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "86e89315abb86f9d6b0a1e2a833b4bec1dd621416c1dfecd93c442047747679a",
+        "sourceCell": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "f7728118ca8c2aae08264482666c517ef8b1c4020c8ea5d6e8e0c46ef866e8a8",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "机の並んだ教室。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "zukan",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a19"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/zukan.webp",
+        "masterRef": "masters/new3.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "86e89315abb86f9d6b0a1e2a833b4bec1dd621416c1dfecd93c442047747679a",
+        "sourceCell": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "30432fdf894f9fb922e840874c20853d611d7fc4e205c431d9a227d26f8cbd11",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "キリンと ゾウの 絵が ある 図鑑。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "hangingScroll",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a22"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/hangingScroll.webp",
+        "masterRef": "kazoekata_illustrations_all10.zip / batch08/original.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "f2686958975d6cfdcae8bd877cd1bd71d436a948678d5a4be13e0031e63184e8",
+        "sourceCell": [
+          256,
+          256,
+          512,
+          512
+        ],
+        "generatedAt": "2026-12-15",
+        "width": 480,
+        "height": 480,
+        "sha256": "99e3688b1cd7a9ce40423a8ec11dcc687a6f7e8fd5927506e54143e0e1b37d9b",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "掛け軸1幅。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "waka",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a23"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/waka.webp",
+        "masterRef": "masters/new4.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "59e6906e2bae44273322f44f9a43c986b4b7d636296fd064247edfec7a3db4cf",
+        "sourceCell": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "63a323a015a0978535ec799facf0c7347bdd6b320c014a32501771fcdf035ead",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "和歌の短冊と筆。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "haiku",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a24"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/haiku.webp",
+        "masterRef": "masters/new4.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "59e6906e2bae44273322f44f9a43c986b4b7d636296fd064247edfec7a3db4cf",
+        "sourceCell": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "d7b68a94d267b2b4e85ee8292248c5c9be7846200e3aa38957258d1ead63fc16",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "俳句の短冊と季節の葉。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "mangaVolumes",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a25"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/mangaVolumes.webp",
+        "masterRef": "masters/new3.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "86e89315abb86f9d6b0a1e2a833b4bec1dd621416c1dfecd93c442047747679a",
+        "sourceCell": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "a5b488721724493383115ce0ea22c9e4f724987bbb1bc44a7d9bb70827e0bca1",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "背表紙の並んだ漫画の単行本。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "calendarFirst",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a36"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/calendarFirst.webp",
+        "masterRef": "masters/quiz-fix-four.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "96a57e271a44fffab6fac52e237015e90fb1dbaf2a6e9f8069bd8f08fb674182",
+        "sourceCell": [
+          627,
+          0,
+          1254,
+          627
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "390705f603dcef8cdf9bc96936473c5986d1be27c5dde82a4dfa5461334ed317",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "よこに 7つ ならぶ ますの はじめに 赤い まるが ある カレンダー。形と個数、原本と権利表示を内部確認。第三者による権利審査は未実施。7列のますを原画に配置。"
+      }
+    },
+    {
+      "assetId": "oneDay",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a37"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/oneDay.webp",
+        "masterRef": "masters/new4.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "59e6906e2bae44273322f44f9a43c986b4b7d636296fd064247edfec7a3db4cf",
+        "sourceCell": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "623c34533b4378eb97f6194de9b1c5794f33c5a4fd88f034bca0ada131c49517",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "朝から夜への1日の流れ。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
+      }
+    },
+    {
+      "assetId": "family",
+      "priority": 1,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [
+        "a39"
+      ],
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/family.webp",
+        "masterRef": "masters/new4.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "59e6906e2bae44273322f44f9a43c986b4b7d636296fd064247edfec7a3db4cf",
+        "sourceCell": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "generatedAt": "2026-12-17",
+        "width": 480,
+        "height": 480,
+        "sha256": "256b2dfd37478b6aad924e95967cac1b164e850a87aceff4a20e291722bb95a1",
+        "reviewedAt": "2026-12-17",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "家の中の家族。原本の出所と絵の形・個数・商標や既存キャラクターの有無を内部確認。独立した権利審査ではない。"
       }
     }
   ]

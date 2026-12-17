@@ -10,6 +10,8 @@ const ledger=JSON.parse(read("assets/illustrations/registry.json"));
 const ids=new Set(w.ART_KEYS),entries=ledger.assets;
 assert.equal(ledger.appId,"kazoekata");assert.equal(ledger.schemaVersion,1);
 assert.equal(entries.length,ids.size);assert.equal(new Set(entries.map(a=>a.assetId)).size,ids.size);
+assert.deepEqual(Object.keys(w.QUIZ_ART).sort(),w.QUESTION_POOLS.flat().map(q=>q.id).sort(),"complete quiz art mapping");
+for(const id of Object.values(w.QUIZ_ART))assert.ok(entries.some(a=>a.assetId===id&&a.status==="approved"),"unregistered "+id);
 function sizeWebP(b){
  assert.ok(b.length>=30&&b.toString("ascii",0,4)==="RIFF"&&b.toString("ascii",8,12)==="WEBP","invalid WebP header");
  assert.equal(b.readUInt32LE(4)+8,b.length,"invalid RIFF size");
@@ -29,7 +31,7 @@ for(const a of entries){
  assert.ok(ids.has(id)&&/^[A-Za-z0-9_-]+$/.test(id),"unknown or invalid art id "+id);assert.ok([1,2,3].includes(a.priority));
  assert.deepEqual(a.entryLabels,w.COUNTERS.filter(d=>d.art===id).map(d=>d.label),"entry references "+id);
  assert.deepEqual(a.comparisonScenes,w.COMPARISONS.flatMap((c,t)=>c.scenes.flatMap((s,i)=>s.art===id?[{theme:t,scene:i,label:s.label,name:c.name}]:[])),"scene references "+id);
- assert.deepEqual(a.questionIds,w.QUESTION_POOLS.flat().filter(q=>q.art===id).map(q=>q.id),"question references "+id);
+ assert.deepEqual(a.questionIds,w.QUESTION_POOLS.flat().filter(q=>w.QUIZ_ART[q.id]===id).map(q=>q.id),"question references "+id);
  if(a.status==="pending"){assert.equal(a.generated,null,"pending item must not be published");pending++;continue}
  assert.equal(a.status,"approved","unknown asset status "+id);
  const g=a.generated;assert.ok(g&&g.origin==="GPT Images","record provenance "+id);

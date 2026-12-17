@@ -4,12 +4,14 @@ module.exports=async function review({p,at,go,click,shot,visible,width}){
   const {x,y,width,height}=document.querySelector(s).getBoundingClientRect();
   return [x,y+scrollY,width,height];
  }),selectors);
- const toggle="[data-photo-key]";
- async function compare(selectors,loaded){
+ async function visitPhoto(selectors,link,back){
   const before=await bounds(selectors);
-  await click(toggle);await at(loaded).waitFor();
-  assert.deepEqual(await bounds(selectors),before,"stable media and text "+selectors.join(", "));
-  console.log(width,"unchanged",selectors,before);
+  assert.equal(await p.locator("[data-photo-key]").count(),0);
+  await click(link);await click('[data-object-medium="photo"]');await at(".photo-loaded").waitFor();
+  if(link===".quiz-object-link")await shot("05-quiz-dictionary-photo");
+  if(back)await click(back);else await p.goBack();
+  await at(selectors.at(-1)).waitFor();
+  assert.deepEqual(await bounds(selectors),before,"stable geometry after dictionary visit");
  }
  await p.evaluate(()=>localStorage.removeItem("kazoekata-session-v2"));
  await p.reload();
@@ -39,18 +41,15 @@ module.exports=async function review({p,at,go,click,shot,visible,width}){
   await shot(name);
  }
  await go("scene/1","#sceneReveal");await click("#sceneReveal");await at("#sceneAnswer").waitFor();
- await compare([".scene-focus-art .scene-reference",toggle,".scene-focus-art p","#sceneAnswer"],".scene-focus-art .scene-ref-loaded");
+ await visitPhoto([".scene-focus-art .scene-reference",".scene-source-link",".scene-focus-art p"],".scene-source-link");
  await go("home",".count-piece");
  await p.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,["b4","b0"].map(id=>t.pools[1].find(q=>q.id===id)))});
  await at(".choice").waitFor();
- const quiz=[".quizart",toggle,".question",".choices"];
- for(const s of quiz.slice(0,3))await visible(s);
- await compare(quiz,".quiz-ref-loaded");
- for(const s of quiz.slice(0,3))await visible(s);
- await click(toggle);
+ const quiz=[".quizart",".question",".choices"];
+ await visible(".quizart");await visible(".question");
+ assert.equal(await p.locator(".quiz-object-link,.quiz-ref-img").count(),0);
  const answer=await p.evaluate(()=>{const q=window.KAZOEKATA_TEST.getSession().questions[0];return q.choices.indexOf(q.correct)});
  await click('[data-answer="'+answer+'"]');await at(".feedback").waitFor();
  await shot("04-quiz-art");
- await compare([...quiz,".feedback"],".quiz-ref-loaded");
- await shot("05-quiz-photo");
+ await visitPhoto([...quiz,".feedback"],".quiz-object-link",".object-quiz-return");
 };

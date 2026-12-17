@@ -27,6 +27,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    const [width,height]=viewports.shift();
    const context=await browser.newContext({viewport:{width,height},reducedMotion:"reduce",hasTouch:width<=768});
    const page=await context.newPage();page.on("pageerror",e=>errors.push(e.message));
+   async function showPhoto(){await page.locator(".object-page").waitFor();const btn=page.locator('[data-object-medium="photo"]');if(await btn.count())await btn.click()}
    await page.goto(url+"#home");await page.locator(".count-stage").first().waitFor();
    // Finish initial control before navigating among hash routes or starting a quiz.
    // Exercise the same explicit recovery offered to the user if claim was missed.
@@ -71,9 +72,12 @@ const learningSnapshot=page=>page.evaluate(()=>({
    await page.goto(url+"#object/"+encodeURIComponent("魚")+"/"+encodeURIComponent("匹"));
    const related=page.locator('.object-scene-link').first();await related.waitFor();assert.ok(await related.evaluate(el=>el.getBoundingClientRect().height>=48),"scene link target "+width);
    await related.click();await page.locator(".scene-lab").waitFor();assert.ok(page.url().includes("/from/"));
-   await page.locator('.scene-choice[data-scene-index="0"]').click();await page.locator("[data-photo-key]").click();await page.locator('.scene-focus-art .scene-ref-img').waitFor({state:"attached"});
-   await page.waitForFunction(()=>document.querySelector(".scene-focus-art .scene-ref-img")?.parentElement.classList.contains("scene-ref-loaded"));
-   assert.ok((await page.locator(".scene-reference-note").innerText()).includes("数や 量"));await page.locator(".breadcrumb").click();
+   await page.locator('.scene-choice[data-scene-index="0"]').click();
+   await page.locator('.scene-focus-art .generated-art[src$="/fish.webp"]').waitFor();
+   assert.equal(await page.locator("[data-photo-key],.scene-ref-img").count(),0);
+   assert.ok(await page.locator(".scene-source-link").isVisible());await page.locator(".breadcrumb").click();
+
+
    assert.ok(page.url().endsWith("#object/"+encodeURIComponent("魚")+"/"+encodeURIComponent("匹")));await page.locator(".object-page").waitFor();
    await page.goto(url+"#scene/0");await page.locator('.scene-choice[data-scene-index="0"]').click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();assert.ok((await page.locator(".scene-reading").innerText()).includes("いっぴき"));
    await page.locator(".scene-choice[data-scene-index='2']").click();assert.equal(await page.locator("#sceneAnswer").count(),0);await page.locator("#sceneReveal").click();assert.ok((await page.locator(".scene-reading").innerText()).includes("ひときれ"));
@@ -86,7 +90,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    await page.screenshot({path:path.join(target,width+"x"+height+"-example-cards.png"),fullPage:true});
    await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();assert.ok((await page.locator(".object-page h1").innerText()).includes("鉛筆"));await page.locator(".breadcrumb").click();await page.locator(".example-card").first().waitFor();
    if(width===1440){
-    await page.goto(url+"#entry/"+encodeURIComponent("斤"));await page.locator('.example-card[data-object-name="食パン"]').click();await page.locator(".photo-quantity-note").waitFor();assert.ok((await page.locator(".photo-quantity-note").innerText()).includes("1斤の りょうを はかった ものでは ない"));
+    await page.goto(url+"#entry/"+encodeURIComponent("斤"));await page.locator('.example-card[data-object-name="食パン"]').click();await showPhoto();await page.locator(".photo-quantity-note").waitFor();assert.ok((await page.locator(".photo-quantity-note").innerText()).includes("1斤の りょうを はかった ものでは ない"));
     await page.goto(url+"#entry/"+encodeURIComponent("人前"));await page.locator('.example-card[data-object-name="麺料理"]').click();assert.ok((await page.locator(".photo-quantity-note").innerText()).includes("お店や 料理によって"));
    }
    await page.goto(url+"#reading");await page.locator(".lab-number[data-lab-number='3']").click();
@@ -191,7 +195,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"event diagram overflow "+name+" "+width);
    }
    for(const [name,expectedText] of [["掛け軸","1幅"],["仏像","1体"],["寺院","別のお寺"],["御堂","1宇"]]){
-    await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".object-page .object-photo").waitFor();
+    await page.goto(url+"#object/"+encodeURIComponent(name));await showPhoto();await page.locator(".object-page .object-photo").waitFor();
     await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);
     assert.ok((await page.locator(".object-hero").innerText()).includes(expectedText),name);
     assert.ok((await page.locator(".object-hero").innerText()).includes("文化や 歴史"),name);
@@ -200,13 +204,13 @@ const learningSnapshot=page=>page.evaluate(()=>({
    // Verify the current catalog mapping, allowing valid replacements of previously rejected images.
    for(const name of ["巻物","彫刻像","仏堂","神輿","原子炉","お寺","位牌","騎馬","騎手が乗った馬","菅笠","目刺し","神像","編み笠","掛けて使うもの"]){
     const expectedPhoto=await page.evaluate(n=>window.EXAMPLE_PHOTOS[n]||null,name);
-    await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".object-page").waitFor();
+    await page.goto(url+"#object/"+encodeURIComponent(name));await showPhoto();await page.locator(".object-page").waitFor();
     const img=page.locator(".object-page .object-photo");assert.equal(await img.count(),expectedPhoto?1:0,"catalog render "+name);
     if(expectedPhoto){assert.equal(await img.getAttribute("src"),"./"+expectedPhoto.path,name);await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"replacement overflow "+name);}
    }
    for(const [name,phrase] of [["彫刻像","1躯"],["仏堂","1宇"],["騎馬","1騎"],["目刺し","1連"],["神輿","1基"],["神像","1体"],["編み笠","蓋（がい・かい）"],["お寺","1か寺"]]){
     const p=await page.evaluate(n=>window.EXAMPLE_PHOTOS[n]||null,name);if(p?.visualReview!=="passed")continue;
-    await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".object-page").waitFor();assert.ok((await page.locator(".object-hero").innerText()).includes(phrase),name);
+    await page.goto(url+"#object/"+encodeURIComponent(name));await showPhoto();await page.locator(".object-page").waitFor();assert.ok((await page.locator(".object-hero").innerText()).includes(phrase),name);
    }
    for(const [name,count,groups] of [["和本",3,1],["帙に収めた書物",2,1],["巻物",2,2]]){
     await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".diagram-object-groups").waitFor();
@@ -226,8 +230,9 @@ const learningSnapshot=page=>page.evaluate(()=>({
    if(width===1440){for(const name of texts){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".text-example-visual").waitFor();assert.ok(await page.locator(".text-example-note").isVisible(),name);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"text example "+name);assert.ok(await page.locator(".text-example-visual").evaluate(el=>el.scrollHeight<=el.clientHeight+1),"text example clipped "+name);}}
    if(width===1440){for(const name of diagrams){await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".diagram-visual").waitFor();assert.ok(await page.locator(".diagram-note").isVisible(),name);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"diagram "+name);}}
    await page.goto(url+"#scene/1");await page.locator('.scene-choice[data-scene-index="0"]').click();
-   await page.locator("[data-photo-key]").click();await page.waitForFunction(()=>document.querySelector(".scene-focus-art .scene-ref-img")?.parentElement.classList.contains("scene-ref-loaded"));
-   await page.locator('.scene-choice[data-scene-index="1"]').click();await page.locator("[data-photo-key]").click();await page.waitForFunction(()=>document.querySelector(".scene-focus-art .scene-ref-img")?.parentElement.classList.contains("scene-ref-loaded"));
+   await page.locator('.scene-focus-art .generated-art[src$="/grapeSingle.webp"]').waitFor();
+   await page.locator('.scene-choice[data-scene-index="1"]').click();await page.locator('.scene-focus-art .generated-art[src$="/grapes.webp"]').waitFor();
+
    assert.equal(await page.locator(".scene-focus-art .scene-reference").getAttribute("data-scene-ref"),"ブドウ");
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"offline scene photo overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-scene-photo.png"),fullPage:true});
@@ -244,17 +249,22 @@ const learningSnapshot=page=>page.evaluate(()=>({
    await page.goto(url+"#record");await page.locator(".recordrow").first().waitFor();assert.ok(await page.locator(".recordrow").count()>=1);
    // Deterministic photo question, separate from the preceding normal ten-question run.
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});
-   await page.locator('.quiz-photo-visual[data-quiz-ref="鉛筆"]').waitFor();
-   await page.locator("[data-photo-key]").click();await page.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.parentElement.classList.contains("quiz-ref-loaded"));
-   assert.ok(await page.locator(".quiz-label-photo").isVisible());assert.ok((await page.locator(".quiz-photo-caption").innerText()).includes("数や 量"));
+   await page.locator('.quiz-picture[data-quiz-ref="鉛筆"] .quiz-illustration').waitFor();
+   await page.waitForFunction(()=>document.querySelector(".quiz-illustration")?.naturalWidth===480);
+   assert.equal(await page.locator(".quiz-ref-img,.quiz-photo-caption,[data-photo-key],.quizart svg").count(),0);
+
+
    assert.equal(await page.locator(".quiz-object-link").count(),0);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"photo quiz overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-photo-quiz.png"),fullPage:true});
    const correctIndex=await page.evaluate(()=>{const s=window.KAZOEKATA_TEST.getSession(),q=s.questions[0];return q.choices.indexOf(q.correct)});
    await page.locator('.choice[data-answer="'+correctIndex+'"]').click();await page.locator(".quiz-object-link").click();
-   await page.locator(".object-page").waitFor();await page.locator(".object-quiz-return").click();await page.locator("#next").waitFor();
+   await page.locator(".object-page").waitFor();await showPhoto();await page.locator(".object-page .photo-loaded").waitFor();
+   await page.locator(".object-quiz-return").click();await page.locator("#next").waitFor();
    assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.getSession().score),1);await page.reload();await page.locator("#next").waitFor();
-   await page.locator("[data-photo-key]").click();await page.waitForFunction(()=>document.querySelector(".quiz-ref-img")?.parentElement.classList.contains("quiz-ref-loaded"));
+   assert.equal(await page.evaluate(()=>{const s=window.KAZOEKATA_TEST.getSession();return s.questions[s.index].id==="b0"&&s.chosen===s.questions[s.index].correct&&s.score===1}),true);
+
+
    await page.locator("#next").click();await page.locator(".result-score").waitFor();
    // Verify the shortened beginner display and the photo-backed mistake review without changing question data.
    await page.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});
@@ -309,7 +319,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    assert.ok((await page.locator(".review-study-answer").innerText()).includes("いっぽん"),"study card shows the answer immediately");
    assert.equal(await page.locator(".choice").count(),0,"study card is not an unanswered quiz");
    assert.ok((await page.locator(".review-study-note").innerText()).includes("細く長い物"));
-   await page.waitForFunction(()=>document.querySelector(".review-study .quizart .generated-art")?.naturalWidth>0);
+   await page.waitForFunction(()=>document.querySelector(".review-study .quizart .quiz-illustration")?.naturalWidth>0);
    const studyBoxes=await page.locator(".review-study-object,.review-study-counter,.review-study-lab,a.review-study-prev[href],a.review-study-next[href]").evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
    assert.ok(studyBoxes.length>=3&&studyBoxes.every(b=>b.w>=47.5&&b.h>=47.5),"study card targets "+width);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"study card overflow "+width);
@@ -843,7 +853,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
     await p.goto(url+"#book");const before=await learningSnapshot(p);await p.locator(".atlas-entry").click();await p.locator(".atlas-card").first().waitFor();assert.equal(await p.locator(".atlas-card").count(),24);
     await p.locator("#atlasMore").click();assert.equal(await p.locator(".atlas-card").count(),48);
     for(const kind of ["art","scene","diagram","text"]){await p.locator('.atlas-tab[href="#visual-book/'+kind+'"]').click();await p.locator('.atlas-tab[href="#visual-book/'+kind+'"][aria-current="page"]').waitFor();await p.locator(".atlas-card").first().waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"atlas overflow "+kind+" "+width)}
-    await p.locator('.atlas-tab[href="#visual-book/art"]').click();await p.locator('.atlas-tab[href="#visual-book/art"][aria-current="page"]').waitFor();assert.equal(await p.locator(".atlas-card").count(),19);await p.locator('.atlas-card[data-atlas-name="水"]').click();await p.locator('[data-object-medium="art"]').click();await p.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/cup.webp"]')?.naturalWidth===480);
+    await p.locator('.atlas-tab[href="#visual-book/art"]').click();await p.locator('.atlas-tab[href="#visual-book/art"][aria-current="page"]').waitFor();assert.equal(await p.locator(".atlas-card").count(),24);while(await p.locator("#atlasMore").count())await p.locator("#atlasMore").click();assert.equal(await p.locator(".atlas-card").count(),70);await p.locator('.atlas-card[data-atlas-name="水"]').click();await p.locator('[data-object-medium="art"]').click();await p.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/cup.webp"]')?.naturalWidth===480);
     assert.deepEqual(await learningSnapshot(p),before,"atlas does not overwrite existing learning");
     console.log("PASS Phase 87 visual atlas "+width);
    }finally{await context.close()}
@@ -870,9 +880,9 @@ const learningSnapshot=page=>page.evaluate(()=>({
   }
   const fallbackContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:"block"});
   const fallback=await fallbackContext.newPage();await fallback.route("**/assets/illustrations/*.webp",route=>route.abort());
-  await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});await fallback.locator("[data-photo-key]").click();
-  await fallback.locator('[data-photo-key][aria-pressed="false"]').waitFor();
-  assert.ok(await fallback.locator(".quizart .art-fallback").isVisible());assert.equal(await fallback.locator(".quiz-photo-credit").count(),0);assert.equal(await fallback.locator(".quiz-ref-loaded").count(),0);await fallback.locator(".choice").first().click();await fallback.locator("#next").waitFor();
+  await fallback.goto(url+"#mission/pencil");const legacy=fallback.locator(".mission-hero .art-fallback");await legacy.waitFor();assert.ok(await legacy.isVisible());assert.equal(await fallback.locator(".mission-hero .art-loaded").count(),0);await fallback.route("**/assets/example-photos/*.webp",route=>route.abort());await fallback.goto(url+"#entry/"+encodeURIComponent("本"));await fallback.locator(".example-card").first().waitFor();assert.equal(await fallback.locator(".example-card").count(),33);await fallback.locator('.example-card[data-object-name="鉛筆"]').click();await fallback.locator(".object-page").waitFor();assert.ok((await fallback.locator(".object-page h1").innerText()).includes("鉛筆"));await fallback.evaluate(()=>{const t=window.KAZOEKATA_TEST;t.start(1,[t.pools[1].find(q=>q.id==="b0")]);});
+  await fallback.waitForFunction(()=>document.querySelector(".quiz-illustration")?.hidden===true);
+  assert.equal(await fallback.locator(".quizart svg,.quizart img:visible,.quizart .art-fallback").count(),0);assert.equal(await fallback.locator(".quiz-photo-credit").count(),0);assert.equal(await fallback.locator(".quiz-ref-loaded").count(),0);await fallback.locator(".choice").first().click();await fallback.locator("#next").waitFor();
   await fallbackContext.close();
   assert.deepEqual(errors,[],"browser exceptions");
  }finally{if(browser)await browser.close();server.close()}
