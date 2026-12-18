@@ -226,11 +226,26 @@ function reviewStudy(hash){
 }
 const houseArtLabels=new Set(["家","住宅","軒","一つずつの家・店","家・マンション"]);
 // Avoid reusing a label's old art key for a different concrete object.
-const counterImages={台:"bicycle",基:"tower",名:"person",体:"statue",粒:"beans",着:"shirt",隻:"ship",棟:"building",字:"kanji",作:null,筋:"stream"};
+// The heading may need a more specific example than the original line drawing.
+const counterImages=Object.freeze({
+ "台":"bicycle","基":"tower","名":"person","体":"statue","粒":"beans",
+ "着":"shirt","隻":"ship","棟":"building","字":"kanji","束":"bouquet",
+ "組":"dishSet","対":"pairedVases","群れ":"birdFlock","皿":"curry","切れ":"cakeSlice",
+ "玉":"cabbage","瓶":"jamJar","串":"dango","合":"sakeMeasure","俵":"riceBale",
+ "食":"schoolLunch","領":"formalKimono","両":"railcar","編成":"trainFormation","戸":"homeDoor",
+ "室":"classroom","社":"company","話":"pictureBook","作":"movie","巻":"mangaVolumes",
+ "首":"waka","句":"haiku","幅":"hangingScroll","歳":"birthdayCake","世帯":"family",
+ "泊":"guestRoom","柱":"ihai","挺":"scissorsPair","折":"sweetsGift","蓋":"sedgeHat",
+ "葉":"postalCard","服":"singleDose","筋":"chimneySmoke","条":"sunbeam","重ね":"jubako",
+ "躯":"sculptedBust","尊":"buddhaFigure","戸前":"earthenStorehouse","宇":"buddhistHall","振り":"katana",
+ "腰":"waistSword","梱":"packedParcel","掛け":"necktie","揃い":"clothesSet","橋":"archedBridge",
+ "流れ":"nobori","旒":"festivalBanner","間":"tatamiRoom","部屋":"bedroom","把":"vegetableBunch",
+ "峰":"mountainPeak","岳":"highMountain","品":"platedDish","人前":"mealOne","通話":"phoneCall"
+});
 function counterPicture(d){
  if(!Object.hasOwn(counterImages,d.label))return art(d.art,d.examples[0]);
  const id=counterImages[d.label];
- return art(id||d.art,illustrationNames.get(id)||d.label,!!id);
+ return art(id||d.art,catalogSceneNames.get(id)||illustrationNames.get(id)||d.label,!!id);
 }
 const art=(k,l="",allowGenerated=true)=>'<div class="art">'+window.counterArt(k,l,allowGenerated&&(k!=="house"||houseArtLabels.has(l)))+'</div>';
 const reading=label=>by[label]?.kana||label;
@@ -634,10 +649,31 @@ function selectObjectMedium(value,focus=value){
 }
 function galleryToggle(){return '<button type="button" class="minor gallery-toggle" id="galleryToggle" aria-pressed="'+visualGallery+'">'+(visualGallery?'✓ 大きな カード（小さくする）':'大きな カードで みる')+'</button>'}
 const galleryClass=()=>visualGallery?' visual-gallery':'';
+// Keep the full teaching diagram or text on the object page. Only the
+// counter detail cards show the illustrated quantity with its original unit.
+const countedExamples={
+ "布団セット":["beddingSet",2],"上下の洋服":["clothesSet",2],"包み菓子":["candy",2],
+ "刺身用の魚のかたまり":["fishBlock",2],"マグロの柵":["fishBlock",2],
+ "光":["sunbeam",2],"花火":["fireworks",2],"茶":["greenTea",1],
+ "和本":["bookCase",1],"帙に収めた書物":["bookCase",1],
+ "料理の種類":["dishes",1],"おかず":["dishes",1],"料理の量":["mealOne",2],
+ "店舗":["store",3],"商店":["store",2],"飲食店":["restaurant",2],
+ "電話の会話":["phoneCall",2],"通話の回数":["phoneCall",3],
+ "手紙":["letter",1],"短歌":["waka",1],"和歌":["waka",1],"俳句":["haiku",1],
+ "漫画の一コマ":["film",1],"便箋":["paper",1],"新聞":["newspaper",2]
+};
+const wideCards=new Set(["参加者","家族","子ども","友達","予約客","うどん玉","中華麺","ゆで麺"]);
+function countedExample(name){
+ const exact=window.COUNTER_CARD_ART[name];
+ const spec=exact?[exact,1]:countedExamples[name];
+ if(!spec)return "";
+ const [id,copies]=spec,amount=(diagramOf(name)||textOf(name)).short;
+ return '<span class="object-thumb counted-example" role="img" aria-label="'+esc(name+' '+amount)+'"><span class="counted-pictures'+(wideCards.has(name)?" counted-wide":"")+'" aria-hidden="true">'+art(id,name).repeat(copies)+'</span><span class="counted-amount">'+esc(amount)+'</span></span>';
+}
 function exampleCard(name,from,showCounters=false,study=null){
  const p=photoOf(name),fallback=objectIllustrations.has(name);
  const plain=nameOnly(name);
- return '<a class="example-card"'+(plain?' data-name-only="true"':'')+' href="'+studyObjectLink(name,from,study)+'" data-object-name="'+esc(name)+'" aria-label="'+esc(name+'の数え方を見る')+'">'+(plain?'':exampleThumb(name))+'<span class="example-name">'+exRub(name)+(plain||fallback?'':p?.kind==="scene"?'<small class="example-kind">'+((name==="はがき"||p.sceneType==="document"||p.sceneType==="scan"||p.sceneType==="cultural-object"||p.sceneType==="cultural-building")?"資料例":"場面例")+'</small>':p?.kind==="photo"?'<span class="example-kind">'+'写真'+'</span>':!p&&diagramOf(name)?'<span class="example-kind">まなびの図</span>':!p&&textOf(name)?'<span class="example-kind">ことばの例</span>':!p&&fallback?'<span class="example-kind">イラスト</span>':'')+(showCounters?'<span class="object-card-counters">'+(objectCounters.get(name)||[]).slice(0,3).map(label=>'<span>'+esc(displayLabel(label))+'</span>').join("")+((objectCounters.get(name)||[]).length>3?'<span class="object-counter-more">ほか '+((objectCounters.get(name)||[]).length-3)+'</span>':"")+'</span>':"")+'</span></a>';
+ return '<a class="example-card"'+(plain?' data-name-only="true"':'')+' href="'+studyObjectLink(name,from,study)+'" data-object-name="'+esc(name)+'" aria-label="'+esc(name+'の数え方を見る')+'">'+(plain?'':(from&&!showCounters&&countedExample(name))||exampleThumb(name))+'<span class="example-name">'+exRub(name)+(plain||fallback?'':p?.kind==="scene"?'<small class="example-kind">'+((name==="はがき"||p.sceneType==="document"||p.sceneType==="scan"||p.sceneType==="cultural-object"||p.sceneType==="cultural-building")?"資料例":"場面例")+'</small>':p?.kind==="photo"?'<span class="example-kind">'+'写真'+'</span>':!p&&diagramOf(name)?'<span class="example-kind">まなびの図</span>':!p&&textOf(name)?'<span class="example-kind">ことばの例</span>':!p&&fallback?'<span class="example-kind">イラスト</span>':'')+(showCounters?'<span class="object-card-counters">'+(objectCounters.get(name)||[]).slice(0,3).map(label=>'<span>'+esc(displayLabel(label))+'</span>').join("")+((objectCounters.get(name)||[]).length>3?'<span class="object-counter-more">ほか '+((objectCounters.get(name)||[]).length-3)+'</span>':"")+'</span>':"")+'</span></a>';
 }
 function photoCredit(p){
  const license=p.licenseUrl?'<a href="'+esc(p.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(p.license)+'</a>':esc(p.license);
