@@ -92,15 +92,19 @@ async function controlWorker(page){
    await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);
    await page.locator(".breadcrumb").click();assert.equal(await page.locator("#search").inputValue(),"えんぴつ");
    // Both an additional-rights hold and an incomplete original-source check remain navigable without their images.
-   for(const name of ["本","家","映画"]){
-    assert.ok(withheld.some(i=>i.name===name),"fallback fixture must be a withheld photo: "+name);
+   for(const name of ["本","家","映画","通話","重箱","銃"]){
+    if(name!=="銃")assert.ok(withheld.some(i=>i.name===name),"fallback fixture must be a withheld photo: "+name);
     await page.goto(url+"#object/"+encodeURIComponent(name));await page.locator(".object-page").waitFor();
     assert.equal(await page.locator(".object-page .object-photo").count(),0,"withheld photo rendered: "+name);
     if(name==="家"){assert.equal(await page.locator(".object-media-switch").count(),0);await page.locator(".object-thumb-illustration").waitFor()}else if(name==="本"){assert.equal(await page.locator(".object-media-switch").count(),0);
-     await page.locator('.object-page .generated-art[src="./assets/illustrations/books.webp"]').waitFor({state:"attached"});
+     await page.locator('.object-page .generated-art[src^="./assets/illustrations/books.webp?v="]').waitFor({state:"attached"});
      await page.waitForFunction(()=>document.querySelector(".object-page .generated-art")?.naturalWidth===480);
      assert.ok((await page.locator(".object-page").innerText()).includes("ひらいた本1冊の例"));
-    }else assert.ok(await page.locator(".object-photo-empty").isVisible(),"fallback remains visible: "+name);
+    }else if(name==="映画"||name==="通話"||name==="重箱"){
+     const id=name==="映画"?"movie":name==="通話"?"phoneCall":"jubako";
+     assert.equal(await page.locator(".object-media-switch").count(),0);
+     await page.locator(`.object-page .generated-art[src^="./assets/illustrations/${id}.webp?v="]`).waitFor();
+    }else assert.ok(await page.locator(".object-hero[data-name-only] h1").isVisible(),"fallback remains visible: "+name);
     assert.ok(await page.locator(".object-counter-card").count()>0,"counter learning remains available: "+name);
     await fit(page,width+" fallback "+name);
    }
@@ -112,13 +116,13 @@ async function controlWorker(page){
     const decoded=await page.evaluate(async assets=>Promise.all(assets.map(asset=>new Promise(resolve=>{
      const image=new Image(),timer=setTimeout(()=>resolve({name:asset.name,ok:false,reason:"timeout"}),10000);
      image.onload=()=>{clearTimeout(timer);resolve({name:asset.name,ok:image.naturalWidth===asset.width&&image.naturalHeight===asset.height})};
-     image.onerror=()=>{clearTimeout(timer);resolve({name:asset.name,ok:false,reason:"decode failed"})};image.src=new URL(asset.path,location.href).href;
+     image.onerror=()=>{clearTimeout(timer);resolve({name:asset.name,ok:false,reason:"decode failed"})};image.src=new URL(asset.path+"?v="+asset.sha256.slice(0,12),location.href).href;
     }))),allowed.map(i=>({name:i.name,...i.photo})));
     assert.equal(decoded.length,allowed.length);assert.deepEqual(decoded.filter(x=>!x.ok),[],"all public photos must decode from the offline worker cache");
     console.log("PASS "+decoded.length+" public images decode offline");
     const artDecoded=await page.evaluate(async paths=>Promise.all(paths.map(path=>new Promise(resolve=>{
      const img=new Image(),timer=setTimeout(()=>resolve({path,ok:false}),10000);img.onload=()=>{clearTimeout(timer);resolve({path,ok:img.naturalWidth===480&&img.naturalHeight===480})};img.onerror=()=>{clearTimeout(timer);resolve({path,ok:false})};img.src=new URL(path,location.href).href;
-    }))),generated.map(x=>x.webPath));
+    }))),generated.map(x=>x.webPath+"?v="+require("node:crypto").createHash("sha256").update(fs.readFileSync(path.join(repo,x.webPath))).digest("hex").slice(0,12)));
     assert.deepEqual(artDecoded.filter(x=>!x.ok),[],"all registered generated illustrations decode offline");
     console.log("PASS "+artDecoded.length+" generated illustrations decode offline");
    }
@@ -163,7 +167,7 @@ async function controlWorker(page){
    const learnerRecords=await savedLearning(page);await page.goto(url+"#photo-practice/everyday");await page.locator(".photo-practice-prompt .learner-say").click();await page.locator(".photo-practice-prompt .speech-stop").click();assert.equal(await page.locator("#speechStatus").innerText(),"とめたよ。");await fit(page,width+" offline learner controls");assert.deepEqual(await savedLearning(page),learnerRecords,"offline learner audio preserves records");
    const atlasRecords=await savedLearning(page);await page.goto(url+"#visual-book/photo");await page.locator(".atlas-card").first().waitFor();assert.equal(await page.locator(".atlas-card").count(),24);assert.equal(await page.evaluate(()=>window.KAZOEKATA_TEST.atlasItems("photo").length),192);await page.locator('.atlas-tab[href="#visual-book/art"]').click();await page.locator('.atlas-tab[href="#visual-book/art"][aria-current="page"]').waitFor();assert.equal(await page.locator(".atlas-card").count(),24);await fit(page,width+" offline visual atlas");assert.deepEqual(await savedLearning(page),atlasRecords,"offline visual atlas preserves records");
    const courseSheetRecords=await savedLearning(page);await page.goto(url+"#course-sheet/"+encodeURIComponent("本"));await page.locator(".course-sheet-question").waitFor();assert.equal(await page.locator(".course-sheet-problem").count(),6);assert.equal(await page.locator(".course-sheet-answer").count(),6);await page.locator("#courseSheetAnswers").click();await page.locator("#courseSheetMono").click();assert.equal(await page.locator(".course-sheet").count(),1);await fit(page,width+" offline course sheet");assert.deepEqual(await savedLearning(page),courseSheetRecords,"offline course sheet preserves records");
-   const mediaRecords=await savedLearning(page);await page.goto(url+"#object/"+encodeURIComponent("ブドウの実"));await page.locator('[data-object-medium="art"]').click();await page.waitForFunction(()=>document.querySelector('.object-page .generated-art[src="./assets/illustrations/grapeSingle.webp"]')?.naturalWidth===480);await fit(page,width+" offline illustration alternative");
+   const mediaRecords=await savedLearning(page);await page.goto(url+"#object/"+encodeURIComponent("ブドウの実"));await page.locator('[data-object-medium="art"]').click();await page.waitForFunction(()=>document.querySelector('.object-page .generated-art[src^="./assets/illustrations/grapeSingle.webp?v="]')?.naturalWidth===480);await fit(page,width+" offline illustration alternative");
    await page.goto(url+"#access");await page.locator('[data-access-option="contrast"]').click();await page.reload();await page.locator('[data-access-option="contrast"][aria-pressed="true"]').waitFor();await fit(page,width+" offline display settings");await page.locator("#resetAccess").click();
    assert.deepEqual(await savedLearning(page),mediaRecords,"offline media and display settings preserve records");
    // Deterministic single-question attempts isolate persistence and do not depend on random quiz selection.

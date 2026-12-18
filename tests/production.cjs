@@ -45,16 +45,17 @@ for (const item of expected) {
 const publishedMapText = fs.readFileSync(path.join(output, "example-photos.js"), "utf8");
 const sw = fs.readFileSync(path.join(output, "sw.js"), "utf8");
 const publicPhotoPaths = JSON.parse(sw.match(/^const PHOTO_SHELL=(\[[^\n]*\]);/m)[1]);
-assert.deepEqual(publicPhotoPaths, expected.map(item => item.photo.path), "JS and cache must publish the identical image set");
+assert.deepEqual(publicPhotoPaths, expected.map(item => item.photo.path+"?v="+item.photo.sha256.slice(0,12)), "JS and cache must publish the identical image set");
 assert.equal(sw.match(/^const VERSION="([^"]+)";/m)[1], manifest.version);
 for (const item of held) {
   assert.ok(!fs.existsSync(path.join(output, item.photo.path)), "Withheld bytes must be absent: " + item.name);
   assert.ok(!publishedMapText.includes(item.photo.path) && !sw.includes(item.photo.path), "Withheld paths must not be requested: " + item.name);
 }
 for (const file of ["app.js", "data.js", "questions.js", "pwa.js", "index.html", "illustrations.js", "style.css", "example-diagrams.js", "example-texts.js"]) {
-  assert.ok(fs.readFileSync(path.join(output, file)).equals(read(file)), "Application, storage and original teaching logic must remain byte-identical: " + file);
+  const normalize=b=>file==="index.html"?b.toString().replace(/example-photos\.js\?v=[a-f0-9]{12}/,"example-photos.js"):b.toString();
+  assert.equal(normalize(fs.readFileSync(path.join(output,file))),normalize(read(file)), "Application, storage and original teaching logic must remain byte-identical: " + file);
 }
-const normalizeWorker = text => text.replace(/^const VERSION="[^"]+";/m, "VERSION").replace(/^const PHOTO_SHELL=\[[^\n]*\];/m, "PHOTO_SHELL");
+const normalizeWorker = text => text.replace(/example-photos\.js\?v=[a-f0-9]{12}/,"example-photos.js").replace(/^const VERSION="[^"]+";/m, "VERSION").replace(/^const PHOTO_SHELL=\[[^\n]*\];/m, "PHOTO_SHELL");
 assert.equal(normalizeWorker(sw), normalizeWorker(read("sw.js").toString("utf8")), "Only worker version and published image inventory may change");
 assert.deepEqual(manifest.files.map(file => file.path).sort(), list(output).filter(file => file !== "production-manifest.json"));
 for (const file of manifest.files) {

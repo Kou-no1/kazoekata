@@ -195,8 +195,9 @@ portion:ell(90,90,72,29,N)+ell(90,86,61,23,W)+path("M48 86Q52 34 88 35Q119 34 12
 telephone:rect(31,43,118,76,B,8)+path("M20 33Q25 10 50 10H130Q154 10 160 33L148 47L124 43V31H56V43L32 47Z",I)+rect(51,57,78,24,W,3)+[0,1,2].map(i=>[0,1,2].map(j=>rect(61+j*22,87+i*9,13,6,N,1)).join("")).join("")
 });
 
-const GENERATED_ART={"blocks":"assets/illustrations/blocks.webp","apple":"assets/illustrations/apple.webp","pencil":"assets/illustrations/pencil.webp","paper":"assets/illustrations/paper.webp","books":"assets/illustrations/books.webp","monitor":"assets/illustrations/monitor.webp","box":"assets/illustrations/box.webp","bag":"assets/illustrations/bag.webp","glove":"assets/illustrations/glove.webp","chair":"assets/illustrations/chair.webp","tofu":"assets/illustrations/tofu.webp","tent":"assets/illustrations/tent.webp","tower":"assets/illustrations/tower.webp","flower":"assets/illustrations/flower.webp","cat":"assets/illustrations/cat.webp","elephant":"assets/illustrations/elephant.webp","bird":"assets/illustrations/bird.webp","fish":"assets/illustrations/fish.webp","person":"assets/illustrations/person.webp","badge":"assets/illustrations/badge.webp","statue":"assets/illustrations/statue.webp","plant":"assets/illustrations/plant.webp","cup":"assets/illustrations/cup.webp","chopsticks":"assets/illustrations/chopsticks.webp","beans":"assets/illustrations/beans.webp","grapes":"assets/illustrations/grapes.webp","bread":"assets/illustrations/bread.webp","can":"assets/illustrations/can.webp","drop":"assets/illustrations/drop.webp","rice":"assets/illustrations/rice.webp","shirt":"assets/illustrations/shirt.webp","shoes":"assets/illustrations/shoes.webp","plane":"assets/illustrations/plane.webp","ship":"assets/illustrations/ship.webp","boat":"assets/illustrations/boat.webp","house":"assets/illustrations/house.webp","building":"assets/illustrations/building.webp","stairs":"assets/illustrations/stairs.webp","school":"assets/illustrations/school.webp","letter":"assets/illustrations/letter.webp","quiz":"assets/illustrations/quiz.webp","music":"assets/illustrations/music.webp","painting":"assets/illustrations/painting.webp","newspaper":"assets/illustrations/newspaper.webp","pill":"assets/illustrations/pill.webp","repeat":"assets/illustrations/repeat.webp","coin":"assets/illustrations/coin.webp","clock":"assets/illustrations/clock.webp","calendar":"assets/illustrations/calendar.webp","fishMarket":"assets/illustrations/fishMarket.webp","fishSlice":"assets/illustrations/fishSlice.webp","grapeSingle":"assets/illustrations/grapeSingle.webp","banana":"assets/illustrations/banana.webp","bananaBunch":"assets/illustrations/bananaBunch.webp","shoe":"assets/illustrations/shoe.webp","chopstick":"assets/illustrations/chopstick.webp","railcar":"assets/illustrations/railcar.webp","emptyPlate":"assets/illustrations/emptyPlate.webp","breadSlice":"assets/illustrations/breadSlice.webp","rabbit":"assets/illustrations/rabbit.webp","squidMarket":"assets/illustrations/squidMarket.webp","bicycle":"assets/illustrations/bicycle.webp","beetle":"assets/illustrations/beetle.webp","giraffe":"assets/illustrations/giraffe.webp","penguin":"assets/illustrations/penguin.webp","ball":"assets/illustrations/ball.webp","rider":"assets/illustrations/rider.webp","teaSet":"assets/illustrations/teaSet.webp","bell":"assets/illustrations/bell.webp","medicine":"assets/illustrations/medicine.webp","sachet":"assets/illustrations/sachet.webp","mountain":"assets/illustrations/mountain.webp","stream":"assets/illustrations/stream.webp","goBoard":"assets/illustrations/goBoard.webp","fishBlock":"assets/illustrations/fishBlock.webp","shamisen":"assets/illustrations/shamisen.webp","manuscript":"assets/illustrations/manuscript.webp","bookCase":"assets/illustrations/bookCase.webp","tatami":"assets/illustrations/tatami.webp","nori":"assets/illustrations/nori.webp","roe":"assets/illustrations/roe.webp","fireworks":"assets/illustrations/fireworks.webp","temple":"assets/illustrations/temple.webp","flight":"assets/illustrations/flight.webp","film":"assets/illustrations/film.webp","hospitalBed":"assets/illustrations/hospitalBed.webp","store":"assets/illustrations/store.webp","driedFish":"assets/illustrations/driedFish.webp","telephone":"assets/illustrations/telephone.webp","car":"assets/illustrations/car.webp","dog":"assets/illustrations/dog.webp","experiment":"assets/illustrations/experiment.webp","curry":"assets/illustrations/curry.webp","cakeSlice":"assets/illustrations/cakeSlice.webp","bouquet":"assets/illustrations/bouquet.webp","birthdayCake":"assets/illustrations/birthdayCake.webp","dishes":"assets/illustrations/dishes.webp","origami":"assets/illustrations/origami.webp","notebook":"assets/illustrations/notebook.webp","uniform":"assets/illustrations/uniform.webp","kanji":"assets/illustrations/kanji.webp","television":"assets/illustrations/television.webp","schoolLunch":"assets/illustrations/schoolLunch.webp","mealOne":"assets/illustrations/mealOne.webp","plates":"assets/illustrations/plates.webp","medaka":"assets/illustrations/medaka.webp","trainSet":"assets/illustrations/trainSet.webp","homeDoor":"assets/illustrations/homeDoor.webp","classroom":"assets/illustrations/classroom.webp","zukan":"assets/illustrations/zukan.webp","hangingScroll":"assets/illustrations/hangingScroll.webp","waka":"assets/illustrations/waka.webp","haiku":"assets/illustrations/haiku.webp","mangaVolumes":"assets/illustrations/mangaVolumes.webp","calendarFirst":"assets/illustrations/calendarFirst.webp","oneDay":"assets/illustrations/oneDay.webp","family":"assets/illustrations/family.webp"}; // sync-art: verified derivatives only
+const GENERATED_ART={"blocks":"assets/illustrations/blocks.webp?v=0c5cadf0bb53","apple":"assets/illustrations/apple.webp?v=f62051e0593b","pencil":"assets/illustrations/pencil.webp?v=fe8b7a372e85","paper":"assets/illustrations/paper.webp?v=f6085658f4a2","books":"assets/illustrations/books.webp?v=544c13ab29b5","monitor":"assets/illustrations/monitor.webp?v=4d9e157954fc","box":"assets/illustrations/box.webp?v=869f40481b48","bag":"assets/illustrations/bag.webp?v=bf7708eca45f","glove":"assets/illustrations/glove.webp?v=404a67ec24c4","chair":"assets/illustrations/chair.webp?v=cec676219fc0","mirror":"assets/illustrations/mirror.webp?v=c516b93b98c5","tofu":"assets/illustrations/tofu.webp?v=1e803b11d29a","tent":"assets/illustrations/tent.webp?v=34798e11189b","tower":"assets/illustrations/tower.webp?v=918925c1c554","flower":"assets/illustrations/flower.webp?v=15aaf6879239","cat":"assets/illustrations/cat.webp?v=7f692c23e940","elephant":"assets/illustrations/elephant.webp?v=38f9587983d5","bird":"assets/illustrations/bird.webp?v=ed0e068d3ccf","fish":"assets/illustrations/fish.webp?v=43960ab07415","person":"assets/illustrations/person.webp?v=15d342d554ae","badge":"assets/illustrations/badge.webp?v=6aa908645097","statue":"assets/illustrations/statue.webp?v=a250c252eea0","plant":"assets/illustrations/plant.webp?v=ca9fbb0ac917","cup":"assets/illustrations/cup.webp?v=29aa156ad811","chopsticks":"assets/illustrations/chopsticks.webp?v=2fff32605213","beans":"assets/illustrations/beans.webp?v=50516e915bb3","grapes":"assets/illustrations/grapes.webp?v=1923a9908be4","bread":"assets/illustrations/bread.webp?v=90b48e81b091","can":"assets/illustrations/can.webp?v=b6a3a99f7066","drop":"assets/illustrations/drop.webp?v=72b42d4251a8","rice":"assets/illustrations/rice.webp?v=b7d44034b072","shirt":"assets/illustrations/shirt.webp?v=7c4e79d5ca41","shoes":"assets/illustrations/shoes.webp?v=11e53f2c04ec","plane":"assets/illustrations/plane.webp?v=a3a46e7ede51","ship":"assets/illustrations/ship.webp?v=6126482196b7","boat":"assets/illustrations/boat.webp?v=f24f4f215929","house":"assets/illustrations/house.webp?v=2cca91df4f6e","building":"assets/illustrations/building.webp?v=4ea9d6d04431","stairs":"assets/illustrations/stairs.webp?v=354b480675f5","school":"assets/illustrations/school.webp?v=4d3ce094346a","letter":"assets/illustrations/letter.webp?v=02d184b054b9","quiz":"assets/illustrations/quiz.webp?v=1d97aee0214d","music":"assets/illustrations/music.webp?v=e112388df391","painting":"assets/illustrations/painting.webp?v=1c2934cc415f","newspaper":"assets/illustrations/newspaper.webp?v=03e8d72305fc","pill":"assets/illustrations/pill.webp?v=8fd7797a1b3e","repeat":"assets/illustrations/repeat.webp?v=51fc8e08178f","coin":"assets/illustrations/coin.webp?v=6789867a2537","clock":"assets/illustrations/clock.webp?v=2cb51ca674f6","calendar":"assets/illustrations/calendar.webp?v=806f7443635b","fishMarket":"assets/illustrations/fishMarket.webp?v=2826409e9a4f","fishSlice":"assets/illustrations/fishSlice.webp?v=389d6e25b883","grapeSingle":"assets/illustrations/grapeSingle.webp?v=3056c17b936c","banana":"assets/illustrations/banana.webp?v=cde82884084d","bananaBunch":"assets/illustrations/bananaBunch.webp?v=f148909bb74e","riceBowl":"assets/illustrations/riceBowl.webp?v=758270f162ff","shoe":"assets/illustrations/shoe.webp?v=c74078c06268","chopstick":"assets/illustrations/chopstick.webp?v=69b5d2cf283d","railcar":"assets/illustrations/railcar.webp?v=9ef8c050bfad","emptyPlate":"assets/illustrations/emptyPlate.webp?v=21790c039d5b","breadSlice":"assets/illustrations/breadSlice.webp?v=4e1b444a2996","rabbit":"assets/illustrations/rabbit.webp?v=5bc701fd590a","squidMarket":"assets/illustrations/squidMarket.webp?v=e104ccda53c9","bicycle":"assets/illustrations/bicycle.webp?v=990068b2c775","beetle":"assets/illustrations/beetle.webp?v=12f70c8ecfb2","giraffe":"assets/illustrations/giraffe.webp?v=8a336860b596","penguin":"assets/illustrations/penguin.webp?v=ba63ed4df38d","ball":"assets/illustrations/ball.webp?v=5f589cd2a57a","rider":"assets/illustrations/rider.webp?v=54c4f717adf5","teaSet":"assets/illustrations/teaSet.webp?v=b2469154a191","bell":"assets/illustrations/bell.webp?v=be6be0284289","medicine":"assets/illustrations/medicine.webp?v=f3d1ccb4fd61","sachet":"assets/illustrations/sachet.webp?v=b16859e8c3ee","mountain":"assets/illustrations/mountain.webp?v=26abbdb4c3d3","stream":"assets/illustrations/stream.webp?v=2e0e7f6b67e1","goBoard":"assets/illustrations/goBoard.webp?v=e23b42dc42aa","fishBlock":"assets/illustrations/fishBlock.webp?v=966d274cfb6d","shamisen":"assets/illustrations/shamisen.webp?v=b939139f8d15","manuscript":"assets/illustrations/manuscript.webp?v=b367840d19d1","bookCase":"assets/illustrations/bookCase.webp?v=441c0be7143b","tatami":"assets/illustrations/tatami.webp?v=3279c1cce2ee","nori":"assets/illustrations/nori.webp?v=a61ac86287a0","roe":"assets/illustrations/roe.webp?v=19e5bc9db6b4","fireworks":"assets/illustrations/fireworks.webp?v=60e0f5050009","temple":"assets/illustrations/temple.webp?v=f7c9b4108edc","flight":"assets/illustrations/flight.webp?v=46d247873cf3","film":"assets/illustrations/film.webp?v=27d540d1134f","hospitalBed":"assets/illustrations/hospitalBed.webp?v=0fd98d3f69a5","store":"assets/illustrations/store.webp?v=583b420d1b15","driedFish":"assets/illustrations/driedFish.webp?v=2d127d52c7a7","telephone":"assets/illustrations/telephone.webp?v=3e29af344fd6","car":"assets/illustrations/car.webp?v=dec999430386","dog":"assets/illustrations/dog.webp?v=9220a83e849a","experiment":"assets/illustrations/experiment.webp?v=3031e449d753","curry":"assets/illustrations/curry.webp?v=9617c9847586","cakeSlice":"assets/illustrations/cakeSlice.webp?v=f625954b4eaf","bouquet":"assets/illustrations/bouquet.webp?v=3c04df53c289","birthdayCake":"assets/illustrations/birthdayCake.webp?v=36f6ac6e0b39","dishes":"assets/illustrations/dishes.webp?v=4cddfc6ab4a0","origami":"assets/illustrations/origami.webp?v=6989e44a9faf","notebook":"assets/illustrations/notebook.webp?v=2c8d3d6d1b7d","uniform":"assets/illustrations/uniform.webp?v=e1a78ff869b8","kanji":"assets/illustrations/kanji.webp?v=099310deda38","television":"assets/illustrations/television.webp?v=b55850706b3d","schoolLunch":"assets/illustrations/schoolLunch.webp?v=26d37ce5529d","mealOne":"assets/illustrations/mealOne.webp?v=e75708524f73","plates":"assets/illustrations/plates.webp?v=2a076dffb812","medaka":"assets/illustrations/medaka.webp?v=1ae7a0b5cf44","trainSet":"assets/illustrations/trainSet.webp?v=ffd570811ac8","homeDoor":"assets/illustrations/homeDoor.webp?v=e2ee8714ac41","classroom":"assets/illustrations/classroom.webp?v=f7728118ca8c","zukan":"assets/illustrations/zukan.webp?v=30432fdf894f","hangingScroll":"assets/illustrations/hangingScroll.webp?v=99e3688b1cd7","waka":"assets/illustrations/waka.webp?v=63a323a015a0","haiku":"assets/illustrations/haiku.webp?v=d7b68a94d267","mangaVolumes":"assets/illustrations/mangaVolumes.webp?v=a5b488721724","calendarFirst":"assets/illustrations/calendarFirst.webp?v=390705f603dc","oneDay":"assets/illustrations/oneDay.webp?v=623c34533b43","family":"assets/illustrations/family.webp?v=256b2dfd3747","eraser":"assets/illustrations/eraser.webp?v=e86802899837","pen":"assets/illustrations/pen.webp?v=ede000680e82","umbrella":"assets/illustrations/umbrella.webp?v=8a5e254dfdf8","straw":"assets/illustrations/straw.webp?v=4e00716a8e96","leaf":"assets/illustrations/leaf.webp?v=0dd6735eba4c","handkerchief":"assets/illustrations/handkerchief.webp?v=fe38db74282f","pictureBook":"assets/illustrations/pictureBook.webp?v=c0a692fe90e3","toyTop":"assets/illustrations/toyTop.webp?v=4e812f8a4675","stone":"assets/illustrations/stone.webp?v=81db3b51f5f2","stamp":"assets/illustrations/stamp.webp?v=8772c709e39c","tree":"assets/illustrations/tree.webp?v=750db09bb1a9","mandarin":"assets/illustrations/mandarin.webp?v=ac50f03f622e","egg":"assets/illustrations/egg.webp?v=86e8422064ce","cucumber":"assets/illustrations/cucumber.webp?v=0d0439d4041d","milkGlass":"assets/illustrations/milkGlass.webp?v=f841d1f900b7","greenTea":"assets/illustrations/greenTea.webp?v=49a85cb3c3e0","juiceGlass":"assets/illustrations/juiceGlass.webp?v=7940ddf708b1","ramen":"assets/illustrations/ramen.webp?v=3ed6cc69adae","salad":"assets/illustrations/salad.webp?v=0928836347f2","pasta":"assets/illustrations/pasta.webp?v=f5227b3f52d7","watermelonSlice":"assets/illustrations/watermelonSlice.webp?v=762c3e458cff","watermelon":"assets/illustrations/watermelon.webp?v=8dbd43c218e1","skirt":"assets/illustrations/skirt.webp?v=c75959b3ae7b","trousers":"assets/illustrations/trousers.webp?v=ddb633046309","towel":"assets/illustrations/towel.webp?v=7fcc654c3f70","jacket":"assets/illustrations/jacket.webp?v=8be539fe0b31","coat":"assets/illustrations/coat.webp?v=0505a833f220","dress":"assets/illustrations/dress.webp?v=3ae751332944","socks":"assets/illustrations/socks.webp?v=ab29227d44b3","slippers":"assets/illustrations/slippers.webp?v=b2072f3814db","zori":"assets/illustrations/zori.webp?v=ec7882c99d37","soap":"assets/illustrations/soap.webp?v=3ec8c24a3e9c","tissueBox":"assets/illustrations/tissueBox.webp?v=3848f310d463","cardboardBox":"assets/illustrations/cardboardBox.webp?v=6f5ae2d8b5f8","goldfish":"assets/illustrations/goldfish.webp?v=ef2fa39994f7","snake":"assets/illustrations/snake.webp?v=2265b0c6520b","pigeon":"assets/illustrations/pigeon.webp?v=e41c1af3b0a1","owl":"assets/illustrations/owl.webp?v=134a8e3b10be","chicken":"assets/illustrations/chicken.webp?v=7160ef5c921c","dolphin":"assets/illustrations/dolphin.webp?v=0425e6c58350","whale":"assets/illustrations/whale.webp?v=9f27707a3fef","lion":"assets/illustrations/lion.webp?v=e2f506bf5e0c","cow":"assets/illustrations/cow.webp?v=1978b9e38b67","horse":"assets/illustrations/horse.webp?v=c5cca2be4178","freightCar":"assets/illustrations/freightCar.webp?v=b0e34eced93c","passengerCar":"assets/illustrations/passengerCar.webp?v=35dc676e0694","laptop":"assets/illustrations/laptop.webp?v=194a91276fa1","fridge":"assets/illustrations/fridge.webp?v=e35cae555db5","camera":"assets/illustrations/camera.webp?v=bb0bea38e500","milkBottle":"assets/illustrations/milkBottle.webp?v=fe173b52fa6c","futon":"assets/illustrations/futon.webp?v=4ef72a7223fd","spinachBunch":"assets/illustrations/spinachBunch.webp?v=29c098f46b8b","hamSlice":"assets/illustrations/hamSlice.webp?v=8a4c2ca5b810","candy":"assets/illustrations/candy.webp?v=189e6caa0c67","cabbage":"assets/illustrations/cabbage.webp?v=9dc0fcffb0aa","jamJar":"assets/illustrations/jamJar.webp?v=5a136437985f","dango":"assets/illustrations/dango.webp?v=6bddba4cc4a9","bento":"assets/illustrations/bento.webp?v=b6bdfbc988d5","photoFilmRoll":"assets/illustrations/photoFilmRoll.webp?v=ba679ec3b11c","newspaperBundle":"assets/illustrations/newspaperBundle.webp?v=4b2f0524a485","giftBox":"assets/illustrations/giftBox.webp?v=28d9a1434990","sodaBottle":"assets/illustrations/sodaBottle.webp?v=fb9728f27b4c","cassetteTape":"assets/illustrations/cassetteTape.webp?v=d8fa17d82345","documentSheet":"assets/illustrations/documentSheet.webp?v=c4b376148047","textbook":"assets/illustrations/textbook.webp?v=013da22b92a5","magazine":"assets/illustrations/magazine.webp?v=c6de3caca35d","flourBag":"assets/illustrations/flourBag.webp?v=5849593675cf","baggedVegetables":"assets/illustrations/baggedVegetables.webp?v=b37943017f4f","firewoodBundle":"assets/illustrations/firewoodBundle.webp?v=5a55e1b3b963","incenseBundle":"assets/illustrations/incenseBundle.webp?v=569588f4012f","studyDesk":"assets/illustrations/studyDesk.webp?v=8b93f921d74e","roundTable":"assets/illustrations/roundTable.webp?v=4b96a989d0cc","stool":"assets/illustrations/stool.webp?v=517e622d872b","uprightPiano":"assets/illustrations/uprightPiano.webp?v=a4fba074356b","wheel":"assets/illustrations/wheel.webp?v=c6bf616da77f","clothesSet":"assets/illustrations/clothesSet.webp?v=137527a7e23f","rainBoots":"assets/illustrations/rainBoots.webp?v=a4cfd45e1c90","beddingSet":"assets/illustrations/beddingSet.webp?v=49d5df2c97a0","dishSet":"assets/illustrations/dishSet.webp?v=857231e7cc9e","tablewareSet":"assets/illustrations/tablewareSet.webp?v=450b944a07c4","medicinePacket":"assets/illustrations/medicinePacket.webp?v=8fddbb30e7c9","zaruSoba":"assets/illustrations/zaruSoba.webp?v=dcc02d7e47d9","platedDish":"assets/illustrations/platedDish.webp?v=c683fefcd3e4","trayMeal":"assets/illustrations/trayMeal.webp?v=9780ec047de7","sashimi":"assets/illustrations/sashimi.webp?v=018835988055","riceGrain":"assets/illustrations/riceGrain.webp?v=3194051a5df1","sugarCrystal":"assets/illustrations/sugarCrystal.webp?v=d50af794643e","sunflowerSeed":"assets/illustrations/sunflowerSeed.webp?v=87e1ca02738e","lettuce":"assets/illustrations/lettuce.webp?v=2ab9123b9841","foodTin":"assets/illustrations/foodTin.webp?v=63bf780024ee","cannedTea":"assets/illustrations/cannedTea.webp?v=6481714b7e1b","soySauceBottle":"assets/illustrations/soySauceBottle.webp?v=2c4d90f11a2f","yakitori":"assets/illustrations/yakitori.webp?v=ac3df03e0d38","kushiage":"assets/illustrations/kushiage.webp?v=d2ef39abb97a","emergencyMeal":"assets/illustrations/emergencyMeal.webp?v=7dc9eb2da415","udon":"assets/illustrations/udon.webp?v=21326e46c1f9","vegetableSeedling":"assets/illustrations/vegetableSeedling.webp?v=19a4a0cac304","floweringPlant":"assets/illustrations/floweringPlant.webp?v=e60777bd8131","pottedTree":"assets/illustrations/pottedTree.webp?v=2e47a0f0c11b","waterfall":"assets/illustrations/waterfall.webp?v=400f311e2b99","ricePaddy":"assets/illustrations/ricePaddy.webp?v=0f8678b29f23","tennisCourt":"assets/illustrations/tennisCourt.webp?v=d10dddf0fafb","schoolGround":"assets/illustrations/schoolGround.webp?v=90337ecc2b7b","tunnel":"assets/illustrations/tunnel.webp?v=f0411a7e682f","helicopter":"assets/illustrations/helicopter.webp?v=e5b0a227e6aa","drone":"assets/illustrations/drone.webp?v=6e6a50b88b61","cruiseShip":"assets/illustrations/cruiseShip.webp?v=d8a1cda7c52f","tanker":"assets/illustrations/tanker.webp?v=3aa71fc935c2","restaurant":"assets/illustrations/restaurant.webp?v=51ff83583bfa","officeBuilding":"assets/illustrations/officeBuilding.webp?v=9193be234bba","shrine":"assets/illustrations/shrine.webp?v=08c23f672f2c","guestRoom":"assets/illustrations/guestRoom.webp?v=865a3d0d7e48","meetingRoom":"assets/illustrations/meetingRoom.webp?v=21dcb3677eec","livingRoom":"assets/illustrations/livingRoom.webp?v=13dd5d1035fc","tatamiRoom":"assets/illustrations/tatamiRoom.webp?v=f02f5afd3d50","bedroom":"assets/illustrations/bedroom.webp?v=30121b7420b6","doll":"assets/illustrations/doll.webp?v=111e28549c8b","frog":"assets/illustrations/frog.webp?v=4d560de5a62f","die":"assets/illustrations/die.webp?v=07084266f433","movie":"assets/illustrations/movie.webp?v=c40b99be9ab9","acousticGuitar":"assets/illustrations/acousticGuitar.webp?v=23dfe46e8161","phoneLine":"assets/illustrations/phoneLine.webp?v=13e78f23f452","phoneCall":"assets/illustrations/phoneCall.webp?v=26363412432e","floralWreath":"assets/illustrations/floralWreath.webp?v=12996344692f","stageBanner":"assets/illustrations/stageBanner.webp?v=34d6d5ee3b34","lantern":"assets/illustrations/lantern.webp?v=0fcab05b71ee","curtainPanel":"assets/illustrations/curtainPanel.webp?v=7750d32ab402","bambooBlind":"assets/illustrations/bambooBlind.webp?v=4f2f78e563c0","splitDriedFish":"assets/illustrations/splitDriedFish.webp?v=0921e430e4d5","elevator":"assets/illustrations/elevator.webp?v=4e31b8a127b5","desktopComputer":"assets/illustrations/desktopComputer.webp?v=adb55cca7c29","singleBed":"assets/illustrations/singleBed.webp?v=a3a31f616af5","pairedVases":"assets/illustrations/pairedVases.webp?v=01870fa7f557","pairedOrnaments":"assets/illustrations/pairedOrnaments.webp?v=0a4b6fe16cdd","guardianPair":"assets/illustrations/guardianPair.webp?v=5e8019f1fc24","foldingScreens":"assets/illustrations/foldingScreens.webp?v=58347707f218","koto":"assets/illustrations/koto.webp?v=398df57f81e3","shogiBoard":"assets/illustrations/shogiBoard.webp?v=895a6dfa1d6c","inkstone":"assets/illustrations/inkstone.webp?v=eb1257acf3cc","taiko":"assets/illustrations/taiko.webp?v=d830eef158f8","mosquitoNet":"assets/illustrations/mosquitoNet.webp?v=793a73add855","monument":"assets/illustrations/monument.webp?v=77e5263c169e","trafficSignal":"assets/illustrations/trafficSignal.webp?v=e20d26b246cc","ferrisWheel":"assets/illustrations/ferrisWheel.webp?v=ae88c9c38f93","reactor":"assets/illustrations/reactor.webp?v=c40e103f0f5b","ant":"assets/illustrations/ant.webp?v=8402ea570f2a","liveSquid":"assets/illustrations/liveSquid.webp?v=e4845f00c474","octopus":"assets/illustrations/octopus.webp?v=a00a866a4e9e","crab":"assets/illustrations/crab.webp?v=23762ca5cc84","shrimp":"assets/illustrations/shrimp.webp?v=54b5a824c955","anatomyModel":"assets/illustrations/anatomyModel.webp?v=cc405e11d45f","dinosaurSkeleton":"assets/illustrations/dinosaurSkeleton.webp?v=a0502da354ba","birdFlock":"assets/illustrations/birdFlock.webp?v=d7f6ada880c3","fishSchool":"assets/illustrations/fishSchool.webp?v=6727ec352fff","sheepFlock":"assets/illustrations/sheepFlock.webp?v=70f3ff27a7cb","eyeDrop":"assets/illustrations/eyeDrop.webp?v=bdb77ce679c6","liquidDrop":"assets/illustrations/liquidDrop.webp?v=fbca44a70704","sakeMeasure":"assets/illustrations/sakeMeasure.webp?v=bc4e746a9875","riceBale":"assets/illustrations/riceBale.webp?v=2f74cb326e7a","formalKimono":"assets/illustrations/formalKimono.webp?v=ead961c7a410","armor":"assets/illustrations/armor.webp?v=1979aec99c27","motorboat":"assets/illustrations/motorboat.webp?v=b30e7fa68041","rowboat":"assets/illustrations/rowboat.webp?v=a5e855cc026c","trainFormation":"assets/illustrations/trainFormation.webp?v=db3a73ddbf1c","primarySchool":"assets/illustrations/primarySchool.webp?v=6ce1f2fd0a6c","juniorHigh":"assets/illustrations/juniorHigh.webp?v=1013908d4bfd","company":"assets/illustrations/company.webp?v=a659424f0d64","wallHanging":"assets/illustrations/wallHanging.webp?v=ec87956e5889","necktie":"assets/illustrations/necktie.webp?v=2580234cc5a6","scissorsPair":"assets/illustrations/scissorsPair.webp?v=7c5f0c3fffef","archedBridge":"assets/illustrations/archedBridge.webp?v=0e9c1b3e2ced","plainFlag":"assets/illustrations/plainFlag.webp?v=4224fc113a12","cord":"assets/illustrations/cord.webp?v=c26577b64f8b","yokan":"assets/illustrations/yokan.webp?v=d867db3bca7c","dresser":"assets/illustrations/dresser.webp?v=ebd297c89bb6","photoPrint":"assets/illustrations/photoPrint.webp?v=34596b7ac461","dryNoodleBundle":"assets/illustrations/dryNoodleBundle.webp?v=14015559099a","warehouse":"assets/illustrations/warehouse.webp?v=65b70783e01b","chimneySmoke":"assets/illustrations/chimneySmoke.webp?v=f404cd0c4c96","straightSword":"assets/illustrations/straightSword.webp?v=868fab7b0770","violin":"assets/illustrations/violin.webp?v=3310f7122548","postalCard":"assets/illustrations/postalCard.webp?v=0ee8180b70f3","travelHat":"assets/illustrations/travelHat.webp?v=b9a1af1d34d4","wishStrip":"assets/illustrations/wishStrip.webp?v=6cd838f37ff4","soroban":"assets/illustrations/soroban.webp?v=5846b2a5118e","jubako":"assets/illustrations/jubako.webp?v=50123a82b299","prayerBeads":"assets/illustrations/prayerBeads.webp?v=fa8b1b3e3991","kitchenKnife":"assets/illustrations/kitchenKnife.webp?v=842355bf2cd2","woodAxe":"assets/illustrations/woodAxe.webp?v=1dc3c3b8fdab","cuttingBoard":"assets/illustrations/cuttingBoard.webp?v=16a652a4ba8b","mikoshi":"assets/illustrations/mikoshi.webp?v=09c9358bde07","shintoStatue":"assets/illustrations/shintoStatue.webp?v=3830dd68a196","ihai":"assets/illustrations/ihai.webp?v=310045bb8d2f","mountedHorse":"assets/illustrations/mountedHorse.webp?v=1ca388844c0a","paperLantern":"assets/illustrations/paperLantern.webp?v=35b7b6b00ac2","sweetsGift":"assets/illustrations/sweetsGift.webp?v=18a014c07cef","sedgeHat":"assets/illustrations/sedgeHat.webp?v=5c05ac93030b","wovenHat":"assets/illustrations/wovenHat.webp?v=9d9c5e6ece93","ceramicBowl":"assets/illustrations/ceramicBowl.webp?v=782ff42f6fe3","soupBowl":"assets/illustrations/soupBowl.webp?v=b6ef73aa5efe","mealTray":"assets/illustrations/mealTray.webp?v=29762f56cb4e","potteryJar":"assets/illustrations/potteryJar.webp?v=356121b85804","teaKettle":"assets/illustrations/teaKettle.webp?v=502b03d40d3c","woodenBowl":"assets/illustrations/woodenBowl.webp?v=a1e553e4a52f","singleDose":"assets/illustrations/singleDose.webp?v=9e234cfc8550","sunbeam":"assets/illustrations/sunbeam.webp?v=591c63b5ab77","riverFlow":"assets/illustrations/riverFlow.webp?v=f463f4f9bd46","stackedFutons":"assets/illustrations/stackedFutons.webp?v=e871ed643c9b","nestedBowls":"assets/illustrations/nestedBowls.webp?v=5610ed3c5ab5","sculptedBust":"assets/illustrations/sculptedBust.webp?v=fc10a67efad5","buddhaFigure":"assets/illustrations/buddhaFigure.webp?v=2d5da2387e96","timberStorehouse":"assets/illustrations/timberStorehouse.webp?v=908e6a01758b","earthenStorehouse":"assets/illustrations/earthenStorehouse.webp?v=e53d5f799ddb","accordionBook":"assets/illustrations/accordionBook.webp?v=1b3711fbc743","mentaiko":"assets/illustrations/mentaiko.webp?v=a32caea63932","fishRoePair":"assets/illustrations/fishRoePair.webp?v=1b026b056079","templeGrounds":"assets/illustrations/templeGrounds.webp?v=4d2c0135221d","buddhistHall":"assets/illustrations/buddhistHall.webp?v=c94d69238fee","octagonalHall":"assets/illustrations/octagonalHall.webp?v=3e71e05f609c","katana":"assets/illustrations/katana.webp?v=ee392dfcaff1","waistSword":"assets/illustrations/waistSword.webp?v=6eeb1b706eab","tachi":"assets/illustrations/tachi.webp?v=ea8d7f2f4436","packedParcel":"assets/illustrations/packedParcel.webp?v=a1afa1177f5c","clothParcel":"assets/illustrations/clothParcel.webp?v=74b82f5325cd","neckAccessory":"assets/illustrations/neckAccessory.webp?v=1c7e3094fef5","steelBridge":"assets/illustrations/steelBridge.webp?v=7fa2061882d5","overpass":"assets/illustrations/overpass.webp?v=318c931c7ba8","nobori":"assets/illustrations/nobori.webp?v=0a2e58e4f0e1","festivalBanner":"assets/illustrations/festivalBanner.webp?v=bd29e8b1480b","pearlNecklace":"assets/illustrations/pearlNecklace.webp?v=14b22414d0d0","vegetableBunch":"assets/illustrations/vegetableBunch.webp?v=d4586d1201db","firewoodBunch":"assets/illustrations/firewoodBunch.webp?v=f14e69e843ff","mountainPeak":"assets/illustrations/mountainPeak.webp?v=f3dc8b6b7ee7","ridgePeaks":"assets/illustrations/ridgePeaks.webp?v=9dfd166f479a","highMountain":"assets/illustrations/highMountain.webp?v=850bccabc92a"}; // sync-art: verified derivatives only
 const legacyArt=(key,label="")=>'<svg viewBox="0 0 180 138" role="img" aria-label="'+label.replace(/[<>&"']/g,"")+'のイラスト" xmlns="http://www.w3.org/2000/svg"><g stroke="'+I+'" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">'+(art[key]??"")+'</g></svg>';
+window.hasGeneratedArt=key=>!!key&&Object.hasOwn(GENERATED_ART,key);
 window.counterArt=(key,label="",allowGenerated=true)=>{
  if(!allowGenerated||!Object.hasOwn(GENERATED_ART,key))return legacyArt(key,label);
  const safeLabel=String(label).replace(/[<>&"']/g,"");
@@ -369,5 +370,955 @@ window.QUIZ_ART=Object.freeze({
   "ext33": "medicine"
 });
 window.quizImagePath=id=>Object.hasOwn(window.QUIZ_ART,id)?GENERATED_ART[window.QUIZ_ART[id]]:null;
-window.ART_KEYS=Object.keys(art);
+window.CATALOG_ILLUSTRATIONS={
+  "消しゴム": {
+    "id": "eraser",
+    "note": "青い ケースの 消しゴム"
+  },
+  "ペン": {
+    "id": "pen",
+    "note": "青い ボールペン"
+  },
+  "傘": {
+    "id": "umbrella",
+    "note": "開いた 黄色い かさ"
+  },
+  "ストロー": {
+    "id": "straw",
+    "note": "赤い 曲がる ストロー"
+  },
+  "葉": {
+    "id": "leaf",
+    "note": "緑の 葉っぱ 1まい"
+  },
+  "ハンカチ": {
+    "id": "handkerchief",
+    "note": "青い チェックの ハンカチ"
+  },
+  "絵本": {
+    "id": "pictureBook",
+    "note": "太陽と 木の 絵が ある 絵本"
+  },
+  "おもちゃ": {
+    "id": "toyTop",
+    "note": "色とりどりの こま"
+  },
+  "石": {
+    "id": "stone",
+    "note": "丸い 灰色の 石"
+  },
+  "鏡": {
+    "id": "mirror",
+    "note": "ピンクの 手かがみ"
+  },
+  "切手": {
+    "id": "stamp",
+    "note": "花の 絵の 切手"
+  },
+  "木": {
+    "id": "tree",
+    "note": "緑の 葉が しげった 木"
+  },
+  "みかん": {
+    "id": "mandarin",
+    "note": "小さな 緑の へたが ある 平たい みかん"
+  },
+  "卵": {
+    "id": "egg",
+    "note": "うす茶色の たまご"
+  },
+  "きゅうり": {
+    "id": "cucumber",
+    "note": "緑の きゅうり 1本"
+  },
+  "牛乳": {
+    "id": "milkGlass",
+    "note": "コップに 入った 白い 牛乳"
+  },
+  "お茶": {
+    "id": "greenTea",
+    "note": "湯のみに 入った 緑の お茶"
+  },
+  "ジュース": {
+    "id": "juiceGlass",
+    "note": "コップに 入った オレンジ色の ジュース"
+  },
+  "ご飯": {
+    "id": "riceBowl",
+    "note": "茶わんに よそった 白い ご飯"
+  },
+  "ラーメン": {
+    "id": "ramen",
+    "note": "赤い どんぶりの ラーメン"
+  },
+  "サラダ": {
+    "id": "salad",
+    "note": "トマトと 葉野菜の サラダ"
+  },
+  "パスタ": {
+    "id": "pasta",
+    "note": "赤い ソースの スパゲティ"
+  },
+  "スイカの切り身": {
+    "id": "watermelonSlice",
+    "note": "三角に 切った スイカ 1切れ"
+  },
+  "スイカ": {
+    "id": "watermelon",
+    "note": "しまもようの 丸い スイカ"
+  },
+  "スカート": {
+    "id": "skirt",
+    "note": "青い スカート"
+  },
+  "ズボン": {
+    "id": "trousers",
+    "note": "青い 長ズボン"
+  },
+  "タオル": {
+    "id": "towel",
+    "note": "両はしに 白い 線の ある タオル"
+  },
+  "上着": {
+    "id": "jacket",
+    "note": "緑の ファスナーつきの 上着"
+  },
+  "コート": {
+    "id": "coat",
+    "note": "茶色の 長い コート"
+  },
+  "ワンピース": {
+    "id": "dress",
+    "note": "花もようの ワンピース"
+  },
+  "靴下": {
+    "id": "socks",
+    "note": "しまもようの くつ下 1足"
+  },
+  "スリッパ": {
+    "id": "slippers",
+    "note": "水色の スリッパ 1足"
+  },
+  "草履": {
+    "id": "zori",
+    "note": "赤い はなおの 草履 1足"
+  },
+  "石けん": {
+    "id": "soap",
+    "note": "あわの ついた ピンクの 石けん"
+  },
+  "ティッシュ箱": {
+    "id": "tissueBox",
+    "note": "紙が 出た 黄色い ティッシュ箱"
+  },
+  "段ボール": {
+    "id": "cardboardBox",
+    "note": "ふたを 開いた 段ボール箱"
+  },
+  "金魚": {
+    "id": "goldfish",
+    "note": "赤い 金魚"
+  },
+  "ヘビ": {
+    "id": "snake",
+    "note": "とぐろを まいた 緑の ヘビ"
+  },
+  "ハト": {
+    "id": "pigeon",
+    "note": "首に 緑と 紫の 色が ある ハト"
+  },
+  "フクロウ": {
+    "id": "owl",
+    "note": "頭の 丸い 茶色の フクロウ"
+  },
+  "ニワトリ": {
+    "id": "chicken",
+    "note": "赤い とさかの 白い ニワトリ"
+  },
+  "イルカ": {
+    "id": "dolphin",
+    "note": "口先が 長い 青い イルカ"
+  },
+  "クジラ": {
+    "id": "whale",
+    "note": "しおを ふく クジラ"
+  },
+  "ライオン": {
+    "id": "lion",
+    "note": "たてがみの ある ライオン"
+  },
+  "牛": {
+    "id": "cow",
+    "note": "白と 黒の まだらの 牛"
+  },
+  "馬": {
+    "id": "horse",
+    "note": "茶色の 馬"
+  },
+  "貨車": {
+    "id": "freightCar",
+    "note": "屋根の ない 茶色の 貨車"
+  },
+  "客車": {
+    "id": "passengerCar",
+    "note": "まどが ならんだ 青い 客車"
+  },
+  "パソコン": {
+    "id": "laptop",
+    "note": "開いた ノートパソコン"
+  },
+  "冷蔵庫": {
+    "id": "fridge",
+    "note": "水色の 冷蔵庫"
+  },
+  "カメラ": {
+    "id": "camera",
+    "note": "大きな レンズの カメラ"
+  },
+  "瓶入り牛乳": {
+    "id": "milkBottle",
+    "note": "びんに 入った 白い 牛乳"
+  },
+  "布団": {
+    "id": "futon",
+    "note": "水色の しき布団"
+  },
+  "ほうれん草": {
+    "id": "spinachBunch",
+    "note": "帯で たばねた ほうれん草"
+  },
+  "ハム": {
+    "id": "hamSlice",
+    "note": "丸く うすい ハム 1切れ"
+  },
+  "あめ": {
+    "id": "candy",
+    "note": "両はしを ねじった 包み紙の 赤い あめ"
+  },
+  "キャベツ": {
+    "id": "cabbage",
+    "note": "葉が 重なった 丸い キャベツ"
+  },
+  "ジャム瓶": {
+    "id": "jamJar",
+    "note": "赤い ジャムが 入った びん"
+  },
+  "団子": {
+    "id": "dango",
+    "note": "3色の 団子が ついた くし 1本"
+  },
+  "弁当": {
+    "id": "bento",
+    "note": "ご飯と おかずの 入った 弁当"
+  },
+  "フィルム": {
+    "id": "photoFilmRoll",
+    "note": "茶色い フィルムが 出た 筒"
+  },
+  "新聞紙": {
+    "id": "newspaperBundle",
+    "note": "ひもで しばった 新聞紙 1束"
+  },
+  "箱": {
+    "id": "giftBox",
+    "note": "リボンの ついた ピンクの 箱"
+  },
+  "瓶入り飲料": {
+    "id": "sodaBottle",
+    "note": "オレンジ色の 飲み物が 入った びん"
+  },
+  "カセットテープ": {
+    "id": "cassetteTape",
+    "note": "赤と 白の カセットテープ"
+  },
+  "書類": {
+    "id": "documentSheet",
+    "note": "青い 帯と 横線の ある 紙"
+  },
+  "教科書": {
+    "id": "textbook",
+    "note": "三角と 丸と 四角の 表紙の 教科書"
+  },
+  "雑誌": {
+    "id": "magazine",
+    "note": "ピンクの 花の 表紙の 雑誌"
+  },
+  "小麦粉": {
+    "id": "flourBag",
+    "note": "麦の 絵が ある 小麦粉の 袋"
+  },
+  "袋入り野菜": {
+    "id": "baggedVegetables",
+    "note": "にんじんが 入った とうめいな 袋"
+  },
+  "薪": {
+    "id": "firewoodBundle",
+    "note": "ひもで たばねた まき"
+  },
+  "線香": {
+    "id": "incenseBundle",
+    "note": "帯で たばねた 緑の 線香"
+  },
+  "机": {
+    "id": "studyDesk",
+    "note": "引き出しの ついた 机"
+  },
+  "テーブル": {
+    "id": "roundTable",
+    "note": "丸い 茶色の テーブル"
+  },
+  "スツール": {
+    "id": "stool",
+    "note": "脚が 3本の 丸い 腰かけ"
+  },
+  "ピアノ": {
+    "id": "uprightPiano",
+    "note": "黒い ピアノ"
+  },
+  "車輪": {
+    "id": "wheel",
+    "note": "黒い タイヤの ついた 車輪"
+  },
+  "洋服": {
+    "id": "clothesSet",
+    "note": "黄色い シャツと 青い 半ズボン"
+  },
+  "履物": {
+    "id": "rainBoots",
+    "note": "黄色い 長ぐつ 1足"
+  },
+  "布団のセット": {
+    "id": "beddingSet",
+    "note": "しき布団と かけ布団と まくら"
+  },
+  "食器セット": {
+    "id": "dishSet",
+    "note": "カップと 受け皿"
+  },
+  "食器一式": {
+    "id": "tablewareSet",
+    "note": "皿と 茶わんと おわんと はし"
+  },
+  "小分けの薬": {
+    "id": "medicinePacket",
+    "note": "小さな 袋に 入った 粉薬"
+  },
+  "ざるそば": {
+    "id": "zaruSoba",
+    "note": "のりが のった ざるそば"
+  },
+  "盛りつけた料理": {
+    "id": "platedDish",
+    "note": "ハンバーグと 野菜の のった 皿"
+  },
+  "配膳された食事": {
+    "id": "trayMeal",
+    "note": "ご飯と 汁と 焼き魚の おぜん"
+  },
+  "刺身": {
+    "id": "sashimi",
+    "note": "白い すじの ある 厚切りの まぐろの 刺身 1切れ"
+  },
+  "米粒": {
+    "id": "riceGrain",
+    "note": "白い 米つぶ 1つ"
+  },
+  "砂糖の粒": {
+    "id": "sugarCrystal",
+    "note": "角の ある 砂糖の つぶ"
+  },
+  "種": {
+    "id": "sunflowerSeed",
+    "note": "しまもようの ヒマワリの 種"
+  },
+  "レタス": {
+    "id": "lettuce",
+    "note": "葉先が 波打つ レタス"
+  },
+  "缶詰": {
+    "id": "foodTin",
+    "note": "銀色の 平たい 缶詰"
+  },
+  "缶入り茶": {
+    "id": "cannedTea",
+    "note": "葉の 絵が ある 緑の 缶"
+  },
+  "瓶入り調味料": {
+    "id": "soySauceBottle",
+    "note": "赤い ふたの しょうゆびん"
+  },
+  "焼き鳥": {
+    "id": "yakitori",
+    "note": "くしに さした 焼き鳥"
+  },
+  "串揚げ": {
+    "id": "kushiage",
+    "note": "衣の ついた 串揚げ"
+  },
+  "保存食": {
+    "id": "emergencyMeal",
+    "note": "ご飯の 絵が ある 銀色の 袋"
+  },
+  "麺料理": {
+    "id": "udon",
+    "note": "ねぎを のせた うどん"
+  },
+  "野菜の苗": {
+    "id": "vegetableSeedling",
+    "note": "双葉の 上に 本葉が 3まい ある 苗"
+  },
+  "草花": {
+    "id": "floweringPlant",
+    "note": "1つの 根もとから 咲く 紫の パンジー"
+  },
+  "植木": {
+    "id": "pottedTree",
+    "note": "植木ばちに 入った 木"
+  },
+  "滝": {
+    "id": "waterfall",
+    "note": "岩の 間を 流れ落ちる 滝"
+  },
+  "田んぼ": {
+    "id": "ricePaddy",
+    "note": "水を はって 稲を 植えた 田んぼ"
+  },
+  "テニスコート": {
+    "id": "tennisCourt",
+    "note": "まん中に ネットが ある テニスコート"
+  },
+  "グラウンド": {
+    "id": "schoolGround",
+    "note": "白い 線を 引いた グラウンド"
+  },
+  "トンネル": {
+    "id": "tunnel",
+    "note": "山を 通る トンネル"
+  },
+  "ヘリコプター": {
+    "id": "helicopter",
+    "note": "赤い ヘリコプター"
+  },
+  "ドローン": {
+    "id": "drone",
+    "note": "プロペラが 4つ ある ドローン"
+  },
+  "客船": {
+    "id": "cruiseShip",
+    "note": "まどが ならぶ 白い 客船"
+  },
+  "大型の船": {
+    "id": "tanker",
+    "note": "甲板に 管が ならぶ 大きな 船"
+  },
+  "レストラン": {
+    "id": "restaurant",
+    "note": "赤い ひさしの レストラン"
+  },
+  "ビル": {
+    "id": "officeBuilding",
+    "note": "まどが ならぶ 高い ビル"
+  },
+  "神社": {
+    "id": "shrine",
+    "note": "赤い 鳥居が ある 神社"
+  },
+  "客室": {
+    "id": "guestRoom",
+    "note": "ベッドと 旅行かばんが ある 客室"
+  },
+  "会議室": {
+    "id": "meetingRoom",
+    "note": "長い 机を いすで かこんだ 会議室"
+  },
+  "部屋": {
+    "id": "livingRoom",
+    "note": "黄色い ソファの ある 部屋"
+  },
+  "和室": {
+    "id": "tatamiRoom",
+    "note": "畳と しょうじが ある 和室"
+  },
+  "寝室": {
+    "id": "bedroom",
+    "note": "ベッドの 横に 明かりが ある 寝室"
+  },
+  "人形": {
+    "id": "doll",
+    "note": "ピンクの 服を 着た 布の 人形"
+  },
+  "カエル": {
+    "id": "frog",
+    "note": "前足を ついた 緑の カエル"
+  },
+  "さいころ": {
+    "id": "die",
+    "note": "赤い1の目があるさいころ"
+  },
+  "映画": {
+    "id": "movie",
+    "note": "スクリーンに風景が映る映画館"
+  },
+  "ギター": {
+    "id": "acousticGuitar",
+    "note": "木の色のアコースティックギター"
+  },
+  "電話回線": {
+    "id": "phoneLine",
+    "note": "電話のプラグが両端に付いた回線"
+  },
+  "通話": {
+    "id": "phoneCall",
+    "note": "水色の画面とボタンがあるコードレス受話器"
+  },
+  "花輪": {
+    "id": "floralWreath",
+    "note": "花を輪に並べたお祝いの花輪"
+  },
+  "幕": {
+    "id": "stageBanner",
+    "note": "赤い舞台の幕"
+  },
+  "ちょうちん": {
+    "id": "lantern",
+    "note": "黒い枠と赤い紙のちょうちん"
+  },
+  "カーテン": {
+    "id": "curtainPanel",
+    "note": "片側にまとめた青いカーテン"
+  },
+  "すだれ": {
+    "id": "bambooBlind",
+    "note": "細い竹を連ねたすだれ"
+  },
+  "干物": {
+    "id": "splitDriedFish",
+    "note": "開いて干した魚"
+  },
+  "エレベーター": {
+    "id": "elevator",
+    "note": "扉が開いたエレベーター"
+  },
+  "コンピューター": {
+    "id": "desktopComputer",
+    "note": "本体と画面とキーボードのあるパソコン"
+  },
+  "ベッド": {
+    "id": "singleBed",
+    "note": "枕のある木のベッド"
+  },
+  "花瓶の対": {
+    "id": "pairedVases",
+    "note": "同じ柄の花瓶2つ"
+  },
+  "対の置物": {
+    "id": "pairedOrnaments",
+    "note": "向かい合う2つのウサギの置物"
+  },
+  "左右の像": {
+    "id": "guardianPair",
+    "note": "台座にのる左右のこま犬"
+  },
+  "一対の屏風": {
+    "id": "foldingScreens",
+    "note": "金色の屏風を左右に1つずつ"
+  },
+  "琴": {
+    "id": "koto",
+    "note": "弦と琴柱が並ぶ琴"
+  },
+  "将棋盤": {
+    "id": "shogiBoard",
+    "note": "縦横9ますの将棋盤"
+  },
+  "硯": {
+    "id": "inkstone",
+    "note": "墨をする黒い硯"
+  },
+  "太鼓": {
+    "id": "taiko",
+    "note": "ばちのない和太鼓"
+  },
+  "蚊帳": {
+    "id": "mosquitoNet",
+    "note": "天井からつるす緑色の蚊帳"
+  },
+  "記念碑": {
+    "id": "monument",
+    "note": "台座の上に立つ石の記念碑"
+  },
+  "信号機": {
+    "id": "trafficSignal",
+    "note": "横に3色が並んだ信号機"
+  },
+  "観覧車": {
+    "id": "ferrisWheel",
+    "note": "ゴンドラが並ぶ観覧車"
+  },
+  "原子炉": {
+    "id": "reactor",
+    "note": "原子炉の容器の断面を簡略化した絵"
+  },
+  "アリ": {
+    "id": "ant",
+    "note": "触角が2本で脚が6本のアリ"
+  },
+  "イカ": {
+    "id": "liveSquid",
+    "note": "短い腕8本と長い触腕2本のイカ"
+  },
+  "タコ": {
+    "id": "octopus",
+    "note": "腕が8本あるタコ"
+  },
+  "カニ": {
+    "id": "crab",
+    "note": "はさみを含めて脚10本のカニ"
+  },
+  "エビ": {
+    "id": "shrimp",
+    "note": "長い触角と尾のあるエビ"
+  },
+  "人体模型": {
+    "id": "anatomyModel",
+    "note": "内臓が見える教材用の人体模型"
+  },
+  "恐竜の骨格標本": {
+    "id": "dinosaurSkeleton",
+    "note": "台にのった恐竜の骨格標本"
+  },
+  "鳥の群れ": {
+    "id": "birdFlock",
+    "note": "一緒に飛ぶ鳥の群れ"
+  },
+  "魚の群れ": {
+    "id": "fishSchool",
+    "note": "同じ方向に泳ぐ魚の群れ"
+  },
+  "羊の群れ": {
+    "id": "sheepFlock",
+    "note": "集まった白い羊"
+  },
+  "目薬": {
+    "id": "eyeDrop",
+    "note": "目薬の容器から落ちる1滴"
+  },
+  "液体のしずく": {
+    "id": "liquidDrop",
+    "note": "青い液体のしずく1滴"
+  },
+  "計量した酒": {
+    "id": "sakeMeasure",
+    "note": "一合ますに満たした酒の例"
+  },
+  "米俵": {
+    "id": "riceBale",
+    "note": "なわでしばった米俵"
+  },
+  "着物": {
+    "id": "formalKimono",
+    "note": "帯をしめた花もようの着物"
+  },
+  "よろい": {
+    "id": "armor",
+    "note": "かぶとの付いたよろい"
+  },
+  "ボート": {
+    "id": "motorboat",
+    "note": "船外機が付いた小型ボート"
+  },
+  "手こぎ舟": {
+    "id": "rowboat",
+    "note": "オールが2本ある木の手こぎ舟"
+  },
+  "列車": {
+    "id": "trainFormation",
+    "note": "先頭と後ろがつながった列車"
+  },
+  "小学校": {
+    "id": "primarySchool",
+    "note": "ランドセルを添えた小学校の例"
+  },
+  "中学校": {
+    "id": "juniorHigh",
+    "note": "学生かばんを添えた中学校の例"
+  },
+  "会社": {
+    "id": "company",
+    "note": "仕事かばんを添えた会社の建物"
+  },
+  "掛け物": {
+    "id": "wallHanging",
+    "note": "花の絵をかいた掛け物"
+  },
+  "ネクタイ": {
+    "id": "necktie",
+    "note": "しまもようのネクタイ"
+  },
+  "はさみ": {
+    "id": "scissorsPair",
+    "note": "持ち手が2つあるはさみ"
+  },
+  "橋": {
+    "id": "archedBridge",
+    "note": "川にかかるアーチ橋"
+  },
+  "旗": {
+    "id": "plainFlag",
+    "note": "棒に付いた青い旗"
+  },
+  "ひも": {
+    "id": "cord",
+    "note": "両端が見えるひも"
+  },
+  "ようかん": {
+    "id": "yokan",
+    "note": "切り分ける前のようかん"
+  },
+  "たんす": {
+    "id": "dresser",
+    "note": "引き出しのあるたんす"
+  },
+  "写真": {
+    "id": "photoPrint",
+    "note": "白いふちのある山の写真"
+  },
+  "乾麺": {
+    "id": "dryNoodleBundle",
+    "note": "ひもでたばねた乾麺"
+  },
+  "倉庫": {
+    "id": "warehouse",
+    "note": "シャッターがある倉庫"
+  },
+  "煙": {
+    "id": "chimneySmoke",
+    "note": "煙突からひと筋に上がる煙"
+  },
+  "刀剣": {
+    "id": "straightSword",
+    "note": "金色のつばがある両刃の剣"
+  },
+  "バイオリン": {
+    "id": "violin",
+    "note": "茶色のバイオリン"
+  },
+  "はがき": {
+    "id": "postalCard",
+    "note": "花の切手が付いたはがき"
+  },
+  "笠": {
+    "id": "travelHat",
+    "note": "赤いあごひもの付いた笠"
+  },
+  "短冊": {
+    "id": "wishStrip",
+    "note": "ひもを通したピンクの短冊"
+  },
+  "そろばん": {
+    "id": "soroban",
+    "note": "上に1つ下に4つずつ玉があるそろばん"
+  },
+  "重箱": {
+    "id": "jubako",
+    "note": "金色の花を描いた三段の重箱"
+  },
+  "数珠": {
+    "id": "prayerBeads",
+    "note": "紫の玉と房の付いた数珠"
+  },
+  "包丁": {
+    "id": "kitchenKnife",
+    "note": "木の柄の包丁"
+  },
+  "斧": {
+    "id": "woodAxe",
+    "note": "木の柄の斧"
+  },
+  "まな板": {
+    "id": "cuttingBoard",
+    "note": "持ち手の穴がある木のまな板"
+  },
+  "神輿": {
+    "id": "mikoshi",
+    "note": "屋根に金色の鳥がいる神輿"
+  },
+  "神像": {
+    "id": "shintoStatue",
+    "note": "黒い烏帽子をかぶって座る神像"
+  },
+  "位牌": {
+    "id": "ihai",
+    "note": "金色のふちの黒い位牌"
+  },
+  "騎馬": {
+    "id": "mountedHorse",
+    "note": "かぶとをかぶった人が乗った馬"
+  },
+  "提灯": {
+    "id": "paperLantern",
+    "note": "青い波もようの白い提灯"
+  },
+  "箱に詰めた菓子": {
+    "id": "sweetsGift",
+    "note": "箱に詰めた色とりどりの和菓子"
+  },
+  "菅笠": {
+    "id": "sedgeHat",
+    "note": "緑のひもの付いた菅笠"
+  },
+  "編み笠": {
+    "id": "wovenHat",
+    "note": "三日月の形に折った編み笠"
+  },
+  "茶わん": {
+    "id": "ceramicBowl",
+    "note": "青い花もようの白い茶わん"
+  },
+  "汁椀": {
+    "id": "soupBowl",
+    "note": "豆腐やねぎが入った汁椀"
+  },
+  "食事用の膳": {
+    "id": "mealTray",
+    "note": "ご飯や焼き魚をのせた一人分の膳"
+  },
+  "壺": {
+    "id": "potteryJar",
+    "note": "口の小さい茶色の壺"
+  },
+  "茶釜": {
+    "id": "teaKettle",
+    "note": "ふたの付いた黒い茶釜"
+  },
+  "椀": {
+    "id": "woodenBowl",
+    "note": "赤い塗りの椀"
+  },
+  "一回分の薬": {
+    "id": "singleDose",
+    "note": "小袋に入った一回分の粉薬"
+  },
+  "光の筋": {
+    "id": "sunbeam",
+    "note": "雲から差すひと筋の光"
+  },
+  "川の流れ": {
+    "id": "riverFlow",
+    "note": "草地を曲がって流れる川"
+  },
+  "重ねた布団": {
+    "id": "stackedFutons",
+    "note": "折り畳んで重ねた青い布団"
+  },
+  "重ねた器": {
+    "id": "nestedBowls",
+    "note": "青いもようの器を重ねたもの"
+  },
+  "彫刻像": {
+    "id": "sculptedBust",
+    "note": "胸から上を彫った白い像"
+  },
+  "仏": {
+    "id": "buddhaFigure",
+    "note": "台座に座る金色の仏"
+  },
+  "蔵": {
+    "id": "timberStorehouse",
+    "note": "木の両開きの扉がある蔵"
+  },
+  "土蔵": {
+    "id": "earthenStorehouse",
+    "note": "白い壁に小窓のある土蔵"
+  },
+  "折り本": {
+    "id": "accordionBook",
+    "note": "緑の表紙でじゃばらに開く折り本"
+  },
+  "明太子": {
+    "id": "mentaiko",
+    "note": "赤い明太子のひと組"
+  },
+  "魚卵": {
+    "id": "fishRoePair",
+    "note": "黄色い魚の卵のひと組"
+  },
+  "お寺": {
+    "id": "templeGrounds",
+    "note": "門と塔とお堂のあるお寺"
+  },
+  "仏堂": {
+    "id": "buddhistHall",
+    "note": "中に仏像が見える木造の仏堂"
+  },
+  "御堂": {
+    "id": "octagonalHall",
+    "note": "赤い柱の御堂"
+  },
+  "日本刀": {
+    "id": "katana",
+    "note": "黒い柄と反りのある日本刀"
+  },
+  "腰に差す刀": {
+    "id": "waistSword",
+    "note": "着物の帯に差した刀"
+  },
+  "太刀": {
+    "id": "tachi",
+    "note": "金具が2つ付いたさやに納めた太刀"
+  },
+  "梱包した荷物": {
+    "id": "packedParcel",
+    "note": "青い帯をかけた段ボールの荷物"
+  },
+  "荷物": {
+    "id": "clothParcel",
+    "note": "緑の風呂敷で包んだ荷物"
+  },
+  "掛けて使うもの": {
+    "id": "neckAccessory",
+    "note": "首に掛ける水玉の蝶ネクタイ"
+  },
+  "鉄橋": {
+    "id": "steelBridge",
+    "note": "川にかかる赤い鉄橋"
+  },
+  "陸橋": {
+    "id": "overpass",
+    "note": "道路の上を通る陸橋"
+  },
+  "のぼり": {
+    "id": "nobori",
+    "note": "波もようの青いのぼり"
+  },
+  "幟": {
+    "id": "festivalBanner",
+    "note": "飾りの布が下がる赤い幟"
+  },
+  "真珠の首飾り": {
+    "id": "pearlNecklace",
+    "note": "白い真珠をつないだ首飾り"
+  },
+  "野菜の束": {
+    "id": "vegetableBunch",
+    "note": "葉野菜をひもでまとめた束"
+  },
+  "薪の束": {
+    "id": "firewoodBunch",
+    "note": "ひもでくくった薪の束"
+  },
+  "山の峰": {
+    "id": "mountainPeak",
+    "note": "雪をかぶった山の峰"
+  },
+  "峰々": {
+    "id": "ridgePeaks",
+    "note": "横に連なる3つの峰"
+  },
+  "山岳": {
+    "id": "highMountain",
+    "note": "岩と緑が見える険しい山"
+  }
+};
+window.ART_KEYS=[...new Set([...Object.keys(art),...Object.values(window.CATALOG_ILLUSTRATIONS).map(info=>info.id)])];
 })();

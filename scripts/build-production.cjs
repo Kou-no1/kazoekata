@@ -9,6 +9,7 @@ const vm = require("node:vm");
 const crypto = require("node:crypto");
 const assert = require("node:assert/strict");
 
+const {versioned,stampHtml}=require("./asset-url.cjs");
 const ROOT = path.resolve(__dirname, "..");
 const RELEASE_PREFIX = "3.0.0-rc10-prod1";
 const SHELL = ["index.html", "style.css", "data.js", "illustrations.js", "questions.js", "example-photos.js", "example-diagrams.js", "example-texts.js", "app.js", "pwa.js", "manifest.webmanifest", "favicon.svg", "icons/icon-192.png", "icons/icon-512.png"];
@@ -102,7 +103,7 @@ function readSourceState(root) {
   });
   const illustrationSource = sourceBytes(root, "illustrations.js").toString("utf8");
   const generatedMap = JSON.parse(illustrationSource.match(/const GENERATED_ART=(\{[^\n]*\});/)?.[1] || "null");
-  assert.deepEqual(generatedMap, Object.fromEntries(generated.map(item => [item.assetId, item.generated.webPath])), "Generated art map must match approved ledger");
+  assert.deepEqual(generatedMap, Object.fromEntries(generated.map(item => [item.assetId, versioned(item.generated.webPath, sourceBytes(root,item.generated.webPath))])), "Generated art map must match approved ledger");
   const diagrams = Object.keys(window.EXAMPLE_DIAGRAMS), texts = Object.keys(window.EXAMPLE_TEXTS);
   const byPlan = new Map(plan.map(item => [item.name, item]));
   for (const [names, implementation] of [[diagrams, "example-diagrams.js"], [texts, "example-texts.js"]]) {
@@ -122,9 +123,10 @@ function checkArtifactReferences(files) {
     const url = new URL(reference, "https://production.invalid/kazoekata/");
     assert.equal(url.origin, "https://production.invalid", "Runtime asset must be local: " + reference);
     assert.ok(url.pathname.startsWith("/kazoekata/"), "Runtime asset escapes application: " + reference);
-    assert.ok(!url.search && !url.hash, "Runtime asset cannot depend on a query or fragment: " + reference);
+    assert.ok(!url.hash, "Runtime asset cannot depend on a query or fragment: " + reference);
     const relative = relativePath(url.pathname.slice("/kazoekata/".length));
     assert.ok(files.has(relative), "Missing runtime asset: " + relative);
+    assert.equal(relative+url.search,versioned(relative,files.get(relative)),"Stale content URL: "+relative);
   };
   const html = files.get("index.html").toString("utf8");
   for (const match of html.matchAll(/<(?:script|img|link)\b[^>]*?\b(?:src|href)=["']([^"']+)["'][^>]*>/g)) requireFile(match[1]);
@@ -159,13 +161,16 @@ function createPlan(root = ROOT) {
     files.set(file, bytes);
   }
   for (const file of state.generatedPaths) files.set(file, sourceBytes(root, file));
+  const devUrl=file=>versioned(file,sourceBytes(root,file));
+  const prodUrl=file=>versioned(file,files.get(file));
+  files.set("index.html",Buffer.from(stampHtml(files.get("index.html").toString(),prodUrl)));
   const sourceSw = sourceBytes(root, "sw.js").toString("utf8");
-  assert.deepEqual(literalArray(sourceSw, "SHELL"), SHELL, "Review changed application shell before publishing");
-  assert.deepEqual(literalArray(sourceSw, "GENERATED_SHELL"), state.generatedPaths, "Source generated cache differs from ledger");
-  assert.deepEqual(literalArray(sourceSw, "PHOTO_SHELL"), state.registered.map(item => item.photo.path), "Source photo cache differs from complete ledger");
+  assert.deepEqual(literalArray(sourceSw, "SHELL"), SHELL.map(devUrl), "Review changed application shell before publishing");
+  assert.deepEqual(literalArray(sourceSw, "GENERATED_SHELL"), state.generatedPaths.map(devUrl), "Source generated cache differs from ledger");
+  assert.deepEqual(literalArray(sourceSw, "PHOTO_SHELL"), state.registered.map(item => devUrl(item.photo.path)), "Source photo cache differs from complete ledger");
   const sourceVersion = sourceSw.match(/^const VERSION="([^"]+)";/m)?.[1];
   assert.ok(sourceVersion, "Missing source cache version");
-  const nextSw = sourceSw.replace(/^const PHOTO_SHELL=\[[^\n]*\];/m, "const PHOTO_SHELL=" + JSON.stringify(state.published.map(item => item.photo.path)) + ";");
+  const nextSw = sourceSw.replace(devUrl("example-photos.js"),prodUrl("example-photos.js")).replace(/^const PHOTO_SHELL=\[[^\n]*\];/m, "const PHOTO_SHELL=" + JSON.stringify(state.published.map(item => prodUrl(item.photo.path))) + ";");
   files.set("sw.js", Buffer.from(nextSw));
   const contentHash = crypto.createHash("sha256");
   contentHash.update(RELEASE_PREFIX + "\n");
