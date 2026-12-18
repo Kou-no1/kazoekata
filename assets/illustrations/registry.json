@@ -13848,31 +13848,25 @@
       "exampleName": "親子ペア",
       "generated": {
         "origin": "GPT Images",
-        "masterRef": "counter-detail-masters.zip / originals/extra.png",
+        "masterRef": "counter-groups-masters.zip / a.png",
         "masterWidth": 1254,
         "masterHeight": 1254,
-        "masterSha256": "c0aa2b13646f76ddb2c422213a3b4e7d1dbf1e11024fa293838d24bcf29c3b68",
+        "masterSha256": "2a372688ae9565681599cf0ca1d49d04f90de590b653c69d88cb94ce0bdc50fc",
         "composition": [
-          "mc",
-          "fc"
+          "row 1 left → top",
+          "row 1 right → bottom"
         ],
-        "parts": {
-          "m": "extra.png top right",
-          "f": "extra.png bottom left",
-          "a": "extra.png bottom right",
-          "c": "person.webp"
-        },
         "generatedAt": "2026-12-18",
         "width": 480,
         "height": 480,
         "webpQuality": 94,
-        "sha256": "141b4750f4bca28b45225e0a6323664cf46d6d25147cde71662b51a397067795",
-        "bytes": 26714,
+        "sha256": "b1673b6991e88cb88da88daf37018965c8089c39d12ac46eb7779163efe1c2ed",
+        "bytes": 29732,
         "webPath": "assets/illustrations/parentPairs.webp",
         "reviewedAt": "2026-12-18",
         "contentReview": "passed",
         "rightsReview": "passed",
-        "reviewNotes": "親子ペア 2組。数え方の例カード用。人数・まとまり・文字やロゴの有無を内部で目視。独立した権利審査ではない。"
+        "reviewNotes": "手をつないだ母と息子、父と娘の2組。まとまりと文字・ロゴの有無を内部で目視。独立した権利審査ではない。"
       }
     },
     {
@@ -13885,29 +13879,26 @@
       "exampleName": "班",
       "generated": {
         "origin": "GPT Images",
-        "masterRef": "counter-detail-masters.zip / originals/children.png",
+        "masterRef": "counter-groups-masters.zip / a.png",
         "masterWidth": 1254,
         "masterHeight": 1254,
-        "masterSha256": "c8b1f13f914a84deed4bf15e17327e89e0b317e6983411c5d7e22268f8e9db8a",
+        "masterSha256": "2a372688ae9565681599cf0ca1d49d04f90de590b653c69d88cb94ce0bdc50fc",
         "composition": [
-          "ccc",
-          "ccc"
+          "row 2 left → top",
+          "row 2 right → bottom"
         ],
-        "parts": {
-          "c": "children.png top left group"
-        },
         "compositionSource": "children.png top left twice",
         "generatedAt": "2026-12-18",
         "width": 480,
         "height": 480,
         "webpQuality": 94,
-        "sha256": "0efa4991b4ed52582fd06960bcc00980bbe25b75f94bb14ec96cb9687fa21ca3",
-        "bytes": 49430,
+        "sha256": "2453ec23a6ca7bedded020ea90fdb67dd1b8d96894d291e784ba4e211a13b3b4",
+        "bytes": 54250,
         "webPath": "assets/illustrations/childGroups.webp",
         "reviewedAt": "2026-12-18",
         "contentReview": "passed",
         "rightsReview": "passed",
-        "reviewNotes": "班 2組。数え方の例カード用。人数・まとまり・文字やロゴの有無を内部で目視。独立した権利審査ではない。"
+        "reviewNotes": "緑と黄色の敷物に各3人、計2班。まとまりと文字・ロゴの有無を内部で目視。独立した権利審査ではない。"
       }
     },
     {
@@ -13920,31 +13911,25 @@
       "exampleName": "家庭",
       "generated": {
         "origin": "GPT Images",
-        "masterRef": "counter-detail-masters.zip / originals/extra.png",
+        "masterRef": "counter-groups-masters.zip / a.png",
         "masterWidth": 1254,
         "masterHeight": 1254,
-        "masterSha256": "c0aa2b13646f76ddb2c422213a3b4e7d1dbf1e11024fa293838d24bcf29c3b68",
+        "masterSha256": "2a372688ae9565681599cf0ca1d49d04f90de590b653c69d88cb94ce0bdc50fc",
         "composition": [
-          "mcc",
-          "fm"
+          "row 3 left → top",
+          "row 3 right → bottom"
         ],
-        "parts": {
-          "m": "extra.png top right",
-          "f": "extra.png bottom left",
-          "a": "extra.png bottom right",
-          "c": "person.webp"
-        },
         "generatedAt": "2026-12-18",
         "width": 480,
         "height": 480,
         "webpQuality": 94,
-        "sha256": "47c3064edea853ee0e15391abd2b03aac6aab532d56d649dcb3300d6df07f4c7",
-        "bytes": 33830,
+        "sha256": "5b8d68989ce0f4a6ae0e12ff21fa948b2b9553cfce35e14344d6ab67568865c2",
+        "bytes": 31952,
         "webPath": "assets/illustrations/twoFamilies.webp",
         "reviewedAt": "2026-12-18",
         "contentReview": "passed",
         "rightsReview": "passed",
-        "reviewNotes": "家庭 2世帯。数え方の例カード用。人数・まとまり・文字やロゴの有無を内部で目視。独立した権利審査ではない。"
+        "reviewNotes": "桃色と青の家の枠に2人と3人の家族。まとまりと文字・ロゴの有無を内部で目視。独立した権利審査ではない。"
       }
     },
     {
@@ -13957,31 +13942,25 @@
       "exampleName": "独立して暮らす世帯",
       "generated": {
         "origin": "GPT Images",
-        "masterRef": "counter-detail-masters.zip / originals/extra.png",
+        "masterRef": "counter-groups-masters.zip / b.png",
         "masterWidth": 1254,
         "masterHeight": 1254,
-        "masterSha256": "c0aa2b13646f76ddb2c422213a3b4e7d1dbf1e11024fa293838d24bcf29c3b68",
+        "masterSha256": "d4b09aa36580a86c012b6d0c1f48957b79bb6d866c07f76af8f35742120c1856",
         "composition": [
-          "m",
-          "fc"
+          "row 1 left → top",
+          "row 1 right → bottom"
         ],
-        "parts": {
-          "m": "extra.png top right",
-          "f": "extra.png bottom left",
-          "a": "extra.png bottom right",
-          "c": "person.webp"
-        },
         "generatedAt": "2026-12-18",
         "width": 480,
         "height": 480,
         "webpQuality": 94,
-        "sha256": "60a2848ebc9ecc2756fd8d86f211dd65d5b15d6fbff3755cfddb4bdcedf8d0cd",
-        "bytes": 21056,
+        "sha256": "31111128a53389e0221330bbb67b0843c1ca6bc7fbb5dd7c249201355c535b24",
+        "bytes": 31936,
         "webPath": "assets/illustrations/twoHouseholds.webp",
         "reviewedAt": "2026-12-18",
         "contentReview": "passed",
         "rightsReview": "passed",
-        "reviewNotes": "独立して暮らす世帯 2世帯。数え方の例カード用。人数・まとまり・文字やロゴの有無を内部で目視。独立した権利審査ではない。"
+        "reviewNotes": "1人暮らしと親子の家を各1軒。まとまりと文字・ロゴの有無を内部で目視。独立した権利審査ではない。"
       }
     },
     {
@@ -13994,31 +13973,25 @@
       "exampleName": "劇団",
       "generated": {
         "origin": "GPT Images",
-        "masterRef": "counter-detail-masters.zip / originals/extra.png",
+        "masterRef": "counter-groups-masters.zip / b.png",
         "masterWidth": 1254,
         "masterHeight": 1254,
-        "masterSha256": "c0aa2b13646f76ddb2c422213a3b4e7d1dbf1e11024fa293838d24bcf29c3b68",
+        "masterSha256": "d4b09aa36580a86c012b6d0c1f48957b79bb6d866c07f76af8f35742120c1856",
         "composition": [
-          "ama",
-          "aa"
+          "row 2 left → top",
+          "row 2 right → bottom"
         ],
-        "parts": {
-          "m": "extra.png top right",
-          "f": "extra.png bottom left",
-          "a": "extra.png bottom right",
-          "c": "person.webp"
-        },
         "generatedAt": "2026-12-18",
         "width": 480,
         "height": 480,
         "webpQuality": 94,
-        "sha256": "9995bf2f4b3a1a0b7cce4bec6659cddf7aa8a1ef1e14f0e87087ea92081ef6b4",
-        "bytes": 45328,
+        "sha256": "9b1f5355ba9f7afaadb9d6144201c3b4cc999b4969c93f01dc1b79ef107ac314",
+        "bytes": 59260,
         "webPath": "assets/illustrations/twoTroupes.webp",
         "reviewedAt": "2026-12-18",
         "contentReview": "passed",
         "rightsReview": "passed",
-        "reviewNotes": "劇団 2座。数え方の例カード用。人数・まとまり・文字やロゴの有無を内部で目視。独立した権利審査ではない。"
+        "reviewNotes": "赤と青の舞台衣装を着た各3人の2座。まとまりと文字・ロゴの有無を内部で目視。独立した権利審査ではない。"
       }
     }
   ]

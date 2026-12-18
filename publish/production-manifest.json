@@ -5,9 +5,9 @@ permalink: /production-manifest.json
 {% raw %}{
   "schemaVersion": 1,
   "releaseKind": "reviewed-media-subset",
-  "version": "3.0.0-rc10-prod1-503be42be6c7",
-  "sourceVersion": "dev-5976f9f015d6",
-  "sourceSha": "503be42be6c7b87762b6de0bf7162f0b500df3612d05c53fb5ea43eaf5516080",
+  "version": "3.0.0-rc10-prod1-18c62e1471c0",
+  "sourceVersion": "dev-87b956e931d2",
+  "sourceSha": "18c62e1471c06e06b510b14a34c36309932897e661b740d4852d8aec4dfc7a41",
   "counts": {
     "counters": 148,
     "usages": 591,
@@ -2038,8 +2038,8 @@ permalink: /production-manifest.json
     },
     {
       "path": "assets/illustrations/childGroups.webp",
-      "bytes": 49430,
-      "sha256": "0efa4991b4ed52582fd06960bcc00980bbe25b75f94bb14ec96cb9687fa21ca3"
+      "bytes": 54250,
+      "sha256": "2453ec23a6ca7bedded020ea90fdb67dd1b8d96894d291e784ba4e211a13b3b4"
     },
     {
       "path": "assets/illustrations/chimneySmoke.webp",
@@ -2833,8 +2833,8 @@ permalink: /production-manifest.json
     },
     {
       "path": "assets/illustrations/parentPairs.webp",
-      "bytes": 26714,
-      "sha256": "141b4750f4bca28b45225e0a6323664cf46d6d25147cde71662b51a397067795"
+      "bytes": 29732,
+      "sha256": "b1673b6991e88cb88da88daf37018965c8089c39d12ac46eb7779163efe1c2ed"
     },
     {
       "path": "assets/illustrations/passengerCar.webp",
@@ -3488,13 +3488,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "assets/illustrations/twoFamilies.webp",
-      "bytes": 33830,
-      "sha256": "47c3064edea853ee0e15391abd2b03aac6aab532d56d649dcb3300d6df07f4c7"
+      "bytes": 31952,
+      "sha256": "5b8d68989ce0f4a6ae0e12ff21fa948b2b9553cfce35e14344d6ab67568865c2"
     },
     {
       "path": "assets/illustrations/twoHouseholds.webp",
-      "bytes": 21056,
-      "sha256": "60a2848ebc9ecc2756fd8d86f211dd65d5b15d6fbff3755cfddb4bdcedf8d0cd"
+      "bytes": 31936,
+      "sha256": "31111128a53389e0221330bbb67b0843c1ca6bc7fbb5dd7c249201355c535b24"
     },
     {
       "path": "assets/illustrations/twoTeachers.webp",
@@ -3503,8 +3503,8 @@ permalink: /production-manifest.json
     },
     {
       "path": "assets/illustrations/twoTroupes.webp",
-      "bytes": 45328,
-      "sha256": "9995bf2f4b3a1a0b7cce4bec6659cddf7aa8a1ef1e14f0e87087ea92081ef6b4"
+      "bytes": 59260,
+      "sha256": "9b1f5355ba9f7afaadb9d6144201c3b4cc999b4969c93f01dc1b79ef107ac314"
     },
     {
       "path": "assets/illustrations/twoUdonPortions.webp",
@@ -3674,12 +3674,12 @@ permalink: /production-manifest.json
     {
       "path": "illustrations.js",
       "bytes": 75919,
-      "sha256": "a650686b3dfe3c2be9750f6c15db66d1c16e35219062ab59ab58ccb348694560"
+      "sha256": "bdd911ededdaa5b3609f5d4a28fbb5e7789a6e49b1164dd3252aac274f0fe3ef"
     },
     {
       "path": "index.html",
       "bytes": 3223,
-      "sha256": "5735db70ac5526cc06db3b4f54b0b6a0078a66f6db23ab6bbb16752f06baf8f5"
+      "sha256": "e3d0c1f61eb59f7e59a1150e9fe651d0a6e3278c53bf621fa37addf39ec84a51"
     },
     {
       "path": "manifest.webmanifest",
@@ -3704,7 +3704,7 @@ permalink: /production-manifest.json
     {
       "path": "sw.js",
       "bytes": 35575,
-      "sha256": "4177b730335ce9f151577f03780ac0dc2670bfc0baafb946c33559b590f98cd9"
+      "sha256": "aacb7f327b57c37687be98cbbc300f69b5fed03ae7425702350ffa85ba67a632"
     }
   ],
   "note": "This artifact includes only the existing reviewed-media subset. The full catalog, pending reviews and full-coverage release gate remain unchanged in the source repository."
