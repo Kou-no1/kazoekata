@@ -25,6 +25,8 @@ function sizeWebP(b){
  }
  throw Error("missing WebP image header");
 }
+const {versioned,stampHtml}=require("./asset-url.cjs");
+const {createHash}=require("node:crypto");
 const map={};let pending=0,totalBytes=0;
 for(const a of entries){
  const id=a.assetId;
@@ -47,16 +49,23 @@ for(const a of entries){
   assert.equal(require("node:crypto").createHash("sha256").update(b).digest("hex"),g.sha256,"derivative hash mismatch "+id);
  }
  assert.equal(g.width,width);assert.equal(g.height,height);assert.ok(Math.max(width,height)>=480&&Math.min(width,height)>=240&&b.length<=300000,"derivative size or weight "+id);
- map[id]=g.webPath;totalBytes+=b.length;
+ map[id]=versioned(g.webPath,b);totalBytes+=b.length;
 }
 assert.ok(totalBytes<=18000000,"offline image payload exceeds 18 MB; optimize assets");
 const art=read("illustrations.js"),sw=read("sw.js");
 const artNext=art.replace(/const GENERATED_ART=\{[^\n]*\};/, "const GENERATED_ART="+JSON.stringify(map)+";");
-const swNext=sw.replace(/const GENERATED_SHELL=\[[^\n]*\];/, "const GENERATED_SHELL="+JSON.stringify(Object.values(map))+";");
+const url=file=>versioned(file,file==="illustrations.js"?artNext:fs.readFileSync(path.join(root,file)));
+const html=read("index.html"),htmlNext=stampHtml(html,url);
+const versionList=(_,key,list)=>"const "+key+"="+JSON.stringify(JSON.parse(list).map(p=>url(p.split("?")[0])))+";";
+const swNext=sw.replace(/^const (SHELL|PHOTO_SHELL)=(\[[^\n]*\]);/gm,versionList).replace(/const GENERATED_SHELL=\[[^\n]*\];/, "const GENERATED_SHELL="+JSON.stringify(Object.values(map))+";");
 assert.ok(art.includes("const GENERATED_ART=")&&sw.includes("const GENERATED_SHELL="),"generated map anchors");
-if(artNext!==art||swNext!==sw){
- const args=process.argv.slice(2),i=args.indexOf("--version"),version=args[i+1],current=sw.match(/const VERSION="([^"]+)";/)?.[1];
- if(!args.includes("--write")||i<0||!/^\d+\.\d+\.\d+$/.test(version||"")||version===current)throw Error("Approved assets changed. Run --write --version <new cache version> and commit generated maps.");
- write("illustrations.js",artNext);write("sw.js",swNext.replace(/const VERSION="[^"]+";/,'const VERSION="'+version+'";'));
+if(artNext!==art||swNext!==sw||htmlNext!==html){
+ const args=process.argv.slice(2),i=args.indexOf("--version");
+ const current=sw.match(/const VERSION="([^"]+)";/)?.[1];
+ const fingerprint=createHash("sha256").update(htmlNext).update(swNext.replace(/^const VERSION=.*$/m,"")).digest("hex").slice(0,12);
+ const version=i>=0?args[i+1]:"dev-"+fingerprint;
+ if(!args.includes("--write")||(i>=0&&!/^\d+\.\d+\.\d+$/.test(version||""))||version===current)
+  throw Error("Stale asset references. Run npm run pages:prepare and commit the updated index, maps and workers.");
+ write("index.html",htmlNext);write("illustrations.js",artNext);write("sw.js",swNext.replace(/const VERSION="[^"]+";/,'const VERSION="'+version+'";'));
 }
 console.log(ids.size+" asset IDs validated; "+Object.keys(map).length+" approved generated derivatives, "+pending+" pending, "+totalBytes+" bytes");

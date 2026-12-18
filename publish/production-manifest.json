@@ -5,9 +5,9 @@ permalink: /production-manifest.json
 {% raw %}{
   "schemaVersion": 1,
   "releaseKind": "reviewed-media-subset",
-  "version": "3.0.0-rc10-prod1-d5abe74f5cee",
-  "sourceVersion": "3.0.0-rc.10-quiz-art2",
-  "sourceSha": "d5abe74f5ceeaf59496b2d3a5c807c65a2aa3a443d1fd049fee7a0a521d03bd1",
+  "version": "3.0.0-rc10-prod1-245d42782152",
+  "sourceVersion": "dev-da02d1a020ec",
+  "sourceSha": "245d42782152efc4745ffc3ceda2e225424bd291362e6586bd3fd29237ef3c5d",
   "counts": {
     "counters": 148,
     "usages": 591,
@@ -748,8 +748,8 @@ permalink: /production-manifest.json
   "files": [
     {
       "path": "app.js",
-      "bytes": 221446,
-      "sha256": "85e15d4c8efe4a598ca837f757cf69e85f004a6ef2626502c79d0c57ef668641"
+      "bytes": 224032,
+      "sha256": "7441c2384df65813b8e2d9ce5ab66460cb80e49e8bd6cf7db1a05a8905341fbb"
     },
     {
       "path": "assets/example-photos/object-3042-3081.webp",
@@ -1787,9 +1787,39 @@ permalink: /production-manifest.json
       "sha256": "93d9b8810f407ea27d4aab6566c20ad9c4d31c0d9dc1a302c9ae2fadee333489"
     },
     {
+      "path": "assets/illustrations/accordionBook.webp",
+      "bytes": 12544,
+      "sha256": "1b3711fbc7436c38995f71ec4b147515fcd049e8b0f9406882589bce7821ba3f"
+    },
+    {
+      "path": "assets/illustrations/acousticGuitar.webp",
+      "bytes": 22030,
+      "sha256": "23dfe46e8161b57c4f825afbf24f8dbb403eaeadb307ec88418cc3ce4be5e6f1"
+    },
+    {
+      "path": "assets/illustrations/anatomyModel.webp",
+      "bytes": 24604,
+      "sha256": "cc405e11d45fac07161a57f3280eea21ff901d9cc70f59a743a72b593edba092"
+    },
+    {
+      "path": "assets/illustrations/ant.webp",
+      "bytes": 16890,
+      "sha256": "8402ea570f2aa430b512dda009b197617d3abb951947f5e08cde8daadbd9739c"
+    },
+    {
       "path": "assets/illustrations/apple.webp",
       "bytes": 13756,
       "sha256": "f62051e0593baf72c2ff68684e01468ff3e3e8c4268c62dd187347cff81ecce3"
+    },
+    {
+      "path": "assets/illustrations/archedBridge.webp",
+      "bytes": 25950,
+      "sha256": "0e9c1b3e2cedb99266cae7714215a6c6c44b7abd7de80b5ebd5f3035177565f6"
+    },
+    {
+      "path": "assets/illustrations/armor.webp",
+      "bytes": 40440,
+      "sha256": "1979aec99c2727c6416e348b88eb334c5325aa7102a0a9ac0101a2bf5b24cb22"
     },
     {
       "path": "assets/illustrations/badge.webp",
@@ -1802,9 +1832,19 @@ permalink: /production-manifest.json
       "sha256": "bf7708eca45f262f2660f14f8c8f482433fd6219204ffe94a6c2c1cdfdfaa4a9"
     },
     {
+      "path": "assets/illustrations/baggedVegetables.webp",
+      "bytes": 30766,
+      "sha256": "b37943017f4fb698ffcfef121748b028717f9fc0e112fb450006deacd58f3d01"
+    },
+    {
       "path": "assets/illustrations/ball.webp",
       "bytes": 20402,
       "sha256": "5f589cd2a57af69728cdd9aed6348b556b3ada52356c53cba4235aed01252256"
+    },
+    {
+      "path": "assets/illustrations/bambooBlind.webp",
+      "bytes": 28350,
+      "sha256": "4f2f78e563c0f954ca6db2c93738a9f5cc34c06397fb342146c8a08a062cd0d2"
     },
     {
       "path": "assets/illustrations/banana.webp",
@@ -1822,6 +1862,16 @@ permalink: /production-manifest.json
       "sha256": "50516e915bb3f27a4e704d98ec8f1aca01ec043051908b9de863a049f869989e"
     },
     {
+      "path": "assets/illustrations/beddingSet.webp",
+      "bytes": 23154,
+      "sha256": "49d5df2c97a00cec73e59186aa05dd1345b900eab4eeca024c93130a6a99e3cf"
+    },
+    {
+      "path": "assets/illustrations/bedroom.webp",
+      "bytes": 28892,
+      "sha256": "30121b7420b6a4c935b7da18cd0916150f4c116deecead816bc5298b726fad90"
+    },
+    {
       "path": "assets/illustrations/beetle.webp",
       "bytes": 22754,
       "sha256": "12f70c8ecfb2ab02949b628739a1ea93e2e876981997a3872793cd76ef925673"
@@ -1832,6 +1882,11 @@ permalink: /production-manifest.json
       "sha256": "be6be028428904d0d7d6f2d6b490bf5c89118bf072543464f19a5df4fb20d857"
     },
     {
+      "path": "assets/illustrations/bento.webp",
+      "bytes": 26048,
+      "sha256": "b6bdfbc988d55e5908f3d91216cc368dd252959a9cfee631c943665dff4c81ac"
+    },
+    {
       "path": "assets/illustrations/bicycle.webp",
       "bytes": 25060,
       "sha256": "990068b2c775c2045f53ab990f754e8619d6a16a14f62a943ca732c95e66d141"
@@ -1840,6 +1895,11 @@ permalink: /production-manifest.json
       "path": "assets/illustrations/bird.webp",
       "bytes": 19648,
       "sha256": "ed0e068d3ccfc0519a6407ebf95b2029815fd679bd1afd209d45c8308b4f32d4"
+    },
+    {
+      "path": "assets/illustrations/birdFlock.webp",
+      "bytes": 19368,
+      "sha256": "d7f6ada880c37cd49cc07a19c9c6f9de587e2762976a2bdd866fc08cca9420c9"
     },
     {
       "path": "assets/illustrations/birthdayCake.webp",
@@ -1887,9 +1947,24 @@ permalink: /production-manifest.json
       "sha256": "4e1b444a2996e23f33b1463ba3e998b0c2f3c74c0f93c838dcea61ad4eaccb08"
     },
     {
+      "path": "assets/illustrations/buddhaFigure.webp",
+      "bytes": 39118,
+      "sha256": "2d5da2387e96bd4495dc93e6247ad94dc845e33d0668625cb3fb0532b87c9191"
+    },
+    {
+      "path": "assets/illustrations/buddhistHall.webp",
+      "bytes": 37242,
+      "sha256": "c94d69238fee71c4d3613353fd13a1bafae0256ed71c40f235c019003755c134"
+    },
+    {
       "path": "assets/illustrations/building.webp",
       "bytes": 17940,
       "sha256": "4ea9d6d04431b0a53f4973ef83ac34fab1d88590630914cb3ce9c8c07592727d"
+    },
+    {
+      "path": "assets/illustrations/cabbage.webp",
+      "bytes": 26118,
+      "sha256": "9dc0fcffb0aa394f41e3e688a69c776844bc6a4af6223871c03f6fe8dfd07dac"
     },
     {
       "path": "assets/illustrations/cakeSlice.webp",
@@ -1907,9 +1982,24 @@ permalink: /production-manifest.json
       "sha256": "390705f603dcef8cdf9bc96936473c5986d1be27c5dde82a4dfa5461334ed317"
     },
     {
+      "path": "assets/illustrations/camera.webp",
+      "bytes": 18412,
+      "sha256": "bb0bea38e5002cc9d205d9f1a50e6a742aff5dba7bfab88d6e3a2ceb99f00a90"
+    },
+    {
       "path": "assets/illustrations/can.webp",
       "bytes": 12522,
       "sha256": "b6a3a99f7066ad4ed864aeea15e632b21e1acac2008b7265522652f1f2e24098"
+    },
+    {
+      "path": "assets/illustrations/candy.webp",
+      "bytes": 24738,
+      "sha256": "189e6caa0c6792d7ec8df5a7967ddba988842c847d183c231490b924929dbf17"
+    },
+    {
+      "path": "assets/illustrations/cannedTea.webp",
+      "bytes": 15596,
+      "sha256": "6481714b7e1b483fee56f40b1d8a48ba6510569336705d6740d1f5a927e796c1"
     },
     {
       "path": "assets/illustrations/car.webp",
@@ -1917,14 +2007,39 @@ permalink: /production-manifest.json
       "sha256": "dec9994303863a7544082603b82129b84477bf75d465b0e2153bc64683558f72"
     },
     {
+      "path": "assets/illustrations/cardboardBox.webp",
+      "bytes": 16974,
+      "sha256": "6f5ae2d8b5f832843a3a260206178bf1ad3120e3a44c382fdbd764419108d4a2"
+    },
+    {
+      "path": "assets/illustrations/cassetteTape.webp",
+      "bytes": 10634,
+      "sha256": "d8fa17d823453f56e9054d5ffe6b915b5a07d81a715b61416fa380c0c2003eb7"
+    },
+    {
       "path": "assets/illustrations/cat.webp",
       "bytes": 19844,
       "sha256": "7f692c23e940b8f75fb57fbdc23e000ad7e35c11a4b6b25e094297c275bcd0ea"
     },
     {
+      "path": "assets/illustrations/ceramicBowl.webp",
+      "bytes": 21398,
+      "sha256": "782ff42f6fe36692be2edf4818a06e36129fb1121c44e910f24463b0859219a6"
+    },
+    {
       "path": "assets/illustrations/chair.webp",
       "bytes": 19596,
       "sha256": "cec676219fc0e269ca7aef25cd74377f226f624b4f5a86a4f67dd5773f12be13"
+    },
+    {
+      "path": "assets/illustrations/chicken.webp",
+      "bytes": 19120,
+      "sha256": "7160ef5c921ca4b16f6443bfb5dbb3d56c448cf381e81a5e8cb2a5de1b9a8fb1"
+    },
+    {
+      "path": "assets/illustrations/chimneySmoke.webp",
+      "bytes": 14532,
+      "sha256": "f404cd0c4c9646759bed79ffbd07eb3a14b2ab0947bcd76f0d1b0d0cf4361186"
     },
     {
       "path": "assets/illustrations/chopstick.webp",
@@ -1947,9 +2062,54 @@ permalink: /production-manifest.json
       "sha256": "2cb51ca674f670b5b7739e4b39d39ecbd6009b8dcff97c2d58af58c6978696e7"
     },
     {
+      "path": "assets/illustrations/clothParcel.webp",
+      "bytes": 28036,
+      "sha256": "74b82f5325cd31e14a6305796e8bd96d93ffad4a63f35a562cc986cbfde3fa09"
+    },
+    {
+      "path": "assets/illustrations/clothesSet.webp",
+      "bytes": 22268,
+      "sha256": "137527a7e23fcbc66bb915a52e8f1114a7bf34c3a76ff0b1c29ca615148d75d9"
+    },
+    {
+      "path": "assets/illustrations/coat.webp",
+      "bytes": 19878,
+      "sha256": "0505a833f220e4c47716d21846c5bc439e75464acde6e62d48aaae045fbb3402"
+    },
+    {
       "path": "assets/illustrations/coin.webp",
       "bytes": 20700,
       "sha256": "6789867a2537086c7904affb055aa3400c6144591797ca7f74499aa3bc77aa90"
+    },
+    {
+      "path": "assets/illustrations/company.webp",
+      "bytes": 18406,
+      "sha256": "a659424f0d64e1ae0ce29dcd53fee8254b63b7d1f2d61447ce0ca49e0b227c52"
+    },
+    {
+      "path": "assets/illustrations/cord.webp",
+      "bytes": 24576,
+      "sha256": "c26577b64f8b0c0dc128beb30af219526d9ab4cf485b062bf531a7d8e236df93"
+    },
+    {
+      "path": "assets/illustrations/cow.webp",
+      "bytes": 17598,
+      "sha256": "1978b9e38b67d3ff32787f1c8157a7c001756506e4bdc629d82ffcef6c677a8f"
+    },
+    {
+      "path": "assets/illustrations/crab.webp",
+      "bytes": 32030,
+      "sha256": "23762ca5cc84bf7d8ab904dcabb5bba907dd9d3c98f9be517adc3cb3827dd4ab"
+    },
+    {
+      "path": "assets/illustrations/cruiseShip.webp",
+      "bytes": 18768,
+      "sha256": "d8a1cda7c52f135ae30a6c8d74f1bafdf2fa01a68107d82f60e9c24ad716f6ea"
+    },
+    {
+      "path": "assets/illustrations/cucumber.webp",
+      "bytes": 15532,
+      "sha256": "0d0439d4041de9f83068c78a2dd99137cfaf83b95718f002ebd1476be739db94"
     },
     {
       "path": "assets/illustrations/cup.webp",
@@ -1962,9 +2122,49 @@ permalink: /production-manifest.json
       "sha256": "9617c9847586ed940a643bff87ef455a5133f705d7b13e89248d72eb859c17a1"
     },
     {
+      "path": "assets/illustrations/curtainPanel.webp",
+      "bytes": 20324,
+      "sha256": "7750d32ab40281b4e44f6547cdbc76e0335f2c5320ace61e932d37fa47bbe844"
+    },
+    {
+      "path": "assets/illustrations/cuttingBoard.webp",
+      "bytes": 14276,
+      "sha256": "16a652a4ba8b56b32cb3a93ec207d3940acedd4f4d2497accf64f1ac36d44e66"
+    },
+    {
+      "path": "assets/illustrations/dango.webp",
+      "bytes": 13262,
+      "sha256": "6bddba4cc4a918d28e9caa77c086976c1a2608d18bd373b7ad724f20d33664d9"
+    },
+    {
+      "path": "assets/illustrations/desktopComputer.webp",
+      "bytes": 13288,
+      "sha256": "adb55cca7c29346187fe36ee75cff8c24daf5e9134588561d59d9feff78705f5"
+    },
+    {
+      "path": "assets/illustrations/die.webp",
+      "bytes": 14790,
+      "sha256": "07084266f433b710ff7637b354ad4904354dbf16cc5baa08ec6b1f0abaab2ecb"
+    },
+    {
+      "path": "assets/illustrations/dinosaurSkeleton.webp",
+      "bytes": 34436,
+      "sha256": "a0502da354ba701c83161ca6b350bb7a6d8f2b5874843f8938fe2fc8b9b30ce8"
+    },
+    {
+      "path": "assets/illustrations/dishSet.webp",
+      "bytes": 22872,
+      "sha256": "857231e7cc9ed9dc45d82a30d7f78f020cebb332366a1ce78e4b3585410523ec"
+    },
+    {
       "path": "assets/illustrations/dishes.webp",
       "bytes": 40296,
       "sha256": "4cddfc6ab4a0559020c794f9bafd928ea4905eeeb73c10b0960f5ae9d07bff3f"
+    },
+    {
+      "path": "assets/illustrations/documentSheet.webp",
+      "bytes": 7714,
+      "sha256": "c4b3761480470c9198fec9b733f1dfba730026a3383f14ac4b4494dc38d2278a"
     },
     {
       "path": "assets/illustrations/dog.webp",
@@ -1972,9 +2172,34 @@ permalink: /production-manifest.json
       "sha256": "9220a83e849a7f0924c213b45e24319d6ddbe01cc4e1ecd765de55247326fd50"
     },
     {
+      "path": "assets/illustrations/doll.webp",
+      "bytes": 36110,
+      "sha256": "111e28549c8b5f4405947aec5d3fb3830f743a0bd22818d008bb7838a8c1e2e6"
+    },
+    {
+      "path": "assets/illustrations/dolphin.webp",
+      "bytes": 14456,
+      "sha256": "0425e6c58350d63bf63e5e1377f034ea9e6e8530aeb82397e7c72b73feeb6ccd"
+    },
+    {
+      "path": "assets/illustrations/dress.webp",
+      "bytes": 23642,
+      "sha256": "3ae7513329443a67584d9690451e42dc933c51772292f6db68c89a3e45165e64"
+    },
+    {
+      "path": "assets/illustrations/dresser.webp",
+      "bytes": 14910,
+      "sha256": "ebd297c89bb6ea3134917feefc31f38d5753223f1cf59a97012dc29b728dd52f"
+    },
+    {
       "path": "assets/illustrations/driedFish.webp",
       "bytes": 33792,
       "sha256": "2d127d52c7a7de6d06b8bae4459509a9e3f6f176eac8707d44e5221b08de5d1a"
+    },
+    {
+      "path": "assets/illustrations/drone.webp",
+      "bytes": 25742,
+      "sha256": "6e6a50b88b61232bcaeee4b7523314cd9b66197903b5dba98bb2663c7c20ce11"
     },
     {
       "path": "assets/illustrations/drop.webp",
@@ -1982,9 +2207,34 @@ permalink: /production-manifest.json
       "sha256": "72b42d4251a87bf9a57bf6aef5ecda1148de010783dbd4be4488dfde3b3b79a5"
     },
     {
+      "path": "assets/illustrations/dryNoodleBundle.webp",
+      "bytes": 25282,
+      "sha256": "14015559099a7e748a6a43b96ec1b857bf81be717ee0326eb4abae8736f0f0f6"
+    },
+    {
+      "path": "assets/illustrations/earthenStorehouse.webp",
+      "bytes": 23856,
+      "sha256": "e53d5f799ddb9d638fd4e439fff6574f7baf7402bac54c98156be0f8f5878648"
+    },
+    {
+      "path": "assets/illustrations/egg.webp",
+      "bytes": 11464,
+      "sha256": "86e8422064ce809dd0e88a2fcb64db5b5c78e29f2d17d61f363b85a637324f4b"
+    },
+    {
       "path": "assets/illustrations/elephant.webp",
       "bytes": 21158,
       "sha256": "38f9587983d596cc8b37c39a70f4cbe821bf086138fd17ec29aaffc888e0f9cd"
+    },
+    {
+      "path": "assets/illustrations/elevator.webp",
+      "bytes": 14254,
+      "sha256": "4e31b8a127b58efa0834cc935a8fa5c7650ba8fe4ebda42d0fed845b954c75b5"
+    },
+    {
+      "path": "assets/illustrations/emergencyMeal.webp",
+      "bytes": 21048,
+      "sha256": "7dc9eb2da415dd3f8bb3330107a2da9e0a1ea73b418363aa76f3a52c7ced9c7f"
     },
     {
       "path": "assets/illustrations/emptyPlate.webp",
@@ -1992,9 +2242,19 @@ permalink: /production-manifest.json
       "sha256": "21790c039d5bd2cf578052fa5c660ce0315bd31692bdca63f70858107113351c"
     },
     {
+      "path": "assets/illustrations/eraser.webp",
+      "bytes": 13788,
+      "sha256": "e86802899837988dd9cb2dfab6b01b714049debd44c6aa474dcc191586f33926"
+    },
+    {
       "path": "assets/illustrations/experiment.webp",
       "bytes": 16788,
       "sha256": "3031e449d753ab930258cb78e46076a2cba5f1b6f59284e46a271e2bebafc1ef"
+    },
+    {
+      "path": "assets/illustrations/eyeDrop.webp",
+      "bytes": 17332,
+      "sha256": "bdb77ce679c6f9dac98ae31990d5acd3391dac3967e5cb60d1f682bef452ab52"
     },
     {
       "path": "assets/illustrations/family.webp",
@@ -2002,9 +2262,29 @@ permalink: /production-manifest.json
       "sha256": "256b2dfd37478b6aad924e95967cac1b164e850a87aceff4a20e291722bb95a1"
     },
     {
+      "path": "assets/illustrations/ferrisWheel.webp",
+      "bytes": 36012,
+      "sha256": "ae88c9c38f939637c4fd85d6aa0cd04d674bc6a14424dcd1f855690e77660d59"
+    },
+    {
+      "path": "assets/illustrations/festivalBanner.webp",
+      "bytes": 19632,
+      "sha256": "bd29e8b1480b1c2d23c7774ef584bfd3735cdbd41fbd70adcce96d01472ba595"
+    },
+    {
       "path": "assets/illustrations/film.webp",
       "bytes": 18638,
       "sha256": "27d540d1134fadbbcbfc3725f0f9a12e0c670aa861e5d90d5a8a0997c4a7f154"
+    },
+    {
+      "path": "assets/illustrations/firewoodBunch.webp",
+      "bytes": 38472,
+      "sha256": "f14e69e843ff1a90c5c987f2fdd1489b02b99f3f9a09a48c248cf01b02c3a502"
+    },
+    {
+      "path": "assets/illustrations/firewoodBundle.webp",
+      "bytes": 28368,
+      "sha256": "5a55e1b3b963adfb2ea3e43a95d68829aea0b914e21f9b17e0ce63531db58e7c"
     },
     {
       "path": "assets/illustrations/fireworks.webp",
@@ -2027,6 +2307,16 @@ permalink: /production-manifest.json
       "sha256": "2826409e9a4fd19d451eeb1f49eb024468d0c8af53d6cac9e95cf2926f4b5bff"
     },
     {
+      "path": "assets/illustrations/fishRoePair.webp",
+      "bytes": 37006,
+      "sha256": "1b026b056079261bf28813460e1653715a92c38a9d32d1a9c1f1becf6dd5e9b8"
+    },
+    {
+      "path": "assets/illustrations/fishSchool.webp",
+      "bytes": 28700,
+      "sha256": "6727ec352fffc420bff8fda6b27ae62ac4488b1aed07e9bb82ef4e7e64a1b2a7"
+    },
+    {
       "path": "assets/illustrations/fishSlice.webp",
       "bytes": 16532,
       "sha256": "389d6e25b8835d193972a3430bd70c15d619270600250067a0ac360a6587f256"
@@ -2037,9 +2327,64 @@ permalink: /production-manifest.json
       "sha256": "46d247873cf3e8a6b6b06833c1d5124766514f6265daff1162fb45ccbae70f12"
     },
     {
+      "path": "assets/illustrations/floralWreath.webp",
+      "bytes": 34860,
+      "sha256": "12996344692f5eb19f0ec7b7ac18581c65c17386c1d543b455aa4a8e8130ece2"
+    },
+    {
+      "path": "assets/illustrations/flourBag.webp",
+      "bytes": 26228,
+      "sha256": "5849593675cf2cf5c342240d6e404fbc6e799207460cc270d45b0669ddd92715"
+    },
+    {
       "path": "assets/illustrations/flower.webp",
       "bytes": 14218,
       "sha256": "15aaf6879239aae4dbaba796dd55bbad25dc93896d76ebe5017cbe7416e1d4e1"
+    },
+    {
+      "path": "assets/illustrations/floweringPlant.webp",
+      "bytes": 34078,
+      "sha256": "e60777bd8131134e6380c5d157a7ef1a86aea82b959b966b2f175978195a84b2"
+    },
+    {
+      "path": "assets/illustrations/foldingScreens.webp",
+      "bytes": 12656,
+      "sha256": "58347707f21850415a7e1605b60f7e2cf8e2a77356f777f18fdf546cb2b6261d"
+    },
+    {
+      "path": "assets/illustrations/foodTin.webp",
+      "bytes": 20294,
+      "sha256": "63bf780024ee996fbc22fcf7b8bb570d75df6d39b4ffa5e77793bf0a4a4ea46d"
+    },
+    {
+      "path": "assets/illustrations/formalKimono.webp",
+      "bytes": 39468,
+      "sha256": "ead961c7a410d03231aeb8b25a772e8a0573f460313a6f680ac5787fec831777"
+    },
+    {
+      "path": "assets/illustrations/freightCar.webp",
+      "bytes": 11292,
+      "sha256": "b0e34eced93cb163eec3e30f7e0ce87ac7f5d2f57fc08548878a9ae0bf9f9351"
+    },
+    {
+      "path": "assets/illustrations/fridge.webp",
+      "bytes": 9596,
+      "sha256": "e35cae555db5537b605d070cb67644f1824ac19fb8d6e3ef60a82a660a639353"
+    },
+    {
+      "path": "assets/illustrations/frog.webp",
+      "bytes": 30228,
+      "sha256": "4d560de5a62f2c392fc949dbf49b7d9fe8dcb1cdf94bb8139fe5c6af7db07dfa"
+    },
+    {
+      "path": "assets/illustrations/futon.webp",
+      "bytes": 22598,
+      "sha256": "4ef72a7223fd759e4219798a6c7cfcaccde9a516819d3592f20b9d545864e62c"
+    },
+    {
+      "path": "assets/illustrations/giftBox.webp",
+      "bytes": 24092,
+      "sha256": "28d9a1434990ee53101c871de469a0ddfe4709693c38abe63b85c61d1b7b75ab"
     },
     {
       "path": "assets/illustrations/giraffe.webp",
@@ -2057,6 +2402,11 @@ permalink: /production-manifest.json
       "sha256": "e23b42dc42aa9f4693663bf9247699a79e5685e24319acf9f97e1d81c94b3c1a"
     },
     {
+      "path": "assets/illustrations/goldfish.webp",
+      "bytes": 24398,
+      "sha256": "ef2fa39994f722de296d6a3577cb772cca986f9fe60fe03d259494503e67c93f"
+    },
+    {
       "path": "assets/illustrations/grapeSingle.webp",
       "bytes": 9836,
       "sha256": "3056c17b936c588bdfd32c6420ebbf498e37dbdd2e34695c0349acf4be38b343"
@@ -2067,9 +2417,34 @@ permalink: /production-manifest.json
       "sha256": "1923a9908be40976a0121736caa4351f9c2ab14d7101b567fe5febc98f50ae6b"
     },
     {
+      "path": "assets/illustrations/greenTea.webp",
+      "bytes": 21664,
+      "sha256": "49a85cb3c3e064fd915e54d455e227e8e07af9624c34b98fd5a092e90d30c196"
+    },
+    {
+      "path": "assets/illustrations/guardianPair.webp",
+      "bytes": 29464,
+      "sha256": "5e8019f1fc249b84b3694a5592430b3703cbc84e553dbca2afc77ab3f7814d5e"
+    },
+    {
+      "path": "assets/illustrations/guestRoom.webp",
+      "bytes": 32648,
+      "sha256": "865a3d0d7e485e094081256cab18713f72787e806b19db4bc0048e941958d24e"
+    },
+    {
       "path": "assets/illustrations/haiku.webp",
       "bytes": 17638,
       "sha256": "d7b68a94d267b2b4e85ee8292248c5c9be7846200e3aa38957258d1ead63fc16"
+    },
+    {
+      "path": "assets/illustrations/hamSlice.webp",
+      "bytes": 16854,
+      "sha256": "8a4c2ca5b810f19356b3245cc443af093f266df20867a30f5f3b355f88e2b4af"
+    },
+    {
+      "path": "assets/illustrations/handkerchief.webp",
+      "bytes": 14086,
+      "sha256": "fe38db74282f73f58602356de3fefcbe716ebb605329f1ea4a56944d86e1a96d"
     },
     {
       "path": "assets/illustrations/hangingScroll.webp",
@@ -2077,9 +2452,24 @@ permalink: /production-manifest.json
       "sha256": "99e3688b1cd7a9ce40423a8ec11dcc687a6f7e8fd5927506e54143e0e1b37d9b"
     },
     {
+      "path": "assets/illustrations/helicopter.webp",
+      "bytes": 23932,
+      "sha256": "e5b0a227e6aa9f51128a53e51820c205cfe0b1a2a77e3e8c4b6f75d6be7eadc9"
+    },
+    {
+      "path": "assets/illustrations/highMountain.webp",
+      "bytes": 32818,
+      "sha256": "850bccabc92a3b0e64300c5f7963e912de5ee94bf81672f6efd9cdf0642a8e0a"
+    },
+    {
       "path": "assets/illustrations/homeDoor.webp",
       "bytes": 14072,
       "sha256": "e2ee8714ac4149a02739a50cb91c3eb71012ac761ce5df12cf5aca465a594531"
+    },
+    {
+      "path": "assets/illustrations/horse.webp",
+      "bytes": 18560,
+      "sha256": "c5cca2be41784e2123f9493cc40fdd7026bb1afd2a4a2d8e9f4aad98eeb8dc25"
     },
     {
       "path": "assets/illustrations/hospitalBed.webp",
@@ -2092,14 +2482,124 @@ permalink: /production-manifest.json
       "sha256": "2cca91df4f6ea89ed0b937998128e9adf47a22ca1c4b993a17ae0e4b03ab3283"
     },
     {
+      "path": "assets/illustrations/ihai.webp",
+      "bytes": 17954,
+      "sha256": "310045bb8d2f552adf805d43a9bb2c2a240abf6418968a4862aab41614b35f38"
+    },
+    {
+      "path": "assets/illustrations/incenseBundle.webp",
+      "bytes": 24044,
+      "sha256": "569588f4012fe8de2bfaa08b85e3b3c3dadd0e20d733e71bdb8eca4216e435b5"
+    },
+    {
+      "path": "assets/illustrations/inkstone.webp",
+      "bytes": 12852,
+      "sha256": "eb1257acf3ccbf669d551fecc06d27dc7c9abceccf816d842ef0f95300516c62"
+    },
+    {
+      "path": "assets/illustrations/jacket.webp",
+      "bytes": 18666,
+      "sha256": "8be539fe0b31517dfdf5518befde3303cf24c5e8e1a53081d9d1f54e0cb0efbf"
+    },
+    {
+      "path": "assets/illustrations/jamJar.webp",
+      "bytes": 22538,
+      "sha256": "5a136437985f41e44a6424a39c9f0a62bef3d75744863540d9e57a512f13e5de"
+    },
+    {
+      "path": "assets/illustrations/jubako.webp",
+      "bytes": 31392,
+      "sha256": "50123a82b2999c3f10a1eb66b8b62b5e28fa1a5514f3601463544b3aa6123831"
+    },
+    {
+      "path": "assets/illustrations/juiceGlass.webp",
+      "bytes": 18626,
+      "sha256": "7940ddf708b1882f3521b5db44adc85636a964adc42e4b5dff80703d287f31b2"
+    },
+    {
+      "path": "assets/illustrations/juniorHigh.webp",
+      "bytes": 21114,
+      "sha256": "1013908d4bfd7c50c396fa2537f5b565ae84ef5bc1a0fe6b03bf044f5b23bd57"
+    },
+    {
       "path": "assets/illustrations/kanji.webp",
       "bytes": 7638,
       "sha256": "099310deda3832dfa68da4476290efded72c841e461f6ea5dff9e963419f009d"
     },
     {
+      "path": "assets/illustrations/katana.webp",
+      "bytes": 14404,
+      "sha256": "ee392dfcaff1016eaf4d3ddcfbb129d3d5d2eaf7bbc3c44250f315997c01f4b6"
+    },
+    {
+      "path": "assets/illustrations/kitchenKnife.webp",
+      "bytes": 13568,
+      "sha256": "842355bf2cd241fe5e90c15bc6ca90f6e877a1be83335a631cf54f43d9dc9489"
+    },
+    {
+      "path": "assets/illustrations/koto.webp",
+      "bytes": 24084,
+      "sha256": "398df57f81e381873ed2fba90b38cfd6defe908c40f46ab245a335a8158a414b"
+    },
+    {
+      "path": "assets/illustrations/kushiage.webp",
+      "bytes": 18528,
+      "sha256": "d2ef39abb97af1e0c513f73d431edb012d2d2710253ae6406fd0094cf758c488"
+    },
+    {
+      "path": "assets/illustrations/lantern.webp",
+      "bytes": 14994,
+      "sha256": "0fcab05b71eeb2e5c46bb02a8a8e106a3c5b33e4935039e4f0074e7cdb26b26a"
+    },
+    {
+      "path": "assets/illustrations/laptop.webp",
+      "bytes": 12482,
+      "sha256": "194a91276fa1b8792cdaab2735c6b71dcc2d3ff56805c5bbcb07d2203670481f"
+    },
+    {
+      "path": "assets/illustrations/leaf.webp",
+      "bytes": 17252,
+      "sha256": "0dd6735eba4c5dbb02cbdee7bf98ea105cccfbd4dd938b5dd4cde0552d69974b"
+    },
+    {
       "path": "assets/illustrations/letter.webp",
       "bytes": 17496,
       "sha256": "02d184b054b96ef36994ff7d307e197daa34ed04ac9649dd95abf5f07b3cd7c9"
+    },
+    {
+      "path": "assets/illustrations/lettuce.webp",
+      "bytes": 25280,
+      "sha256": "2ab9123b98416c87604c929a0d9b5eecc5de471d993b1717d03944b5f141e8d2"
+    },
+    {
+      "path": "assets/illustrations/lion.webp",
+      "bytes": 23150,
+      "sha256": "e2f506bf5e0cc267fdeeb0658d2fced7de895cc7ee4598d0fb5999eca6ad6ef7"
+    },
+    {
+      "path": "assets/illustrations/liquidDrop.webp",
+      "bytes": 13888,
+      "sha256": "fbca44a70704e437b75b052c6ac6bab0ed32f9d89a862a5df20f2cbbdb11b97f"
+    },
+    {
+      "path": "assets/illustrations/liveSquid.webp",
+      "bytes": 27238,
+      "sha256": "e4845f00c474a01bae6ef5dbd4b1b4ee6ec52e0a2942d8b5243f7172e8c89631"
+    },
+    {
+      "path": "assets/illustrations/livingRoom.webp",
+      "bytes": 37162,
+      "sha256": "13dd5d1035fcde2b1fd05a8c213ba10746ae6162592f2dedc7ee1ba9d7c90d50"
+    },
+    {
+      "path": "assets/illustrations/magazine.webp",
+      "bytes": 27222,
+      "sha256": "c6de3caca35d8d0f603626a4846e376b7ede2724c4e957713c4aa18db85522e7"
+    },
+    {
+      "path": "assets/illustrations/mandarin.webp",
+      "bytes": 18066,
+      "sha256": "ac50f03f622e52f10996271f2c10f99cb03c487713fca1d9cd0348489deac015"
     },
     {
       "path": "assets/illustrations/mangaVolumes.webp",
@@ -2117,6 +2617,11 @@ permalink: /production-manifest.json
       "sha256": "e75708524f7390f2f9aff1a532cea84a8b01c4fc970e79461f815040046b41a8"
     },
     {
+      "path": "assets/illustrations/mealTray.webp",
+      "bytes": 36146,
+      "sha256": "29762f56cb4ed9042dc2893f6bed8047c81521e44100040fc8def1f3adceafdc"
+    },
+    {
       "path": "assets/illustrations/medaka.webp",
       "bytes": 56204,
       "sha256": "1ae7a0b5cf44ff33512e16d1cc582ffa501d05f9b08f994654110b89068b4916"
@@ -2127,9 +2632,59 @@ permalink: /production-manifest.json
       "sha256": "f3d1ccb4fd618922e52b88bb1a132292fb82dd1187e710eca3fd93867936f4b3"
     },
     {
+      "path": "assets/illustrations/medicinePacket.webp",
+      "bytes": 17376,
+      "sha256": "8fddbb30e7c960c0d36b84ecffc0f295d128b39774fec2b3427ec53b2909f6d9"
+    },
+    {
+      "path": "assets/illustrations/meetingRoom.webp",
+      "bytes": 21522,
+      "sha256": "21dcb3677eecbcbd910aee4c23c03a4f868dff9fe1b62bb0c0de5f298e184410"
+    },
+    {
+      "path": "assets/illustrations/mentaiko.webp",
+      "bytes": 27056,
+      "sha256": "a32caea639328b74ef26f0e3f66f6f9878b8e1e59c1ab0db4a1ece88fc06c131"
+    },
+    {
+      "path": "assets/illustrations/mikoshi.webp",
+      "bytes": 40676,
+      "sha256": "09c9358bde07e6adec1311e7d23f4781dcba35fa5629deeb86cdfefbfa7919a9"
+    },
+    {
+      "path": "assets/illustrations/milkBottle.webp",
+      "bytes": 9998,
+      "sha256": "fe173b52fa6cbc2d567d48df978bfcff18aa6378b51bceb7cd3792b51f6d8e0c"
+    },
+    {
+      "path": "assets/illustrations/milkGlass.webp",
+      "bytes": 15372,
+      "sha256": "f841d1f900b7fb3630b65765e5c4662a1f58448d707e858074f7b9123c81b9d3"
+    },
+    {
+      "path": "assets/illustrations/mirror.webp",
+      "bytes": 17398,
+      "sha256": "c516b93b98c51a134f4d3d83eac598b9d4398aa4946f9a877bd02737127b4619"
+    },
+    {
       "path": "assets/illustrations/monitor.webp",
       "bytes": 10870,
       "sha256": "4d9e157954fc882092c519679b2034638e98d7238a6da1e20c2314c4be335967"
+    },
+    {
+      "path": "assets/illustrations/monument.webp",
+      "bytes": 18882,
+      "sha256": "77e5263c169e5431b322212ad91b7bd074c2a6ddc7cad7cffc9e4c5b09df3092"
+    },
+    {
+      "path": "assets/illustrations/mosquitoNet.webp",
+      "bytes": 22666,
+      "sha256": "793a73add855df8b70b909e6f0428e63fa03d4cdd11ab82e89daddcb1b9fb851"
+    },
+    {
+      "path": "assets/illustrations/motorboat.webp",
+      "bytes": 19486,
+      "sha256": "b30e7fa680414fd28b4db52e5f836de109bd0137c8026dda5c0dc84da0e37ca6"
     },
     {
       "path": "assets/illustrations/mountain.webp",
@@ -2137,14 +2692,54 @@ permalink: /production-manifest.json
       "sha256": "26abbdb4c3d3be34fe9953b2c9101387ce2e588f39106cd77200ee5deb7e363d"
     },
     {
+      "path": "assets/illustrations/mountainPeak.webp",
+      "bytes": 13898,
+      "sha256": "f3dc8b6b7ee7104af18b58be7470c5798057a43b399a9c211114dbfcd7c5b18b"
+    },
+    {
+      "path": "assets/illustrations/mountedHorse.webp",
+      "bytes": 40724,
+      "sha256": "1ca388844c0a72f00cdd30a2429deb426a1cb4aa849a73ed19ab04a62fa3a3b7"
+    },
+    {
+      "path": "assets/illustrations/movie.webp",
+      "bytes": 22916,
+      "sha256": "c40b99be9ab9adac0483f3dc4bd368f74651b591f38f19bb0542c44d2081d03e"
+    },
+    {
       "path": "assets/illustrations/music.webp",
       "bytes": 17028,
       "sha256": "e112388df39183310ceca189a1b92777b045707ea6bae9979e10a98165858364"
     },
     {
+      "path": "assets/illustrations/neckAccessory.webp",
+      "bytes": 28070,
+      "sha256": "1c7e3094fef54ce568e4dadd724d6b35b01b0ce3fc724ad7feab3c3d694aad63"
+    },
+    {
+      "path": "assets/illustrations/necktie.webp",
+      "bytes": 16598,
+      "sha256": "2580234cc5a6c9b228669aa997ab831d1fe85d446c6ee8990bdf08d9029b181f"
+    },
+    {
+      "path": "assets/illustrations/nestedBowls.webp",
+      "bytes": 35488,
+      "sha256": "5610ed3c5ab55f71abae250efacbe647c39878bd40bf71359a29b119e24bf171"
+    },
+    {
       "path": "assets/illustrations/newspaper.webp",
       "bytes": 17850,
       "sha256": "03e8d72305fc039f7c3a26f9bc4c5523fbfeda35147af996e41901083c1feddf"
+    },
+    {
+      "path": "assets/illustrations/newspaperBundle.webp",
+      "bytes": 28396,
+      "sha256": "4b2f0524a485000b60111776390a9e4746cf22696d86a06f4f0a8c92c1b15cc5"
+    },
+    {
+      "path": "assets/illustrations/nobori.webp",
+      "bytes": 19346,
+      "sha256": "0a2e58e4f0e14679869aa7089e4f9208013b9f20c6a60c6a0561dddbc46cfcfc"
     },
     {
       "path": "assets/illustrations/nori.webp",
@@ -2157,6 +2752,21 @@ permalink: /production-manifest.json
       "sha256": "2c8d3d6d1b7dcaf3a04795aa4214bc4ff95fe66814d43b15ca01b17a62bc2fd6"
     },
     {
+      "path": "assets/illustrations/octagonalHall.webp",
+      "bytes": 32664,
+      "sha256": "3e71e05f609c390322a9b9632e42ce33fc4546a226c040dfaaf5e846616f74e8"
+    },
+    {
+      "path": "assets/illustrations/octopus.webp",
+      "bytes": 30152,
+      "sha256": "a00a866a4e9ef5a8d59b0d4409c90799c0112797cf1dde6f04dcde97de2494eb"
+    },
+    {
+      "path": "assets/illustrations/officeBuilding.webp",
+      "bytes": 25196,
+      "sha256": "9193be234bba01ff0b43010a470a439b41bf233f255ed2bacce14dd872a4eb88"
+    },
+    {
       "path": "assets/illustrations/oneDay.webp",
       "bytes": 15676,
       "sha256": "623c34533b4378eb97f6194de9b1c5794f33c5a4fd88f034bca0ada131c49517"
@@ -2167,14 +2777,64 @@ permalink: /production-manifest.json
       "sha256": "6989e44a9faf0bf4a74265f97cc194557b831b13d2f4477dc0d1a4734fcbf1ca"
     },
     {
+      "path": "assets/illustrations/overpass.webp",
+      "bytes": 30196,
+      "sha256": "318c931c7ba8c8112f288fccf8db2021f8c805de47e90e09feae5fb30b6e14ea"
+    },
+    {
+      "path": "assets/illustrations/owl.webp",
+      "bytes": 25304,
+      "sha256": "134a8e3b10bea2676befe3e4f470ca841ad1171992d1642a0cf34126ccf107aa"
+    },
+    {
+      "path": "assets/illustrations/packedParcel.webp",
+      "bytes": 19124,
+      "sha256": "a1afa1177f5c0ad6152f16555c9d84ed8365cd895c2431e22d4985474bba5a3f"
+    },
+    {
       "path": "assets/illustrations/painting.webp",
       "bytes": 16096,
       "sha256": "1c2934cc415fdbb6522df81ea3fa81a9161898b2e8be9f78ad5429e924ba7d4e"
     },
     {
+      "path": "assets/illustrations/pairedOrnaments.webp",
+      "bytes": 24444,
+      "sha256": "0a4b6fe16cddd263a2aee39a699de57fc7afeb82ec449addacdc76f4c1a7fd0d"
+    },
+    {
+      "path": "assets/illustrations/pairedVases.webp",
+      "bytes": 35448,
+      "sha256": "01870fa7f55756c99ba77a77f16684eefbdbc560d0a0c0570b0046d0a661107d"
+    },
+    {
       "path": "assets/illustrations/paper.webp",
       "bytes": 9392,
       "sha256": "f6085658f4a286171a8857631e872a949d477d31ab58f84da9ea9216f4b98ed2"
+    },
+    {
+      "path": "assets/illustrations/paperLantern.webp",
+      "bytes": 19482,
+      "sha256": "35b7b6b00ac2247edf4d823d9e75997d34f11a9081e7ff9c9bf7d8e481e64254"
+    },
+    {
+      "path": "assets/illustrations/passengerCar.webp",
+      "bytes": 12716,
+      "sha256": "35dc676e06947dcf287495bc5df8c2567d44b068543c38d29f2d8dd199d59836"
+    },
+    {
+      "path": "assets/illustrations/pasta.webp",
+      "bytes": 27658,
+      "sha256": "f5227b3f52d748c513e94b21c321db6d812531a14f9b8c0a8ff4ba0becd71411"
+    },
+    {
+      "path": "assets/illustrations/pearlNecklace.webp",
+      "bytes": 22344,
+      "sha256": "14b22414d0d0fed757e007b2c3bb35d4b48d6f90702ca911c67d3fb0350c51cf"
+    },
+    {
+      "path": "assets/illustrations/pen.webp",
+      "bytes": 16840,
+      "sha256": "ede000680e827c9c8064f0f63830706c65d290b509f408825c0914bee62fd128"
     },
     {
       "path": "assets/illustrations/pencil.webp",
@@ -2192,9 +2852,44 @@ permalink: /production-manifest.json
       "sha256": "15d342d554ae705ca31a7e1d743f0546649bb021cbd751335e70aaa3b28bf202"
     },
     {
+      "path": "assets/illustrations/phoneCall.webp",
+      "bytes": 26128,
+      "sha256": "26363412432e4a8fa2da551516cf02845b1a05210caf1f7c5d6c1704c2252de7"
+    },
+    {
+      "path": "assets/illustrations/phoneLine.webp",
+      "bytes": 24480,
+      "sha256": "13e78f23f4528de44ce088c0cdbb624267a3a4fde27a559b43d3088ebfdf4c8e"
+    },
+    {
+      "path": "assets/illustrations/photoFilmRoll.webp",
+      "bytes": 15070,
+      "sha256": "ba679ec3b11c03006602728e0c045ab825a5db2cb1ce181ed4458e1bd9d3e72b"
+    },
+    {
+      "path": "assets/illustrations/photoPrint.webp",
+      "bytes": 20138,
+      "sha256": "34596b7ac461943207728f3b63750f8a514b7751ca11c05200024b965d1de987"
+    },
+    {
+      "path": "assets/illustrations/pictureBook.webp",
+      "bytes": 26290,
+      "sha256": "c0a692fe90e38e4a6873d45988f1c0ed046c41394a9ca7b3c0dab1ba10b32dbc"
+    },
+    {
+      "path": "assets/illustrations/pigeon.webp",
+      "bytes": 16672,
+      "sha256": "e41c1af3b0a1ccca894996bb92d032f8074f9df275583f8a2208a52c8724c5b6"
+    },
+    {
       "path": "assets/illustrations/pill.webp",
       "bytes": 12646,
       "sha256": "8fd7797a1b3e183cb1bb0718d16a324e75c8a4791d8a20aed79ce78b53d05cb3"
+    },
+    {
+      "path": "assets/illustrations/plainFlag.webp",
+      "bytes": 12190,
+      "sha256": "4224fc113a12861c3659e4c37db163f6cf90e2be933aeff26515ea792e9dbc8c"
     },
     {
       "path": "assets/illustrations/plane.webp",
@@ -2207,9 +2902,39 @@ permalink: /production-manifest.json
       "sha256": "ca9fbb0ac9178750a804d4247b696be4c190da30dfd2f07a1860d87c8f1c1f6b"
     },
     {
+      "path": "assets/illustrations/platedDish.webp",
+      "bytes": 28262,
+      "sha256": "c683fefcd3e4a26ad8bfea3f7f8f31c4a27d41488530dce601932a8556d6daf4"
+    },
+    {
       "path": "assets/illustrations/plates.webp",
       "bytes": 20910,
       "sha256": "2a076dffb81250219a604ba612b31d8b12ac01dc570d708ba7ba13157ce972dc"
+    },
+    {
+      "path": "assets/illustrations/postalCard.webp",
+      "bytes": 16546,
+      "sha256": "0ee8180b70f32a0820855618544d48de87d9e32d0333f35ac10e5470884f313d"
+    },
+    {
+      "path": "assets/illustrations/pottedTree.webp",
+      "bytes": 18734,
+      "sha256": "2e47a0f0c11bb446ea2a208aa5f72e4197fa8ecdc35f7f191339d689e019e440"
+    },
+    {
+      "path": "assets/illustrations/potteryJar.webp",
+      "bytes": 23394,
+      "sha256": "356121b858042faa235c7c0394de6733437bd1de5d7198d4e468246ddaf4af1d"
+    },
+    {
+      "path": "assets/illustrations/prayerBeads.webp",
+      "bytes": 24346,
+      "sha256": "fa8b1b3e3991b48ca7dc61be4022c54164f8a256b8237bf08786051916474565"
+    },
+    {
+      "path": "assets/illustrations/primarySchool.webp",
+      "bytes": 28706,
+      "sha256": "6ce1f2fd0a6cada9e17b52477c8366e187f56915f226da6516bb4990822af1cf"
     },
     {
       "path": "assets/illustrations/quiz.webp",
@@ -2227,9 +2952,29 @@ permalink: /production-manifest.json
       "sha256": "9ef8c050bfad811431e7aefa987b7413292f0e63cb119034647b30fe885dba29"
     },
     {
+      "path": "assets/illustrations/rainBoots.webp",
+      "bytes": 23208,
+      "sha256": "a4cfd45e1c906960d2027cfcd5d0182a3b636af5fc91b7fcfb7f236d7397abfb"
+    },
+    {
+      "path": "assets/illustrations/ramen.webp",
+      "bytes": 30012,
+      "sha256": "3ed6cc69adae581c576714bf459e9018b8532c49e7826bf3a7bd0eb1c3f1edc6"
+    },
+    {
+      "path": "assets/illustrations/reactor.webp",
+      "bytes": 27360,
+      "sha256": "c40e103f0f5b77a335026aa795a96e3caa04a9249d6a060842198c8e6e1c31b5"
+    },
+    {
       "path": "assets/illustrations/repeat.webp",
       "bytes": 18860,
       "sha256": "51fc8e08178f07fa08a662321e6692270ccf4b035ebb804367f0744983b6fb32"
+    },
+    {
+      "path": "assets/illustrations/restaurant.webp",
+      "bytes": 26384,
+      "sha256": "51ff83583bfa8a69cf93767aa197bd296595426028bdb52a3161c0190364bf99"
     },
     {
       "path": "assets/illustrations/rice.webp",
@@ -2237,9 +2982,39 @@ permalink: /production-manifest.json
       "sha256": "b7d44034b0725b15eb8eb1a1eb5623f3f0d12c765210f30bc1979e05cae7928c"
     },
     {
+      "path": "assets/illustrations/riceBale.webp",
+      "bytes": 47346,
+      "sha256": "2f74cb326e7ab2eedf3bebbe1dcc72313d525a9dd1068d6b363c7f1551b23538"
+    },
+    {
+      "path": "assets/illustrations/riceBowl.webp",
+      "bytes": 20834,
+      "sha256": "758270f162ff8deb5354be1fed383d54edb85d7658846ed7b65b3773eda5de59"
+    },
+    {
+      "path": "assets/illustrations/riceGrain.webp",
+      "bytes": 9076,
+      "sha256": "3194051a5df13b3ee3a7b198ffdba5ec662a4af1d46050f22c86b4ca3389b5ee"
+    },
+    {
+      "path": "assets/illustrations/ricePaddy.webp",
+      "bytes": 27022,
+      "sha256": "0f8678b29f23b54bcdc587872381b34ff7400f303b7a8a7efde7e0f3f2c90b2e"
+    },
+    {
       "path": "assets/illustrations/rider.webp",
       "bytes": 28888,
       "sha256": "54c4f717adf5a24622fa8271384ea923689911034dfebc764ed556fc6a483d67"
+    },
+    {
+      "path": "assets/illustrations/ridgePeaks.webp",
+      "bytes": 18468,
+      "sha256": "9dfd166f479a55c42af11c381b67cb20ddb1b2a8a2d34d02a8f1a328fe21fde9"
+    },
+    {
+      "path": "assets/illustrations/riverFlow.webp",
+      "bytes": 33972,
+      "sha256": "f463f4f9bd466c1d8d45a4678fba7077c8a9ff719cf017b7950e489d05e39450"
     },
     {
       "path": "assets/illustrations/roe.webp",
@@ -2247,9 +3022,34 @@ permalink: /production-manifest.json
       "sha256": "19e5bc9db6b427a42d200d02b0b247ae04aa973a475bd76c3ce8cfa5106e3157"
     },
     {
+      "path": "assets/illustrations/roundTable.webp",
+      "bytes": 14388,
+      "sha256": "4b96a989d0cc9dca61bde729554630bacc3b19bf6ff389e3fc04bdd1820ddb6b"
+    },
+    {
+      "path": "assets/illustrations/rowboat.webp",
+      "bytes": 32072,
+      "sha256": "a5e855cc026ccc27d52c0d6d6f54362c78824f9bc3665f1618d73c15451d1cb4"
+    },
+    {
       "path": "assets/illustrations/sachet.webp",
       "bytes": 21836,
       "sha256": "b16859e8c3eef5eb59edf87688c48edb11cced3ebb7c8285f910441d6b5302e5"
+    },
+    {
+      "path": "assets/illustrations/sakeMeasure.webp",
+      "bytes": 24662,
+      "sha256": "bc4e746a98756d0ed99087469c939d93375cfbcae9029328c4b7023b1e28e2cb"
+    },
+    {
+      "path": "assets/illustrations/salad.webp",
+      "bytes": 27852,
+      "sha256": "0928836347f2f527375b2ed3605e55c5cfafeaa480ea0bc9571476be7b30e319"
+    },
+    {
+      "path": "assets/illustrations/sashimi.webp",
+      "bytes": 11110,
+      "sha256": "0188359880555a0494c2d169b01b456a4ba8ab0876612db10f64fd2eedce22a0"
     },
     {
       "path": "assets/illustrations/school.webp",
@@ -2257,14 +3057,44 @@ permalink: /production-manifest.json
       "sha256": "4d3ce094346af2640acae72b9e1a7c3f98f874aa69d01f2a8d95198263797727"
     },
     {
+      "path": "assets/illustrations/schoolGround.webp",
+      "bytes": 15720,
+      "sha256": "90337ecc2b7b5a297dbd27958f6c3cb7484587dcf5fbcb7e08f964d832625f83"
+    },
+    {
       "path": "assets/illustrations/schoolLunch.webp",
       "bytes": 31402,
       "sha256": "26d37ce5529d47414927c35bc898e42560429b885cebfded1736309f1e595e6c"
     },
     {
+      "path": "assets/illustrations/scissorsPair.webp",
+      "bytes": 21730,
+      "sha256": "7c5f0c3fffef628130fefb17ee3f81abdd305510bc6a29fd414d123bf933dbda"
+    },
+    {
+      "path": "assets/illustrations/sculptedBust.webp",
+      "bytes": 22088,
+      "sha256": "fc10a67efad52287aa8f5e28fdb7de979995dc99e21e9df9ac4804ea9343de59"
+    },
+    {
+      "path": "assets/illustrations/sedgeHat.webp",
+      "bytes": 35552,
+      "sha256": "5c05ac93030bde774888baec46e27e98981c3261af1f2de9500d1820c84fe3aa"
+    },
+    {
       "path": "assets/illustrations/shamisen.webp",
       "bytes": 29086,
       "sha256": "b939139f8d1560d69e6228c5ec0e2b7dd29e8577d3dc9cb4d114b7b17228e266"
+    },
+    {
+      "path": "assets/illustrations/sheepFlock.webp",
+      "bytes": 28820,
+      "sha256": "70f3ff27a7cb87bc15202095e2cc81bb35364e9f77c6308ef7047264f5e8cf09"
+    },
+    {
+      "path": "assets/illustrations/shintoStatue.webp",
+      "bytes": 25380,
+      "sha256": "3830dd68a196c3915225e7100ad9c7c09aaf86409d8cb3beada80bd0bc79e948"
     },
     {
       "path": "assets/illustrations/ship.webp",
@@ -2287,9 +3117,99 @@ permalink: /production-manifest.json
       "sha256": "11e53f2c04eca5af58b59db4c9da22ebfc46ebff0ef6fa73801d4dae85d85bb2"
     },
     {
+      "path": "assets/illustrations/shogiBoard.webp",
+      "bytes": 22756,
+      "sha256": "895a6dfa1d6c6d2405c4940e873294e96afa08c55ef9dd5381d6bc95d84cb149"
+    },
+    {
+      "path": "assets/illustrations/shrimp.webp",
+      "bytes": 28052,
+      "sha256": "54b5a824c955c97aeb4033605f1222f2ebf6dd8117cffd582bdf3aebf008dbd4"
+    },
+    {
+      "path": "assets/illustrations/shrine.webp",
+      "bytes": 31206,
+      "sha256": "08c23f672f2c5b359ebaf068397c0d9a0f5cb5e6eb07a158a22a0b682438bec2"
+    },
+    {
+      "path": "assets/illustrations/singleBed.webp",
+      "bytes": 25590,
+      "sha256": "a3a31f616af57a57c8d57b0a5b06dc74d7a4b1477bc8667232c477a39a8adcad"
+    },
+    {
+      "path": "assets/illustrations/singleDose.webp",
+      "bytes": 22528,
+      "sha256": "9e234cfc8550bb34153bc8796e6613937809076ca1b7509f9f081fff53fb529d"
+    },
+    {
+      "path": "assets/illustrations/skirt.webp",
+      "bytes": 15614,
+      "sha256": "c75959b3ae7b6b738869c187ffb66aa413439aad48d0476a5bd99734e9e15a30"
+    },
+    {
+      "path": "assets/illustrations/slippers.webp",
+      "bytes": 19346,
+      "sha256": "b2072f3814db13b6cf444631212683e3009ffd6e632550481057790fdd2d888b"
+    },
+    {
+      "path": "assets/illustrations/snake.webp",
+      "bytes": 23300,
+      "sha256": "2265b0c6520b163e85d61e2ab9c3218ffb120c5b441541f70fdb2f5cdd91d499"
+    },
+    {
+      "path": "assets/illustrations/soap.webp",
+      "bytes": 14842,
+      "sha256": "3ec8c24a3e9c8d0784b273e3a33ea9b4c14cea92f634add374bc4b7b6f1c448f"
+    },
+    {
+      "path": "assets/illustrations/socks.webp",
+      "bytes": 22610,
+      "sha256": "ab29227d44b3d78f546550426c23e2ed192abb05ad0e53fc2feae9658723898d"
+    },
+    {
+      "path": "assets/illustrations/sodaBottle.webp",
+      "bytes": 16446,
+      "sha256": "fb9728f27b4c3937327cf1bfee8658f72a124477d5640834358f77f14b77b9e1"
+    },
+    {
+      "path": "assets/illustrations/soroban.webp",
+      "bytes": 33220,
+      "sha256": "5846b2a5118e88ba169174c0d7ad79432e6433536232bcf2702261870f0ef5ca"
+    },
+    {
+      "path": "assets/illustrations/soupBowl.webp",
+      "bytes": 26624,
+      "sha256": "b6ef73aa5efe9666a481624059346ac8d19de34255d4d99e5a7cecbcd53bdb58"
+    },
+    {
+      "path": "assets/illustrations/soySauceBottle.webp",
+      "bytes": 17134,
+      "sha256": "2c4d90f11a2fe3c9785f5c1da3e9c35ace6d9fe3e06e30872bb763bf019da73e"
+    },
+    {
+      "path": "assets/illustrations/spinachBunch.webp",
+      "bytes": 24290,
+      "sha256": "29c098f46b8bbb84303d605dd5a62a666d047aaf45c1a78d0dca8e8d2d131bbf"
+    },
+    {
+      "path": "assets/illustrations/splitDriedFish.webp",
+      "bytes": 28922,
+      "sha256": "0921e430e4d53554215ec3c5bc5c514daf4d1329d3dc0f2f961caf2963476cbe"
+    },
+    {
       "path": "assets/illustrations/squidMarket.webp",
       "bytes": 20544,
       "sha256": "e104ccda53c907a3088aae37eccf6b3d0f8ec222787094e410deb6891f6bd8fe"
+    },
+    {
+      "path": "assets/illustrations/stackedFutons.webp",
+      "bytes": 28632,
+      "sha256": "e871ed643c9b9262c795acff007b738e225985443b5ecda992f61b4ca1440428"
+    },
+    {
+      "path": "assets/illustrations/stageBanner.webp",
+      "bytes": 24074,
+      "sha256": "34d6d5ee3b34a9d2435d55e31b59d3b9435d60662a8cc2a9833f359e4b212078"
     },
     {
       "path": "assets/illustrations/stairs.webp",
@@ -2297,9 +3217,29 @@ permalink: /production-manifest.json
       "sha256": "354b480675f5e79d336a12919e8f18c257a0e2c6d766a0002fbb89e90f873c09"
     },
     {
+      "path": "assets/illustrations/stamp.webp",
+      "bytes": 22156,
+      "sha256": "8772c709e39c4dfe2888246ab42cffcd35cfacde413585032d430ad53302d604"
+    },
+    {
       "path": "assets/illustrations/statue.webp",
       "bytes": 30190,
       "sha256": "a250c252eea0257f9cf6b6f128aa3d8208a19d821134a20edc01c6031c34fea9"
+    },
+    {
+      "path": "assets/illustrations/steelBridge.webp",
+      "bytes": 39008,
+      "sha256": "7fa2061882d5b31850e62a0286b507246b183e58c4c3d7f7cda41d4eb355c434"
+    },
+    {
+      "path": "assets/illustrations/stone.webp",
+      "bytes": 8630,
+      "sha256": "81db3b51f5f260112a4b29a072b149c972202d58a340b924cde8ea2ec6f3d954"
+    },
+    {
+      "path": "assets/illustrations/stool.webp",
+      "bytes": 19132,
+      "sha256": "517e622d872b513c98faca0caadb90997217f473541cc4994d5ffc29208a2737"
     },
     {
       "path": "assets/illustrations/store.webp",
@@ -2307,14 +3247,79 @@ permalink: /production-manifest.json
       "sha256": "583b420d1b159f713a396124a6410f59140a750997399e18b1d95cdbd52c7e34"
     },
     {
+      "path": "assets/illustrations/straightSword.webp",
+      "bytes": 11806,
+      "sha256": "868fab7b077042996a8623c1a06298b729aebfb1f1be960336e9ec4fae8e9afe"
+    },
+    {
+      "path": "assets/illustrations/straw.webp",
+      "bytes": 14754,
+      "sha256": "4e00716a8e969c52cb15dad620a22332cdee272c58597b1c74cc4036903806a8"
+    },
+    {
       "path": "assets/illustrations/stream.webp",
       "bytes": 21060,
       "sha256": "2e0e7f6b67e1de7817a81ea454f4a04dae10dd4c9a3b9090afe7df20c7263af3"
     },
     {
+      "path": "assets/illustrations/studyDesk.webp",
+      "bytes": 12702,
+      "sha256": "8b93f921d74e3cc9f635b7a5eb5da61f48096f42b13d2847789e6b262a717216"
+    },
+    {
+      "path": "assets/illustrations/sugarCrystal.webp",
+      "bytes": 15384,
+      "sha256": "d50af794643e682c7c9b1a131b5d57bcdbe3b31c6f1a1657483e4540b2db1422"
+    },
+    {
+      "path": "assets/illustrations/sunbeam.webp",
+      "bytes": 13616,
+      "sha256": "591c63b5ab7795e3c58a8d03525b08821b65241114c18bf116fae1fdd2287c0d"
+    },
+    {
+      "path": "assets/illustrations/sunflowerSeed.webp",
+      "bytes": 22000,
+      "sha256": "87e1ca02738ee9190d5b12b86eea9c8121a0c08e487fa5e39d0fe78c1cf2da6c"
+    },
+    {
+      "path": "assets/illustrations/sweetsGift.webp",
+      "bytes": 35434,
+      "sha256": "18a014c07cef63eaefe161982f88421f6f8eae588ce8e468b6f31a9e75d173d6"
+    },
+    {
+      "path": "assets/illustrations/tablewareSet.webp",
+      "bytes": 24700,
+      "sha256": "450b944a07c4db99dc5335665c08b697eb65657cce8f00a1bf687c8346286702"
+    },
+    {
+      "path": "assets/illustrations/tachi.webp",
+      "bytes": 16556,
+      "sha256": "ea8d7f2f44361f30be326bf7e2617f9fc18b99e4d765dc2ea405ac00961c8635"
+    },
+    {
+      "path": "assets/illustrations/taiko.webp",
+      "bytes": 32070,
+      "sha256": "d830eef158f84347c7f40c66f9f5e57bd17237de3c047a29a6d40499e6300740"
+    },
+    {
+      "path": "assets/illustrations/tanker.webp",
+      "bytes": 16096,
+      "sha256": "3aa71fc935c208fd55be661c0017d076ff26e2410d5c95142fb78425fe73cf96"
+    },
+    {
       "path": "assets/illustrations/tatami.webp",
       "bytes": 21644,
       "sha256": "3279c1cce2ee089da4b48cded98f0ae08746929f276dfbb901b426f60b79e1ab"
+    },
+    {
+      "path": "assets/illustrations/tatamiRoom.webp",
+      "bytes": 36746,
+      "sha256": "f02f5afd3d50d1ece5e54a12ca2f3d1c6d83d63766207a3e5ec98e865608d38e"
+    },
+    {
+      "path": "assets/illustrations/teaKettle.webp",
+      "bytes": 21156,
+      "sha256": "502b03d40d3ce4afc1c99b8210a409b97cb4d8a350ad5046b10d0619c14f25f2"
     },
     {
       "path": "assets/illustrations/teaSet.webp",
@@ -2337,9 +3342,34 @@ permalink: /production-manifest.json
       "sha256": "f7c9b4108edce752fb7e0445d820a3ba38f0fc329630d177fbe23420fd5f5b37"
     },
     {
+      "path": "assets/illustrations/templeGrounds.webp",
+      "bytes": 42200,
+      "sha256": "4d2c0135221d6535a3f2379557ff65f3ced03f1d67f2e35f8d6333bd0426280b"
+    },
+    {
+      "path": "assets/illustrations/tennisCourt.webp",
+      "bytes": 19654,
+      "sha256": "d10dddf0fafbd6c86cd8fc915a9f71054c0e0ebcb924a7342561ade0abe85d00"
+    },
+    {
       "path": "assets/illustrations/tent.webp",
       "bytes": 17570,
       "sha256": "34798e11189b7d3904bddd818681507394119dee9673cb166a20939027d7eb20"
+    },
+    {
+      "path": "assets/illustrations/textbook.webp",
+      "bytes": 21958,
+      "sha256": "013da22b92a5690827cb185a37cbc5c4e853f869349a99f595ad50f79ceec3a8"
+    },
+    {
+      "path": "assets/illustrations/timberStorehouse.webp",
+      "bytes": 22598,
+      "sha256": "908e6a01758bd5b106fd1c26748293257bd68c03b71204deb64be11b563e74df"
+    },
+    {
+      "path": "assets/illustrations/tissueBox.webp",
+      "bytes": 14960,
+      "sha256": "3848f310d46304dab82a33a68277ab478d127b7232881794ebec5e92735c4464"
     },
     {
       "path": "assets/illustrations/tofu.webp",
@@ -2347,9 +3377,29 @@ permalink: /production-manifest.json
       "sha256": "1e803b11d29a5cd6b256e19208110a5fc408b87c2c1ec71a01bed3eb1cb4678a"
     },
     {
+      "path": "assets/illustrations/towel.webp",
+      "bytes": 14060,
+      "sha256": "7fcc654c3f70c480f3adfd6c40b89b240abcd13e5770c73053ed14d19d96ea50"
+    },
+    {
       "path": "assets/illustrations/tower.webp",
       "bytes": 14496,
       "sha256": "918925c1c554918238f15fa985a7beeee512df91fc2b12bb20ad839bdd7794e6"
+    },
+    {
+      "path": "assets/illustrations/toyTop.webp",
+      "bytes": 17998,
+      "sha256": "4e812f8a4675b53b76f53d0a7b36d4213509ff576179a336e11fa4507bf2282e"
+    },
+    {
+      "path": "assets/illustrations/trafficSignal.webp",
+      "bytes": 12904,
+      "sha256": "e20d26b246cc7cd42060491ba49595921f86e41fac551e41b837525e04e6c1ca"
+    },
+    {
+      "path": "assets/illustrations/trainFormation.webp",
+      "bytes": 20926,
+      "sha256": "db3a73ddbf1c61dbc5c96f677f677494fdc300205157f8d9da416f93cfdfd63b"
     },
     {
       "path": "assets/illustrations/trainSet.webp",
@@ -2357,14 +3407,149 @@ permalink: /production-manifest.json
       "sha256": "ffd570811ac8e9710ba2c561967127bd7755fbe55b079066b86dc2b3d26ab169"
     },
     {
+      "path": "assets/illustrations/travelHat.webp",
+      "bytes": 28498,
+      "sha256": "b9a1af1d34d4b4949a0bad781ca61a53784354108cffcb87bc6998ded252768f"
+    },
+    {
+      "path": "assets/illustrations/trayMeal.webp",
+      "bytes": 32882,
+      "sha256": "9780ec047de7f3a2cea4efd6f2df8f256460c963f75f918017a28be0d8449e5b"
+    },
+    {
+      "path": "assets/illustrations/tree.webp",
+      "bytes": 15210,
+      "sha256": "750db09bb1a9ffc0fffeae8aea59fce9d69d60d473567caa83153cb90918893c"
+    },
+    {
+      "path": "assets/illustrations/trousers.webp",
+      "bytes": 18934,
+      "sha256": "ddb633046309ddd408d404dad16075f1fed9e3ed5ca8353a50d972d63f13c85f"
+    },
+    {
+      "path": "assets/illustrations/tunnel.webp",
+      "bytes": 25062,
+      "sha256": "f0411a7e682f66e287a830571978b4f1698c582b934485c7d39296e3321b2336"
+    },
+    {
+      "path": "assets/illustrations/udon.webp",
+      "bytes": 32308,
+      "sha256": "21326e46c1f9f35d9edbf2347577e2b2834ce89d2ac0c743330df1cd56ca07f0"
+    },
+    {
+      "path": "assets/illustrations/umbrella.webp",
+      "bytes": 16968,
+      "sha256": "8a5e254dfdf8facc364e91eebc94145892f2943dbf2567b6ff1805964ba517fd"
+    },
+    {
       "path": "assets/illustrations/uniform.webp",
       "bytes": 22818,
       "sha256": "e1a78ff869b8f4461dd48696ab4d897951b060c7ac393d8992c4149264b1560b"
     },
     {
+      "path": "assets/illustrations/uprightPiano.webp",
+      "bytes": 15196,
+      "sha256": "a4fba074356b1681516b1f68ef9a565bf7df4ae43761b67a1cf045e7f05e7c8f"
+    },
+    {
+      "path": "assets/illustrations/vegetableBunch.webp",
+      "bytes": 37008,
+      "sha256": "d4586d1201dbb4c0c99264b34f9e24586f9675a9d39b79504b8147ebbc51dabf"
+    },
+    {
+      "path": "assets/illustrations/vegetableSeedling.webp",
+      "bytes": 23700,
+      "sha256": "19a4a0cac3042932999130116cd708904e569464c22c1e07fc214c4f17ce1f1a"
+    },
+    {
+      "path": "assets/illustrations/violin.webp",
+      "bytes": 19358,
+      "sha256": "3310f7122548d2063b504cb0f53398068c8298d27eac2f21a93ac04aaa39165b"
+    },
+    {
+      "path": "assets/illustrations/waistSword.webp",
+      "bytes": 34748,
+      "sha256": "6eeb1b706eabad714d8e8cabc6ac166619eb87a923d6e5098fce90ed05e635e0"
+    },
+    {
       "path": "assets/illustrations/waka.webp",
       "bytes": 16792,
       "sha256": "63a323a015a0978535ec799facf0c7347bdd6b320c014a32501771fcdf035ead"
+    },
+    {
+      "path": "assets/illustrations/wallHanging.webp",
+      "bytes": 19080,
+      "sha256": "ec87956e588905ec94d732af7508edd24958dd0ff132b2d798acd92adc5735a8"
+    },
+    {
+      "path": "assets/illustrations/warehouse.webp",
+      "bytes": 16312,
+      "sha256": "65b70783e01b9e38fa6e1171f3e4527150a8614b766e1c42bc146ad6834e0bbe"
+    },
+    {
+      "path": "assets/illustrations/waterfall.webp",
+      "bytes": 31170,
+      "sha256": "400f311e2b99704521995ef4fcd16131bd3435162ffcd6c2868b429505bfa49f"
+    },
+    {
+      "path": "assets/illustrations/watermelon.webp",
+      "bytes": 19074,
+      "sha256": "8dbd43c218e162b46acddafa0922d8e2d3faf99b33ef5350731838b33f10d9a7"
+    },
+    {
+      "path": "assets/illustrations/watermelonSlice.webp",
+      "bytes": 17010,
+      "sha256": "762c3e458cff52ce1c3a7deccd1a1c65f32a4885cb360d09ba505ff31f5ccbff"
+    },
+    {
+      "path": "assets/illustrations/whale.webp",
+      "bytes": 18208,
+      "sha256": "9f27707a3fef4c571182f5d84fab1adf99d432b8c6e1fdf291743177fdb39db7"
+    },
+    {
+      "path": "assets/illustrations/wheel.webp",
+      "bytes": 19234,
+      "sha256": "c6bf616da77f682380996191d295512eb61afa6bdde9cb5038e8973c2d248cca"
+    },
+    {
+      "path": "assets/illustrations/wishStrip.webp",
+      "bytes": 11808,
+      "sha256": "6cd838f37ff4c139aebb68c628bc3822fe732bdbc9d90f3cd4976d5c4963d830"
+    },
+    {
+      "path": "assets/illustrations/woodAxe.webp",
+      "bytes": 16020,
+      "sha256": "1dc3c3b8fdab65e6835e18b40bbd8e7789746323953c6000b27194f700c335f0"
+    },
+    {
+      "path": "assets/illustrations/woodenBowl.webp",
+      "bytes": 18024,
+      "sha256": "a1e553e4a52f57497ba2bce50a49849410bdedd20f723294e70b6ba3f496e32b"
+    },
+    {
+      "path": "assets/illustrations/wovenHat.webp",
+      "bytes": 36084,
+      "sha256": "9d9c5e6ece933f1ed357e6e69d105ebd677b0c767fcc581d704efcf0db27a274"
+    },
+    {
+      "path": "assets/illustrations/yakitori.webp",
+      "bytes": 25672,
+      "sha256": "ac3df03e0d387bf84de357fc442111b44680e0db37d7f1a9a4eb6715966d783d"
+    },
+    {
+      "path": "assets/illustrations/yokan.webp",
+      "bytes": 12316,
+      "sha256": "d867db3bca7cf499611a00dfd254280d62d54db681cfae26dc0d572e4a798ae5"
+    },
+    {
+      "path": "assets/illustrations/zaruSoba.webp",
+      "bytes": 45696,
+      "sha256": "dcc02d7e47d92943c94769e260132fbfff5efaadaa063cefd1f93dfd23bebefa"
+    },
+    {
+      "path": "assets/illustrations/zori.webp",
+      "bytes": 28714,
+      "sha256": "ec7882c99d379a20591c2665d152a7d58b5987613e31a1eefabeeb1db3486f8e"
     },
     {
       "path": "assets/illustrations/zukan.webp",
@@ -2408,13 +3593,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "illustrations.js",
-      "bytes": 34569,
-      "sha256": "d6e974abdc977a2ac908eced1b47e7292cf4660b962b712fb47b0d514876c187"
+      "bytes": 74142,
+      "sha256": "a635e51f99f619eee74d8efc81a3b4a2aaf6c3168ae3d76e6b99767dfb3ba53e"
     },
     {
       "path": "index.html",
-      "bytes": 3088,
-      "sha256": "12b8ef81389974e352e7525d2ab4d8fcef3d7ea5e4cb2627df3b6c4b2ab29bd1"
+      "bytes": 3223,
+      "sha256": "e371abd15b682d6647bf4a3aabb6b26cd3130e759bfcc3fe71c8216970cfaff6"
     },
     {
       "path": "manifest.webmanifest",
@@ -2433,13 +3618,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "style.css",
-      "bytes": 111969,
-      "sha256": "7cbd9d5066c08bd99819567c50c530fe556726d28caaa07785c061f6fcd8152d"
+      "bytes": 113678,
+      "sha256": "e30488cdcf5a04bc9e0ccce0502077be425dc9bf269ef46f98f28636c77aab18"
     },
     {
       "path": "sw.js",
-      "bytes": 17100,
-      "sha256": "1c544fe1731c0ac24b7b209d3eef9bba79540453d4eebec737d2143a74ee824f"
+      "bytes": 34662,
+      "sha256": "977f24d763e6d12e782a92037afdf4a6af5140c72a5e609ec5235f37d11cc91d"
     }
   ],
   "note": "This artifact includes only the existing reviewed-media subset. The full catalog, pending reviews and full-coverage release gate remain unchanged in the source repository."

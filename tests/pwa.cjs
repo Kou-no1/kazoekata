@@ -18,7 +18,7 @@ async function runPwaTests(manifest,worker,exists,check,URLImpl){
  check(manifest.display==="standalone","standalone");
  for(const icon of manifest.icons)check(exists(icon.src),"icon "+icon.src);
  const required=["index.html","style.css","data.js","questions.js","illustrations.js","example-photos.js","example-diagrams.js","example-texts.js","app.js","pwa.js","manifest.webmanifest","favicon.svg","icons/icon-192.png","icons/icon-512.png",...JSON.parse(worker.match(/const GENERATED_SHELL=(\[[^\n]*\]);/)?.[1]||"[]"),...JSON.parse(worker.match(/const PHOTO_SHELL=(\[[^\n]*\]);/)?.[1]||"[]")];
- for(const p of required)check(exists(p),"asset "+p);
+ for(const p of required)check(exists(p.split("?")[0]),"asset "+p);
  failInstall=true;let rejected=false;try{await dispatch("install")}catch{rejected=true}
  check(rejected&&names.has(old)&&names.has(unrelated)&&names.size===2,"failed installation preserves existing caches");
  failInstall=false;batches=[];failAt=2;rejected=false;try{await dispatch("install")}catch{rejected=true}
@@ -29,8 +29,10 @@ async function runPwaTests(manifest,worker,exists,check,URLImpl){
  check(!!active&&names.get(active).size===required.length,"all assets cached");
  check(skipped===0,"no automatic update");await dispatch("activate");
  check(!names.has(old)&&names.has(unrelated)&&claimed===1,"scope-local cleanup");
+ const versioned=JSON.parse(worker.match(/const SHELL=(\[[^\n]*\]);/)[1]);
+ const versionOf=p=>versioned.find(v=>v.startsWith(p+"?v="));
  networkFail=true;
- for(const [url,mode] of [[scope,"navigate"],[scope+"index.html?foo=1","navigate"],[scope+"data.js","cors"],[scope+"questions.js","cors"],[scope+"icons/icon-192.png","cors"]]){
+ for(const [url,mode] of [[scope,"navigate"],[scope+"index.html?foo=1","navigate"],[scope+versionOf("data.js"),"cors"],[scope+versionOf("questions.js"),"cors"],[scope+"icons/icon-192.png","cors"]]){
  const result=await dispatch("fetch",{request:{method:"GET",url,mode}});check(result?.from==="cache","offline "+url);
  }
  check(fetches===0,"offline hits bypass network");

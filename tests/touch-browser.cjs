@@ -33,7 +33,7 @@ const server=http.createServer((req,res)=>{
   assert.equal(await p.locator(".count-mark").count(),3);await shot("02-move");await visible('[data-count-do="move"]');
   await go("reading",".lab-number");await click('[data-lab-number="3"]');await visible(".lab-reading");await shot("03-reading");
   await go("book",".quick-object-section");await shot("04-book");
-  const cat='.quick-object-section [data-object-name="猫"]';assert.equal(await p.locator(cat+' .generated-art[src$="/cat.webp"]').count(),1);
+  const cat='.quick-object-section [data-object-name="猫"]';assert.equal(await p.locator(cat+' .generated-art[src*="/cat.webp?v="]').count(),1);
   await click(cat);await at(".object-page").waitFor();await shot("05-cat-art");
   const photo='[data-object-medium="photo"]';await click(photo);
   await at(".photo-loaded").waitFor();assert.ok(await at(".photo-credit").count());await shot("06-cat-photo");
@@ -48,14 +48,14 @@ const server=http.createServer((req,res)=>{
   const before=await state();assert.equal(await p.locator("[data-photo-key],.quiz-ref-img").count(),0);assert.equal(await state(),before);
   await p.evaluate(()=>{const t=window.KAZOEKATA_TEST,q=t.getSession().questions[0];t.choose(q.choices.indexOf(q.correct))});
   const answered=await state();assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().score),1);await click(".quiz-object-link");await click('[data-object-medium="photo"]');await at(".photo-loaded").waitFor();await shot("12-b4-dictionary-photo");await click(".object-quiz-return");await at("#next").waitFor();assert.equal(await state(),answered);
-  await p.reload();await at("#next").waitFor();assert.equal(await state(),answered);assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().score),1);await click("#next");await at('.quizart [src$="/pencil.webp"]').waitFor({state:"attached"});
+  await p.reload();await at("#next").waitFor();assert.equal(await state(),answered);assert.equal(await p.evaluate(()=>window.KAZOEKATA_TEST.getSession().score),1);await click("#next");await at('.quizart [src*="/pencil.webp?v="]').waitFor({state:"attached"});
   await go("visual-book/photo",".atlas-card");await at('[data-atlas-name="りんご"] .object-photo').waitFor({state:"attached"});
   await go("photo-practice",".photo-practice-card");assert.ok(await p.locator(".photo-practice-card .object-photo").count()>0);
   await go("book",".counter-list");await click(".counter-list summary");await click("#galleryToggle");await at(".counter-list[open]").waitFor();
   const item=p.locator(".entry").nth(40);await item.evaluate(n=>n.scrollIntoView({block:"center"}));const top=await p.evaluate(()=>scrollY);
   await item.click();await at(".detail").waitFor();await click(".breadcrumb");await at(".counter-list[open]").waitFor();
   assert.ok(Math.abs(await p.evaluate(()=>scrollY)-top)<3,"restore scroll");
-  await p.route("**/dog.webp",r=>r.abort());await go("object/犬",".object-page");await p.reload();await at(".object-page").waitFor();
+  await p.route("**/dog.webp*",r=>r.abort());await go("object/犬",".object-page");await p.reload();await at(".object-page").waitFor();
   assert.equal(await p.locator(".object-hero .art-fallback svg g > *").count(),0);
   await require("./touch-review.cjs")({p,at,go,click,visible,width,shot:async name=>{
    const folder=path.join(target,"review");fs.mkdirSync(folder,{recursive:true});

@@ -118,6 +118,7 @@ exclude:
   - "dist"
   - "docs"
   - "example-photos.js"
+  - "index.html"
   - "node_modules"
   - "package.json"
   - "scripts"
