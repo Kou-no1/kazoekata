@@ -13993,6 +13993,3742 @@
         "rightsReview": "passed",
         "reviewNotes": "赤と青の舞台衣装を着た各3人の2座。まとまりと文字・ロゴの有無を内部で目視。独立した権利審査ではない。"
       }
+    },
+    {
+      "assetId": "exampleMailPair",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "メール",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "467ca194796b6c8c8ecf139d4753dc91155cec7b154555786d6c245ef7e63975",
+        "bytes": 17586,
+        "webPath": "assets/illustrations/exampleMailPair.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "メール 2通 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleFormalDocument",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "文書",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "f4fa882f3258710d5d20486ee5b88785aff054bb818ae0805ca84ef6d3b5f9eb",
+        "bytes": 12874,
+        "webPath": "assets/illustrations/exampleFormalDocument.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "文書 1通 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleProseLines",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "文章の行",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "fc9c0122b48f34de3688d688ff846760f32806c2137fec13ab81f2856e38ec89",
+        "bytes": 18216,
+        "webPath": "assets/illustrations/exampleProseLines.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "文章の行 3行 青い線を3本。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleVerseLines",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "詩の行",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "d06ec8ea79653b108b516367cbc7d549de269153ba193b2bf8cecd487037a254",
+        "bytes": 12610,
+        "webPath": "assets/illustrations/exampleVerseLines.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "詩の行 3行 花びらを添えた線を3本。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleNotebookLines",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "ノートの行",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "58100b45940007bb2eb0a28a2157182f5c05463ed4f68c94fc9c476212a0e4b0",
+        "bytes": 10660,
+        "webPath": "assets/illustrations/exampleNotebookLines.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ノートの行 3行 ノートの罫線を3本。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleLetterTiles",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "文字",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "f3eb26df5a1e6a58f7aa215888cbc250e617bcd342dffa616540c6ef0ba7ac17",
+        "bytes": 21270,
+        "webPath": "assets/illustrations/exampleLetterTiles.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "文字 3字 鉛筆とマスを3つ。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleKanjiTiles",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "漢字",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "08a2a499cbf83f37594dad28d89bfbc64e6402c1c0f9b5972f247350f795849c",
+        "bytes": 20776,
+        "webPath": "assets/illustrations/exampleKanjiTiles.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "漢字 3字 筆とマスを3つ。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleKanaTiles",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "ひらがな",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "4dd9b38f5bc745e465d779e11d8e35971d090d81e1a7348830b7bf932a21ea90",
+        "bytes": 24558,
+        "webPath": "assets/illustrations/exampleKanaTiles.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ひらがな 3字 丸いマスと鉛筆を3つ。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleExercises",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "問題",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "2c677b331d565642f4f5d5a0f3093f5d8e6df4cc43e70ac3c508825fe7a07058",
+        "bytes": 13860,
+        "webPath": "assets/illustrations/exampleExercises.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "問題 2問 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleQueries",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "質問",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "ba93e1b941603f503aff65fc33df42e5ab929045cdaf5bef9b0dd6d7bb4655ad",
+        "bytes": 21134,
+        "webPath": "assets/illustrations/exampleQueries.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "質問 2問 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleQuizBuzzers",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "クイズ",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "19d35eb6372bd5d8aaef16fb117d2627c0b4c73914496c7365da08620ee9b0e9",
+        "bytes": 15556,
+        "webPath": "assets/illustrations/exampleQuizBuzzers.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "クイズ 2問 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleAssignments",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "課題",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "b364851552e960601a1c21b3b7fa212e50fdae4cf29b0284741a186cdd42af14",
+        "bytes": 17344,
+        "webPath": "assets/illustrations/exampleAssignments.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "課題 2題 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleSpeeches",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "演題",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "da6a191b42b07b05c83ddbc21b6dc55ecd876393ccd8c700097a764a371e0d44",
+        "bytes": 25420,
+        "webPath": "assets/illustrations/exampleSpeeches.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "演題 2題 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleStorybook",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "物語",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "49587b99c7a673b471a37e4cb96bf7dd4b7b8a053139692c38263ca87e61cdcb",
+        "bytes": 34596,
+        "webPath": "assets/illustrations/exampleStorybook.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "物語 1話 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleNovel",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "小説",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s0.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108",
+        "sources": [
+          {
+            "path": "originals/s0.png",
+            "sha256": "ff27d2a9976db38131f084409db1c55a0e4afacb627efefd3ccf49598cea3108"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "4d32da3e15ad71b8bfb6e9d24e85a4e7d65f9c583a6bdb9a21b9ccb297601127",
+        "bytes": 28956,
+        "webPath": "assets/illustrations/exampleNovel.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "小説 1作 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleBookChapters",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "本の章",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471",
+        "sources": [
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "ccda2d8469a4616308422c88a48e1647e0a4e2eef7a3aaf15459aea73087a79b",
+        "bytes": 19894,
+        "webPath": "assets/illustrations/exampleBookChapters.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "本の章 2章 1冊の中の2本のしおり。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleEssayChapters",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "文章の章",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471",
+        "sources": [
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "701e02e4aa0a9007fa291571c45d1721292ed19e4a6b8cdaecca92c9c7ca8e71",
+        "bytes": 11470,
+        "webPath": "assets/illustrations/exampleEssayChapters.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "文章の章 2章 1枚の紙に2つの見出しタブ。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleSenryu",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "川柳",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "436f902c9ee2ac539bb815e1067679ea42af47a9f3f9c9622298a74154399e53",
+        "bytes": 14506,
+        "webPath": "assets/illustrations/exampleSenryu.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "川柳 1句 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "examplePoem",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "詩",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "d9be5776b6ccd84aca024d4f46d506ca7181b88298b16489e65761429600fb30",
+        "bytes": 20148,
+        "webPath": "assets/illustrations/examplePoem.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "詩 1編 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleProse",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "文章",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "9097a0ef4f6b6656f85f93b18826c485d84acab55a49b8d0b9ae5edca12e3066",
+        "bytes": 19372,
+        "webPath": "assets/illustrations/exampleProse.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "文章 1編 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleHandouts",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "配布資料",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "10822238bbd3bab05eba777d16187584cd13ed027739d361ce262c2e6819ad70",
+        "bytes": 24386,
+        "webPath": "assets/illustrations/exampleHandouts.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "配布資料 2部 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleApplications",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "申込書",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "23d65826665f6c33adc5da814393769bf534f807b969357ecf2be70bdad75350",
+        "bytes": 17824,
+        "webPath": "assets/illustrations/exampleApplications.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "申込書 2部 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleNewspaperTitles",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "新聞の銘柄",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png, originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          },
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "55481b86042cb12ee51b41b51585605a4e4665cb357683e8f2af3774f56a335f",
+        "bytes": 22652,
+        "webPath": "assets/illustrations/exampleNewspaperTitles.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "新聞の銘柄 2紙 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleNewspaperEditions",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "新聞社の発行紙",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png, originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          },
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "aa455e7ba77e1425c725079267724e9011ea13384c60c1797000c4ce2023f717",
+        "bytes": 21854,
+        "webPath": "assets/illustrations/exampleNewspaperEditions.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "新聞社の発行紙 2紙 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleSongs",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "歌",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "2573de7d5ee3ca9d8d6a992b6d7e4d123d07b37ce11ec82c478774d0163f3191",
+        "bytes": 19944,
+        "webPath": "assets/illustrations/exampleSongs.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "歌 2曲 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleMusic",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "音楽",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "7000cce7b8b289c8a2d7c513f88ec739cf9a43d4a69537ff7ae78e0e5a73ad96",
+        "bytes": 17198,
+        "webPath": "assets/illustrations/exampleMusic.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "音楽 2曲 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleCompositions",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "楽曲",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "a2ff3f1df0623fcf692226d2b88394a1132673b258f5292fbda87aedb85cbf78",
+        "bytes": 14198,
+        "webPath": "assets/illustrations/exampleCompositions.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "楽曲 2曲 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleEpisodes",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "アニメのエピソード",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png, originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          },
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "5c5c2ee64419345f718a9855d1c3ddc140b0f2d0248e647e3ec0d7aabd1bd8d3",
+        "bytes": 23650,
+        "webPath": "assets/illustrations/exampleEpisodes.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "アニメのエピソード 2話 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleArtworks",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "作品",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png, originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          },
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "3b4a8ffb5c8f429ccf5156819e5bde7777d7308feb70cad4cfcd360903859ab8",
+        "bytes": 19204,
+        "webPath": "assets/illustrations/exampleArtworks.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "作品 2作 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleVolumes",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "書物",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "d5b857f3b6e08a586a01137c448764ef296c61cc3c3d41c3ffda5c174023166e",
+        "bytes": 19726,
+        "webPath": "assets/illustrations/exampleVolumes.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "書物 2部 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleComicVolumes",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "漫画の巻",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "eea0011049e1550e130aad9e684ec8695d6caca3e28b80529ece4fc45ca087af",
+        "bytes": 34368,
+        "webPath": "assets/illustrations/exampleComicVolumes.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "漫画の巻 2巻 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleCollectedVolumes",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "全集",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s1.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be",
+        "sources": [
+          {
+            "path": "originals/s1.png",
+            "sha256": "d2c31f88e8f7a4eeda2c6d6f565b6db9279e46da590a9c67712a3ef089fc53be"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "8634c1c687f4413bff7020b658820942e72203314276ecf8d1a1cec80af47f59",
+        "bytes": 20696,
+        "webPath": "assets/illustrations/exampleCollectedVolumes.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "全集 2巻 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleBanks",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "銀行",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s2.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b",
+        "sources": [
+          {
+            "path": "originals/s2.png",
+            "sha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "907f2f498ce7177818f1a5297825233ad58464fcd1565f7499954f7d0b3b6751",
+        "bytes": 24598,
+        "webPath": "assets/illustrations/exampleBanks.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "銀行 2行 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleRegionalBanks",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "地方銀行",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s2.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b",
+        "sources": [
+          {
+            "path": "originals/s2.png",
+            "sha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "5b7defeb1ad69f00692a3d21df1c541ca777e0bd505d5df5aa8458a3de76011a",
+        "bytes": 20882,
+        "webPath": "assets/illustrations/exampleRegionalBanks.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "地方銀行 2行 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleIncidents",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "事件",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s2.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b",
+        "sources": [
+          {
+            "path": "originals/s2.png",
+            "sha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "1065a37527cdf8e3336425cf9b85e3e9673f16f1abdcc747574f3484413da29b",
+        "bytes": 24702,
+        "webPath": "assets/illustrations/exampleIncidents.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "事件 2件 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleAccidents",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "事故",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s2.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b",
+        "sources": [
+          {
+            "path": "originals/s2.png",
+            "sha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "b468c563bfab364350421abdd8989deb769fca515a946334d4f2f9578ceab1db",
+        "bytes": 21534,
+        "webPath": "assets/illustrations/exampleAccidents.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "事故 2件 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleDeities",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "神様",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s2.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b",
+        "sources": [
+          {
+            "path": "originals/s2.png",
+            "sha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "f7f4c06f7490cd946ca471bbb6b223b7685b171fe98a92818f7793f94df7a5df",
+        "bytes": 30154,
+        "webPath": "assets/illustrations/exampleDeities.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "神様 2柱 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleMinuteTimer",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "時間",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s2.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b",
+        "sources": [
+          {
+            "path": "originals/s2.png",
+            "sha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "f14897b212bcb1b4289142228e896e506e084f851c73dcbf34e08ae58a9d003c",
+        "bytes": 24630,
+        "webPath": "assets/illustrations/exampleMinuteTimer.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "時間 60秒 時計は時間の目印。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleTimeRecord",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "記録",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s2.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b",
+        "sources": [
+          {
+            "path": "originals/s2.png",
+            "sha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "b8479371b5cb18bec2b253243ddf61e8fa2d6f905b28c62645cb02fa2417d9c6",
+        "bytes": 25292,
+        "webPath": "assets/illustrations/exampleTimeRecord.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "記録 30秒 ストップウォッチは記録の目印。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleCalendarDate",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "日付",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471",
+        "sources": [
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "2b43038f7531276a8da16b466022d14b359cd322cc56b8e4e15a94115e1f6a51",
+        "bytes": 23236,
+        "webPath": "assets/illustrations/exampleCalendarDate.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "日付 4/15 日付は元のカレンダーを参照。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleDays",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "日数",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s2.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b",
+        "sources": [
+          {
+            "path": "originals/s2.png",
+            "sha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "903032d83f75734f0012ebd77601d45bcbada7808fb5c1a27344520624b8f9e5",
+        "bytes": 17132,
+        "webPath": "assets/illustrations/exampleDays.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "日数 3日 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleMonthName",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "月の名前",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471",
+        "sources": [
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "e3a73b6467579c50af4f07c31e88152b1b32bc2c3dcc9e954441b92a748567ae",
+        "bytes": 27954,
+        "webPath": "assets/illustrations/exampleMonthName.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "月の名前 4月 桜の風景。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleBirthMonth",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "誕生月",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471",
+        "sources": [
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "f8ff6a814f47b714640f8f77192580ae1f2d5e4136a383e4805a0f66e2ef5975",
+        "bytes": 33180,
+        "webPath": "assets/illustrations/exampleBirthMonth.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "誕生月 5月 ケーキと若葉。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleYears",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "年数",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471",
+        "sources": [
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "2f4ff6586c304876433fcfc1b8461d768279f93459376440dd63c80f2d263f8e",
+        "bytes": 31136,
+        "webPath": "assets/illustrations/exampleYears.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "年数 3年 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleGrade",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "学年",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s2.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b",
+        "sources": [
+          {
+            "path": "originals/s2.png",
+            "sha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "6332f5bcd002f7cfc936f8e4c3581817afbc57bafff39c184be26dd7b7e924d5",
+        "bytes": 28562,
+        "webPath": "assets/illustrations/exampleGrade.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "学年 3年 ランドセルを背負った児童。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleStudyTime",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "勉強時間",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s2.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b",
+        "sources": [
+          {
+            "path": "originals/s2.png",
+            "sha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "e674901b86169821167c34a3973d19250425dbbe818f78e9271d7ce708a2fbf0",
+        "bytes": 28612,
+        "webPath": "assets/illustrations/exampleStudyTime.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "勉強時間 2時間 時計のある机で勉強する子。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleSleepTime",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "睡眠時間",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s2.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b",
+        "sources": [
+          {
+            "path": "originals/s2.png",
+            "sha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "f8d525da00ee41a4a4f346427493cb31f29ea06de40aeefbe7ad9d5c8820900c",
+        "bytes": 28032,
+        "webPath": "assets/illustrations/exampleSleepTime.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "睡眠時間 8時間 月夜に眠る子。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleTravelTime",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "移動時間",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s2.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b",
+        "sources": [
+          {
+            "path": "originals/s2.png",
+            "sha256": "57b134a68ab7d7566806629452c7dc2cf4504a96a731d9602eb4c3826561cb7b"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "eab961e331ebdd4331fd21b0eaab2303df6cda168dabd1988fd725c2006bb1bc",
+        "bytes": 30036,
+        "webPath": "assets/illustrations/exampleTravelTime.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "移動時間 1時間 時計と電車。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleFortnight",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "期間",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "d57e95109da5ea815b7e1259e3b9162a70f1c5cf18597f43a91c435833c7bb2b",
+        "bytes": 10210,
+        "webPath": "assets/illustrations/exampleFortnight.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "期間 2週間 7日ずつ上下2段。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleInfantMonths",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "生後の月数",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "232ebc825f473ada9e7aa8b080d49488e20da98550188c7d1a791b1c2a69d514",
+        "bytes": 21462,
+        "webPath": "assets/illustrations/exampleInfantMonths.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "生後の月数 3か月 赤ちゃんとカレンダー。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleAge",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "年齢",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "90b2598553e53942361a109263d9dc311b98c823b5f859af2725757d25f0cc5b",
+        "bytes": 33164,
+        "webPath": "assets/illustrations/exampleAge.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "年齢 3歳 ろうそく3本。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleRightAngle",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "角度",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "2ca562033817e1c6c1cd72c3b15fcf1fa076f35a29364e8dec75eacc128bd5fb",
+        "bytes": 7540,
+        "webPath": "assets/illustrations/exampleRightAngle.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "角度 90° 直角定規。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleTemperature",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "温度",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "266ed1ccac80840f62df26a585664acdba99b573b98f04b026e456e1a636224a",
+        "bytes": 13486,
+        "webPath": "assets/illustrations/exampleTemperature.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "温度 20℃ 温度計の目盛りと数値は元の図を参照。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleRepeats",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "回数",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "62d658b0593966a51f0478f731c1926699d7799857947591ea964fd58b41ddf9",
+        "bytes": 33098,
+        "webPath": "assets/illustrations/exampleRepeats.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "回数 3回 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleOrder",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "順番",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "53ec2b7b575696f1738c8897073f61d7b7fdc21efa363fd24cb4a00ca393fda6",
+        "bytes": 34000,
+        "webPath": "assets/illustrations/exampleOrder.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "順番 2番 中央の子が赤い服。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleNumber",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "番号",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "ba966445cfad485a5bcd15d30c4754b143e15ca1f078a7e7c0b31b0b21789e79",
+        "bytes": 18940,
+        "webPath": "assets/illustrations/exampleNumber.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "番号 7番 背番号を示すユニフォーム。番号は元の図を参照。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleSeatOrder",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "席順",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "c993d063e810c8c5eba372c76bab61001d7f915d89874ab5b1007ccb667465e6",
+        "bytes": 18926,
+        "webPath": "assets/illustrations/exampleSeatOrder.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "席順 2番 中央の赤い椅子。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleFloors",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "階数",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471",
+        "sources": [
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "5de1ccc4d61a935ac163fa63e22f0e73ff6d6de9ce466947b66897133f2cbae6",
+        "bytes": 26090,
+        "webPath": "assets/illustrations/exampleFloors.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "階数 3階 階の数は元の図も参照。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleRoomSize",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "和室の広さ",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s7.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "8928b039a964f9499ae611b122cd6592b3cb1e58d68d29bab2c179032a82a577",
+        "sources": [
+          {
+            "path": "originals/s7.png",
+            "sha256": "8928b039a964f9499ae611b122cd6592b3cb1e58d68d29bab2c179032a82a577"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "371e8bb3c9175b692c729f9c831da7bfcf38026daa08566004ad3602fbe8f557",
+        "bytes": 38436,
+        "webPath": "assets/illustrations/exampleRoomSize.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "和室の広さ 6畳 畳を3枚ずつ2段。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleFloorLevel",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "建物の階",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "d8031649fb08d6c2e390ccceb648c05373d9c16cec591a13bfeaeb6b451a01a8",
+        "bytes": 17350,
+        "webPath": "assets/illustrations/exampleFloorLevel.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "建物の階 2階 上の階が青い建物。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleLocations",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "場所",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "12fa83bab1fd2ee6395e451ed43d12a2f52325fc60510ec658491aa4e8924f11",
+        "bytes": 18902,
+        "webPath": "assets/illustrations/exampleLocations.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "場所 3か所 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleParkLocations",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "公園の場所",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "f1a86213adcefc72c774dee17861258366bf8a3a2398b5e65bed97807af87726",
+        "bytes": 23764,
+        "webPath": "assets/illustrations/exampleParkLocations.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "公園の場所 2か所 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleRepairSpots",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "修理箇所",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s3.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40",
+        "sources": [
+          {
+            "path": "originals/s3.png",
+            "sha256": "ac31671857f04072921971ee7fa69fc4f29d5442a7dddfee8272f214bede0b40"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "889cffb18bdaa6060f6bcbfdb315552da7c99f336a6f108c92e6559e8e255071",
+        "bytes": 17014,
+        "webPath": "assets/illustrations/exampleRepairSpots.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "修理箇所 2か所 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "examplePrice",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "代金",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471",
+        "sources": [
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "eff98b384e29134658be8d85660660e0136ccb1296f3e796ef28c187b8804b29",
+        "bytes": 27672,
+        "webPath": "assets/illustrations/examplePrice.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "代金 100円 硬貨の額面は元の図を参照。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleMoney",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "お金",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s8.png, originals/s7.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471",
+        "sources": [
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          },
+          {
+            "path": "originals/s7.png",
+            "sha256": "8928b039a964f9499ae611b122cd6592b3cb1e58d68d29bab2c179032a82a577"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "f609adbb97cc77a373748d9307d7389ffe204cbda988cf3c868dd2a77e95c193",
+        "bytes": 23634,
+        "webPath": "assets/illustrations/exampleMoney.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "お金 150円 穴のない硬貨と穴のある硬貨。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleFlowers",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "花の種類",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png, originals/s7.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          },
+          {
+            "path": "originals/s7.png",
+            "sha256": "8928b039a964f9499ae611b122cd6592b3cb1e58d68d29bab2c179032a82a577"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "a87f33870ce7997eca71eefbd0c6705bcabc5bb936261512e47bb85fc07ccb7c",
+        "bytes": 27102,
+        "webPath": "assets/illustrations/exampleFlowers.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "花の種類 2種類 チューリップとひまわり。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleAnimals",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "動物の種類",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png, originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          },
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "ba0c036250477b1649a901f4567b8635e3e3dbe9685c56a8ff6325a20077574b",
+        "bytes": 26116,
+        "webPath": "assets/illustrations/exampleAnimals.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "動物の種類 2種類 犬と猫。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleProductTypes",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "商品の種類",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png, originals/s7.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          },
+          {
+            "path": "originals/s7.png",
+            "sha256": "8928b039a964f9499ae611b122cd6592b3cb1e58d68d29bab2c179032a82a577"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "b09550015a4c1d4968d27c67787c531459c1aebc99a245a832d9ec48a4885943",
+        "bytes": 18498,
+        "webPath": "assets/illustrations/exampleProductTypes.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "商品の種類 2種類 飲み物とあめ。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleExhibits",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "展示品",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png, originals/s7.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          },
+          {
+            "path": "originals/s7.png",
+            "sha256": "8928b039a964f9499ae611b122cd6592b3cb1e58d68d29bab2c179032a82a577"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "127dee1720196ffb143b2ea6fc60b9c133f0512a203650113d07dc89b4ad836c",
+        "bytes": 30820,
+        "webPath": "assets/illustrations/exampleExhibits.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "展示品 3点 花瓶、馬の置物、絵画。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleProducts",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "商品",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png, originals/s7.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          },
+          {
+            "path": "originals/s7.png",
+            "sha256": "8928b039a964f9499ae611b122cd6592b3cb1e58d68d29bab2c179032a82a577"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "cc14959de2a0bf969e5cf2794ccdc891c9813594b9b2ac06c5c926c02dc90188",
+        "bytes": 30474,
+        "webPath": "assets/illustrations/exampleProducts.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "商品 3点 箱入りの車、飛行機、列車。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleGoMatches",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "囲碁の対局",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "1b63d89f2731ad1177ce4e406cdff26fd1acd42f4065c1dfdfb85471eeb486ea",
+        "bytes": 25732,
+        "webPath": "assets/illustrations/exampleGoMatches.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "囲碁の対局 2局 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleShogiMatches",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "将棋の対局",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "ec0f8cdefc9a7d3c15371e945374a28e572ec81e13758cfaafc67135388dc337",
+        "bytes": 21748,
+        "webPath": "assets/illustrations/exampleShogiMatches.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "将棋の対局 2局 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleSumoBouts",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "相撲の取組",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "b74e2545a9751776b618d59efc4c4f301ddb3b9ebc9b8823ed28da5e08bd06c9",
+        "bytes": 32044,
+        "webPath": "assets/illustrations/exampleSumoBouts.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "相撲の取組 3番 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleFlights",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "航空便",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "90d9d88207e68a739ed0c01157851a6c85fd5ac63aef3e3098f374d0183b04c1",
+        "bytes": 17238,
+        "webPath": "assets/illustrations/exampleFlights.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "航空便 2便 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleScheduledServices",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "定期便",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "ba9a55d3d5a49a9d4126255f44b1b476849cef86d51244651497d47f4afa0789",
+        "bytes": 23072,
+        "webPath": "assets/illustrations/exampleScheduledServices.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "定期便 3便 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleBusServices",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "バスの便",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "b518ed1dea9db211887eea59f7fea94b46e69c7f6fb6fc97e710f3466a573caf",
+        "bytes": 14900,
+        "webPath": "assets/illustrations/exampleBusServices.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "バスの便 2便 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleFrames",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "フィルムの画面",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "3aedee6ea19c6618212752de85ab1666289e3fc6e805537e81625b043da07e88",
+        "bytes": 20300,
+        "webPath": "assets/illustrations/exampleFrames.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "フィルムの画面 3コマ 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleLessons",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "授業の一時間分",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "f47cb221e91cede65d9b5b5d50af8ff4b9e3485c4136e517f90da6f757f86f02",
+        "bytes": 19530,
+        "webPath": "assets/illustrations/exampleLessons.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "授業の一時間分 2コマ 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleTrip",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "旅行",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "2a79de791b27f67940af17a0d78fc68be920b3b79a24ef5763d7aa111055efaa",
+        "bytes": 23400,
+        "webPath": "assets/illustrations/exampleTrip.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "旅行 2泊 月のタグ付きの旅行かばん。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleStay",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "宿泊",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "4737dea77112cac25a5781ba7a3fb2fb417c915015d67111c103cf45e9531e52",
+        "bytes": 21234,
+        "webPath": "assets/illustrations/exampleStay.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "宿泊 2泊 月とベッド。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleConsultations",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "相談",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s4.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb",
+        "sources": [
+          {
+            "path": "originals/s4.png",
+            "sha256": "418a3bd3b0d9ca26bbdd2630fb7b7308e68e143bf637bcff9daa269d8b2e97cb"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "59278b365a28d8d2f0d49a3ff151f3ab2ee079f8144b70156d912fd462c1ff49",
+        "bytes": 29676,
+        "webPath": "assets/illustrations/exampleConsultations.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "相談 2件 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleInquiries",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "問い合わせ",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "c0ecab5a82777685fffd6547f896fe3a280bf2c2ca1c4302b30ae6e662c9945b",
+        "bytes": 24108,
+        "webPath": "assets/illustrations/exampleInquiries.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "問い合わせ 2件 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleAppointments",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "予定",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s8.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471",
+        "sources": [
+          {
+            "path": "originals/s8.png",
+            "sha256": "165a7d1e0f6c1b6fe465c0c6a57ca52e8fc10071566503d00d8cbf348749e471"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "574959e35da68e19d37399ea6f979ee5a0e884d170c621c0716435b6c5b62c0b",
+        "bytes": 32410,
+        "webPath": "assets/illustrations/exampleAppointments.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "予定 3件 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "examplePractices",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "練習",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "18ee3bb93695090bfed170bf98bb692e35049d5cfdb37ec725a61f18c8eacf0a",
+        "bytes": 41364,
+        "webPath": "assets/illustrations/examplePractices.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "練習 3回 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleMatches",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "試合",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "dc8b763b6c99ac04624a1a11a72afb36332bf80e80f94fa6be458197961b9df0",
+        "bytes": 22850,
+        "webPath": "assets/illustrations/exampleMatches.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "試合 2回 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleExperiments",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "実験",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "f835b0a376b8ea00fbfe13f04d28ca6cda7de2d898346239205b10df113c819f",
+        "bytes": 25524,
+        "webPath": "assets/illustrations/exampleExperiments.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "実験 3回 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleVisits",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "訪問",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "db50932823f2a654334466737bfd7ef25bfc1789b798d569cc9dbd3bc9b4f7b4",
+        "bytes": 29568,
+        "webPath": "assets/illustrations/exampleVisits.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "訪問 2度 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleChances",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "機会",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "c5bd2ad2ec0e86e5a821ae510172f55218509efc3c75fe0770bc04f692d58dec",
+        "bytes": 16736,
+        "webPath": "assets/illustrations/exampleChances.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "機会 2度 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleDonations",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "寄付",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "3d96330e9de94815a988b979503091adf0b61f6d2cb3f365ad2a76c463d008e2",
+        "bytes": 19952,
+        "webPath": "assets/illustrations/exampleDonations.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "寄付 2口 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleSubscriptions",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "申込みの口数",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "5fbdc5e7415eb4663ada224cc6799be5cca102cade5e2cf10cd9023df112eb2b",
+        "bytes": 18666,
+        "webPath": "assets/illustrations/exampleSubscriptions.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "申込みの口数 3口 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleBankAccounts",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "銀行口座",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "1d71d314f150d9666caf4f592ee431dc13550fcc3cb1af4a59c3781d183ab23e",
+        "bytes": 27634,
+        "webPath": "assets/illustrations/exampleBankAccounts.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "銀行口座 2口 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "examplePencilBoxes",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "箱入り鉛筆",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "1fafb7360b363eff3146cd8548c4529a6cdfff0b659ecabed4d1456d3cd60e55",
+        "bytes": 22592,
+        "webPath": "assets/illustrations/examplePencilBoxes.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "箱入り鉛筆 2箱 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleSweetsBags",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "袋入り菓子",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "64b6a823c4a696273ea12af7d0c48a23dc96b2d2f711d44440650761293d6d44",
+        "bytes": 32478,
+        "webPath": "assets/illustrations/exampleSweetsBags.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "袋入り菓子 2袋 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleFabricBolts",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "反物",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "0bb1e3e9f49c91734708ccf7635f2909437674cb31cd8139726731418584eb11",
+        "bytes": 21690,
+        "webPath": "assets/illustrations/exampleFabricBolts.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "反物 2反 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleKimonoFabric",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "着物用の布",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "e5339f81c05b90b2fa79aba3fcf8853d0d23a05bdd826b2b224f16d7a1b36fa2",
+        "bytes": 20454,
+        "webPath": "assets/illustrations/exampleKimonoFabric.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "着物用の布 2反 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "examplePillars",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "柱",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "41258b6e2f110c62e271b440afba0595d8c80b4dc733e6c4edf6fa89a8d50d27",
+        "bytes": 13908,
+        "webPath": "assets/illustrations/examplePillars.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "柱 3柱 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleBentoBoxes",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "折詰弁当",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s5.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8",
+        "sources": [
+          {
+            "path": "originals/s5.png",
+            "sha256": "480b9c2d9fdb38dfe2845bb7f21c50150367ac6ec57301215048917b7ac2b6a8"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "2236ae07d9556e6ca9f3e59cb375382b8dc8d506d7ed85f8a7167e3341442f3a",
+        "bytes": 31234,
+        "webPath": "assets/illustrations/exampleBentoBoxes.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "折詰弁当 2折 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleWoodenBoxes",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "折箱",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "e08df950d1faee2aaa6d463e1a07af07b3b8611e34267eff0e639b776ed11d3d",
+        "bytes": 15974,
+        "webPath": "assets/illustrations/exampleWoodenBoxes.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "折箱 2折 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleCartons",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "外箱入りの商品",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "d67e257798a055f89be9b59599eb2ba50795b3ff79d0383f729063de259db6f0",
+        "bytes": 21170,
+        "webPath": "assets/illustrations/exampleCartons.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "外箱入りの商品 2カートン 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleHeaps",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "山になった品物",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "69e9a9f7adc85653e7dd477cb5b7fd6dd756f039cedfb0ff594112cdfab32a75",
+        "bytes": 21242,
+        "webPath": "assets/illustrations/exampleHeaps.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "山になった品物 2山 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleTears",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "涙",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "501706bfc8f5008311a6a0e756ea16aefb657cde81cb5ddeebbccfe4678027cf",
+        "bytes": 18098,
+        "webPath": "assets/illustrations/exampleTears.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "涙 2滴 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleLightning",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "雷",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "73a4f117677fe1e4ea67846fda9e8239a4d68928bccf48adb64ba43b914947cb",
+        "bytes": 19378,
+        "webPath": "assets/illustrations/exampleLightning.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "雷 2発 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleBites",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "食べ物のひと口分",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "5d4bd57c792a8de98d0f6ff7400b99987dd7029cdf95178f3772c3036a42c4d7",
+        "bytes": 15118,
+        "webPath": "assets/illustrations/exampleBites.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "食べ物のひと口分 2口 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "exampleScrolls",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "巻物",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "8489d078ccb0cf44d5ba720532310d6e570056b06280dd6e5cdae0017e0a7af2",
+        "bytes": 23090,
+        "webPath": "assets/illustrations/exampleScrolls.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "巻物 2巻 。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "headingFabricRoll",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "反",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "28cebc1612ebf97d7c7733e7e973b9482fc31da13fe6abeaeecf0df19388240e",
+        "bytes": 25350,
+        "webPath": "assets/illustrations/headingFabricRoll.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "反  。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "headingMapPin",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "か所",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "e3322fbe04aa54c0de3020d0ed86fe565a246176667b0aa7043f72eada757dc8",
+        "bytes": 25174,
+        "webPath": "assets/illustrations/headingMapPin.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "か所  。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "headingTextLine",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "行",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "b70b72766343ef0567ca19ca275e13309a0d6d97baf6e8c002234d1231453662",
+        "bytes": 6324,
+        "webPath": "assets/illustrations/headingTextLine.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "行  。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "headingCase",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "件",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "d57d330d293130909823cfc5db8cb3cdc54c8b3943f308c56ad507b16519482a",
+        "bytes": 12612,
+        "webPath": "assets/illustrations/headingCase.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "件  。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "headingOrder",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "番",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "5cff6e89f677a2c791f567d715c2999ae999a6334d7cb312d5867995591a5a8a",
+        "bytes": 23252,
+        "webPath": "assets/illustrations/headingOrder.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "番  順序の目印としてメダルを使用。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "headingContribution",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "口",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "399ecae0501c7f5d8c61c41b995d7cf0d92b14ccef1edd6cf1e76c1ae161e1da",
+        "bytes": 15614,
+        "webPath": "assets/illustrations/headingContribution.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "口  。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "headingBank",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "行（銀行）",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "29d85c5242d968c6315f798b4141681304085cbe6d8af9a78082ef70c337921a",
+        "bytes": 23552,
+        "webPath": "assets/illustrations/headingBank.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "行（銀行）  。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "headingCarton",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "status": "approved",
+      "exampleName": "カートン",
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "counter-112-masters.zip / originals/s6.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258",
+        "sources": [
+          {
+            "path": "originals/s6.png",
+            "sha256": "2178867b5ea920919be38b9e8d8e195b6baa0f6f648cfc918b470d9a1d0c9258"
+          }
+        ],
+        "generatedAt": "2026-12-20",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "fdab8655db5e03d4d29599657057aa49956d8070ce57ed96b046fbd0f26750ad",
+        "bytes": 23038,
+        "webPath": "assets/illustrations/headingCarton.webp",
+        "reviewedAt": "2026-12-20",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "カートン  。内部目視確認。原図・ことばは詳細に保持。"
+      }
     }
   ]
 }

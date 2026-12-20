@@ -5,9 +5,9 @@ permalink: /production-manifest.json
 {% raw %}{
   "schemaVersion": 1,
   "releaseKind": "reviewed-media-subset",
-  "version": "3.0.0-rc10-prod1-18c62e1471c0",
-  "sourceVersion": "dev-87b956e931d2",
-  "sourceSha": "18c62e1471c06e06b510b14a34c36309932897e661b740d4852d8aec4dfc7a41",
+  "version": "3.0.0-rc10-prod1-bfc3dc6bbe74",
+  "sourceVersion": "dev-f9fc8f0450fd",
+  "sourceSha": "bfc3dc6bbe74dfb1e4c20d1217e71c6ea538be68a604e93523c2bf76558cf412",
   "counts": {
     "counters": 148,
     "usages": 591,
@@ -748,8 +748,8 @@ permalink: /production-manifest.json
   "files": [
     {
       "path": "app.js",
-      "bytes": 226806,
-      "sha256": "49205ccc6ef81f253bb81946d9e8cb58d48baa9bb4ae34c51244b7dc538d9042"
+      "bytes": 227291,
+      "sha256": "200883c5c46bfea3a824f5c7fce950ac10682c42ce396bed1b24dc4e39f469fd"
     },
     {
       "path": "assets/example-photos/object-3042-3081.webp",
@@ -2252,6 +2252,526 @@ permalink: /production-manifest.json
       "sha256": "e86802899837988dd9cb2dfab6b01b714049debd44c6aa474dcc191586f33926"
     },
     {
+      "path": "assets/illustrations/exampleAccidents.webp",
+      "bytes": 21534,
+      "sha256": "b468c563bfab364350421abdd8989deb769fca515a946334d4f2f9578ceab1db"
+    },
+    {
+      "path": "assets/illustrations/exampleAge.webp",
+      "bytes": 33164,
+      "sha256": "90b2598553e53942361a109263d9dc311b98c823b5f859af2725757d25f0cc5b"
+    },
+    {
+      "path": "assets/illustrations/exampleAnimals.webp",
+      "bytes": 26116,
+      "sha256": "ba0c036250477b1649a901f4567b8635e3e3dbe9685c56a8ff6325a20077574b"
+    },
+    {
+      "path": "assets/illustrations/exampleApplications.webp",
+      "bytes": 17824,
+      "sha256": "23d65826665f6c33adc5da814393769bf534f807b969357ecf2be70bdad75350"
+    },
+    {
+      "path": "assets/illustrations/exampleAppointments.webp",
+      "bytes": 32410,
+      "sha256": "574959e35da68e19d37399ea6f979ee5a0e884d170c621c0716435b6c5b62c0b"
+    },
+    {
+      "path": "assets/illustrations/exampleArtworks.webp",
+      "bytes": 19204,
+      "sha256": "3b4a8ffb5c8f429ccf5156819e5bde7777d7308feb70cad4cfcd360903859ab8"
+    },
+    {
+      "path": "assets/illustrations/exampleAssignments.webp",
+      "bytes": 17344,
+      "sha256": "b364851552e960601a1c21b3b7fa212e50fdae4cf29b0284741a186cdd42af14"
+    },
+    {
+      "path": "assets/illustrations/exampleBankAccounts.webp",
+      "bytes": 27634,
+      "sha256": "1d71d314f150d9666caf4f592ee431dc13550fcc3cb1af4a59c3781d183ab23e"
+    },
+    {
+      "path": "assets/illustrations/exampleBanks.webp",
+      "bytes": 24598,
+      "sha256": "907f2f498ce7177818f1a5297825233ad58464fcd1565f7499954f7d0b3b6751"
+    },
+    {
+      "path": "assets/illustrations/exampleBentoBoxes.webp",
+      "bytes": 31234,
+      "sha256": "2236ae07d9556e6ca9f3e59cb375382b8dc8d506d7ed85f8a7167e3341442f3a"
+    },
+    {
+      "path": "assets/illustrations/exampleBirthMonth.webp",
+      "bytes": 33180,
+      "sha256": "f8ff6a814f47b714640f8f77192580ae1f2d5e4136a383e4805a0f66e2ef5975"
+    },
+    {
+      "path": "assets/illustrations/exampleBites.webp",
+      "bytes": 15118,
+      "sha256": "5d4bd57c792a8de98d0f6ff7400b99987dd7029cdf95178f3772c3036a42c4d7"
+    },
+    {
+      "path": "assets/illustrations/exampleBookChapters.webp",
+      "bytes": 19894,
+      "sha256": "ccda2d8469a4616308422c88a48e1647e0a4e2eef7a3aaf15459aea73087a79b"
+    },
+    {
+      "path": "assets/illustrations/exampleBusServices.webp",
+      "bytes": 14900,
+      "sha256": "b518ed1dea9db211887eea59f7fea94b46e69c7f6fb6fc97e710f3466a573caf"
+    },
+    {
+      "path": "assets/illustrations/exampleCalendarDate.webp",
+      "bytes": 23236,
+      "sha256": "2b43038f7531276a8da16b466022d14b359cd322cc56b8e4e15a94115e1f6a51"
+    },
+    {
+      "path": "assets/illustrations/exampleCartons.webp",
+      "bytes": 21170,
+      "sha256": "d67e257798a055f89be9b59599eb2ba50795b3ff79d0383f729063de259db6f0"
+    },
+    {
+      "path": "assets/illustrations/exampleChances.webp",
+      "bytes": 16736,
+      "sha256": "c5bd2ad2ec0e86e5a821ae510172f55218509efc3c75fe0770bc04f692d58dec"
+    },
+    {
+      "path": "assets/illustrations/exampleCollectedVolumes.webp",
+      "bytes": 20696,
+      "sha256": "8634c1c687f4413bff7020b658820942e72203314276ecf8d1a1cec80af47f59"
+    },
+    {
+      "path": "assets/illustrations/exampleComicVolumes.webp",
+      "bytes": 34368,
+      "sha256": "eea0011049e1550e130aad9e684ec8695d6caca3e28b80529ece4fc45ca087af"
+    },
+    {
+      "path": "assets/illustrations/exampleCompositions.webp",
+      "bytes": 14198,
+      "sha256": "a2ff3f1df0623fcf692226d2b88394a1132673b258f5292fbda87aedb85cbf78"
+    },
+    {
+      "path": "assets/illustrations/exampleConsultations.webp",
+      "bytes": 29676,
+      "sha256": "59278b365a28d8d2f0d49a3ff151f3ab2ee079f8144b70156d912fd462c1ff49"
+    },
+    {
+      "path": "assets/illustrations/exampleDays.webp",
+      "bytes": 17132,
+      "sha256": "903032d83f75734f0012ebd77601d45bcbada7808fb5c1a27344520624b8f9e5"
+    },
+    {
+      "path": "assets/illustrations/exampleDeities.webp",
+      "bytes": 30154,
+      "sha256": "f7f4c06f7490cd946ca471bbb6b223b7685b171fe98a92818f7793f94df7a5df"
+    },
+    {
+      "path": "assets/illustrations/exampleDonations.webp",
+      "bytes": 19952,
+      "sha256": "3d96330e9de94815a988b979503091adf0b61f6d2cb3f365ad2a76c463d008e2"
+    },
+    {
+      "path": "assets/illustrations/exampleEpisodes.webp",
+      "bytes": 23650,
+      "sha256": "5c5c2ee64419345f718a9855d1c3ddc140b0f2d0248e647e3ec0d7aabd1bd8d3"
+    },
+    {
+      "path": "assets/illustrations/exampleEssayChapters.webp",
+      "bytes": 11470,
+      "sha256": "701e02e4aa0a9007fa291571c45d1721292ed19e4a6b8cdaecca92c9c7ca8e71"
+    },
+    {
+      "path": "assets/illustrations/exampleExercises.webp",
+      "bytes": 13860,
+      "sha256": "2c677b331d565642f4f5d5a0f3093f5d8e6df4cc43e70ac3c508825fe7a07058"
+    },
+    {
+      "path": "assets/illustrations/exampleExhibits.webp",
+      "bytes": 30820,
+      "sha256": "127dee1720196ffb143b2ea6fc60b9c133f0512a203650113d07dc89b4ad836c"
+    },
+    {
+      "path": "assets/illustrations/exampleExperiments.webp",
+      "bytes": 25524,
+      "sha256": "f835b0a376b8ea00fbfe13f04d28ca6cda7de2d898346239205b10df113c819f"
+    },
+    {
+      "path": "assets/illustrations/exampleFabricBolts.webp",
+      "bytes": 21690,
+      "sha256": "0bb1e3e9f49c91734708ccf7635f2909437674cb31cd8139726731418584eb11"
+    },
+    {
+      "path": "assets/illustrations/exampleFlights.webp",
+      "bytes": 17238,
+      "sha256": "90d9d88207e68a739ed0c01157851a6c85fd5ac63aef3e3098f374d0183b04c1"
+    },
+    {
+      "path": "assets/illustrations/exampleFloorLevel.webp",
+      "bytes": 17350,
+      "sha256": "d8031649fb08d6c2e390ccceb648c05373d9c16cec591a13bfeaeb6b451a01a8"
+    },
+    {
+      "path": "assets/illustrations/exampleFloors.webp",
+      "bytes": 26090,
+      "sha256": "5de1ccc4d61a935ac163fa63e22f0e73ff6d6de9ce466947b66897133f2cbae6"
+    },
+    {
+      "path": "assets/illustrations/exampleFlowers.webp",
+      "bytes": 27102,
+      "sha256": "a87f33870ce7997eca71eefbd0c6705bcabc5bb936261512e47bb85fc07ccb7c"
+    },
+    {
+      "path": "assets/illustrations/exampleFormalDocument.webp",
+      "bytes": 12874,
+      "sha256": "f4fa882f3258710d5d20486ee5b88785aff054bb818ae0805ca84ef6d3b5f9eb"
+    },
+    {
+      "path": "assets/illustrations/exampleFortnight.webp",
+      "bytes": 10210,
+      "sha256": "d57e95109da5ea815b7e1259e3b9162a70f1c5cf18597f43a91c435833c7bb2b"
+    },
+    {
+      "path": "assets/illustrations/exampleFrames.webp",
+      "bytes": 20300,
+      "sha256": "3aedee6ea19c6618212752de85ab1666289e3fc6e805537e81625b043da07e88"
+    },
+    {
+      "path": "assets/illustrations/exampleGoMatches.webp",
+      "bytes": 25732,
+      "sha256": "1b63d89f2731ad1177ce4e406cdff26fd1acd42f4065c1dfdfb85471eeb486ea"
+    },
+    {
+      "path": "assets/illustrations/exampleGrade.webp",
+      "bytes": 28562,
+      "sha256": "6332f5bcd002f7cfc936f8e4c3581817afbc57bafff39c184be26dd7b7e924d5"
+    },
+    {
+      "path": "assets/illustrations/exampleHandouts.webp",
+      "bytes": 24386,
+      "sha256": "10822238bbd3bab05eba777d16187584cd13ed027739d361ce262c2e6819ad70"
+    },
+    {
+      "path": "assets/illustrations/exampleHeaps.webp",
+      "bytes": 21242,
+      "sha256": "69e9a9f7adc85653e7dd477cb5b7fd6dd756f039cedfb0ff594112cdfab32a75"
+    },
+    {
+      "path": "assets/illustrations/exampleIncidents.webp",
+      "bytes": 24702,
+      "sha256": "1065a37527cdf8e3336425cf9b85e3e9673f16f1abdcc747574f3484413da29b"
+    },
+    {
+      "path": "assets/illustrations/exampleInfantMonths.webp",
+      "bytes": 21462,
+      "sha256": "232ebc825f473ada9e7aa8b080d49488e20da98550188c7d1a791b1c2a69d514"
+    },
+    {
+      "path": "assets/illustrations/exampleInquiries.webp",
+      "bytes": 24108,
+      "sha256": "c0ecab5a82777685fffd6547f896fe3a280bf2c2ca1c4302b30ae6e662c9945b"
+    },
+    {
+      "path": "assets/illustrations/exampleKanaTiles.webp",
+      "bytes": 24558,
+      "sha256": "4dd9b38f5bc745e465d779e11d8e35971d090d81e1a7348830b7bf932a21ea90"
+    },
+    {
+      "path": "assets/illustrations/exampleKanjiTiles.webp",
+      "bytes": 20776,
+      "sha256": "08a2a499cbf83f37594dad28d89bfbc64e6402c1c0f9b5972f247350f795849c"
+    },
+    {
+      "path": "assets/illustrations/exampleKimonoFabric.webp",
+      "bytes": 20454,
+      "sha256": "e5339f81c05b90b2fa79aba3fcf8853d0d23a05bdd826b2b224f16d7a1b36fa2"
+    },
+    {
+      "path": "assets/illustrations/exampleLessons.webp",
+      "bytes": 19530,
+      "sha256": "f47cb221e91cede65d9b5b5d50af8ff4b9e3485c4136e517f90da6f757f86f02"
+    },
+    {
+      "path": "assets/illustrations/exampleLetterTiles.webp",
+      "bytes": 21270,
+      "sha256": "f3eb26df5a1e6a58f7aa215888cbc250e617bcd342dffa616540c6ef0ba7ac17"
+    },
+    {
+      "path": "assets/illustrations/exampleLightning.webp",
+      "bytes": 19378,
+      "sha256": "73a4f117677fe1e4ea67846fda9e8239a4d68928bccf48adb64ba43b914947cb"
+    },
+    {
+      "path": "assets/illustrations/exampleLocations.webp",
+      "bytes": 18902,
+      "sha256": "12fa83bab1fd2ee6395e451ed43d12a2f52325fc60510ec658491aa4e8924f11"
+    },
+    {
+      "path": "assets/illustrations/exampleMailPair.webp",
+      "bytes": 17586,
+      "sha256": "467ca194796b6c8c8ecf139d4753dc91155cec7b154555786d6c245ef7e63975"
+    },
+    {
+      "path": "assets/illustrations/exampleMatches.webp",
+      "bytes": 22850,
+      "sha256": "dc8b763b6c99ac04624a1a11a72afb36332bf80e80f94fa6be458197961b9df0"
+    },
+    {
+      "path": "assets/illustrations/exampleMinuteTimer.webp",
+      "bytes": 24630,
+      "sha256": "f14897b212bcb1b4289142228e896e506e084f851c73dcbf34e08ae58a9d003c"
+    },
+    {
+      "path": "assets/illustrations/exampleMoney.webp",
+      "bytes": 23634,
+      "sha256": "f609adbb97cc77a373748d9307d7389ffe204cbda988cf3c868dd2a77e95c193"
+    },
+    {
+      "path": "assets/illustrations/exampleMonthName.webp",
+      "bytes": 27954,
+      "sha256": "e3a73b6467579c50af4f07c31e88152b1b32bc2c3dcc9e954441b92a748567ae"
+    },
+    {
+      "path": "assets/illustrations/exampleMusic.webp",
+      "bytes": 17198,
+      "sha256": "7000cce7b8b289c8a2d7c513f88ec739cf9a43d4a69537ff7ae78e0e5a73ad96"
+    },
+    {
+      "path": "assets/illustrations/exampleNewspaperEditions.webp",
+      "bytes": 21854,
+      "sha256": "aa455e7ba77e1425c725079267724e9011ea13384c60c1797000c4ce2023f717"
+    },
+    {
+      "path": "assets/illustrations/exampleNewspaperTitles.webp",
+      "bytes": 22652,
+      "sha256": "55481b86042cb12ee51b41b51585605a4e4665cb357683e8f2af3774f56a335f"
+    },
+    {
+      "path": "assets/illustrations/exampleNotebookLines.webp",
+      "bytes": 10660,
+      "sha256": "58100b45940007bb2eb0a28a2157182f5c05463ed4f68c94fc9c476212a0e4b0"
+    },
+    {
+      "path": "assets/illustrations/exampleNovel.webp",
+      "bytes": 28956,
+      "sha256": "4d32da3e15ad71b8bfb6e9d24e85a4e7d65f9c583a6bdb9a21b9ccb297601127"
+    },
+    {
+      "path": "assets/illustrations/exampleNumber.webp",
+      "bytes": 18940,
+      "sha256": "ba966445cfad485a5bcd15d30c4754b143e15ca1f078a7e7c0b31b0b21789e79"
+    },
+    {
+      "path": "assets/illustrations/exampleOrder.webp",
+      "bytes": 34000,
+      "sha256": "53ec2b7b575696f1738c8897073f61d7b7fdc21efa363fd24cb4a00ca393fda6"
+    },
+    {
+      "path": "assets/illustrations/exampleParkLocations.webp",
+      "bytes": 23764,
+      "sha256": "f1a86213adcefc72c774dee17861258366bf8a3a2398b5e65bed97807af87726"
+    },
+    {
+      "path": "assets/illustrations/examplePencilBoxes.webp",
+      "bytes": 22592,
+      "sha256": "1fafb7360b363eff3146cd8548c4529a6cdfff0b659ecabed4d1456d3cd60e55"
+    },
+    {
+      "path": "assets/illustrations/examplePillars.webp",
+      "bytes": 13908,
+      "sha256": "41258b6e2f110c62e271b440afba0595d8c80b4dc733e6c4edf6fa89a8d50d27"
+    },
+    {
+      "path": "assets/illustrations/examplePoem.webp",
+      "bytes": 20148,
+      "sha256": "d9be5776b6ccd84aca024d4f46d506ca7181b88298b16489e65761429600fb30"
+    },
+    {
+      "path": "assets/illustrations/examplePractices.webp",
+      "bytes": 41364,
+      "sha256": "18ee3bb93695090bfed170bf98bb692e35049d5cfdb37ec725a61f18c8eacf0a"
+    },
+    {
+      "path": "assets/illustrations/examplePrice.webp",
+      "bytes": 27672,
+      "sha256": "eff98b384e29134658be8d85660660e0136ccb1296f3e796ef28c187b8804b29"
+    },
+    {
+      "path": "assets/illustrations/exampleProductTypes.webp",
+      "bytes": 18498,
+      "sha256": "b09550015a4c1d4968d27c67787c531459c1aebc99a245a832d9ec48a4885943"
+    },
+    {
+      "path": "assets/illustrations/exampleProducts.webp",
+      "bytes": 30474,
+      "sha256": "cc14959de2a0bf969e5cf2794ccdc891c9813594b9b2ac06c5c926c02dc90188"
+    },
+    {
+      "path": "assets/illustrations/exampleProse.webp",
+      "bytes": 19372,
+      "sha256": "9097a0ef4f6b6656f85f93b18826c485d84acab55a49b8d0b9ae5edca12e3066"
+    },
+    {
+      "path": "assets/illustrations/exampleProseLines.webp",
+      "bytes": 18216,
+      "sha256": "fc9c0122b48f34de3688d688ff846760f32806c2137fec13ab81f2856e38ec89"
+    },
+    {
+      "path": "assets/illustrations/exampleQueries.webp",
+      "bytes": 21134,
+      "sha256": "ba93e1b941603f503aff65fc33df42e5ab929045cdaf5bef9b0dd6d7bb4655ad"
+    },
+    {
+      "path": "assets/illustrations/exampleQuizBuzzers.webp",
+      "bytes": 15556,
+      "sha256": "19d35eb6372bd5d8aaef16fb117d2627c0b4c73914496c7365da08620ee9b0e9"
+    },
+    {
+      "path": "assets/illustrations/exampleRegionalBanks.webp",
+      "bytes": 20882,
+      "sha256": "5b7defeb1ad69f00692a3d21df1c541ca777e0bd505d5df5aa8458a3de76011a"
+    },
+    {
+      "path": "assets/illustrations/exampleRepairSpots.webp",
+      "bytes": 17014,
+      "sha256": "889cffb18bdaa6060f6bcbfdb315552da7c99f336a6f108c92e6559e8e255071"
+    },
+    {
+      "path": "assets/illustrations/exampleRepeats.webp",
+      "bytes": 33098,
+      "sha256": "62d658b0593966a51f0478f731c1926699d7799857947591ea964fd58b41ddf9"
+    },
+    {
+      "path": "assets/illustrations/exampleRightAngle.webp",
+      "bytes": 7540,
+      "sha256": "2ca562033817e1c6c1cd72c3b15fcf1fa076f35a29364e8dec75eacc128bd5fb"
+    },
+    {
+      "path": "assets/illustrations/exampleRoomSize.webp",
+      "bytes": 38436,
+      "sha256": "371e8bb3c9175b692c729f9c831da7bfcf38026daa08566004ad3602fbe8f557"
+    },
+    {
+      "path": "assets/illustrations/exampleScheduledServices.webp",
+      "bytes": 23072,
+      "sha256": "ba9a55d3d5a49a9d4126255f44b1b476849cef86d51244651497d47f4afa0789"
+    },
+    {
+      "path": "assets/illustrations/exampleScrolls.webp",
+      "bytes": 23090,
+      "sha256": "8489d078ccb0cf44d5ba720532310d6e570056b06280dd6e5cdae0017e0a7af2"
+    },
+    {
+      "path": "assets/illustrations/exampleSeatOrder.webp",
+      "bytes": 18926,
+      "sha256": "c993d063e810c8c5eba372c76bab61001d7f915d89874ab5b1007ccb667465e6"
+    },
+    {
+      "path": "assets/illustrations/exampleSenryu.webp",
+      "bytes": 14506,
+      "sha256": "436f902c9ee2ac539bb815e1067679ea42af47a9f3f9c9622298a74154399e53"
+    },
+    {
+      "path": "assets/illustrations/exampleShogiMatches.webp",
+      "bytes": 21748,
+      "sha256": "ec0f8cdefc9a7d3c15371e945374a28e572ec81e13758cfaafc67135388dc337"
+    },
+    {
+      "path": "assets/illustrations/exampleSleepTime.webp",
+      "bytes": 28032,
+      "sha256": "f8d525da00ee41a4a4f346427493cb31f29ea06de40aeefbe7ad9d5c8820900c"
+    },
+    {
+      "path": "assets/illustrations/exampleSongs.webp",
+      "bytes": 19944,
+      "sha256": "2573de7d5ee3ca9d8d6a992b6d7e4d123d07b37ce11ec82c478774d0163f3191"
+    },
+    {
+      "path": "assets/illustrations/exampleSpeeches.webp",
+      "bytes": 25420,
+      "sha256": "da6a191b42b07b05c83ddbc21b6dc55ecd876393ccd8c700097a764a371e0d44"
+    },
+    {
+      "path": "assets/illustrations/exampleStay.webp",
+      "bytes": 21234,
+      "sha256": "4737dea77112cac25a5781ba7a3fb2fb417c915015d67111c103cf45e9531e52"
+    },
+    {
+      "path": "assets/illustrations/exampleStorybook.webp",
+      "bytes": 34596,
+      "sha256": "49587b99c7a673b471a37e4cb96bf7dd4b7b8a053139692c38263ca87e61cdcb"
+    },
+    {
+      "path": "assets/illustrations/exampleStudyTime.webp",
+      "bytes": 28612,
+      "sha256": "e674901b86169821167c34a3973d19250425dbbe818f78e9271d7ce708a2fbf0"
+    },
+    {
+      "path": "assets/illustrations/exampleSubscriptions.webp",
+      "bytes": 18666,
+      "sha256": "5fbdc5e7415eb4663ada224cc6799be5cca102cade5e2cf10cd9023df112eb2b"
+    },
+    {
+      "path": "assets/illustrations/exampleSumoBouts.webp",
+      "bytes": 32044,
+      "sha256": "b74e2545a9751776b618d59efc4c4f301ddb3b9ebc9b8823ed28da5e08bd06c9"
+    },
+    {
+      "path": "assets/illustrations/exampleSweetsBags.webp",
+      "bytes": 32478,
+      "sha256": "64b6a823c4a696273ea12af7d0c48a23dc96b2d2f711d44440650761293d6d44"
+    },
+    {
+      "path": "assets/illustrations/exampleTears.webp",
+      "bytes": 18098,
+      "sha256": "501706bfc8f5008311a6a0e756ea16aefb657cde81cb5ddeebbccfe4678027cf"
+    },
+    {
+      "path": "assets/illustrations/exampleTemperature.webp",
+      "bytes": 13486,
+      "sha256": "266ed1ccac80840f62df26a585664acdba99b573b98f04b026e456e1a636224a"
+    },
+    {
+      "path": "assets/illustrations/exampleTimeRecord.webp",
+      "bytes": 25292,
+      "sha256": "b8479371b5cb18bec2b253243ddf61e8fa2d6f905b28c62645cb02fa2417d9c6"
+    },
+    {
+      "path": "assets/illustrations/exampleTravelTime.webp",
+      "bytes": 30036,
+      "sha256": "eab961e331ebdd4331fd21b0eaab2303df6cda168dabd1988fd725c2006bb1bc"
+    },
+    {
+      "path": "assets/illustrations/exampleTrip.webp",
+      "bytes": 23400,
+      "sha256": "2a79de791b27f67940af17a0d78fc68be920b3b79a24ef5763d7aa111055efaa"
+    },
+    {
+      "path": "assets/illustrations/exampleVerseLines.webp",
+      "bytes": 12610,
+      "sha256": "d06ec8ea79653b108b516367cbc7d549de269153ba193b2bf8cecd487037a254"
+    },
+    {
+      "path": "assets/illustrations/exampleVisits.webp",
+      "bytes": 29568,
+      "sha256": "db50932823f2a654334466737bfd7ef25bfc1789b798d569cc9dbd3bc9b4f7b4"
+    },
+    {
+      "path": "assets/illustrations/exampleVolumes.webp",
+      "bytes": 19726,
+      "sha256": "d5b857f3b6e08a586a01137c448764ef296c61cc3c3d41c3ffda5c174023166e"
+    },
+    {
+      "path": "assets/illustrations/exampleWoodenBoxes.webp",
+      "bytes": 15974,
+      "sha256": "e08df950d1faee2aaa6d463e1a07af07b3b8611e34267eff0e639b776ed11d3d"
+    },
+    {
+      "path": "assets/illustrations/exampleYears.webp",
+      "bytes": 31136,
+      "sha256": "2f4ff6586c304876433fcfc1b8461d768279f93459376440dd63c80f2d263f8e"
+    },
+    {
       "path": "assets/illustrations/experiment.webp",
       "bytes": 16788,
       "sha256": "3031e449d753ab930258cb78e46076a2cba5f1b6f59284e46a271e2bebafc1ef"
@@ -2465,6 +2985,46 @@ permalink: /production-manifest.json
       "path": "assets/illustrations/hangingScroll.webp",
       "bytes": 20300,
       "sha256": "99e3688b1cd7a9ce40423a8ec11dcc687a6f7e8fd5927506e54143e0e1b37d9b"
+    },
+    {
+      "path": "assets/illustrations/headingBank.webp",
+      "bytes": 23552,
+      "sha256": "29d85c5242d968c6315f798b4141681304085cbe6d8af9a78082ef70c337921a"
+    },
+    {
+      "path": "assets/illustrations/headingCarton.webp",
+      "bytes": 23038,
+      "sha256": "fdab8655db5e03d4d29599657057aa49956d8070ce57ed96b046fbd0f26750ad"
+    },
+    {
+      "path": "assets/illustrations/headingCase.webp",
+      "bytes": 12612,
+      "sha256": "d57d330d293130909823cfc5db8cb3cdc54c8b3943f308c56ad507b16519482a"
+    },
+    {
+      "path": "assets/illustrations/headingContribution.webp",
+      "bytes": 15614,
+      "sha256": "399ecae0501c7f5d8c61c41b995d7cf0d92b14ccef1edd6cf1e76c1ae161e1da"
+    },
+    {
+      "path": "assets/illustrations/headingFabricRoll.webp",
+      "bytes": 25350,
+      "sha256": "28cebc1612ebf97d7c7733e7e973b9482fc31da13fe6abeaeecf0df19388240e"
+    },
+    {
+      "path": "assets/illustrations/headingMapPin.webp",
+      "bytes": 25174,
+      "sha256": "e3322fbe04aa54c0de3020d0ed86fe565a246176667b0aa7043f72eada757dc8"
+    },
+    {
+      "path": "assets/illustrations/headingOrder.webp",
+      "bytes": 23252,
+      "sha256": "5cff6e89f677a2c791f567d715c2999ae999a6334d7cb312d5867995591a5a8a"
+    },
+    {
+      "path": "assets/illustrations/headingTextLine.webp",
+      "bytes": 6324,
+      "sha256": "b70b72766343ef0567ca19ca275e13309a0d6d97baf6e8c002234d1231453662"
     },
     {
       "path": "assets/illustrations/helicopter.webp",
@@ -3673,13 +4233,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "illustrations.js",
-      "bytes": 75919,
-      "sha256": "bdd911ededdaa5b3609f5d4a28fbb5e7789a6e49b1164dd3252aac274f0fe3ef"
+      "bytes": 88798,
+      "sha256": "87c9b045c9e55b1d9dadcd5b282fc9e1f129287285a3f558faa6d33b92ead2fc"
     },
     {
       "path": "index.html",
       "bytes": 3223,
-      "sha256": "e3d0c1f61eb59f7e59a1150e9fe651d0a6e3278c53bf621fa37addf39ec84a51"
+      "sha256": "3497880b77273f911bb83fb8588caf23ebf9bf64866357d2d3e2b2b54cf4ff2c"
     },
     {
       "path": "manifest.webmanifest",
@@ -3698,13 +4258,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "style.css",
-      "bytes": 114581,
-      "sha256": "75b76d24c84082f798ab29875af617627a318d211fdbc5fc08b13e532c287bf8"
+      "bytes": 114720,
+      "sha256": "a7a34b5f801ca7078ffe4fab304dc79d09ddad67c6ed1831fc46d763911c265b"
     },
     {
       "path": "sw.js",
-      "bytes": 35575,
-      "sha256": "aacb7f327b57c37687be98cbbc300f69b5fed03ae7425702350ffa85ba67a632"
+      "bytes": 42274,
+      "sha256": "cf156822be3ba93a876cd42d14c2647923adc0beca7616eecd1f912cf866dcf0"
     }
   ],
   "note": "This artifact includes only the existing reviewed-media subset. The full catalog, pending reviews and full-coverage release gate remain unchanged in the source repository."
