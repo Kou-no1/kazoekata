@@ -1204,7 +1204,7 @@
     {
       "assetId": "noodles",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "玉"
       ],
@@ -1217,7 +1217,24 @@
         }
       ],
       "questionIds": [],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "exec-13de6fe6-addb-46a0-92fc-0c550bc00a8f.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "556a62ddbfb35b0b7ba4c19671a344a7974b6cf6d8f4578dd5762def81e42844",
+        "generatedAt": "2026-12-21",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "c7cd3f352e8e18f34ebd2965002ffa063ab00dc7b984137c641fe3d2cd54d23a",
+        "bytes": 35744,
+        "webPath": "assets/illustrations/noodles.webp",
+        "reviewedAt": "2026-12-21",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ゆでたうどん1玉。既存の2玉の絵を参考に新規生成。ひとまとまりで文字・ロゴがないことを内部で目視。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "bread",

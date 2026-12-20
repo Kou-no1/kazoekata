@@ -5,9 +5,9 @@ permalink: /production-manifest.json
 {% raw %}{
   "schemaVersion": 1,
   "releaseKind": "reviewed-media-subset",
-  "version": "3.0.0-rc10-prod1-bfc3dc6bbe74",
-  "sourceVersion": "dev-f9fc8f0450fd",
-  "sourceSha": "bfc3dc6bbe74dfb1e4c20d1217e71c6ea538be68a604e93523c2bf76558cf412",
+  "version": "3.0.0-rc10-prod1-d261431c58df",
+  "sourceVersion": "dev-960da3635d86",
+  "sourceSha": "d261431c58dfdc648ee90a312cfe3f8019d3a164b703a7f4789093c06e958f5b",
   "counts": {
     "counters": 148,
     "usages": 591,
@@ -748,8 +748,8 @@ permalink: /production-manifest.json
   "files": [
     {
       "path": "app.js",
-      "bytes": 227291,
-      "sha256": "200883c5c46bfea3a824f5c7fce950ac10682c42ce396bed1b24dc4e39f469fd"
+      "bytes": 227296,
+      "sha256": "e1b0edefdc741941fe89a880b94c62aa5f24330c41c8c55ae1bcd839f77c3909"
     },
     {
       "path": "assets/example-photos/object-3042-3081.webp",
@@ -3317,6 +3317,11 @@ permalink: /production-manifest.json
       "sha256": "0a2e58e4f0e14679869aa7089e4f9208013b9f20c6a60c6a0561dddbc46cfcfc"
     },
     {
+      "path": "assets/illustrations/noodles.webp",
+      "bytes": 35744,
+      "sha256": "c7cd3f352e8e18f34ebd2965002ffa063ab00dc7b984137c641fe3d2cd54d23a"
+    },
+    {
       "path": "assets/illustrations/nori.webp",
       "bytes": 23362,
       "sha256": "a61ac86287a0a3ef88e35f71c6cbc3b3d67f444eec29e2561700b40a4b3ac153"
@@ -4233,13 +4238,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "illustrations.js",
-      "bytes": 88798,
-      "sha256": "87c9b045c9e55b1d9dadcd5b282fc9e1f129287285a3f558faa6d33b92ead2fc"
+      "bytes": 88859,
+      "sha256": "130253700d3d2d43e014791455be34e5be4fd36f03c1af34aa6767198649e185"
     },
     {
       "path": "index.html",
       "bytes": 3223,
-      "sha256": "3497880b77273f911bb83fb8588caf23ebf9bf64866357d2d3e2b2b54cf4ff2c"
+      "sha256": "4f6590032f834d2d8e6d4d674cfa4250eb0459db9f17064ccf10f273e5727b27"
     },
     {
       "path": "manifest.webmanifest",
@@ -4263,8 +4268,8 @@ permalink: /production-manifest.json
     },
     {
       "path": "sw.js",
-      "bytes": 42274,
-      "sha256": "cf156822be3ba93a876cd42d14c2647923adc0beca7616eecd1f912cf866dcf0"
+      "bytes": 42325,
+      "sha256": "2f57b05401a6b6de9e019ed0c7037291f5f3d2cec0bc75c998cdecf371a1ed64"
     }
   ],
   "note": "This artifact includes only the existing reviewed-media subset. The full catalog, pending reviews and full-coverage release gate remain unchanged in the source repository."

@@ -319,7 +319,7 @@ const sceneArt=[
  ["painting",null,"hangingScroll"],["fishMarket","fishBlock","sashimi"],["dishes","mealOne","curry"],
  ["medicine","sachet","pill"],["paper","postalCard","postalCard"],["livingRoom","tatamiRoom","tatami"],[null,"nori"],
  ["horse","rider"],["plane","flight"],["mountain","mountain","mountain"],["shrine","temple","temple"],
- ["statue","statue","statue"],["dryNoodleBundle",null,null]
+ ["statue","statue","statue"],["dryNoodleBundle",null,"noodles"]
 ];
 const catalogSceneNames=new Map(Object.entries(window.CATALOG_ILLUSTRATIONS).map(([name,info])=>[info.id,name]));
 function sceneObject(t,i){
