@@ -5,9 +5,9 @@ permalink: /production-manifest.json
 {% raw %}{
   "schemaVersion": 1,
   "releaseKind": "reviewed-media-subset",
-  "version": "3.0.0-rc10-prod1-245d42782152",
-  "sourceVersion": "dev-da02d1a020ec",
-  "sourceSha": "245d42782152efc4745ffc3ceda2e225424bd291362e6586bd3fd29237ef3c5d",
+  "version": "3.0.0-rc10-prod1-18c62e1471c0",
+  "sourceVersion": "dev-87b956e931d2",
+  "sourceSha": "18c62e1471c06e06b510b14a34c36309932897e661b740d4852d8aec4dfc7a41",
   "counts": {
     "counters": 148,
     "usages": 591,
@@ -748,8 +748,8 @@ permalink: /production-manifest.json
   "files": [
     {
       "path": "app.js",
-      "bytes": 224032,
-      "sha256": "7441c2384df65813b8e2d9ce5ab66460cb80e49e8bd6cf7db1a05a8905341fbb"
+      "bytes": 226806,
+      "sha256": "49205ccc6ef81f253bb81946d9e8cb58d48baa9bb4ae34c51244b7dc538d9042"
     },
     {
       "path": "assets/example-photos/object-3042-3081.webp",
@@ -2037,6 +2037,11 @@ permalink: /production-manifest.json
       "sha256": "7160ef5c921ca4b16f6443bfb5dbb3d56c448cf381e81a5e8cb2a5de1b9a8fb1"
     },
     {
+      "path": "assets/illustrations/childGroups.webp",
+      "bytes": 54250,
+      "sha256": "2453ec23a6ca7bedded020ea90fdb67dd1b8d96894d291e784ba4e211a13b3b4"
+    },
+    {
       "path": "assets/illustrations/chimneySmoke.webp",
       "bytes": 14532,
       "sha256": "f404cd0c4c9646759bed79ffbd07eb3a14b2ab0947bcd76f0d1b0d0cf4361186"
@@ -2360,6 +2365,16 @@ permalink: /production-manifest.json
       "path": "assets/illustrations/formalKimono.webp",
       "bytes": 39468,
       "sha256": "ead961c7a410d03231aeb8b25a772e8a0573f460313a6f680ac5787fec831777"
+    },
+    {
+      "path": "assets/illustrations/fourFamilyMembers.webp",
+      "bytes": 38954,
+      "sha256": "bb62dd5a17bc9a5ede6caeeae2da8c4c91d11ed5d87e31047bd736c2bd2e6bdb"
+    },
+    {
+      "path": "assets/illustrations/fourParticipants.webp",
+      "bytes": 40258,
+      "sha256": "abc1819bfdbf5bbbd4fd452fbb293bfc23bb4ca9d94b1c427abb089291fd7224"
     },
     {
       "path": "assets/illustrations/freightCar.webp",
@@ -2815,6 +2830,11 @@ permalink: /production-manifest.json
       "path": "assets/illustrations/paperLantern.webp",
       "bytes": 19482,
       "sha256": "35b7b6b00ac2247edf4d823d9e75997d34f11a9081e7ff9c9bf7d8e481e64254"
+    },
+    {
+      "path": "assets/illustrations/parentPairs.webp",
+      "bytes": 29732,
+      "sha256": "b1673b6991e88cb88da88daf37018965c8089c39d12ac46eb7779163efe1c2ed"
     },
     {
       "path": "assets/illustrations/passengerCar.webp",
@@ -3362,6 +3382,26 @@ permalink: /production-manifest.json
       "sha256": "013da22b92a5690827cb185a37cbc5c4e853f869349a99f595ad50f79ceec3a8"
     },
     {
+      "path": "assets/illustrations/threeChildren.webp",
+      "bytes": 36796,
+      "sha256": "c8aa25c2c205da3ff84f00e7f762f06c3a715bf8148c84600acba11ce14029d7"
+    },
+    {
+      "path": "assets/illustrations/threeFriends.webp",
+      "bytes": 33396,
+      "sha256": "9b40f573c5844e5a4fe570e78223c981597b30e5c829e97dc8c9572723b1ddd1"
+    },
+    {
+      "path": "assets/illustrations/threeGuests.webp",
+      "bytes": 43684,
+      "sha256": "c805009104b4bf66131165bbe33e9e1890d2b67b589a646783630b4297a383af"
+    },
+    {
+      "path": "assets/illustrations/threeOnRoster.webp",
+      "bytes": 14582,
+      "sha256": "a26c5f80554e761017a4fb6cb94189f64246cb1e42d770a6f4d86ca67db1ec1e"
+    },
+    {
       "path": "assets/illustrations/timberStorehouse.webp",
       "bytes": 22598,
       "sha256": "908e6a01758bd5b106fd1c26748293257bd68c03b71204deb64be11b563e74df"
@@ -3430,6 +3470,46 @@ permalink: /production-manifest.json
       "path": "assets/illustrations/tunnel.webp",
       "bytes": 25062,
       "sha256": "f0411a7e682f66e287a830571978b4f1698c582b934485c7d39296e3321b2336"
+    },
+    {
+      "path": "assets/illustrations/twoBoiledNoodles.webp",
+      "bytes": 34680,
+      "sha256": "0e54cc28511c706038164a7493b2755f7facac762386ce3a0003a771d384c739"
+    },
+    {
+      "path": "assets/illustrations/twoChineseNoodles.webp",
+      "bytes": 35874,
+      "sha256": "9d593eccdb8e0515e7b117f833007ea493a730b981ce1a8b5e36786c512e5570"
+    },
+    {
+      "path": "assets/illustrations/twoCustomers.webp",
+      "bytes": 37270,
+      "sha256": "16c205705b2a37bd268ec24b09ae27c0596800a737d764e83d0ab8fdd0d22ff5"
+    },
+    {
+      "path": "assets/illustrations/twoFamilies.webp",
+      "bytes": 31952,
+      "sha256": "5b8d68989ce0f4a6ae0e12ff21fa948b2b9553cfce35e14344d6ab67568865c2"
+    },
+    {
+      "path": "assets/illustrations/twoHouseholds.webp",
+      "bytes": 31936,
+      "sha256": "31111128a53389e0221330bbb67b0843c1ca6bc7fbb5dd7c249201355c535b24"
+    },
+    {
+      "path": "assets/illustrations/twoTeachers.webp",
+      "bytes": 38536,
+      "sha256": "7bb85d2203d4ae7285909ffc5345366fc9f6714ee20bc3190510585374ff8f0e"
+    },
+    {
+      "path": "assets/illustrations/twoTroupes.webp",
+      "bytes": 59260,
+      "sha256": "9b1f5355ba9f7afaadb9d6144201c3b4cc999b4969c93f01dc1b79ef107ac314"
+    },
+    {
+      "path": "assets/illustrations/twoUdonPortions.webp",
+      "bytes": 28466,
+      "sha256": "68c8ca78d11d89cabd2e3b26fb8e9b35e3079f8329aab7748f133c80438a7699"
     },
     {
       "path": "assets/illustrations/udon.webp",
@@ -3593,13 +3673,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "illustrations.js",
-      "bytes": 74142,
-      "sha256": "a635e51f99f619eee74d8efc81a3b4a2aaf6c3168ae3d76e6b99767dfb3ba53e"
+      "bytes": 75919,
+      "sha256": "bdd911ededdaa5b3609f5d4a28fbb5e7789a6e49b1164dd3252aac274f0fe3ef"
     },
     {
       "path": "index.html",
       "bytes": 3223,
-      "sha256": "e371abd15b682d6647bf4a3aabb6b26cd3130e759bfcc3fe71c8216970cfaff6"
+      "sha256": "e3d0c1f61eb59f7e59a1150e9fe651d0a6e3278c53bf621fa37addf39ec84a51"
     },
     {
       "path": "manifest.webmanifest",
@@ -3618,13 +3698,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "style.css",
-      "bytes": 113678,
-      "sha256": "e30488cdcf5a04bc9e0ccce0502077be425dc9bf269ef46f98f28636c77aab18"
+      "bytes": 114581,
+      "sha256": "75b76d24c84082f798ab29875af617627a318d211fdbc5fc08b13e532c287bf8"
     },
     {
       "path": "sw.js",
-      "bytes": 34662,
-      "sha256": "977f24d763e6d12e782a92037afdf4a6af5140c72a5e609ec5235f37d11cc91d"
+      "bytes": 35575,
+      "sha256": "aacb7f327b57c37687be98cbbc300f69b5fed03ae7425702350ffa85ba67a632"
     }
   ],
   "note": "This artifact includes only the existing reviewed-media subset. The full catalog, pending reviews and full-coverage release gate remain unchanged in the source repository."
