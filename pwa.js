@@ -19,8 +19,26 @@ if(!("serviceWorker" in navigator)||!window.isSecureContext||!["http:","https:"]
   setStatus("この環境ではオフライン保存を利用できません。HTTPSの公開ページから開いてください。");return;
 }
 const sw=navigator.serviceWorker;
+let controller=sw.controller,pending=false,reloading=false;
+function applyAtHome(){
+  if(!pending||reloading||document.hidden)return;
+  if(location.hash&&location.hash!=="#home")return;
+  if(document.querySelector('.count-stage [data-count-do="again"]'))return;
+  reloading=true;
+  location.reload();
+}
+function checkVersion(){
+  applyAtHome();
+  if(!reloading&&!document.hidden&&navigator.onLine!==false&&!registration?.installing)
+    registration?.update?.().catch(()=>{}); // A failed check leaves the offline lesson usable.
+}
+window.addEventListener("hashchange",applyAtHome);
+window.addEventListener("pageshow",checkVersion);
+window.addEventListener("online",checkVersion);
+document.addEventListener?.("visibilitychange",checkVersion);
 function refresh(){
   if(requestedUpdate)return;
+  if(pending){update.hidden=true;setStatus("新しい版を保存しました。次にホームを開くと更新します。");applyAtHome();return;}
   update.hidden=true;update.disabled=false;update.textContent="新しい版に更新";
   if(registration?.waiting&&sw.controller){
     update.hidden=false;setStatus("新しい版があります。学習の区切りで更新できます。");return;
@@ -49,7 +67,12 @@ function track(worker){
     else refresh();
   });
 }
-sw.addEventListener("controllerchange",()=>{if(requestedUpdate){location.reload();return}refresh()});
+sw.addEventListener("controllerchange",()=>{
+  if(requestedUpdate){location.reload();return}
+  if(controller&&sw.controller&&controller!==sw.controller)pending=true;
+  controller=sw.controller;
+  refresh();
+});
 window.addEventListener("online",refresh);window.addEventListener("offline",refresh);
 update.addEventListener("click",()=>{
   if(registration?.waiting&&sw.controller){
@@ -59,7 +82,7 @@ update.addEventListener("click",()=>{
   if(!sw.controller&&registration?.active?.state==="activated"&&navigator.onLine!==false)location.reload();
 });
 sw.register("./sw.js",{scope:"./",updateViaCache:"none"}).then(reg=>{
-  registration=reg;track(reg.installing);track(reg.active);reg.addEventListener("updatefound",()=>{track(reg.installing);refresh()});
+  registration=reg;checkVersion();track(reg.installing);track(reg.active);reg.addEventListener("updatefound",()=>{track(reg.installing);refresh()});
   refresh();sw.ready.then(readyReg=>{registration=readyReg;track(readyReg.active);refresh()});
 }).catch(()=>setStatus("オフライン保存できませんでした。オンラインではそのまま学習できます。"));
 })();

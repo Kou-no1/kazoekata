@@ -7,7 +7,7 @@ const current=process.env.TEST_SITE_ROOT?path.resolve(process.env.TEST_SITE_ROOT
 const previous=process.argv[2]?path.resolve(process.argv[2]):current;
 const stale=new Set(["pencil","banana","fishSlice"].map(id=>"assets/illustrations/"+id+".webp"));
 const mime={".js":"application/javascript",".css":"text/css",".html":"text/html",".webp":"image/webp",".svg":"image/svg+xml",".png":"image/png",".webmanifest":"application/manifest+json"};
-let upgrading=false;
+let upgrading=false,nextRelease=false;
 const server=http.createServer((req,res)=>{
  const root=upgrading?current:previous;
  const pathname=new URL(req.url,"http://localhost").pathname;
@@ -15,7 +15,10 @@ const server=http.createServer((req,res)=>{
  const file=path.resolve(root,key);
  if(!pathname.startsWith("/kazoekata/")||!file.startsWith(root+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile())return res.writeHead(404).end();
  let body=fs.readFileSync(file);
+ if(nextRelease&&key==="sw.js")body=body.toString().replace(/^const VERSION="[^"]+";/m,'const VERSION="next-release";');
  if(!upgrading){
+  if(key==="index.html")body=body.toString().replace(/<button[^>]*id="pwaUpdate"[^>]*>.*?<\/button>/,"");
+  if(key==="pwa.js")body=Buffer.from('navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"})');
   if(stale.has(key))body=fs.readFileSync(path.join(root,"assets/illustrations/apple.webp"));
   if(key==="app.js")body=Buffer.concat([body,Buffer.from("\nwindow.legacyScript=true;")]);
   if(previous===current&&/\.(js|html)$/.test(key))body=body.toString().replace(/\?v=[a-f0-9]{12}/g,"").replace(/^const VERSION="[^"]+";/m,'const VERSION="legacy";');
@@ -52,8 +55,15 @@ const server=http.createServer((req,res)=>{
   assert.equal(await page.evaluate(()=>window.legacyScript),true);
   const old=await digest([...stale]);assert.equal(new Set(old).size,1);
   upgrading=true;
-  await page.evaluate(async()=>{document.querySelector(".pwa-panel").open=true;await (await navigator.serviceWorker.ready).update()});
-  await page.locator("#pwaUpdate").filter({hasText:"新しい版に更新"}).click();
+  assert.equal(await page.locator("#pwaUpdate").count(),0);
+  await page.evaluate(async()=>{
+    const changed=new Promise(resolve=>navigator.serviceWorker.addEventListener("controllerchange",()=>resolve(true),{once:true}));
+    await (await navigator.serviceWorker.ready).update();
+    return changed;
+  });
+  assert.equal(await page.evaluate(()=>window.legacyScript),true,"legacy lesson stays open");
+  assert.deepEqual(await saved(),before);
+  await page.reload();
   await page.waitForFunction(()=>!window.legacyScript&&document.querySelector(".quiz-illustration")?.naturalWidth===480);
   await page.context().setOffline(true);await page.reload();await page.locator("#next").waitFor();
   assert.equal(await page.evaluate(()=>!!window.legacyScript),false);
@@ -65,6 +75,21 @@ const server=http.createServer((req,res)=>{
   assert.ok(urls.slice(0,3).every(p=>!p.endsWith(old[0])));
   await page.locator("#next").click();await page.locator(".choice").first().waitFor();
   assert.equal(JSON.parse((await saved())[1]).index,1);
+  // On subsequent releases the app itself checks when connectivity returns.
+  const resumed=await saved();
+  await page.evaluate(()=>{window.sameDocument=true});
+  nextRelease=true;
+  await page.evaluate(()=>{
+    navigator.serviceWorker.addEventListener("controllerchange",()=>{window.promoted=true},{once:true});
+  });
+  await page.context().setOffline(false);
+  await page.waitForFunction(()=>window.promoted,null,{timeout:90000});
+  assert.equal(await page.evaluate(()=>window.sameDocument),true);
+  assert.deepEqual(await saved(),resumed);
+  await page.evaluate(()=>{location.hash="home"});
+  await page.waitForFunction(()=>!window.sameDocument&&document.querySelector(".count-stage"));
+  assert.deepEqual(await saved(),resumed);
+  console.log("PASS automatic online check, deferred home reload, saved progress");
   console.log("PASS update, offline hashes, record and answered quiz resume",urls);
  }finally{await browser?.close();server.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

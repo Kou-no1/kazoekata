@@ -13,7 +13,7 @@ async function exercise(initialController){
  const navigator={onLine:true,serviceWorker:sw};
  new Function("document","window","location","navigator",source)(document,win,location,navigator);
  await Promise.resolve();await Promise.resolve();await Promise.resolve();
- return {nodes,sw,reg,active,win,navigator,messages,reloads:()=>reloads};
+ return {location,nodes,sw,reg,active,win,navigator,messages,reloads:()=>reloads};
 }
 async function run(){
  let count=0;const check=(value,label)=>{assert.ok(value,label);count++};
@@ -27,6 +27,11 @@ async function run(){
  a.sw.controller=a.active;a.sw.emit("controllerchange");check(button.hidden&&a.nodes.pwaStatus.textContent.includes("準備ができました"),"ready only after actual controller");
  check(a.reloads()===1,"claim does not reload");
  const b=await exercise(true);check(b.nodes.pwaUpdate.textContent==="新しい版に更新"&&!b.nodes.pwaUpdate.hidden,"existing update available");b.nodes.pwaUpdate.emit("click");check(b.messages.join()==="KAZOEKATA_ACTIVATE_UPDATE"&&b.reloads()===0,"explicit update request");b.sw.emit("controllerchange");check(b.reloads()===1,"explicit update reloads after controllerchange");
+ const c=await exercise(true);
+ c.reg.waiting=null;c.location.hash="#play";c.sw.controller={};c.sw.emit("controllerchange");
+ check(c.reloads()===0,"stay in quiz");
+ c.location.hash="#home";c.win.emit("hashchange");c.win.emit("pageshow");
+ check(c.reloads()===1,"reload once at home");
  console.log(count+" PWA client checks passed");
 }
 run().catch(error=>{console.error(error);process.exitCode=1});
