@@ -850,7 +850,7 @@ function runPhase81to82(make,check){
  {
   const r=make(new Map()),t=r.w.KAZOEKATA_TEST;
   for(const [label,id] of Object.entries({"皿":"curry","切れ":"cakeSlice","玉":"cabbage","瓶":"jamJar","本":"pencil","枚":"paper"})){r.go("#entry/"+encodeURIComponent(label));check(r.app.innerHTML.split("こんな")[0].includes("/"+id+".webp"),"counter heading "+label)}
-  for(const [name,id] of Object.entries(r.w.COUNTER_CARD_ART)){for(const label of t.objects.get(name)){r.go("#entry/"+encodeURIComponent(label));check(r.app.innerHTML.includes("/"+id+".webp"),"counted card "+label+name)}}
+  for(const [name,id] of Object.entries({...r.w.COUNTER_CARD_ART,...r.w.SUPPORT_ART})){for(const label of t.objects.get(name)){r.go("#entry/"+encodeURIComponent(label));check(r.app.innerHTML.includes("/"+id+".webp"),"counted card "+label+name)}}
  }
  const store=new Map([["kazoekata-record-v1",JSON.stringify([{level:1,total:3,score:2,date:"2026-12-12T02:00:00.000Z",retry:false}])],["kazoekata-review-v1",JSON.stringify({version:1,pending:{1:["b0"],2:["r1"],3:[]},latest:null})],["unrelated","keep"]]);
  const r=make(store),t=r.w.KAZOEKATA_TEST;t.start(1,[t.pools[1][0]]);r.go("#play");
