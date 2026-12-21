@@ -7,7 +7,7 @@ const current=process.env.TEST_SITE_ROOT?path.resolve(process.env.TEST_SITE_ROOT
 const previous=process.argv[2]?path.resolve(process.argv[2]):current;
 const stale=new Set(["pencil","banana","fishSlice"].map(id=>"assets/illustrations/"+id+".webp"));
 const mime={".js":"application/javascript",".css":"text/css",".html":"text/html",".webp":"image/webp",".svg":"image/svg+xml",".png":"image/png",".webmanifest":"application/manifest+json"};
-let upgrading=false;
+let staleIndex=false,upgrading=false,nextRelease=false;
 const server=http.createServer((req,res)=>{
  const root=upgrading?current:previous;
  const pathname=new URL(req.url,"http://localhost").pathname;
@@ -15,7 +15,11 @@ const server=http.createServer((req,res)=>{
  const file=path.resolve(root,key);
  if(!pathname.startsWith("/kazoekata/")||!file.startsWith(root+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile())return res.writeHead(404).end();
  let body=fs.readFileSync(file);
+ if(nextRelease&&key==="sw.js")body=body.toString().replace(/^const VERSION="[^"]+";/m,'const VERSION="next-release";');
+ if(staleIndex&&key==="index.html")body=body.toString().replace(/app\.js\?v=[a-f0-9]{12}/,"app.js?v=000000000000");
  if(!upgrading){
+  if(key==="index.html")body=body.toString().replace(/<button[^>]*id="pwaUpdate"[^>]*>.*?<\/button>/,"");
+  if(key==="pwa.js")body=Buffer.from('navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"})');
   if(stale.has(key))body=fs.readFileSync(path.join(root,"assets/illustrations/apple.webp"));
   if(key==="app.js")body=Buffer.concat([body,Buffer.from("\nwindow.legacyScript=true;")]);
   if(previous===current&&/\.(js|html)$/.test(key))body=body.toString().replace(/\?v=[a-f0-9]{12}/g,"").replace(/^const VERSION="[^"]+";/m,'const VERSION="legacy";');
@@ -52,8 +56,41 @@ const server=http.createServer((req,res)=>{
   assert.equal(await page.evaluate(()=>window.legacyScript),true);
   const old=await digest([...stale]);assert.equal(new Set(old).size,1);
   upgrading=true;
-  await page.evaluate(async()=>{document.querySelector(".pwa-panel").open=true;await (await navigator.serviceWorker.ready).update()});
-  await page.locator("#pwaUpdate").filter({hasText:"新しい版に更新"}).click();
+  staleIndex=true;
+  const rejected=await page.evaluate(async()=>{
+    const reg=await navigator.serviceWorker.ready,original=reg.active;
+    const keys=await caches.keys();
+    const failure=new Promise(resolve=>reg.addEventListener("updatefound",()=>{
+      const worker=reg.installing;
+      worker.addEventListener("statechange",()=>{
+        if(["redundant","installed"].includes(worker.state))resolve(worker.state);
+      });
+    },{once:true}));
+    await reg.update();
+    return [await failure,original===reg.active,JSON.stringify(keys)===JSON.stringify(await caches.keys())];
+  });
+  assert.deepEqual(rejected,["redundant",true,true]);
+  assert.deepEqual(await digest([...stale]),old);
+  console.log("PASS stale index rejected; previous worker and cache preserved");
+  staleIndex=false;
+  assert.equal(await page.locator("#pwaUpdate").count(),0);
+  await page.evaluate(async()=>{
+    const changed=new Promise(resolve=>navigator.serviceWorker.addEventListener("controllerchange",()=>resolve(true),{once:true}));
+    await (await navigator.serviceWorker.ready).update();
+    return changed;
+  });
+  assert.equal(await page.evaluate(()=>window.legacyScript),true,"legacy lesson stays open");
+  assert.deepEqual(await saved(),before);
+  if(previous===current){
+    await page.context().setOffline(true);
+    assert.deepEqual(await digest([...stale]),old);
+    await page.evaluate(async files=>{
+      for(const file of files){const img=new Image();img.src=file;await img.decode()}
+    },[...stale]);
+    console.log("PASS legacy unversioned images offline under new controller");
+    await page.context().setOffline(false);
+  }
+  await page.reload();
   await page.waitForFunction(()=>!window.legacyScript&&document.querySelector(".quiz-illustration")?.naturalWidth===480);
   await page.context().setOffline(true);await page.reload();await page.locator("#next").waitFor();
   assert.equal(await page.evaluate(()=>!!window.legacyScript),false);
@@ -65,6 +102,21 @@ const server=http.createServer((req,res)=>{
   assert.ok(urls.slice(0,3).every(p=>!p.endsWith(old[0])));
   await page.locator("#next").click();await page.locator(".choice").first().waitFor();
   assert.equal(JSON.parse((await saved())[1]).index,1);
+  // On subsequent releases the app itself checks when connectivity returns.
+  const resumed=await saved();
+  await page.evaluate(()=>{window.sameDocument=true});
+  nextRelease=true;
+  await page.evaluate(()=>{
+    navigator.serviceWorker.addEventListener("controllerchange",()=>{window.promoted=true},{once:true});
+  });
+  await page.context().setOffline(false);
+  await page.waitForFunction(()=>window.promoted,null,{timeout:90000});
+  assert.equal(await page.evaluate(()=>window.sameDocument),true);
+  assert.deepEqual(await saved(),resumed);
+  await page.evaluate(()=>{location.hash="home"});
+  await page.waitForFunction(()=>!window.sameDocument&&document.querySelector(".count-stage"));
+  assert.deepEqual(await saved(),resumed);
+  console.log("PASS automatic online check, deferred home reload, saved progress");
   console.log("PASS update, offline hashes, record and answered quiz resume",urls);
  }finally{await browser?.close();server.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
