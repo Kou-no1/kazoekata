@@ -8,7 +8,7 @@ async function runPwaTests(manifest,worker,exists,check,URLImpl){
  let failInstall=false,networkFail=false,claimed=0,skipped=0,fetches=0,failAt=0,batches=[];
  const handlers={};
  const self={registration:{scope},clients:{matchAll:async()=>[],claim:async()=>{claimed++}},skipWaiting:async()=>{skipped++},addEventListener:(type,fn)=>{handlers[type]=fn}};
- const caches={open:async name=>{if(!names.has(name))names.set(name,new Map());const cache=names.get(name);return{addAll:async reqs=>{batches.push(reqs.length);if(failInstall||failAt===batches.length)throw Error("unavailable");for(const req of reqs)cache.set(req.url,{url:req.url,from:"cache"})},match:async key=>cache.get(key)}},keys:async()=>[...names.keys()],delete:async key=>names.delete(key)};
+ const caches={open:async name=>{if(!names.has(name))names.set(name,new Map());const cache=names.get(name);return{addAll:async reqs=>{batches.push(reqs.length);if(failInstall||failAt===batches.length)throw Error("unavailable");for(const req of reqs)cache.set(req.url,{url:req.url,from:"cache",text:async()=>read("index.html")})},match:async key=>cache.get(key)}},keys:async()=>[...names.keys()],delete:async key=>names.delete(key)};
  const request=function(url,opts){this.url=url;Object.assign(this,opts)};
  const response=function(body,opts){this.body=body;Object.assign(this,opts)};
  const network=async req=>{fetches++;if(networkFail)throw Error("offline");return{url:req.url,from:"network"}};
@@ -36,7 +36,11 @@ async function runPwaTests(manifest,worker,exists,check,URLImpl){
  const result=await dispatch("fetch",{request:{method:"GET",url,mode}});check(result?.from==="cache","offline "+url);
  }
  check(fetches===0,"offline hits bypass network");
- for(const req of [{method:"POST",url:scope+"app.js"},{method:"GET",url:"https://elsewhere.test/app.js"},{method:"GET",url:"https://example.test/other/app.js"},{method:"GET",url:scope+"unknown"}])check(await dispatch("fetch",{request:req})===undefined,"unrelated request bypass");
+ names.get(unrelated).set(scope+"unknown",{from:"other app"});
+ networkFail=false;
+ check((await dispatch("fetch",{request:{method:"GET",url:scope+"unknown"}})).from==="network","skip unrelated cache");
+ networkFail=true;
+ for(const req of [{method:"POST",url:scope+"app.js"},{method:"GET",url:"https://elsewhere.test/app.js"},{method:"GET",url:"https://example.test/other/app.js"}])check(await dispatch("fetch",{request:req})===undefined,"unrelated request bypass");
  await dispatch("message",{data:{type:"other"}});check(skipped===0&&claimed===1,"unknown message ignored");
  await dispatch("message",{data:{type:"KAZOEKATA_CLAIM_CLIENTS"}});check(claimed===2&&skipped===0,"active worker can reclaim clients without forcing an update");
  await dispatch("message",{data:{type:"KAZOEKATA_ACTIVATE_UPDATE"}});check(skipped===1,"explicit update");

@@ -27,10 +27,15 @@ function applyAtHome(){
   reloading=true;
   location.reload();
 }
+const delays=[30,120,360].map(minutes=>minutes*60000);
+let lastCheck=-Infinity,failures=0;
 function checkVersion(){
   applyAtHome();
-  if(!reloading&&!document.hidden&&navigator.onLine!==false&&!registration?.installing)
-    registration?.update?.().catch(()=>{}); // A failed check leaves the offline lesson usable.
+  if(reloading||document.hidden||navigator.onLine===false||!registration||registration.installing)return;
+  const now=Date.now();
+  if(now-lastCheck<delays[failures])return;
+  lastCheck=now;
+  registration.update().catch(()=>{}); // Keep the current offline lesson available.
 }
 window.addEventListener("hashchange",applyAtHome);
 window.addEventListener("pageshow",checkVersion);
@@ -62,7 +67,17 @@ function refresh(){
 function track(worker){
   if(!worker||tracked.has(worker))return;
   tracked.add(worker);
+  // Retiring an old active worker is not a failed install.
+  let installing=worker.state==="installing";
   worker.addEventListener("statechange",()=>{
+    if(installing&&worker.state==="redundant"){
+      failures=Math.min(failures+1,delays.length-1);
+      lastCheck=Date.now();
+      installing=false;
+    }else if(worker.state==="installed"||worker.state==="activated"){
+      failures=0;
+      installing=false;
+    }
     if(worker.state==="redundant"&&!sw.controller&&!registration?.active){update.hidden=true;setStatus("オフライン保存できませんでした。オンラインで再度開いてください。");}
     else refresh();
   });

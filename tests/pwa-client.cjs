@@ -8,12 +8,13 @@ async function exercise(initialController){
  let reloads=0;const location={protocol:"https:",reload:()=>reloads++};
  const messages=[],active={state:"activated",postMessage:m=>messages.push(m.type),...eventTarget()};
  const waiting={state:"installed",postMessage:m=>messages.push(m.type),...eventTarget()};
- const reg={active,waiting:initialController?waiting:null,installing:null,...eventTarget()};
+ let updates=0,now=0;
+ const reg={update:async()=>{updates++},active,waiting:initialController?waiting:null,installing:null,...eventTarget()};
  const sw={controller:initialController?active:null,register:async()=>reg,ready:Promise.resolve(reg),...eventTarget()};
  const navigator={onLine:true,serviceWorker:sw};
- new Function("document","window","location","navigator",source)(document,win,location,navigator);
+ new Function("document","window","location","navigator","Date",source)(document,win,location,navigator,{now:()=>now});
  await Promise.resolve();await Promise.resolve();await Promise.resolve();
- return {location,nodes,sw,reg,active,win,navigator,messages,reloads:()=>reloads};
+ return {advance:minutes=>{now+=minutes*60000},updates:()=>updates,eventTarget,location,nodes,sw,reg,active,win,navigator,messages,reloads:()=>reloads};
 }
 async function run(){
  let count=0;const check=(value,label)=>{assert.ok(value,label);count++};
@@ -32,6 +33,17 @@ async function run(){
  check(c.reloads()===0,"stay in quiz");
  c.location.hash="#home";c.win.emit("hashchange");c.win.emit("pageshow");
  check(c.reloads()===1,"reload once at home");
+ const d=await exercise(false);
+ for(let i=0;i<10;i++){d.win.emit("pageshow");d.win.emit("online")}
+ check(d.updates()===1,"first check only after repeated returns");
+ let expected=1;
+ for(const delay of [30,120,360,360,30]){
+   d.advance(delay-1);d.win.emit("pageshow");check(d.updates()===expected,"throttled before "+delay);
+   d.advance(1);d.win.emit("pageshow");check(d.updates()===++expected,"check at "+delay);
+   const worker={state:"installing",...d.eventTarget()};
+   d.reg.installing=worker;d.reg.emit("updatefound");d.reg.installing=null;
+   worker.state=expected===5?"installed":"redundant";worker.emit("statechange");
+ }
  console.log(count+" PWA client checks passed");
 }
 run().catch(error=>{console.error(error);process.exitCode=1});
