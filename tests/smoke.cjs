@@ -1072,6 +1072,7 @@ function checkIllustratedQuestions(make,check){
  }
  for(let i=0;i<t.comparisons.length;i++){
   r.go("#scene/"+i);check(t.sceneArt[i].length===t.comparisons[i].scenes.length&&!/data-photo-key|scene-ref-img/.test(r.app.innerHTML),"scene art "+i);
+  check(t.sceneArt[i].every(id=>r.w.hasGeneratedArt(id)),"generated illustrations for every scene "+i);
  }
  for(const key of ["dog","car"])check(!r.w.counterArt(key,key,false).includes("<rect")&&!r.w.counterArt(key,key,false).includes("<path"),"no unrelated blocks "+key);
 }

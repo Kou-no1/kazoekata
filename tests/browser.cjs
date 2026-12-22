@@ -1,3 +1,4 @@
+const controlWorker=require("./control-worker.cjs");
 /* Chromium browser runner; pass/fail is not known until executed. */
 const {chromium}=require("playwright"),assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),http=require("node:http");
 const root=path.join(__dirname,".."),target=path.join(root,"test-results");
@@ -29,14 +30,7 @@ const learningSnapshot=page=>page.evaluate(()=>({
    const page=await context.newPage();page.on("pageerror",e=>errors.push(e.message));
    async function showPhoto(){await page.locator(".object-page").waitFor();const btn=page.locator('[data-object-medium="photo"]');if(await btn.count())await btn.click()}
    await page.goto(url+"#home");await page.locator(".count-stage").first().waitFor();
-   // Finish initial control before navigating among hash routes or starting a quiz.
-   // Exercise the same explicit recovery offered to the user if claim was missed.
-   await page.waitForFunction(async()=>{const reg=await navigator.serviceWorker.getRegistration();return !!navigator.serviceWorker.controller||reg?.active?.state==="activated";},undefined,{timeout:60000});
-   await page.waitForFunction(()=>!!navigator.serviceWorker.controller||(!document.querySelector("#pwaUpdate").hidden&&document.querySelector("#pwaUpdate").textContent==="ページを開き直す"));
-   if(await page.evaluate(()=>!navigator.serviceWorker.controller)){
-    await page.evaluate(()=>{document.querySelector(".pwa-panel").open=true;if(!navigator.serviceWorker.controller)document.querySelector("#pwaUpdate").click();});
-   }
-   await page.waitForFunction(()=>!!navigator.serviceWorker.controller,undefined,{timeout:60000});
+   await controlWorker(page);
    await page.locator(".count-stage").first().waitFor();
    await page.locator(".generated-art").first().waitFor({state:"attached"});
    await page.waitForFunction(()=>Array.from(document.querySelectorAll(".generated-art")).every(i=>i.complete&&i.naturalWidth===480&&i.parentElement.classList.contains("art-loaded")));
@@ -159,6 +153,12 @@ const learningSnapshot=page=>page.evaluate(()=>({
    await page.locator("#next").click();await page.locator(".choice").first().waitFor();
    assert.ok((await page.locator(".progressrow").innerText()).includes("2 / 10"));
    // Real offline rendering of original diagrams, plus all target detail routes at desktop width.
+   for(const name of ["漫画の一コマ","劇団","帙に収めた書物","包み菓子","料理の種類"]){
+    await page.goto(url+"#object/"+encodeURIComponent(name));
+    await page.locator(".object-page h1").filter({hasText:name.slice(0,1)}).waitFor();
+    assert.equal(await page.locator(".object-page .support-picture").count(),0,name);
+    assert.ok(await page.locator(".object-page .diagram-visual,.object-page .text-example-comic-frame").count(),name);
+   }
    const diagrams=await page.evaluate(()=>Object.keys(window.EXAMPLE_DIAGRAMS||{}));assert.equal(diagrams.length,100);
    await page.goto(url+"#entry/"+encodeURIComponent("畳"));await page.locator('.example-card[data-object-name="和室の広さ"]').click();await page.locator(".diagram-tatami").waitFor();assert.equal(await page.locator(".diagram-tatami .diagram-cell").count(),6);assert.equal(await page.locator(".object-page .object-photo").count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"diagram overflow "+width);
    await page.screenshot({path:path.join(target,width+"x"+height+"-tatami-diagram.png"),fullPage:true});
@@ -240,6 +240,9 @@ const learningSnapshot=page=>page.evaluate(()=>({
    await page.goto(url+"#entry/"+encodeURIComponent("本"));await page.locator(".example-card").first().waitFor();assert.equal(await page.locator(".example-card").count(),33);assert.equal(await page.locator(".example-card .object-photo,.example-card[data-name-only],.example-card .object-thumb-illustration").count(),33);await page.locator(".example-card .object-photo").evaluateAll(nodes=>nodes.forEach(n=>n.loading="eager"));await page.waitForFunction(()=>Array.from(document.querySelectorAll(".example-card .object-photo")).every(n=>n.complete&&n.naturalWidth>0));
    await page.locator('.example-card[data-object-name="鉛筆"]').click();await page.locator(".object-page").waitFor();if(await page.locator(".object-page .object-photo").count())await page.waitForFunction(()=>document.querySelector(".object-page .object-photo")?.naturalWidth>0);
    await page.goto(url+"#compare");await page.locator(".more-play summary").click();await page.locator(".comparecard").first().waitFor();assert.equal(await page.locator(".comparecard").count(),35);
+   const udon=page.locator(".comparecard").filter({hasText:"乾麺とゆで麺"}).locator(".scene").filter({hasText:"ゆで麺のまとまり"}).locator('img.generated-art[src^="./assets/illustrations/noodles.webp?v="]');
+   await udon.scrollIntoViewIfNeeded();
+   assert.equal(await udon.evaluate(async img=>{await img.decode();return img.naturalWidth}),480);
    await page.goto(url+"#scene/0");await page.locator(".scene-choice[data-scene-index='1']").click();await page.locator("#sceneReveal").click();await page.locator("#sceneAnswer").waitFor();
    assert.ok((await page.locator(".scene-progress").innerText()).includes("3 / 87"));
    await page.goto(url+"#mission");await page.locator(".mission-card").first().waitFor();await page.waitForFunction(()=>Array.from(document.querySelectorAll(".mission-card .generated-art")).every(i=>i.complete&&i.naturalWidth===480&&i.parentElement.classList.contains("art-loaded")));assert.ok((await page.locator(".mission-progress").innerText()).includes("1 / 18"));await page.goto(url+"#mission/shoes");await page.locator("#missionReveal").click();await page.locator("#missionDone").click();await page.locator(".mission-finish").waitFor();assert.ok((await page.locator(".mission-finish").innerText()).includes("2 / 18"));

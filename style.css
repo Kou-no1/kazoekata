@@ -732,3 +732,7 @@ html[data-access-contrast=true] .count-mark{background:black;color:white}
 .visual-gallery .counted-wide .generated-art{top:-25%;bottom:auto;height:150%}
 
 .object-hero .support-picture .art{width:min(100%,148px);height:124px;background:white;border-radius:12px;margin:6px 0}
+
+.art.counter-name{display:grid;place-items:center;font-size:2rem;font-weight:700}
+.object-hero .support-picture{display:flex;gap:4px;max-width:100%}
+.object-hero .support-picture .art{min-width:0;flex:0 1 148px}

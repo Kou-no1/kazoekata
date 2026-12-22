@@ -1,3 +1,4 @@
+const controlWorker=require("./control-worker.cjs");
 /* Browser QA for the actual public artifact, separate from full development-media QA.
  * TEST_SITE_ROOT=_site node tests/production-browser.cjs
  * No source, learning data, or production server is modified by this runner.
@@ -32,14 +33,6 @@ const touch=async(page,selector,label)=>{
  const boxes=await page.locator(selector).evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
  assert.ok(boxes.length&&boxes.every(b=>b.w>=47.5&&b.h>=47.5),"touch targets: "+label);
 };
-async function controlWorker(page){
- await page.waitForFunction(async()=>{const reg=await navigator.serviceWorker.getRegistration();return !!navigator.serviceWorker.controller||reg?.active?.state==="activated"},undefined,{timeout:60000});
- await page.waitForFunction(()=>!!navigator.serviceWorker.controller||(!document.querySelector("#pwaUpdate").hidden&&document.querySelector("#pwaUpdate").textContent==="ページを開き直す"));
- if(!await page.evaluate(()=>!!navigator.serviceWorker.controller)){
-  await page.evaluate(()=>{document.querySelector(".pwa-panel").open=true;if(!navigator.serviceWorker.controller)document.querySelector("#pwaUpdate").click()});
- }
- await page.waitForFunction(()=>!!navigator.serviceWorker.controller,undefined,{timeout:60000});
-}
 (async()=>{
  let browser;
  try{

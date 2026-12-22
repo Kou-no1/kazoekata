@@ -5,9 +5,9 @@ permalink: /production-manifest.json
 {% raw %}{
   "schemaVersion": 1,
   "releaseKind": "reviewed-media-subset",
-  "version": "3.0.0-rc10-prod1-349abc551975",
-  "sourceVersion": "dev-925c8e9b3e12",
-  "sourceSha": "349abc55197550b33eae022805037e64bafb5ffd22bf468bcfd728a764818727",
+  "version": "3.0.0-rc10-prod1-2dbceefd70b8",
+  "sourceVersion": "dev-bb886378e1c3",
+  "sourceSha": "2dbceefd70b87a28f5ecb46309e2e526f92e3c18861c4d058e8f55011f63b296",
   "counts": {
     "counters": 148,
     "usages": 591,
@@ -748,8 +748,8 @@ permalink: /production-manifest.json
   "files": [
     {
       "path": "app.js",
-      "bytes": 227291,
-      "sha256": "200883c5c46bfea3a824f5c7fce950ac10682c42ce396bed1b24dc4e39f469fd"
+      "bytes": 227874,
+      "sha256": "843be886dd8f21e8ae0f6adf23ebbdb56f1b1ba8dbaaed1bbe05ec436a474471"
     },
     {
       "path": "assets/example-photos/object-3042-3081.webp",
@@ -2187,6 +2187,11 @@ permalink: /production-manifest.json
       "sha256": "0425e6c58350d63bf63e5e1377f034ea9e6e8530aeb82397e7c72b73feeb6ccd"
     },
     {
+      "path": "assets/illustrations/drawingSheet.webp",
+      "bytes": 46802,
+      "sha256": "247a0176b265ba7130747e3da88f7eab2ebbfbbc2a0ae2c6a2aecc01d92ab576"
+    },
+    {
       "path": "assets/illustrations/dress.webp",
       "bytes": 23642,
       "sha256": "3ae7513329443a67584d9690451e42dc933c51772292f6db68c89a3e45165e64"
@@ -2215,6 +2220,11 @@ permalink: /production-manifest.json
       "path": "assets/illustrations/dryNoodleBundle.webp",
       "bytes": 25282,
       "sha256": "14015559099a7e748a6a43b96ec1b857bf81be717ee0326eb4abae8736f0f0f6"
+    },
+    {
+      "path": "assets/illustrations/dryNoodles.webp",
+      "bytes": 18272,
+      "sha256": "53cf993a73b52544d0401625acd3d92ea7f5e46cb11f5b14f8d254ee2cc4f7d8"
     },
     {
       "path": "assets/illustrations/earthenStorehouse.webp",
@@ -3312,9 +3322,19 @@ permalink: /production-manifest.json
       "sha256": "4b2f0524a485000b60111776390a9e4746cf22696d86a06f4f0a8c92c1b15cc5"
     },
     {
+      "path": "assets/illustrations/newspaperSheet.webp",
+      "bytes": 25030,
+      "sha256": "9e4b33cfae2f08a3fb91c7271fab65193d9e82e8bc3b5dd8dc00a703770ed4fa"
+    },
+    {
       "path": "assets/illustrations/nobori.webp",
       "bytes": 19346,
       "sha256": "0a2e58e4f0e14679869aa7089e4f9208013b9f20c6a60c6a0561dddbc46cfcfc"
+    },
+    {
+      "path": "assets/illustrations/noodles.webp",
+      "bytes": 35744,
+      "sha256": "c7cd3f352e8e18f34ebd2965002ffa063ab00dc7b984137c641fe3d2cd54d23a"
     },
     {
       "path": "assets/illustrations/nori.webp",
@@ -3345,6 +3365,11 @@ permalink: /production-manifest.json
       "path": "assets/illustrations/oneDay.webp",
       "bytes": 15676,
       "sha256": "623c34533b4378eb97f6194de9b1c5794f33c5a4fd88f034bca0ada131c49517"
+    },
+    {
+      "path": "assets/illustrations/oneGlove.webp",
+      "bytes": 43568,
+      "sha256": "7b820f045dc135ca9d926edda179ffcfea7d8337cde7ec4159d6f4b7cfdec92f"
     },
     {
       "path": "assets/illustrations/origami.webp",
@@ -3722,6 +3747,11 @@ permalink: /production-manifest.json
       "sha256": "9e234cfc8550bb34153bc8796e6613937809076ca1b7509f9f081fff53fb529d"
     },
     {
+      "path": "assets/illustrations/singleNori.webp",
+      "bytes": 55158,
+      "sha256": "8de2585dd50787d632d4e8aec521aec79198e8f605db6ec552ba8ac8d0cce52f"
+    },
+    {
       "path": "assets/illustrations/skirt.webp",
       "bytes": 15614,
       "sha256": "c75959b3ae7b6b738869c187ffb66aa413439aad48d0476a5bd99734e9e15a30"
@@ -3730,6 +3760,11 @@ permalink: /production-manifest.json
       "path": "assets/illustrations/slippers.webp",
       "bytes": 19346,
       "sha256": "b2072f3814db13b6cf444631212683e3009ffd6e632550481057790fdd2d888b"
+    },
+    {
+      "path": "assets/illustrations/snackBag.webp",
+      "bytes": 36630,
+      "sha256": "8584c6dee815ddc7a977d0f6f3eddd1a27de3d4d583e44d96a8eb6105caabd74"
     },
     {
       "path": "assets/illustrations/snake.webp",
@@ -3977,6 +4012,11 @@ permalink: /production-manifest.json
       "sha256": "1e803b11d29a5cd6b256e19208110a5fc408b87c2c1ec71a01bed3eb1cb4678a"
     },
     {
+      "path": "assets/illustrations/tofuSlice.webp",
+      "bytes": 13816,
+      "sha256": "92732dae4264714b252c865876c1deefcd84cea14c4c06e3a6bc5d4226a1cbab"
+    },
+    {
       "path": "assets/illustrations/towel.webp",
       "bytes": 14060,
       "sha256": "7fcc654c3f70c480f3adfd6c40b89b240abcd13e5770c73053ed14d19d96ea50"
@@ -4198,8 +4238,8 @@ permalink: /production-manifest.json
     },
     {
       "path": "data.js",
-      "bytes": 86856,
-      "sha256": "b8b24849c1e59644eecacac506c8fb95d3ba15ad7dc81c596bba0997fc9a079d"
+      "bytes": 86853,
+      "sha256": "8dad5e254593ffb246ca1570b4a9f7c4c422f14130fc972365c2ea074e34c71f"
     },
     {
       "path": "example-diagrams.js",
@@ -4233,13 +4273,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "illustrations.js",
-      "bytes": 88798,
-      "sha256": "87c9b045c9e55b1d9dadcd5b282fc9e1f129287285a3f558faa6d33b92ead2fc"
+      "bytes": 89386,
+      "sha256": "fdff7e04543c18a9a51db5f27a6e747d2a773ac808503dd2dde03fe6d277cf37"
     },
     {
       "path": "index.html",
       "bytes": 3223,
-      "sha256": "ff9e696c0a5adf33ffb3d01d5eaa6096208fdcb22f7f9fd2e159196bd25c4702"
+      "sha256": "f7b2733642d9a42d56a291c7f0f38c43c00d243be1265988e1a41e1625acb3ec"
     },
     {
       "path": "manifest.webmanifest",
@@ -4248,8 +4288,8 @@ permalink: /production-manifest.json
     },
     {
       "path": "pwa.js",
-      "bytes": 5595,
-      "sha256": "ac31c76ebbf6f2c9cbc7cbd9ff687370d2da290ac9aba7c298ceddf42a26befd"
+      "bytes": 6088,
+      "sha256": "8c2cbde4750f6f31157df32dd18e8d32e4dfec08b84dd163c9ce5bea6f9e98bd"
     },
     {
       "path": "questions.js",
@@ -4258,13 +4298,13 @@ permalink: /production-manifest.json
     },
     {
       "path": "style.css",
-      "bytes": 114720,
-      "sha256": "a7a34b5f801ca7078ffe4fab304dc79d09ddad67c6ed1831fc46d763911c265b"
+      "bytes": 114933,
+      "sha256": "da0cfe1452408e42a6924b06d88f8cdf4585686f40197f7f5019ae339df97fc2"
     },
     {
       "path": "sw.js",
-      "bytes": 43058,
-      "sha256": "9e4980c24a10d82451b249d82d178c571ec39037d8be0dd60a66ec5a37ba6f63"
+      "bytes": 44744,
+      "sha256": "eb714af07989906c99336fb47eed649a3c024f19c2849245a764c02344d1ed83"
     }
   ],
   "note": "This artifact includes only the existing reviewed-media subset. The full catalog, pending reviews and full-coverage release gate remain unchanged in the source repository."
