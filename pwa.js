@@ -20,10 +20,12 @@ if(!("serviceWorker" in navigator)||!window.isSecureContext||!["http:","https:"]
 }
 const sw=navigator.serviceWorker;
 let controller=sw.controller,pending=false,reloading=false;
+function safeHome(){
+  return !document.hidden&&(!location.hash||location.hash==="#home")&&!document.querySelector('.count-stage [data-count-do="again"]');
+}
+let reopen=false;
 function applyAtHome(){
-  if(!pending||reloading||document.hidden)return;
-  if(location.hash&&location.hash!=="#home")return;
-  if(document.querySelector('.count-stage [data-count-do="again"]'))return;
+  if((!pending&&!reopen)||reloading||!safeHome()||(reopen&&navigator.onLine===false))return;
   reloading=true;
   location.reload();
 }
@@ -43,6 +45,8 @@ window.addEventListener("online",checkVersion);
 document.addEventListener?.("visibilitychange",checkVersion);
 function refresh(){
   if(requestedUpdate)return;
+  if(reopen&&!sw.controller){update.hidden=true;setStatus("ホームに もどったら 開き直すよ。");return;}
+  reopen=false;
   if(pending){update.hidden=true;setStatus("新しい版を保存しました。次にホームを開くと更新します。");applyAtHome();return;}
   update.hidden=true;update.disabled=false;update.textContent="新しい版に更新";
   if(registration?.waiting&&sw.controller){
@@ -71,10 +75,12 @@ function track(worker){
   let installing=worker.state==="installing";
   worker.addEventListener("statechange",()=>{
     if(installing&&worker.state==="redundant"){
+      if(update.dataset)update.dataset.saveFailure=sw.controller?"update":"initial";
       failures=Math.min(failures+1,delays.length-1);
       lastCheck=Date.now();
       installing=false;
     }else if(worker.state==="installed"||worker.state==="activated"){
+      if(update.dataset)delete update.dataset.saveFailure;
       failures=0;
       installing=false;
     }
@@ -83,7 +89,7 @@ function track(worker){
   });
 }
 sw.addEventListener("controllerchange",()=>{
-  if(requestedUpdate){location.reload();return}
+  if(requestedUpdate&&sw.controller){requestedUpdate=false;pending=true;}
   if(controller&&sw.controller&&controller!==sw.controller)pending=true;
   controller=sw.controller;
   refresh();
@@ -94,7 +100,9 @@ update.addEventListener("click",()=>{
     requestedUpdate=true;update.disabled=true;setStatus("更新しています…");
     registration.waiting.postMessage({type:"KAZOEKATA_ACTIVATE_UPDATE"});return;
   }
-  if(!sw.controller&&registration?.active?.state==="activated"&&navigator.onLine!==false)location.reload();
+  if(!sw.controller&&registration?.active?.state==="activated"&&navigator.onLine!==false){
+    reopen=true;update.hidden=true;setStatus("ホームに もどったら 開き直すよ。");applyAtHome();
+  }
 });
 sw.register("./sw.js",{scope:"./",updateViaCache:"none"}).then(reg=>{
   registration=reg;checkVersion();track(reg.installing);track(reg.active);reg.addEventListener("updatefound",()=>{track(reg.installing);refresh()});

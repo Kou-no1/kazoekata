@@ -28,6 +28,12 @@ async function run(){
  a.sw.controller=a.active;a.sw.emit("controllerchange");check(button.hidden&&a.nodes.pwaStatus.textContent.includes("準備ができました"),"ready only after actual controller");
  check(a.reloads()===1,"claim does not reload");
  const b=await exercise(true);check(b.nodes.pwaUpdate.textContent==="新しい版に更新"&&!b.nodes.pwaUpdate.hidden,"existing update available");b.nodes.pwaUpdate.emit("click");check(b.messages.join()==="KAZOEKATA_ACTIVATE_UPDATE"&&b.reloads()===0,"explicit update request");b.sw.emit("controllerchange");check(b.reloads()===1,"explicit update reloads after controllerchange");
+ for(const controlled of [true,false]){
+  const quiz=await exercise(controlled);quiz.location.hash="#play";quiz.nodes.pwaUpdate.emit("click");
+  if(controlled){quiz.sw.controller={};quiz.sw.emit("controllerchange")}
+  check(!quiz.reloads()&&quiz.nodes.pwaStatus.textContent.includes("ホーム"),"defer manual action");
+  quiz.location.hash="#home";quiz.win.emit("hashchange");check(quiz.reloads()===1,"manual action at home");
+ }
  const c=await exercise(true);
  c.reg.waiting=null;c.location.hash="#play";c.sw.controller={};c.sw.emit("controllerchange");
  check(c.reloads()===0,"stay in quiz");

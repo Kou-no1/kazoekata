@@ -4,11 +4,14 @@ const fs=require("node:fs"),path=require("node:path"),assert=require("node:asser
 assert.equal(require("node:crypto").createHash("sha256").update(fs.readFileSync(path.join(__dirname,"..","questions.js"),"utf8").replace(/\r\n/g,"\n")).digest("hex"),"c0d2168820e3ac2579c977fe37acb9b1ffb16bbf9109a2306c1db0a780d1fba0");
 const w={};for(const p of ["data.js","questions.js","illustrations.js"])new Function("window",fs.readFileSync(path.join(__dirname,"..",p),"utf8"))(w);
 function validateContent(w,check){
+ for(const [unit,n,expected] of [["軒",3,"さんげん"],["件",3,"さんけん"],["円",4,"よえん"]]){
+  check(w.COUNTERS.find(c=>c.label===unit).readings[n-1]===expected,n+unit);
+ }
  const counters=w.COUNTERS,comparisons=w.COMPARISONS,pools=w.QUESTION_POOLS,art=new Set(w.ART_KEYS),labels=new Set(counters.map(d=>d.label));
  check(counters.length===148&&labels.size===148,"counter inventory");
  check(counters.reduce((n,d)=>n+d.examples.length,0)===591,"example inventory");
  check(comparisons.length===35&&comparisons.reduce((n,c)=>n+c.scenes.length,0)===87,"scene inventory");
- check(art.size===530,"illustration inventory");
+ check(art.size===534,"illustration inventory");
  assert.equal(Object.keys(w.COUNTER_CARD_ART).length,16);
  assert.equal(Object.keys(w.SUPPORT_ART).length,104);
  assert.equal(Object.keys(w.HEADING_ART).length,8);

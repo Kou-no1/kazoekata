@@ -8,7 +8,7 @@ async function runPwaTests(manifest,worker,exists,check,URLImpl){
  let failInstall=false,networkFail=false,claimed=0,skipped=0,fetches=0,failAt=0,batches=[];
  const handlers={};
  const self={registration:{scope},clients:{matchAll:async()=>[],claim:async()=>{claimed++}},skipWaiting:async()=>{skipped++},addEventListener:(type,fn)=>{handlers[type]=fn}};
- const caches={open:async name=>{if(!names.has(name))names.set(name,new Map());const cache=names.get(name);return{addAll:async reqs=>{batches.push(reqs.length);if(failInstall||failAt===batches.length)throw Error("unavailable");for(const req of reqs)cache.set(req.url,{url:req.url,from:"cache",text:async()=>read("index.html")})},match:async key=>cache.get(key)}},keys:async()=>[...names.keys()],delete:async key=>names.delete(key)};
+ const caches={match:async(url,{cacheName})=>names.get(cacheName)?.get(url),open:async name=>{if(!names.has(name))names.set(name,new Map());const cache=names.get(name);return{addAll:async reqs=>{batches.push(reqs.length);if(failInstall||failAt===batches.length)throw Error("unavailable");for(const req of reqs)cache.set(req.url,{url:req.url,from:"cache",text:async()=>read("index.html")})},match:async key=>cache.get(key)}},keys:async()=>[...names.keys()],delete:async key=>names.delete(key)};
  const request=function(url,opts){this.url=url;Object.assign(this,opts)};
  const response=function(body,opts){this.body=body;Object.assign(this,opts)};
  const network=async req=>{fetches++;if(networkFail)throw Error("offline");return{url:req.url,from:"network"}};

@@ -1204,7 +1204,7 @@
     {
       "assetId": "noodles",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "玉"
       ],
@@ -1217,7 +1217,24 @@
         }
       ],
       "questionIds": [],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "masterRef": "exec-13de6fe6-addb-46a0-92fc-0c550bc00a8f.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "556a62ddbfb35b0b7ba4c19671a344a7974b6cf6d8f4578dd5762def81e42844",
+        "generatedAt": "2026-12-21",
+        "width": 480,
+        "height": 480,
+        "webpQuality": 94,
+        "sha256": "c7cd3f352e8e18f34ebd2965002ffa063ab00dc7b984137c641fe3d2cd54d23a",
+        "bytes": 35744,
+        "webPath": "assets/illustrations/noodles.webp",
+        "reviewedAt": "2026-12-21",
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "ゆでたうどん1玉。既存の2玉の絵を参考に新規生成。ひとまとまりで文字・ロゴがないことを内部で目視。独立した権利審査ではない。"
+      }
     },
     {
       "assetId": "bread",
@@ -2748,7 +2765,7 @@
     {
       "assetId": "oneGlove",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -2759,7 +2776,30 @@
         }
       ],
       "questionIds": [],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/oneGlove.webp",
+        "masterRef": "exec-7baa5640-b952-4eed-9e16-77cc1c4e76ec.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "a3eda110df9a5f4947574488ce5b1e5720ad8ecfb158f477aba7526f8bf1e2f6",
+        "sourceCrop": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "width": 480,
+        "height": 480,
+        "generatedAt": "2026-12-21",
+        "reviewedAt": "2026-12-21",
+        "sha256": "7b820f045dc135ca9d926edda179ffcfea7d8337cde7ec4159d6f4b7cfdec92f",
+        "bytes": 43568,
+        "webpQuality": 93,
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "片方の青い手袋。形、数、文字・ロゴの有無を内部で目視確認。"
+      }
     },
     {
       "assetId": "railcar",
@@ -2882,7 +2922,7 @@
     {
       "assetId": "tofuSlice",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [],
       "comparisonScenes": [
         {
@@ -2893,7 +2933,30 @@
         }
       ],
       "questionIds": [],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/tofuSlice.webp",
+        "masterRef": "exec-7baa5640-b952-4eed-9e16-77cc1c4e76ec.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "a3eda110df9a5f4947574488ce5b1e5720ad8ecfb158f477aba7526f8bf1e2f6",
+        "sourceCrop": [
+          512,
+          10,
+          1004,
+          502
+        ],
+        "width": 480,
+        "height": 480,
+        "generatedAt": "2026-12-21",
+        "reviewedAt": "2026-12-21",
+        "sha256": "92732dae4264714b252c865876c1deefcd84cea14c4c06e3a6bc5d4226a1cbab",
+        "bytes": 13816,
+        "webpQuality": 93,
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "切り分けた豆腐1切れ。形、数、文字・ロゴの有無を内部で目視確認。"
+      }
     },
     {
       "assetId": "rabbit",
@@ -4236,7 +4299,7 @@
     {
       "assetId": "dryNoodles",
       "priority": 2,
-      "status": "pending",
+      "status": "approved",
       "entryLabels": [
         "把"
       ],
@@ -4255,7 +4318,30 @@
         }
       ],
       "questionIds": [],
-      "generated": null
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/dryNoodles.webp",
+        "masterRef": "exec-0cb8dfc5-e239-4ce3-9623-8a593a64e7ee.png",
+        "masterWidth": 1254,
+        "masterHeight": 1254,
+        "masterSha256": "b1e86d6e79039bab0a11fd6d12ef416193655ecea50a93bffd72123dedf70386",
+        "sourceCrop": [
+          0,
+          0,
+          1254,
+          1254
+        ],
+        "width": 480,
+        "height": 480,
+        "generatedAt": "2026-12-21",
+        "reviewedAt": "2026-12-21",
+        "sha256": "53cf993a73b52544d0401625acd3d92ea7f5e46cb11f5b14f8d254ee2cc4f7d8",
+        "bytes": 18272,
+        "webpQuality": 93,
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "片手で握った乾麺1把。形、数、文字・ロゴの有無を内部で目視確認。"
+      }
     },
     {
       "assetId": "portion",
@@ -17728,6 +17814,138 @@
         "contentReview": "passed",
         "rightsReview": "passed",
         "reviewNotes": "カートン  。内部目視確認。原図・ことばは詳細に保持。"
+      }
+    },
+    {
+      "assetId": "newspaperSheet",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "exampleName": "広げた新聞紙1枚",
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/newspaperSheet.webp",
+        "masterRef": "exec-7baa5640-b952-4eed-9e16-77cc1c4e76ec.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "a3eda110df9a5f4947574488ce5b1e5720ad8ecfb158f477aba7526f8bf1e2f6",
+        "sourceCrop": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "width": 480,
+        "height": 480,
+        "generatedAt": "2026-12-21",
+        "reviewedAt": "2026-12-21",
+        "sha256": "9e4b33cfae2f08a3fb91c7271fab65193d9e82e8bc3b5dd8dc00a703770ed4fa",
+        "bytes": 25030,
+        "webpQuality": 93,
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "広げた新聞紙1枚。形、数、文字・ロゴの有無を内部で目視確認。"
+      }
+    },
+    {
+      "assetId": "drawingSheet",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "exampleName": "家を描いた紙1枚",
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/drawingSheet.webp",
+        "masterRef": "exec-7baa5640-b952-4eed-9e16-77cc1c4e76ec.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "a3eda110df9a5f4947574488ce5b1e5720ad8ecfb158f477aba7526f8bf1e2f6",
+        "sourceCrop": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "width": 480,
+        "height": 480,
+        "generatedAt": "2026-12-21",
+        "reviewedAt": "2026-12-21",
+        "sha256": "247a0176b265ba7130747e3da88f7eab2ebbfbbc2a0ae2c6a2aecc01d92ab576",
+        "bytes": 46802,
+        "webpQuality": 93,
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "家を描いた紙1枚。形、数、文字・ロゴの有無を内部で目視確認。"
+      }
+    },
+    {
+      "assetId": "singleNori",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "exampleName": "海苔1枚",
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/singleNori.webp",
+        "masterRef": "exec-7baa5640-b952-4eed-9e16-77cc1c4e76ec.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "a3eda110df9a5f4947574488ce5b1e5720ad8ecfb158f477aba7526f8bf1e2f6",
+        "sourceCrop": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "width": 480,
+        "height": 480,
+        "generatedAt": "2026-12-21",
+        "reviewedAt": "2026-12-21",
+        "sha256": "8de2585dd50787d632d4e8aec521aec79198e8f605db6ec552ba8ac8d0cce52f",
+        "bytes": 55158,
+        "webpQuality": 93,
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "海苔1枚。形、数、文字・ロゴの有無を内部で目視確認。"
+      }
+    },
+    {
+      "assetId": "snackBag",
+      "priority": 2,
+      "entryLabels": [],
+      "comparisonScenes": [],
+      "questionIds": [],
+      "exampleName": "お菓子1袋",
+      "status": "approved",
+      "generated": {
+        "origin": "GPT Images",
+        "webPath": "assets/illustrations/snackBag.webp",
+        "masterRef": "exec-7baa5640-b952-4eed-9e16-77cc1c4e76ec.png",
+        "masterWidth": 1536,
+        "masterHeight": 1024,
+        "masterSha256": "a3eda110df9a5f4947574488ce5b1e5720ad8ecfb158f477aba7526f8bf1e2f6",
+        "sourceCrop": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "width": 480,
+        "height": 480,
+        "generatedAt": "2026-12-21",
+        "reviewedAt": "2026-12-21",
+        "sha256": "8584c6dee815ddc7a977d0f6f3eddd1a27de3d4d583e44d96a8eb6105caabd74",
+        "bytes": 36630,
+        "webpQuality": 93,
+        "contentReview": "passed",
+        "rightsReview": "passed",
+        "reviewNotes": "お菓子1袋。形、数、文字・ロゴの有無を内部で目視確認。"
       }
     }
   ]
